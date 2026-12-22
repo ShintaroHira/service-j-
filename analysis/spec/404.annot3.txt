@@ -1,0 +1,235 @@
+<div box _c0> 
+   base: [._c0:where(:not(._c0 ._c0))] min-height:100vh;min-height:100dvh;overflow:clip | background:#fff | height:100%; width:100% | padding:0 | border-radius:0 | margin:0 | opacity:1
+  <header box _c1> 
+     base: background:#fff | height:auto; width:100% | border-bottom:1px solid GRAY#e1e1e1; border-left:1px solid GRAY#e1e1e1; border-right:1px solid GRAY#e1e1e1; border-top:1px solid GRAY#e1e1e1 | bottom:auto; left:0px; right:0px; top:0px | flex-direction:row | position:fixed | z-index:2
+     ≤1140px: bottom:auto; right:0px
+     ≤900px: flex:none | height:56px
+    <div box _c4> 
+       base: align-content:center; align-items:center; justify-content:space-between | height:72px; width:1280px | padding:0px 40px | flex:none; flex-direction:row
+       ≤1140px: padding:0px 20px
+       ≤900px: height:55px | padding:0px 0px 0px 20px | flex:none
+      <a box _c48> {'href': '/'}
+         base: flex-direction:column
+        <p text _c5> 
+           base: justify-content:flex-start | height:auto; width:auto | color:DARK#075756 | font-family:Raleway; font-size:36px; font-weight:800; letter-spacing:normal; line-height:1.00 | text-align:left
+           ≤900px: font-size:30px
+          » KOMIKOMI
+      <button box _c2> {'data-modal': 'sd-modal-bc7111c9022163af', 'onclick': 'showModal("sd-modal-bc7111c9022163af",this)', 'type': 'button'}
+         base: background:TEAL#008086 | height:80px; width:80px | display:none | border-radius:0px 0px 0px 24px | flex:none; flex-direction:column
+         ≤1140px: display:none
+         ≤900px: height:55px; width:50px | display:flex | flex:none
+         ≤540px: display:flex
+        <span icon _c6 material-symbols-outlined> 
+           base: height:auto; width:50%; max-width:50% | --material-symbol-weight:300 | flex:none | color:#fff | font-size:40px | --material-symbol-size:40px
+           ≤900px: --material-symbol-size:30px | font-size:30px
+          » clear_all
+      <div box _c10> 
+         base: display:flex | flex:none; flex-direction:row | align-content:center; align-items:center; justify-content:space-between | height:100% | gap:0px 32px
+         ≤1140px: display:flex | gap:0px 16px
+         ≤900px: display:none
+         ≤540px: display:none
+         ≤360px: display:none
+        <ul box _c11> 
+           base: flex:none; flex-direction:row | height:100% | gap:0px 32px
+           ≤1140px: gap:0px 24px
+          <li box _c12> 
+             base: [._c12:hover] opacity:1;--ha:1 | [._c12:hover ._c13] color:TEAL#008086;translate:0px 3px | [._c12:hover ._c14] scale:1 1 | flex:none; flex-direction:column | height:100%
+            <a text _c13 theme-5e85f308> {'href': '/#support'}
+               base: [._c12:hover ._c13] color:TEAL#008086;translate:0px 3px | font-family:NotoJP; font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | color:#555 | text-align:left | justify-content:flex-start | height:auto; width:auto
+              » 内容
+            <div box _c14> 
+               base: [._c12:hover ._c14] scale:1 1 | border-radius:80px | height:3px; width:100% | scale:0 1 | flex:none | background:TEAL#008086
+          … 4 more identical sibling(s): {'href': '/#feature'} / 特徴 ‖ {'href': '/#price'} / 料金 ‖ {'href': '/#flow'} / 支援の流れ ‖ {'href': '/#faq'} / FAQ
+        <div box _c15> 
+           base: gap:0px 16px | flex-direction:row | align-content:center; align-items:center; justify-content:space-between
+          <a box _c16> {'href': '/download'}
+             base: [._c16:hover] box-shadow:0px 0px 0px 0px transparent;translate:0px 3px;--ha:1 | border-radius:16px | flex:none; flex-direction:column | padding:14px 22px | height:56px; width:auto; min-width:0 | box-shadow:1px 1px 4px 0px rgba(0,0,0,0.2) | background:YELLOW#fdee31
+             ≤1140px: padding:14px 16px
+             ≤900px: flex:1 | width:auto
+             ≤540px: flex:none | width:100%
+            <p text _c49 theme-5e85f308> 
+               base: font-family:NotoJP; font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | color:DARK#075756 | text-align:left | justify-content:flex-start | height:auto; width:auto
+              » 資料ダウンロード
+          <a box _c17> {'href': '/contact'}
+             base: [._c17:hover] box-shadow:0px 0px 0px 0px transparent;translate:0px 3px;--ha:1 | border-radius:16px | flex:none; flex-direction:column | padding:14px 24px | height:56px; width:auto; min-width:0 | box-shadow:1px 1px 4px 0px rgba(0,0,0,0.2) | background:TEAL#008086
+             ≤1140px: padding:14px 16px
+             ≤900px: flex:1 | width:auto
+             ≤540px: flex:none | width:100%
+            <p text _c50 theme-5e85f308> 
+               base: font-family:NotoJP; font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | color:#fff | text-align:left | justify-content:flex-start | height:auto; width:auto
+               ≤900px: font-size:16px
+              » お問い合わせ
+  <main box _c38> 
+     base: flex:none | width:100%
+    <div box _c18> 
+       base: margin:80px 0px 0px | padding:0px 80px | height:530px; width:100% | gap:56px 0px | flex:none; flex-direction:column | background:transparent
+       ≤1140px: padding:0px 40px
+       ≤900px: padding:0px 20px
+      <div box _c19> 
+         base: gap:32px 0px | flex-direction:column
+        <div box _c51> 
+           base: flex-direction:column
+          <h1 text _c40 theme-1894e42b> 
+             base: font-family:NotoJP; font-size:72px; font-weight:800; letter-spacing:0.02em; line-height:1.00 | color:DARK#075756 | text-align:left | justify-content:flex-start | height:auto; width:auto
+             ≤540px: font-size:64px
+            » 404
+          <p text _c52 theme-27951d2b> 
+             base: font-family:NotoJP; font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:DARK#075756 | text-align:left | justify-content:flex-start | height:auto; width:auto
+             ≤900px: font-size:14px
+            » not found
+        <p text _c44 theme-77b8fe55> 
+           base: text-align:center | justify-content:center | font-family:NotoJP; font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:DARK#075756 | height:auto; width:auto
+           ≤900px: font-size:14px
+          » お探しのページは見当たりませんでした。
+          <br > 
+          » この場所に存在したページは、移動、もしくは削除された可能性があります。
+          <br > 
+          » お手数ですが、トップページからご覧になりたい情報をお探しください。
+      <a box _c20> {'href': '/'}
+         base: [._c20:hover] box-shadow:0px 0px 0px 0px transparent;translate:0px 3px;--ha:1 | [._c20:hover ._c21] scale:1.3 1.3 | height:70px; width:320px | background:MINT#bcedd8 | box-shadow:1px 1px 3px 0px rgba(0,0,0,0.2) | border-radius:16px | flex:none; flex-direction:column
+         ≤900px: flex:none | height:56px
+        <p text _c41 theme-5c860e2c> 
+           base: font-family:NotoJP; font-size:18px; font-weight:600; line-height:1.4 | color:TEAL#008086 | text-align:left | justify-content:flex-start | height:auto; width:auto
+           ≤900px: font-size:16px
+          » TOPページへ戻る
+        <div box _c21> 
+           base: [._c20:hover ._c21] scale:1.3 1.3 | bottom:NaNpx; left:auto; right:19px; top:23px | height:24px; width:24px | border-radius:32px | position:absolute | flex:none; flex-direction:column | z-index:1 | background:#fff
+           ≤900px: height:22px; width:22px | bottom:17px; left:auto; right:18px; top:auto | flex:none
+          <span icon _c42 material-symbols-rounded> 
+             base: font-size:18px | --material-symbol-size:18px | color:TEAL#008086 | --material-symbol-weight:400
+             ≤900px: --material-symbol-size:16px | font-size:16px
+            » navigate_next
+  <footer box _c33> 
+     base: border-radius:48px 48px 0px 0px | background:GRAY#e1e1e1 | flex:none; flex-direction:column | z-index:1 | align-content:center; align-items:center; justify-content:flex-start | width:100%
+     ≤540px: border-radius:40px 40px 0px 0px
+    <div box _c22> 
+       base: align-content:space-between; align-items:space-between; justify-content:flex-start | padding:56px 40px 32px | height:auto; width:1280px | flex:none; flex-direction:column | background:transparent | gap:0px
+       ≤900px: padding:56px 24px 24px | gap:0px | flex-direction:column
+      <div box _c23> 
+         base: padding:0px 0px 32px | flex:none; flex-direction:row | align-content:flex-start; align-items:flex-start; justify-content:space-between | width:100% | gap:0px
+         ≤1140px: align-content:flex-start; align-items:flex-start; justify-content:space-between
+         ≤900px: flex-direction:column | gap:48px
+        <a box _c24> {'href': '/'}
+           base: align-content:flex-start; align-items:flex-start; justify-content:center | gap:4px 16px | flex-direction:column
+          <p text _c53> 
+             base: color:DARK#075756 | font-family:Raleway; font-size:36px; font-weight:800; letter-spacing:normal; line-height:1.00 | text-align:left | justify-content:flex-start | height:auto; width:auto
+             ≤900px: font-size:30px
+            » KOMIKOMI
+          <p text _c54 theme-77b8fe55> 
+             base: font-family:NotoJP; font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:DARK#075756 | text-align:left | justify-content:flex-start | height:auto; width:auto
+             ≤900px: font-size:14px
+            » 日々の業務を、もっと効率的に
+        <div box _c25> 
+           base: gap:40px | flex-direction:row | align-content:flex-start; align-items:flex-start; justify-content:space-between
+           ≤900px: flex:none; flex-direction:row | width:calc(58.372093023255815% - (var(--gap-h) * 0.42)); max-width:calc(58.372093023255815% - (var(--gap-h) * 0.42)) | gap:32px
+           ≤540px: flex:none; flex-direction:column | width:100%
+          <div box _c26> 
+             base: gap:136px | flex-direction:row | align-content:flex-start; align-items:flex-start; justify-content:space-between
+             ≤900px: flex-direction:row | gap:56px
+             ≤360px: gap:32px
+            <ul box _c27> 
+               base: align-content:flex-start; align-items:flex-start; justify-content:flex-start | width:auto | gap:16px 0px | flex:none
+              <li box _c47> 
+                 base: flex:none; flex-direction:column | width:100%
+                 ≤1140px: width:auto
+                 ≤900px: flex:none | width:100%
+                <a text _c55 theme-5e85f308> {'href': '/#support'}
+                   base: font-family:NotoJP; font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | flex:none | color:#555 | text-align:left | justify-content:flex-start | height:auto; width:100%
+                  » 内容
+              … 4 more identical sibling(s): {'href': '/#feature'} / 特徴 ‖ {'href': '/#price'} / 料金 ‖ {'href': '/#flow'} / 支援の流れ ‖ {'href': '#faq'} / FAQ
+            <div box _c28> 
+               base: width:auto; min-width:0 | gap:16px | flex-direction:column | align-content:flex-start; align-items:flex-start; justify-content:space-between
+               ≤900px: flex:1 | width:auto
+          <div box _c29> 
+             base: gap:16px 16px | flex-direction:column | align-content:center; align-items:center; justify-content:space-between
+             ≤900px: flex-direction:column
+             ≤540px: flex-direction:column
+             ≤360px: flex-direction:column
+            <a box _c30> {'href': '/download'}
+               base: [._c30:hover] box-shadow:0px 0px 0px 0px transparent;translate:0px 3px;--ha:1 | translate:0px 0px | border-radius:16px | flex:none; flex-direction:column | padding:14px 22px | height:56px; width:180px | box-shadow:1px 1px 4px 0px rgba(0, 0, 0, 0.1) | background:YELLOW#fdee31
+               ≤540px: padding:14px 8px
+              <p text _c56 theme-5e85f308> 
+                 base: font-family:NotoJP; font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | color:DARK#075756 | text-align:left | justify-content:flex-start | height:auto; width:auto
+                 ≤900px: font-size:14px
+                » 資料ダウンロード
+            <a box _c31> {'href': '/contact'}
+               base: [._c31:hover] box-shadow:0px 0px 0px 0px transparent;translate:0px 3px;--ha:1 | border-radius:16px | flex:none; flex-direction:column | padding:14px 24px | height:56px; width:180px | box-shadow:1px 1px 4px 0px rgba(0, 0, 0, 0.1) | background:TEAL#008086
+               ≤540px: padding:14px 16px
+              <p text _c57 theme-5e85f308> 
+                 base: font-family:NotoJP; font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | color:#fff | text-align:left | justify-content:flex-start | height:auto; width:auto
+                 ≤900px: font-size:14px
+                » お問い合わせ
+      <div box _c34> 
+         base: border-top:1px solid #555 | padding:16px 0px 0px | flex-direction:column | height:auto; width:100% | background:transparent
+        <p text _c43> 
+           base: font-family:NotoJP; font-size:14px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:#555 | text-align:left | justify-content:flex-start | height:auto; width:auto
+           ≤900px: font-size:12px
+          » ©︎ 2026 TOTONOU
+<dialog _c58> {'autofocus': '', 'data-modal-transition-base': '{"opacity":0,"transform":"translateY(-100px)"}', 'id': 'sd-modal-bc7111c9022163af'}
+  <div _c3> 
+     base: background:rgba(0,0,0,0.16)
+  <div _c7> 
+     base: align-content:flex-end; align-items:flex-end; filter:blur(0px); height:100%; justify-content:flex-start; mix-blend-mode:normal; width:100%
+    <header box _c36> 
+       base: left:0px; top:0px | flex:none; flex-direction:row | position:fixed | z-index:2 | align-content:center; align-items:center; justify-content:space-between | width:100%
+      <header box _c45> 
+         base: padding:0px 0px 0px 24px | height:72px; width:100% | flex:none; flex-direction:row | align-content:center; align-items:center; justify-content:flex-end | background:transparent
+         ≤900px: height:50px | align-content:flex-start; align-items:flex-start; justify-content:flex-end | flex:none
+        <button box _c46> {'data-action': 'modal-close', 'onclick': 'hideCurrentModal(this)', 'type': 'button'}
+           base: height:80px; width:80px | border-radius:0px 0px 0px 24px | flex:none; flex-direction:column | background:TEAL#008086
+           ≤900px: height:50px; width:50px | border-radius:0px 0px 0px 16px | flex:none
+          <span icon _c59 material-symbols-rounded> 
+             base: color:#fff | font-size:40px | --material-symbol-size:40px | --material-symbol-weight:400
+             ≤900px: --material-symbol-size:30px | font-size:30px
+            » close
+    <div box _c35> 
+       base: margin:0px | padding:72px 24px 48px | height:600px; width:494px | box-shadow:0px 6px 15px 0px rgba(0,0,0,0.2) | overflow-x:hidden; overflow-y:auto | border-radius:0px 0px 0px 24px | flex:none; flex-direction:column | align-content:center; align-items:center; justify-content:flex-start | background:#fff
+       ≤900px: width:50%; max-width:50% | padding:64px 24px 48px | flex:none
+       ≤540px: border-radius:0px | flex:none | width:100%
+      <div box _c60> 
+         base: flex:none; flex-direction:column | height:auto; width:100% | background:transparent
+         ≤900px: flex:none | width:100%
+        <ul box _c8> 
+           base: gap:0px 0px | flex:none; flex-direction:column | align-content:center; align-items:center; justify-content:flex-end | width:100%
+          <li box _c32> 
+             base: border-bottom:1px solid GRAY#e1e1e1 | flex:none; flex-direction:row | align-content:center; align-items:center; justify-content:space-between | width:100%
+            <a text _c37 theme-77b8fe55> {'href': '/#support'}
+               base: flex:1 | padding:16px 0px 16px 8px | height:auto; width:auto; min-width:0 | font-family:NotoJP; font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:#555 | text-align:left | justify-content:flex-start
+               ≤900px: font-size:14px
+               ≤540px: color:#555
+              » 内容
+            <span icon _c39 material-symbols-rounded> 
+               base: font-size:20px | --material-symbol-size:20px | color:#555 | --material-symbol-weight:400
+              » navigate_next
+          … 4 more identical sibling(s): {'href': '/#feature'} / 特徴 / navigate_next ‖ {'href': '/#price'} / 料金 / navigate_next ‖ {'href': '/#flow'} / 支援の流れ / navigate_next ‖ {'href': '/#faq'} / FAQ / navigate_next
+        <div box _c9> 
+           base: padding:24px 0px 0px | gap:24px 0px | flex:none; flex-direction:column | height:auto; width:100%
+          <a box _c61> {'href': '/contact'}
+             base: border-radius:16px | flex:none; flex-direction:column | height:70px; width:100% | background:TEAL#008086
+             ≤1140px: flex:none | width:100%
+             ≤540px: flex:none | width:100%
+            <div box _c62> 
+               base: border-radius:32px | position:absolute | bottom:auto; left:auto; right:19px; top:22px | height:22px; width:22px | flex-direction:column | z-index:1 | background:#fff
+              <span icon _c63 material-symbols-rounded> 
+                 base: color:TEAL#008086 | font-size:16px | --material-symbol-size:16px | --material-symbol-weight:400
+                » navigate_next
+            <p text _c64 theme-5c860e2c> 
+               base: font-family:NotoJP; font-size:18px; font-weight:600; line-height:1.4 | color:#fff | text-align:left | justify-content:flex-start | height:auto; width:auto
+               ≤900px: font-size:16px
+              » お問い合わせ
+              <br > 
+          <a box _c65> {'href': '/download'}
+             base: border-radius:16px | flex:none; flex-direction:column | height:70px; width:100% | background:YELLOW#fdee31
+             ≤1140px: flex:none | width:100%
+             ≤540px: flex:none | width:100%
+            <div box _c66> 
+               base: border-radius:32px | position:absolute | bottom:auto; left:auto; right:19px; top:22px | height:22px; width:22px | flex-direction:column | z-index:1 | background:#fff
+              <span icon _c67 material-symbols-rounded> 
+                 base: color:DARK#075756 | font-size:16px | --material-symbol-size:16px | --material-symbol-weight:400
+                » navigate_next
+            <p text _c68 theme-5c860e2c> 
+               base: font-family:NotoJP; font-size:18px; font-weight:600; line-height:1.4 | color:DARK#075756 | text-align:left | justify-content:flex-start | height:auto; width:auto
+               ≤900px: font-size:16px
+              » 資料ダウンロード
+              <br > 
+<a > {'href': 'https://studio.design/?utm_source=/state-carouse&utm_medium=STUDIO%20Banner&utm_', 'target': '_blank', 'aria-label': 'Created in Studio'}

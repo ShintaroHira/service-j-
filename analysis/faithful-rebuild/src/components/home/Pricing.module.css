@@ -1,0 +1,231 @@
+.section {
+  justify-content: flex-start;
+  width: 100%;
+  gap: 40px 0;
+  background: transparent;
+}
+
+.inner {
+  justify-content: flex-start;
+  width: 1280px;
+  padding: 160px 80px 0;
+  gap: 40px 0;
+}
+
+.list {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: stretch;
+  align-items: stretch;
+  width: 100%;
+  gap: 0 16px;
+}
+
+.card {
+  flex: 1;
+  align-content: stretch;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: auto;
+  min-width: auto;
+  gap: 0 56px;
+  border-radius: 16px;
+  background: var(--color-white);
+}
+
+.head {
+  justify-content: center;
+  width: 100%;
+  padding: 16px 24px;
+  gap: 0 56px;
+  border-radius: 16px 16px 0 0;
+  background: var(--color-teal);
+}
+
+.name,
+.audience {
+  color: var(--color-white);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.bodyWrap {
+  flex: 1;
+  align-content: stretch;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: 100%;
+  gap: 0 56px;
+}
+
+.body {
+  flex: 1;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 8px 8px 28px;
+  gap: 0 56px;
+  border: 2px solid var(--color-gray);
+  border-top: 0;
+  border-radius: 0 0 16px 16px;
+}
+
+.priceBox {
+  justify-content: center;
+  width: 100%;
+  padding: 16px 0;
+  gap: 4px 0;
+  border-bottom: 1px solid var(--color-gray);
+}
+
+.price {
+  font-family: var(--font-ja);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.priceNote {
+  font-family: var(--font-ja);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.6;
+  color: var(--color-muted);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.items {
+  align-content: flex-start;
+  align-items: flex-start;
+  justify-content: center;
+  width: auto;
+  padding: 16px 0 0;
+  gap: 8px 0;
+}
+
+.item {
+  flex-direction: row;
+  justify-content: center;
+  gap: 0 4px;
+}
+
+.itemIcon {
+  --symbol-size: 18px;
+  --symbol-weight: 400;
+  width: 18px;
+  height: 18px;
+  font-size: 18px;
+  color: var(--color-teal);
+}
+
+.itemIconCheck {
+  color: var(--color-check);
+}
+
+.itemText {
+  min-width: 0;
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.itemTextCheck {
+  min-width: auto;
+}
+
+@media (max-width: 1140px) {
+  .inner {
+    padding: 160px 40px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .inner {
+    padding: 96px 24px 0;
+  }
+
+  .list {
+    gap: 0 8px;
+  }
+
+  .card {
+    gap: 0 40px;
+  }
+
+  .head {
+    padding: 16px 8px;
+    gap: 0 40px;
+  }
+
+  .bodyWrap {
+    gap: 0 40px;
+  }
+
+  .body {
+    padding: 8px 8px 24px;
+    gap: 0 40px;
+  }
+
+  .priceBox {
+    gap: 32px 0;
+  }
+
+  .price {
+    font-size: 32px;
+  }
+
+  .priceNote {
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;
+    color: var(--color-text);
+  }
+
+  .items {
+    width: 100%;
+    gap: 8px 40px;
+  }
+
+  .item {
+    justify-content: flex-start;
+    gap: 32px 4px;
+  }
+
+  .itemCheck {
+    gap: 0 4px;
+  }
+
+  .itemText {
+    flex: 1;
+  }
+
+  .itemTextCheck {
+    flex: none;
+  }
+}
+
+@media (max-width: 540px) {
+  .section {
+    gap: 56px 0;
+  }
+
+  .list {
+    flex-direction: column;
+    gap: 32px 8px;
+  }
+
+  .card {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .items {
+    width: auto;
+  }
+}

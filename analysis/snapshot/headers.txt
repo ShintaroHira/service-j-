@@ -1,0 +1,17 @@
+HTTP/2 200 
+content-type: text/html
+cache-control: public, max-age=60, s-maxage=86400
+server-timing: fetchSiteData;dur=53.1, fetchSymbols;dur=49.6, fetchNode;dur=57.3, loadData;dur=110.2, prefetchBundleData;dur=3.8, buildHtmlBundle;dur=28.4, toHTMLString;dur=9.9
+content-security-policy: frame-ancestors 'self' https://*.studio.design https://studio.design https://studio.inc;
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+via: 1.1 google, 1.1 google
+x-hrc-outcome: ok
+x-hrc-depth: 0
+x-hrc-trace: 1efad7e391e71eabc0f8afd80f9c2c9d
+x-cloud-trace-context: 1efad7e391e71eabc0f8afd80f9c2c9d
+date: Sun, 20 Dec 2026 17:17:52 GMT
+server: Google Frontend
+vary: Accept-Encoding
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+

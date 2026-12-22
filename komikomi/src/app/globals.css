@@ -1,0 +1,599 @@
+/*
+ * Global styles.
+ *
+ * The original site is built with STUDIO, whose layout model is replicated
+ * here so the rebuild renders identically:
+ *
+ *  - `.box`  — a flex column, items centred (containers)
+ *  - `.text` — a flex row, content centred, line-height 1 (text elements)
+ *  - `.icon` — an icon glyph laid out like `.text`
+ *  - `.img`  — an image laid out like `.text`
+ *  - `.input`— a form control that inherits the surrounding type
+ *
+ * Every primitive is `position: relative; z-index: 0; flex: none;
+ * max-width: 100%` and animates every property change over 0.3s.
+ *
+ * Breakpoints (desktop first, as on the original): 1140px, 900px, 540px, 360px.
+ *
+ * Cascade layers: `base` (reset + primitives) < `theme` (text themes).
+ * Component CSS modules are unlayered, so they always win over both.
+ */
+@layer base, theme;
+
+:root {
+  --color-text: #555555;
+  --color-heading: rgb(51, 51, 51);
+  --color-dark: #075756;
+  --color-teal: #008086;
+  --color-teal-bright: #00989e;
+  --color-teal-tint: #01989f34;
+  --color-teal-tint-strong: #01989f66;
+  --color-check: #068388;
+  --color-yellow: #fdee31;
+  --color-mint: #bcedd8;
+  --color-mint-light: #f0fff8;
+  --color-gray: #e1e1e1;
+  --color-muted: #888888;
+  --color-placeholder: #cccccc;
+  --color-link: #0139f2;
+  --color-white: #ffffff;
+
+  --shadow-button: 1px 1px 3px 0 rgba(0, 0, 0, 0.2);
+  --shadow-button-nav: 1px 1px 4px 0 rgba(0, 0, 0, 0.2);
+  --shadow-button-footer: 1px 1px 4px 0 rgba(0, 0, 0, 0.1);
+  --shadow-text: 1px 1px 0 rgba(0, 0, 0, 0.2);
+
+  --ease-standard: cubic-bezier(0.4, 0.4, 0, 1);
+
+  --font-ja: var(--font-noto-sans-jp), sans-serif;
+  --font-wordmark: var(--font-raleway), sans-serif;
+  --font-label: var(--font-josefin-sans), sans-serif;
+}
+
+@layer base {
+  html {
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  /* Jump (do not glide) to an invalid field when the browser focuses it. */
+  html:has(:focus:invalid) {
+    scroll-behavior: auto;
+  }
+
+  body {
+    display: block;
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: var(--color-white);
+    font-family: sans-serif;
+    line-height: 1;
+    transition: background 0.5s var(--ease-standard);
+    padding: 0;
+    margin: 0;
+    /* Japanese line-breaking rules: no line starts with ー or a small kana. */
+    line-break: strict;
+  }
+
+  a {
+    background: transparent;
+    color: var(--color-heading);
+    font-size: 100%;
+    margin: 0;
+    padding: 0;
+    vertical-align: baseline;
+    border: none;
+    text-decoration: none;
+  }
+
+  button {
+    background: transparent;
+    color: inherit;
+    font-size: 100%;
+    margin: 0;
+    padding: 0;
+    vertical-align: baseline;
+    border: none;
+    pointer-events: all;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-heading);
+    line-height: 1;
+  }
+
+  /* ---- Layout primitives ------------------------------------------------ */
+
+  .box,
+  .text,
+  .icon,
+  .img,
+  .input {
+    border: 0;
+    box-sizing: border-box;
+    max-width: 100%;
+    z-index: 0;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    flex: none;
+  }
+
+  .box,
+  .text,
+  .icon,
+  .img {
+    transition: all 0.3s var(--ease-standard);
+    list-style: none;
+    text-decoration: none;
+    align-content: center;
+  }
+
+  .box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box::-webkit-scrollbar {
+    display: none;
+  }
+
+  .text,
+  .icon,
+  .img {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .img {
+    height: auto;
+  }
+
+  .text {
+    -webkit-font-smoothing: antialiased;
+    line-height: 1;
+    word-spacing: 1px;
+  }
+
+  .input {
+    font-family: inherit;
+    font-size: inherit;
+    font-style: inherit;
+    font-weight: inherit;
+    letter-spacing: inherit;
+    line-height: inherit;
+    transition: all 0.3s var(--ease-standard);
+    list-style: none;
+    text-decoration: none;
+    align-content: normal;
+  }
+
+  textarea.input {
+    resize: vertical;
+    transition-property:
+      background, border, border-radius, box-shadow, color, filter, opacity,
+      outline, transform, translate, scale, rotate;
+  }
+
+  input[type="email"],
+  input[type="tel"],
+  input[type="text"],
+  select,
+  textarea {
+    -webkit-appearance: none;
+  }
+
+  /* Rich text (a heading with inline <strong>) */
+  .rich-text {
+    display: block;
+    flex: none;
+    position: relative;
+    z-index: 0;
+    /* Used on p, h3 and blockquote too: no browser default margins. */
+    margin: 0;
+    word-break: break-word;
+    -webkit-font-smoothing: antialiased;
+    box-sizing: border-box;
+    line-height: 1;
+    max-width: 100%;
+    transition: all 0.3s var(--ease-standard);
+  }
+
+  .rich-text * {
+    border: 0;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    -webkit-font-smoothing: antialiased;
+    box-sizing: border-box;
+    word-spacing: 1px;
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    font-style: inherit;
+    font-weight: inherit;
+    letter-spacing: inherit;
+    line-height: inherit;
+    text-align: inherit;
+    transition: all 0.3s var(--ease-standard);
+  }
+
+  .rich-text strong {
+    display: inline;
+    font-weight: 900;
+  }
+
+  /* ---- Modal dialog ----------------------------------------------------- */
+
+  dialog {
+    border: none;
+    background-color: transparent;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    max-width: none;
+    max-height: none;
+    box-sizing: border-box;
+    overflow: visible;
+  }
+
+  dialog[open] {
+    display: flex;
+  }
+
+  dialog::backdrop {
+    background: transparent;
+  }
+
+  /*
+   * A modal has a full-size backdrop and container. Clicks pass through
+   * the container (so a click beside the panel lands on the <dialog> and
+   * closes it); its direct children take clicks again.
+   */
+  .modal-container {
+    box-sizing: border-box;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .modal-container > * {
+    pointer-events: auto;
+  }
+
+  .modal-backdrop {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Open/close animation, driven by src/lib/modal.ts. */
+  dialog[open][data-modal-transition]:not(.modal-ready) .modal-container * {
+    transition: none !important;
+  }
+
+  dialog[open][data-modal-transition] > .modal-container {
+    opacity: 0;
+  }
+
+  dialog[open][data-modal-transition] > .modal-backdrop {
+    opacity: 0;
+  }
+
+  dialog[open][data-modal-transition].modal-ready > .modal-container {
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity 400ms var(--ease-standard),
+      transform 400ms var(--ease-standard);
+  }
+
+  dialog[open][data-modal-transition].modal-ready > .modal-backdrop {
+    opacity: 1;
+    transition: opacity 400ms var(--ease-standard);
+  }
+
+  dialog[data-modal-transition].modal-closing > .modal-container {
+    opacity: 0;
+    transition:
+      opacity 400ms var(--ease-standard),
+      transform 400ms var(--ease-standard);
+  }
+
+  dialog[data-modal-transition].modal-closing > .modal-backdrop {
+    opacity: 0;
+    transition: opacity 400ms var(--ease-standard);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    dialog[open][data-modal-transition] > .modal-container,
+    dialog[open][data-modal-transition].modal-ready > .modal-container,
+    dialog[data-modal-transition].modal-closing > .modal-container {
+      transition: none;
+      opacity: 1;
+      transform: none !important;
+    }
+
+    dialog[open][data-modal-transition] > .modal-backdrop,
+    dialog[open][data-modal-transition].modal-ready > .modal-backdrop,
+    dialog[data-modal-transition].modal-closing > .modal-backdrop {
+      transition: none;
+      opacity: 1;
+    }
+  }
+
+  /* ---- Icons ------------------------------------------------------------ */
+
+  .material-symbols-outlined,
+  .material-symbols-rounded {
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    white-space: nowrap;
+    overflow-wrap: normal;
+    direction: ltr;
+    font-feature-settings: "liga";
+    -webkit-font-smoothing: antialiased;
+    font-variation-settings:
+      "FILL" var(--symbol-fill, 0),
+      "wght" var(--symbol-weight, 400);
+  }
+
+  .material-symbols-outlined {
+    font-family: var(--font-symbols-outlined);
+  }
+
+  .material-symbols-rounded {
+    font-family: var(--font-symbols-rounded);
+  }
+
+  .icon.material-symbols-outlined,
+  .icon.material-symbols-rounded {
+    font-size: var(--symbol-size, 24px);
+  }
+
+  .material-icons {
+    display: flex;
+    font-family: var(--font-material-icons);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: 1;
+    text-transform: none;
+    white-space: nowrap;
+    overflow-wrap: normal;
+    direction: ltr;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .fa-solid {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    font-style: normal;
+    font-variant: normal;
+    line-height: 1;
+    text-rendering: auto;
+    font-family: var(--font-fa-solid);
+    font-weight: 900;
+  }
+
+  .fa-circle::before {
+    content: "\f111";
+  }
+
+  .fa-question::before {
+    content: "\3f";
+  }
+
+  /* Disclosure (FAQ): no height animation when the user prefers less motion. */
+  @media (prefers-reduced-motion: reduce) {
+    .toggle,
+    .toggle * {
+      transition-duration: 0.01ms !important;
+      transition-delay: 0s !important;
+    }
+  }
+
+  /* Japanese line breaking on phones: wrap at phrase boundaries. */
+  @media (max-width: 540px) {
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    li {
+      word-break: auto-phrase !important;
+      text-wrap: pretty;
+    }
+  }
+}
+
+/*
+ * Text themes — the site's typography scale. A theme always wins over the
+ * element's own font settings (as on the original), so components that use a
+ * theme never restate font family, size, weight, spacing or line height.
+ */
+@layer theme {
+  .t-body {
+    font-family: var(--font-ja);
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+  }
+
+  .t-body-bold {
+    font-family: var(--font-ja);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+  }
+
+  .t-heading {
+    font-family: var(--font-ja);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+  }
+
+  .t-subheading {
+    font-family: var(--font-ja);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+  }
+
+  .t-button {
+    font-family: var(--font-ja);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .t-nav {
+    font-family: var(--font-ja);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: normal;
+    line-height: 1.6;
+  }
+
+  .t-number {
+    font-family: var(--font-ja);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+  }
+
+  .t-section-label {
+    font-family: var(--font-label);
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .t-error-code {
+    font-family: var(--font-ja);
+    font-size: 72px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    line-height: 1;
+  }
+
+  @media (max-width: 1140px) {
+    .t-heading {
+      font-size: 20px;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .t-body,
+    .t-body-bold {
+      font-size: 14px;
+    }
+
+    .t-subheading,
+    .t-button {
+      font-size: 16px;
+    }
+
+    .t-section-label {
+      font-size: 72px;
+    }
+  }
+
+  @media (max-width: 540px) {
+    .t-section-label {
+      font-size: 40px;
+    }
+
+    .t-error-code {
+      font-size: 64px;
+    }
+  }
+}
+
+/*
+ * Scroll-in ("appear") animation. Elements render in their `.appear` start
+ * state (defined per component) and transition to their resting state when
+ * they enter the viewport — see src/lib/appear.ts.
+ * Without JavaScript they are shown immediately (see the root layout).
+ */
+
+/* Text for screen readers only. */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/*
+ * A fact the client still has to supply (see src/content/markers.ts). Kept
+ * deliberately loud so that nothing goes live unfilled; `npm run
+ * check:content` lists them all.
+ */
+mark.tbd {
+  display: inline;
+  padding: 0.1em 0.35em;
+  margin: 0 0.1em;
+  border: 1px dashed #c45f00;
+  border-radius: 4px;
+  background: #ffe7c7;
+  color: #6b3300;
+  font-weight: 700;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+@media print {
+  mark.tbd {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

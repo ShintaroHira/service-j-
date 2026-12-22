@@ -1,0 +1,49 @@
+.form {
+  justify-content: center;
+  width: 650px;
+  gap: 40px;
+}
+
+.choiceField {
+  align-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  gap: 10px;
+}
+
+.choices {
+  align-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.choice {
+  flex-direction: row;
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 16px;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.choice:hover {
+  background: #fafafa;
+}
+
+.radio {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--color-teal);
+  cursor: pointer;
+}
+
+.choiceLabel {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}

@@ -1,0 +1,44 @@
+.panel {
+  justify-content: flex-start;
+  width: 100%;
+  height: auto;
+  padding: 96px 80px 126px;
+  gap: 64px 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.intro {
+  color: var(--color-text);
+  text-align: center;
+  justify-content: center;
+}
+
+@media (max-width: 1140px) {
+  .panel {
+    padding: 96px 40px 126px;
+  }
+
+  .intro {
+    width: 601px;
+  }
+}
+
+@media (max-width: 900px) {
+  .panel {
+    padding: 64px 40px 126px;
+  }
+
+  .intro {
+    width: auto;
+    text-align: left;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 540px) {
+  .panel {
+    padding: 96px 20px 126px;
+    border-radius: 24px 24px 0 0;
+  }
+}

@@ -1,0 +1,754 @@
+{
+ "menu": {
+  "t0": {
+   "open": true,
+   "display": "flex",
+   "containerOpacity": 0,
+   "containerTransform": "matrix(1, 0, 0, 1, 0, -100)",
+   "backdropOpacity": 0,
+   "scrollY": 0
+  },
+  "t200": {
+   "open": true,
+   "display": "flex",
+   "containerOpacity": 0.91,
+   "containerTransform": "matrix(1, 0, 0, 1, 0, -8.81562)",
+   "backdropOpacity": 0.91,
+   "scrollY": 0
+  },
+  "t600": {
+   "open": true,
+   "display": "flex",
+   "containerOpacity": 1,
+   "containerTransform": "none",
+   "backdropOpacity": 1,
+   "scrollY": 0
+  },
+  "focusAfterOpen": "dialog:close内容navigate_next",
+  "panelRect": [
+   0,
+   0,
+   390,
+   900
+  ],
+  "escT100": {
+   "open": true,
+   "display": "flex",
+   "containerOpacity": 0.43,
+   "containerTransform": "matrix(1, 0, 0, 1, 0, -57.3344)",
+   "backdropOpacity": 0.43,
+   "scrollY": 0
+  },
+  "escT700": {
+   "open": false,
+   "display": "none",
+   "containerOpacity": 1,
+   "containerTransform": "none",
+   "backdropOpacity": 1,
+   "scrollY": 0
+  },
+  "focusAfterEsc": "button:clear_all",
+  "afterBackdropClick": {
+   "open": false,
+   "display": "none",
+   "containerOpacity": 1,
+   "containerTransform": "none",
+   "backdropOpacity": 1,
+   "scrollY": 0
+  },
+  "afterCloseButton": {
+   "open": false,
+   "display": "none",
+   "containerOpacity": 1,
+   "containerTransform": "none",
+   "backdropOpacity": 1,
+   "scrollY": 0
+  },
+  "focusAfterCloseButton": "button:clear_all",
+  "afterLinkClick": {
+   "open": false,
+   "display": "none",
+   "containerOpacity": 1,
+   "containerTransform": "none",
+   "backdropOpacity": 1,
+   "scrollY": 4616
+  },
+  "featureTop": 0
+ },
+ "faq": {
+  "t0": {
+   "expanded": "false",
+   "height": 0,
+   "inert": true,
+   "ariaHidden": "true",
+   "arrow": "none matrix(-1, 0, 0, -1, 0, 0)"
+  },
+  "open50": {
+   "expanded": "true",
+   "height": 0,
+   "inert": false,
+   "ariaHidden": null,
+   "arrow": "none matrix(-1, 0, 0, -1, 0, 0)"
+  },
+  "open200": {
+   "expanded": "true",
+   "height": 92.1,
+   "inert": false,
+   "ariaHidden": null,
+   "arrow": "none matrix(0.961936, 0.273275, -0.273275, 0.961936, 0, 0)"
+  },
+  "open900": {
+   "expanded": "true",
+   "height": 101,
+   "inert": false,
+   "ariaHidden": null,
+   "arrow": "none none"
+  },
+  "close50": {
+   "expanded": "false",
+   "height": 101,
+   "inert": true,
+   "ariaHidden": "true",
+   "arrow": "none matrix(1, 0, 0, 1, 0, 0)"
+  },
+  "close200": {
+   "expanded": "false",
+   "height": 12.2,
+   "inert": true,
+   "ariaHidden": "true",
+   "arrow": "none matrix(-0.928587, 0.371114, -0.371114, -0.928587, 0, 0)"
+  },
+  "close900": {
+   "expanded": "false",
+   "height": 0,
+   "inert": true,
+   "ariaHidden": "true",
+   "arrow": "none matrix(-1, 0, 0, -1, 0, 0)"
+  },
+  "enter": {
+   "expanded": "true",
+   "height": 101,
+   "inert": false,
+   "ariaHidden": null,
+   "arrow": "none none"
+  },
+  "space": {
+   "expanded": "false",
+   "height": 0,
+   "inert": true,
+   "ariaHidden": "true",
+   "arrow": "none matrix(-1, 0, 0, -1, 0, 0)"
+  }
+ },
+ "carousel": [
+  [
+   0,
+   "パソコンでデータの入力をすTOTONOUの男性"
+  ],
+  [
+   2.1,
+   "オフィスで電話応対をするTOTONOUの女性"
+  ],
+  [
+   5.1,
+   "顧客と打ち合わせをする男性"
+  ],
+  [
+   8.1,
+   "パソコンでデータの入力をすTOTONOUの男性"
+  ]
+ ],
+ "hover/": [
+  {
+   "label": "a KOMIKOMI",
+   "changes": []
+  },
+  {
+   "label": "a 内容",
+   "changes": [
+    "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+    "0.translate: none → 0px 3px",
+    "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+   ]
+  },
+  {
+   "label": "a 特徴",
+   "changes": [
+    "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+    "0.translate: none → 0px 3px",
+    "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+   ]
+  },
+  {
+   "label": "a 料金",
+   "changes": [
+    "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+    "0.translate: none → 0px 3px",
+    "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+   ]
+  },
+  {
+   "label": "a 支援の流れ",
+   "changes": [
+    "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+    "0.translate: none → 0px 3px",
+    "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+   ]
+  },
+  {
+   "label": "a FAQ",
+   "changes": [
+    "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+    "0.translate: none → 0px 3px",
+    "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+   ]
+  },
+  {
+   "label": "a 資料ダウンロード",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a お問い合わせ",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a 資料ダウンロードnavigate_next",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "2.scale: none → 1.3"
+   ]
+  },
+  {
+   "label": "a navigate_nextお問い合わせ",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "1.scale: none → 1.3"
+   ]
+  },
+  {
+   "label": "a 資料ダウンロードnavigate_next",
+   "changes": []
+  },
+  {
+   "label": "a ご相談はこちらnavigate_next",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(7, 87, 86, 0.2) 3px 3px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "2.scale: none → 1.3"
+   ]
+  },
+  {
+   "label": "button 月額料金以外に、後から追加費用がかかることはあり",
+   "changes": []
+  },
+  {
+   "label": "button Webの知識がなく、写真や文章も用意できていませ",
+   "changes": []
+  },
+  {
+   "label": "button 公開後の修正や更新は、どのように依頼すればよいで",
+   "changes": []
+  },
+  {
+   "label": "button 最低契約期間や解約時の縛りはありますか？arro",
+   "changes": []
+  },
+  {
+   "label": "a KOMIKOMI制作も、更新も、管理も。ぜんぶ「",
+   "changes": []
+  },
+  {
+   "label": "a 内容",
+   "changes": []
+  },
+  {
+   "label": "a 特徴",
+   "changes": []
+  },
+  {
+   "label": "a 料金",
+   "changes": []
+  },
+  {
+   "label": "a 支援の流れ",
+   "changes": []
+  },
+  {
+   "label": "a FAQ",
+   "changes": []
+  },
+  {
+   "label": "a 資料ダウンロード",
+   "changes": [
+    "0.translate: 0px → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a お問い合わせ",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  }
+ ],
+ "hover/contact": [
+  {
+   "label": "a KOMIKOMI",
+   "changes": []
+  },
+  {
+   "label": "a 内容",
+   "changes": [
+    "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+    "0.translate: none → 0px 3px",
+    "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+   ]
+  },
+  {
+   "label": "a 特徴",
+   "changes": [
+    "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+    "0.translate: none → 0px 3px",
+    "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+   ]
+  },
+  {
+   "label": "a 料金",
+   "changes": [
+    "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+    "0.translate: none → 0px 3px",
+    "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+   ]
+  },
+  {
+   "label": "a 支援の流れ",
+   "changes": [
+    "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+    "0.translate: none → 0px 3px",
+    "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+   ]
+  },
+  {
+   "label": "a FAQ",
+   "changes": [
+    "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+    "0.translate: none → 0px 3px",
+    "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+   ]
+  },
+  {
+   "label": "a 資料ダウンロード",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a お問い合わせ",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "label 会社・組織名必須",
+   "changes": []
+  },
+  {
+   "label": "label 名前必須",
+   "changes": []
+  },
+  {
+   "label": "label メールアドレス必須",
+   "changes": []
+  },
+  {
+   "label": "label 電話番号必須",
+   "changes": []
+  },
+  {
+   "label": "label サービスについて",
+   "changes": [
+    "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+   ]
+  },
+  {
+   "label": "label 導入について",
+   "changes": [
+    "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+   ]
+  },
+  {
+   "label": "label お見積もりについて",
+   "changes": [
+    "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+   ]
+  },
+  {
+   "label": "label その他",
+   "changes": [
+    "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+   ]
+  },
+  {
+   "label": "button 入力内容を送信する",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+   "changes": []
+  },
+  {
+   "label": "a 内容",
+   "changes": []
+  },
+  {
+   "label": "a 特徴",
+   "changes": []
+  },
+  {
+   "label": "a 料金",
+   "changes": []
+  },
+  {
+   "label": "a 支援の流れ",
+   "changes": []
+  },
+  {
+   "label": "a FAQ",
+   "changes": []
+  },
+  {
+   "label": "a 資料ダウンロード",
+   "changes": [
+    "0.translate: 0px → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a お問い合わせ",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  }
+ ],
+ "form/contact": {
+  "sent": [
+   {
+    "method": "POST",
+    "path": "/event",
+    "contentType": "application/json",
+    "body": {
+     "url": "https://komikomi-service.com/contact",
+     "domain": "komikomi-service.com",
+     "path": "/contact",
+     "session_id": "juB9EEsz",
+     "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+     "referrer": "none",
+     "os": "mac",
+     "browser": "chrome",
+     "project_id": "brqEE31wq4"
+    }
+   },
+   {
+    "method": "POST",
+    "path": "/api/v2/projects/brqEE31wq4/form",
+    "contentType": "application/json",
+    "body": {
+     "data": [
+      [
+       "会社・組織名",
+       "テスト株式会社",
+       "TEXT"
+      ],
+      [
+       "名前",
+       "テスト太郎",
+       "TEXT"
+      ],
+      [
+       "メールアドレス",
+       "test@example.com",
+       "EMAIL"
+      ],
+      [
+       "電話番号",
+       "000-0000-0000",
+       "TEXT"
+      ],
+      [
+       "お問い合わせ内容",
+       "導入について",
+       "RADIO"
+      ],
+      [
+       "お問い合わせ内容詳細",
+       "テスト本文",
+       "TEXTAREA"
+      ]
+     ],
+     "form_name": "お問い合わせフォーム",
+     "is_preview": false,
+     "form_uuid": "ae14082b-4b50-49ba-867a-7683f69d6f1a",
+     "page_info": {
+      "uuid": "8dd7fd70-c38f-4c7d-9a71-092f8ad355a5",
+      "snapshot_id": "yqB4RQbJWj",
+      "is_component": false
+     }
+    }
+   },
+   {
+    "method": "POST",
+    "path": "/event",
+    "contentType": "application/json",
+    "body": {
+     "url": "https://komikomi-service.com/contact/thanks",
+     "domain": "komikomi-service.com",
+     "path": "/contact/thanks",
+     "session_id": "juB9EEsz",
+     "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+     "referrer": "https://komikomi-service.com/contact",
+     "os": "mac",
+     "browser": "chrome",
+     "project_id": "brqEE31wq4"
+    }
+   }
+  ],
+  "urlAfter": "/contact/thanks",
+  "dialogs": [],
+  "submitDisabled": "n/a"
+ },
+ "form/contact (server error)": {
+  "sent": [
+   {
+    "method": "POST",
+    "path": "/event",
+    "contentType": "application/json",
+    "body": {
+     "url": "https://komikomi-service.com/contact",
+     "domain": "komikomi-service.com",
+     "path": "/contact",
+     "session_id": "fW3nqbKJ",
+     "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+     "referrer": "none",
+     "os": "mac",
+     "browser": "chrome",
+     "project_id": "brqEE31wq4"
+    }
+   },
+   {
+    "method": "POST",
+    "path": "/api/v2/projects/brqEE31wq4/form",
+    "contentType": "application/json",
+    "body": {
+     "data": [
+      [
+       "会社・組織名",
+       "テスト株式会社",
+       "TEXT"
+      ],
+      [
+       "名前",
+       "テスト太郎",
+       "TEXT"
+      ],
+      [
+       "メールアドレス",
+       "test@example.com",
+       "EMAIL"
+      ],
+      [
+       "電話番号",
+       "000-0000-0000",
+       "TEXT"
+      ],
+      [
+       "お問い合わせ内容",
+       "導入について",
+       "RADIO"
+      ],
+      [
+       "お問い合わせ内容詳細",
+       "テスト本文",
+       "TEXTAREA"
+      ]
+     ],
+     "form_name": "お問い合わせフォーム",
+     "is_preview": false,
+     "form_uuid": "ae14082b-4b50-49ba-867a-7683f69d6f1a",
+     "page_info": {
+      "uuid": "8dd7fd70-c38f-4c7d-9a71-092f8ad355a5",
+      "snapshot_id": "yqB4RQbJWj",
+      "is_component": false
+     }
+    }
+   }
+  ],
+  "urlAfter": "/contact",
+  "dialogs": [
+   "送信に失敗しました"
+  ],
+  "submitDisabled": false
+ },
+ "form/download": {
+  "sent": [
+   {
+    "method": "POST",
+    "path": "/event",
+    "contentType": "application/json",
+    "body": {
+     "url": "https://komikomi-service.com/download",
+     "domain": "komikomi-service.com",
+     "path": "/download",
+     "session_id": "XSWBIEgY",
+     "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+     "referrer": "none",
+     "os": "mac",
+     "browser": "chrome",
+     "project_id": "brqEE31wq4"
+    }
+   },
+   {
+    "method": "POST",
+    "path": "/api/v2/projects/brqEE31wq4/form",
+    "contentType": "application/json",
+    "body": {
+     "data": [
+      [
+       "会社・組織名",
+       "テスト株式会社",
+       "TEXT"
+      ],
+      [
+       "名前",
+       "テスト太郎",
+       "TEXT"
+      ],
+      [
+       "メールアドレス",
+       "test@example.com",
+       "EMAIL"
+      ],
+      [
+       "電話番号",
+       "000-0000-0000",
+       "TEXT"
+      ],
+      [
+       " 個人情報の取得について同意します",
+       "on",
+       "CHECKBOX"
+      ]
+     ],
+     "form_name": "資料ダウンロードフォーム",
+     "is_preview": false,
+     "form_uuid": "420c7761-d177-4594-b9be-41cd7efb4be4",
+     "page_info": {
+      "uuid": "2b3ddf56-a5ea-4bfd-8407-de206ae23ea0",
+      "snapshot_id": "yqB4RQbJWj",
+      "is_component": false
+     }
+    }
+   },
+   {
+    "method": "POST",
+    "path": "/event",
+    "contentType": "application/json",
+    "body": {
+     "url": "https://komikomi-service.com/download/thanks",
+     "domain": "komikomi-service.com",
+     "path": "/download/thanks",
+     "session_id": "XSWBIEgY",
+     "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+     "referrer": "https://komikomi-service.com/download",
+     "os": "mac",
+     "browser": "chrome",
+     "project_id": "brqEE31wq4"
+    }
+   }
+  ],
+  "urlAfter": "/download/thanks",
+  "dialogs": [],
+  "submitDisabled": "n/a"
+ },
+ "form/download (server error)": {
+  "sent": [
+   {
+    "method": "POST",
+    "path": "/event",
+    "contentType": "application/json",
+    "body": {
+     "url": "https://komikomi-service.com/download",
+     "domain": "komikomi-service.com",
+     "path": "/download",
+     "session_id": "7HwS1oBR",
+     "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+     "referrer": "none",
+     "os": "mac",
+     "browser": "chrome",
+     "project_id": "brqEE31wq4"
+    }
+   },
+   {
+    "method": "POST",
+    "path": "/api/v2/projects/brqEE31wq4/form",
+    "contentType": "application/json",
+    "body": {
+     "data": [
+      [
+       "会社・組織名",
+       "テスト株式会社",
+       "TEXT"
+      ],
+      [
+       "名前",
+       "テスト太郎",
+       "TEXT"
+      ],
+      [
+       "メールアドレス",
+       "test@example.com",
+       "EMAIL"
+      ],
+      [
+       "電話番号",
+       "000-0000-0000",
+       "TEXT"
+      ],
+      [
+       " 個人情報の取得について同意します",
+       "on",
+       "CHECKBOX"
+      ]
+     ],
+     "form_name": "資料ダウンロードフォーム",
+     "is_preview": false,
+     "form_uuid": "420c7761-d177-4594-b9be-41cd7efb4be4",
+     "page_info": {
+      "uuid": "2b3ddf56-a5ea-4bfd-8407-de206ae23ea0",
+      "snapshot_id": "yqB4RQbJWj",
+      "is_component": false
+     }
+    }
+   }
+  ],
+  "urlAfter": "/download",
+  "dialogs": [
+   "送信に失敗しました"
+  ],
+  "submitDisabled": false
+ }
+}

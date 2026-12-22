@@ -1,0 +1,98 @@
+.hero {
+  z-index: -2;
+  justify-content: flex-start;
+  width: 100%;
+  height: 350px;
+  margin: 74px 0 0;
+  padding: 64px 0 0;
+  transform-origin: bottom center;
+}
+
+.content {
+  justify-content: center;
+  width: 1280px;
+  padding: 0 80px;
+}
+
+.label {
+  z-index: 1;
+  font-family: var(--font-ja);
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.4;
+  color: var(--color-white);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.title {
+  z-index: 1;
+  color: var(--color-white);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  height: 350px;
+  filter: grayscale(71%) sepia(10%) brightness(75%);
+  mix-blend-mode: normal;
+  transform-origin: bottom center;
+}
+
+.backgroundImage {
+  z-index: -2;
+  object-fit: cover;
+  object-position: 50% 50%;
+  border-radius: inherit;
+  /* The original paints this photo as a CSS background: it is not selected
+     with the text, cannot be dragged and has no image context menu. */
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (max-width: 1140px) {
+  .background {
+    transform-origin: top center;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    height: 184px;
+    margin: 55px 0 0;
+  }
+
+  .content {
+    padding: 0 40px;
+  }
+
+  .label {
+    font-size: 48px;
+  }
+
+  .background {
+    height: 320px;
+  }
+}
+
+@media (max-width: 540px) {
+  .content {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .content {
+    padding: 0 16px;
+  }
+
+  .label {
+    font-size: 44px;
+  }
+}

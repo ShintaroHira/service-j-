@@ -1,0 +1,16 @@
+.main {
+  justify-content: flex-start;
+  width: 100%;
+  height: auto;
+}
+
+/* Faint dot grid fixed behind the page (home only). */
+.dotGrid {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  display: flex;
+  width: 100%;
+  opacity: 0.25;
+}

@@ -1,0 +1,40 @@
+.form {
+  flex: 3;
+  justify-content: center;
+  width: auto;
+  min-width: 0;
+  gap: 40px;
+}
+
+.consent {
+  flex-direction: row;
+  width: auto;
+  min-height: 44px;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--color-teal);
+  cursor: pointer;
+}
+
+.consentText {
+  color: var(--color-text);
+  text-align: left;
+}
+
+.consentLink {
+  border-bottom: 1px solid var(--color-link);
+  color: var(--color-link) !important;
+}
+
+@media (max-width: 900px) {
+  .form {
+    flex: none;
+    width: 650px;
+  }
+}

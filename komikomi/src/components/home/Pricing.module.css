@@ -1,0 +1,454 @@
+.section {
+  justify-content: flex-start;
+  width: 100%;
+  gap: 40px 0;
+  background: transparent;
+}
+
+.inner {
+  justify-content: flex-start;
+  width: 1280px;
+  padding: 160px 80px 0;
+  gap: 40px 0;
+}
+
+.intro {
+  max-width: 800px;
+  margin: 0;
+  color: var(--color-text);
+  text-align: center;
+}
+
+.introLine {
+  display: block;
+}
+
+.list {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: stretch;
+  align-items: stretch;
+  width: 100%;
+  gap: 0 16px;
+}
+
+.card {
+  flex: 1;
+  align-content: stretch;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: auto;
+  min-width: auto;
+  gap: 0 56px;
+  border-radius: 16px;
+  background: var(--color-white);
+}
+
+.head {
+  justify-content: center;
+  width: 100%;
+  padding: 16px 24px;
+  gap: 0 56px;
+  border-radius: 16px 16px 0 0;
+  background: var(--color-teal);
+}
+
+.name,
+.audience {
+  color: var(--color-white);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.bodyWrap {
+  flex: 1;
+  align-content: stretch;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: 100%;
+  gap: 0 56px;
+}
+
+.body {
+  flex: 1;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 8px 8px 28px;
+  gap: 0 56px;
+  border: 2px solid var(--color-gray);
+  border-top: 0;
+  border-radius: 0 0 16px 16px;
+}
+
+.priceBox {
+  justify-content: center;
+  width: 100%;
+  padding: 16px 0;
+  gap: 4px 0;
+  border-bottom: 1px solid var(--color-gray);
+}
+
+.price {
+  font-family: var(--font-ja);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.priceNote {
+  font-family: var(--font-ja);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.items {
+  align-content: flex-start;
+  align-items: flex-start;
+  justify-content: center;
+  width: auto;
+  padding: 16px 0 0;
+  gap: 8px 0;
+}
+
+.item {
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  gap: 0 4px;
+}
+
+.itemIcon {
+  --symbol-size: 18px;
+  --symbol-weight: 400;
+  width: 18px;
+  height: 25.6px;
+  font-size: 18px;
+  color: var(--color-teal);
+}
+
+.itemIconCheck {
+  color: var(--color-check);
+}
+
+.itemText {
+  flex: 1;
+  min-width: 0;
+  color: var(--color-text);
+  text-align: left;
+}
+
+/* ---- The monthly fee ---- */
+
+.monthly {
+  width: 100%;
+  overflow: hidden;
+  border: 2px solid var(--color-teal);
+  border-radius: 16px;
+  background: var(--color-white);
+}
+
+.monthlyHead {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 16px 32px;
+  gap: 8px 24px;
+  background: var(--color-teal);
+}
+
+.monthlyTitle {
+  margin: 0;
+  font-family: var(--font-ja);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  color: var(--color-white);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.monthlyPrice {
+  font-family: var(--font-ja);
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  color: var(--color-white);
+}
+
+.monthlyBody {
+  flex-direction: row;
+  align-items: stretch;
+  width: 100%;
+  padding: 24px 32px 28px;
+  gap: 24px 48px;
+}
+
+.monthlyColumn {
+  flex: 3;
+  min-width: 0;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 12px 0;
+}
+
+.extraColumn {
+  flex: 2;
+  padding: 0 0 0 40px;
+  border-left: 1px solid var(--color-gray);
+}
+
+.monthlyLabel {
+  font-family: var(--font-ja);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  color: var(--color-dark);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.extraIcon {
+  --symbol-fill: 1;
+  --symbol-size: 8px;
+  width: 18px;
+  height: 25.6px;
+  font-size: 8px;
+  color: var(--color-text);
+}
+
+.scope {
+  font-family: var(--font-ja);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--color-text);
+  text-align: left;
+}
+
+/* ---- Worked example ---- */
+
+.example {
+  width: 100%;
+  padding: 24px 32px;
+  gap: 16px 0;
+  border-radius: 16px;
+  background: var(--color-mint-light);
+}
+
+.exampleTitle {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  color: var(--color-heading);
+}
+
+.exampleRow {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 12px 24px;
+}
+
+.exampleItem {
+  min-width: 240px;
+  padding: 16px 24px;
+  gap: 2px 0;
+  border-radius: 12px;
+  background: var(--color-white);
+}
+
+.exampleLabel {
+  font-family: var(--font-ja);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--color-teal);
+}
+
+.exampleValue {
+  font-family: var(--font-ja);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  color: var(--color-dark);
+}
+
+.exampleDetail {
+  font-family: var(--font-ja);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.examplePlus {
+  font-family: var(--font-ja);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-teal);
+}
+
+.notes {
+  align-items: flex-start;
+  width: 100%;
+  gap: 2px 0;
+}
+
+.note {
+  margin: 0;
+  font-family: var(--font-ja);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-align: left;
+}
+
+@media (max-width: 1140px) {
+  .inner {
+    padding: 160px 40px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .inner {
+    padding: 96px 24px 0;
+  }
+
+  .list {
+    gap: 0 8px;
+  }
+
+  .card {
+    gap: 0 40px;
+  }
+
+  .head {
+    padding: 16px 8px;
+    gap: 0 40px;
+  }
+
+  .bodyWrap {
+    gap: 0 40px;
+  }
+
+  .body {
+    padding: 8px 8px 24px;
+    gap: 0 40px;
+  }
+
+  .priceBox {
+    gap: 32px 0;
+  }
+
+  .price {
+    font-size: 32px;
+  }
+
+  .priceNote {
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;
+    color: var(--color-text);
+  }
+
+  .items {
+    width: 100%;
+    gap: 8px 40px;
+  }
+
+  .item {
+    gap: 0 4px;
+  }
+}
+
+@media (max-width: 900px) {
+  .monthlyHead {
+    padding: 14px 20px;
+  }
+
+  .monthlyTitle {
+    font-size: 18px;
+  }
+
+  .monthlyPrice {
+    font-size: 26px;
+  }
+
+  .monthlyBody {
+    flex-direction: column;
+    padding: 20px 20px 24px;
+  }
+
+  .extraColumn {
+    padding: 20px 0 0;
+    border-top: 1px solid var(--color-gray);
+    border-left: 0;
+  }
+
+  .example {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 540px) {
+  .section {
+    gap: 56px 0;
+  }
+
+  .intro {
+    text-align: left;
+  }
+
+  .monthlyHead {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .exampleTitle {
+    font-size: 16px;
+  }
+
+  .exampleRow {
+    flex-direction: column;
+  }
+
+  .exampleItem {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .exampleValue {
+    font-size: 24px;
+  }
+
+  .list {
+    flex-direction: column;
+    gap: 32px 8px;
+  }
+
+  .card {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .items {
+    width: auto;
+  }
+}

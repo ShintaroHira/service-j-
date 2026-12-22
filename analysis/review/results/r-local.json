@@ -1,0 +1,8652 @@
+{
+ "hashload": {
+  "#support@1440": {
+   "exists": true,
+   "firstNonZeroAt": 456,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 1975,
+   "targetTop": 0
+  },
+  "#feature@1440": {
+   "exists": true,
+   "firstNonZeroAt": 216,
+   "distinctPositions": 1,
+   "glide": false,
+   "scrollY": 3111,
+   "targetTop": 0
+  },
+  "#flow@1440": {
+   "exists": true,
+   "firstNonZeroAt": 215,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 5402,
+   "targetTop": 0
+  },
+  "#price@1440": {
+   "exists": true,
+   "firstNonZeroAt": 221,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 4711,
+   "targetTop": 0
+  },
+  "#faq@1440": {
+   "exists": true,
+   "firstNonZeroAt": 189,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 6967,
+   "targetTop": 0
+  },
+  "#support@390": {
+   "exists": true,
+   "firstNonZeroAt": 245,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 2466,
+   "targetTop": 0
+  },
+  "#feature@390": {
+   "exists": true,
+   "firstNonZeroAt": 200,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 4617,
+   "targetTop": 0
+  },
+  "#flow@390": {
+   "exists": true,
+   "firstNonZeroAt": 179,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 7983,
+   "targetTop": 0
+  },
+  "#price@390": {
+   "exists": true,
+   "firstNonZeroAt": 177,
+   "distinctPositions": 1,
+   "glide": false,
+   "scrollY": 6621,
+   "targetTop": 0
+  },
+  "#faq@390": {
+   "exists": true,
+   "firstNonZeroAt": 185,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 9258,
+   "targetTop": 0
+  }
+ },
+ "validation": {
+  "/contact@1440": {
+   "empty": {
+    "active": "input[会社・組織名]",
+    "fields": [
+     "会社・組織名:INVALID:Please fill out this field.",
+     "名前:INVALID:Please fill out this field.",
+     "メールアドレス:INVALID:Please fill out this field.",
+     "電話番号:INVALID:Please fill out this field.",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容詳細:INVALID:Please fill out this field."
+    ],
+    "url": "/contact",
+    "scrollY": 175
+   },
+   "textInputCount": 4,
+   "badEmail": {
+    "active": "input[メールアドレス]",
+    "fields": [
+     "会社・組織名:ok:",
+     "名前:ok:",
+     "メールアドレス:INVALID:Please include an '@' in the email address. 'not-an-email' is missing an '@'.",
+     "電話番号:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容詳細:INVALID:Please fill out this field."
+    ],
+    "url": "/contact",
+    "scrollY": 427
+   },
+   "withoutTopicOrConsent": {
+    "active": "textarea[お問い合わせ内容詳細]",
+    "fields": [
+     "会社・組織名:ok:",
+     "名前:ok:",
+     "メールアドレス:ok:",
+     "電話番号:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容詳細:INVALID:Please fill out this field."
+    ],
+    "url": "/contact",
+    "scrollY": 1109
+   },
+   "requestsSent": [],
+   "dialogs": []
+  },
+  "/contact@390": {
+   "empty": {
+    "active": "input[会社・組織名]",
+    "fields": [
+     "会社・組織名:INVALID:Please fill out this field.",
+     "名前:INVALID:Please fill out this field.",
+     "メールアドレス:INVALID:Please fill out this field.",
+     "電話番号:INVALID:Please fill out this field.",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容詳細:INVALID:Please fill out this field."
+    ],
+    "url": "/contact",
+    "scrollY": 146
+   },
+   "textInputCount": 4,
+   "badEmail": {
+    "active": "input[メールアドレス]",
+    "fields": [
+     "会社・組織名:ok:",
+     "名前:ok:",
+     "メールアドレス:INVALID:Please include an '@' in the email address. 'not-an-email' is missing an '@'.",
+     "電話番号:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容詳細:INVALID:Please fill out this field."
+    ],
+    "url": "/contact",
+    "scrollY": 391
+   },
+   "withoutTopicOrConsent": {
+    "active": "textarea[お問い合わせ内容詳細]",
+    "fields": [
+     "会社・組織名:ok:",
+     "名前:ok:",
+     "メールアドレス:ok:",
+     "電話番号:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容:ok:",
+     "お問い合わせ内容詳細:INVALID:Please fill out this field."
+    ],
+    "url": "/contact",
+    "scrollY": 1050
+   },
+   "requestsSent": [],
+   "dialogs": []
+  },
+  "/download@1440": {
+   "empty": {
+    "active": "input[会社・組織名]",
+    "fields": [
+     "会社・組織名:INVALID:Please fill out this field.",
+     "名前:INVALID:Please fill out this field.",
+     "メールアドレス:INVALID:Please fill out this field.",
+     "電話番号:INVALID:Please fill out this field.",
+     " 個人情報の取得について同意します:INVALID:Please check this box if you want to proceed."
+    ],
+    "url": "/download",
+    "scrollY": 35
+   },
+   "textInputCount": 4,
+   "badEmail": {
+    "active": "input[メールアドレス]",
+    "fields": [
+     "会社・組織名:ok:",
+     "名前:ok:",
+     "メールアドレス:INVALID:Please include an '@' in the email address. 'not-an-email' is missing an '@'.",
+     "電話番号:ok:",
+     " 個人情報の取得について同意します:INVALID:Please check this box if you want to proceed."
+    ],
+    "url": "/download",
+    "scrollY": 573
+   },
+   "withoutTopicOrConsent": {
+    "active": "input[ 個人情報の取得について同意します]",
+    "fields": [
+     "会社・組織名:ok:",
+     "名前:ok:",
+     "メールアドレス:ok:",
+     "電話番号:ok:",
+     " 個人情報の取得について同意します:INVALID:Please check this box if you want to proceed."
+    ],
+    "url": "/download",
+    "scrollY": 573
+   },
+   "requestsSent": [],
+   "dialogs": []
+  },
+  "/download@390": {
+   "empty": {
+    "active": "input[会社・組織名]",
+    "fields": [
+     "会社・組織名:INVALID:Please fill out this field.",
+     "名前:INVALID:Please fill out this field.",
+     "メールアドレス:INVALID:Please fill out this field.",
+     "電話番号:INVALID:Please fill out this field.",
+     " 個人情報の取得について同意します:INVALID:Please check this box if you want to proceed."
+    ],
+    "url": "/download",
+    "scrollY": 575
+   },
+   "textInputCount": 4,
+   "badEmail": {
+    "active": "input[メールアドレス]",
+    "fields": [
+     "会社・組織名:ok:",
+     "名前:ok:",
+     "メールアドレス:INVALID:Please include an '@' in the email address. 'not-an-email' is missing an '@'.",
+     "電話番号:ok:",
+     " 個人情報の取得について同意します:INVALID:Please check this box if you want to proceed."
+    ],
+    "url": "/download",
+    "scrollY": 1099
+   },
+   "withoutTopicOrConsent": {
+    "active": "input[ 個人情報の取得について同意します]",
+    "fields": [
+     "会社・組織名:ok:",
+     "名前:ok:",
+     "メールアドレス:ok:",
+     "電話番号:ok:",
+     " 個人情報の取得について同意します:INVALID:Please check this box if you want to proceed."
+    ],
+    "url": "/download",
+    "scrollY": 1099
+   },
+   "requestsSent": [],
+   "dialogs": []
+  }
+ },
+ "swipe": {
+  "390": [
+   "パソコンでデータの入力をすTOTONOUの男性",
+   "120:オフィスで電話応対をするTOTONOUの女性",
+   "120:顧客と打ち合わせをする男性",
+   "-120:オフィスで電話応対をするTOTONOUの女性",
+   "40:オフィスで電話応対をするTOTONOUの女性",
+   "-40:オフィスで電話応対をするTOTONOUの女性",
+   "51:顧客と打ち合わせをする男性",
+   "-51:オフィスで電話応対をするTOTONOUの女性"
+  ],
+  "1440": [
+   "パソコンでデータの入力をすTOTONOUの男性",
+   "120:オフィスで電話応対をするTOTONOUの女性",
+   "120:顧客と打ち合わせをする男性",
+   "-120:オフィスで電話応対をするTOTONOUの女性",
+   "40:オフィスで電話応対をするTOTONOUの女性",
+   "-40:オフィスで電話応対をするTOTONOUの女性",
+   "51:顧客と打ち合わせをする男性",
+   "-51:オフィスで電話応対をするTOTONOUの女性"
+  ]
+ },
+ "inventory": {
+  "/@1440": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 KOMIKOMI",
+    "H2 よくあるお悩み",
+    "H2 サポート内容",
+    "H3 ホームページ制作",
+    "H3 テキスト・画像の更新代行",
+    "H3 お知らせ・ブログ記事の投稿代行",
+    "H3 サーバー・ドメインの保守管理",
+    "H3 セキュリティ対策・SSL化対応",
+    "H3 Web運用・改善のチャット相談",
+    "H2 サービスの特徴",
+    "H3 初期費用を抑えた定額制で、導入リスクを最小限に",
+    "H3 「作って終わり」にしない、スピード更新＆保守サポート",
+    "H3 専任のWeb担当者を雇うより圧倒的に低コストで丸投げ可能",
+    "H2 料金",
+    "H3 Starter",
+    "H3 Standard",
+    "H3 Enterprise",
+    "H2 支援の流れ",
+    "H3 お問い合わせフォームより、ご相談ください。ご依頼内容やお悩みをお伺いします",
+    "H3 業務内容や現在の状況をヒアリングします。課題や必要なサポート内容を整理します",
+    "H3 最適なプランとお見積りをご案内します。内容をご確認いただき、ご契約へ進みます",
+    "H3 担当スタッフが業務を開始します。運用状況を確認しながら継続的にサポートします",
+    "H2 よくある質問"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": true,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": true,
+     "href": "/contact"
+    },
+    {
+     "t": "資料ダウンロードnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "main",
+     "vis": true,
+     "href": "/contact"
+    },
+    {
+     "t": "資料ダウンロードnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "ご相談はこちらnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/contact"
+    },
+    {
+     "t": "KOMIKOMI制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [
+    {
+     "alt": "",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.64,
+     "complete": true,
+     "aria-hidden": "true"
+    },
+    {
+     "alt": "オフィスで電話応対をするTOTONOUの女性",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.38,
+     "complete": true
+    },
+    {
+     "alt": "顧客と打ち合わせをする男性",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "パソコンでデータの入力をすTOTONOUの男性",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "オフィスで電話応対をするTOTONOUの女性",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.38,
+     "complete": true
+    },
+    {
+     "alt": "顧客と打ち合わせをする男性",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "パソコンでデータの入力をすTOTONOUの男性",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "オフィスで電話応対をするTOTONOUの女性",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.38,
+     "complete": true
+    },
+    {
+     "alt": " ",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.82,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 18.46,
+     "complete": true
+    },
+    {
+     "alt": " ",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.33,
+     "complete": true,
+     "aria-hidden": "true"
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 22.15,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 22.15,
+     "complete": true
+    }
+   ],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    },
+    {
+     "tag": "button",
+     "t": "月額料金以外に、後から追加費用がかかることはありますか？arrow_drop_up",
+     "where": "main",
+     "labels": [],
+     "type": "button",
+     "aria-expanded": "false",
+     "aria-controls": "_R_d5lflb_"
+    },
+    {
+     "tag": "button",
+     "t": "Webの知識がなく、写真や文章も用意できていませんが大丈夫ですか？arrow_drop_up",
+     "where": "main",
+     "labels": [],
+     "type": "button",
+     "aria-expanded": "false",
+     "aria-controls": "_R_l5lflb_"
+    },
+    {
+     "tag": "button",
+     "t": "公開後の修正や更新は、どのように依頼すればよいですか？arrow_drop_up",
+     "where": "main",
+     "labels": [],
+     "type": "button",
+     "aria-expanded": "false",
+     "aria-controls": "_R_t5lflb_"
+    },
+    {
+     "tag": "button",
+     "t": "最低契約期間や解約時の縛りはありますか？arrow_drop_up",
+     "where": "main",
+     "labels": [],
+     "type": "button",
+     "aria-expanded": "false",
+     "aria-controls": "_R_155lflb_"
+    }
+   ],
+   "forms": [],
+   "ids": [
+    "support",
+    "feature",
+    "price",
+    "flow",
+    "faq"
+   ],
+   "roles": [],
+   "ariaLive": [
+    "off"
+   ],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 8,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 0,
+    "ul": 7,
+    "ol": 0,
+    "li": 32,
+    "dl": 0,
+    "table": 0,
+    "p": 84,
+    "h1": 1,
+    "h2": 6,
+    "h3": 16,
+    "h4": 0,
+    "label": 0,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 14
+   },
+   "bodyText": "KOMIKOMI 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円 KOMIKOMI 初期費用を抑えて、プロのホームページ制作から、 日々の修正・保守管理まで一気通貫でサポート。 Webのことはすべてお任せください。 資料ダウンロード navigate_next navigate_next お問い合わせ PROBLEM よくあるお悩み ホームページを作りたいが、初期費用が高くて手が出せない ちょっとした修正を頼むだけでも、毎回追加費用や時間がかかる 作ったきり放置しており、情報が古いままになっている サーバーやドメインなど、専門的な管理まで任せられる人が社内にいない そのお悩み KOMIKOMIにお任せください！ KOMIKOMIは、初期費用を抑えたプロ品質のホームページ制作から、公開後の日々の修正・保守管理まで、すべて月額9,800円〜の定額制で一気通貫サポートいたします。専門知識や社内のWeb担当者は不要ですので、面倒な運用はすべて丸投げして本業に集中していただけます。 SUPPORT サポート内容 01 ホームページ制作 貴社の強みや魅力が伝わる、スマホ対応（レスポンシブ）の洗練されたデザインを一から丁寧に制作します。 02 テキスト・画像の更新代行 「営業時間を変えたい」「新しい写真を載せたい」といった日々の変更も、チャットやメールで伝えるだけですぐに反映します。 03 お知らせ・ブログ記事の 投稿代行 キャンペーン情報や日々の新着お知らせなど、原稿をお送りいただくだけでページへの更新作業をまるっと代行します。 04 サーバー・ドメインの 保守管理 専門知識が必要なサーバー契約やドメインの更新手続き、システム管理まで、面倒なインフラ周りを一括でお任せいただけます。 05 セキュリティ対策・SSL化対応 サイトの安全性を守る常時SSL化（https化）や定期的なバックアップなど、万が一のトラブルを防ぐ環境を整えます。 06 Web運用・改善の チャット相談 「もっとアクセスを増やしたい」「こんなページを追加したい」など、公開後のちょっとした疑問や改善もいつでも気軽にご相談いただけます。 FEATURE サービスの特徴 POINT 01 初期費用を抑えた定額制で、導入リスクを最小限に 制作会社に依頼すると数十万円かかる初期費用を大幅に抑え、月額9,800円〜の定額制を実現しました。浮いた資金を広告や本業の設備投資に回せるため、スモールスタートしたい企業様や個人事業主様でも安心して導入いただけます。 POINT 02 「作って終わり」にしない、 スピード更新＆保守サポート 公開後のテキスト修正や画像の差し替え、面倒なサーバー・セキュリティ管理まで月額料金にすべて含まれています。修正のたびに追加見積もりを待つストレスがなく、連絡ひとつでプロが迅速に対応するため、常に最新の状態を維持できます。 POINT 03 専任のWeb担当者を雇うより 圧倒的に低コストで丸投げ可能 社内でWeb担当者を1名採用すれば月数十万円の人件費がかかりますが、KOMIKOMIならその何十分の1のコストで制作から運用まで一気通貫でお任せいただけます。専門知識は一切不要ですので、貴社は本来の業務だけに集中できます。 PRICE 料金 Starter 初期費用を抑えて始めたい方向け 15,000円〜 初期制作費・1ページあたりの目安 done テンプレートを活用したホームページ制作 done ページ数・内容に応じて個別見積もり done スマートフォン対応 check 月額9,800円〜の維持管理・更新サポート Standard 機能やデザインにこだわりたい方向け 個別お見積もり done オリジナルデザイン制作 done お問い合わせフォーム導入 done 予約機能などの追加開発 check ご希望に応じたカスタマイズ Enterprise 業務量の多い企業向け 要相談 done 月60時間まで done カスタマイズ対応 done 専属サポート FLOW 支援の流れ STEP01 お問い合わせ お問い合わせフォームより、ご相談ください。ご依頼内容やお悩みをお伺いします STEP02 ヒアリング 業務内容や現在の状況をヒアリングします。課題や必要なサポート内容を整理します STEP03 ご提案 最適なプランとお見積りをご案内します。内容をご確認いただき、ご契約へ進みます STEP04 サポート開始 担当スタッフが業務を開始します。運用状況を確認しながら継続的にサポートします 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円 まずはお気軽にご相談ください 資料ダウンロード navigate_next ご相談はこちら navigate_next FAQ よくある質問 月額料金以外に、後から追加費用がかかることはありますか？ arrow_drop_up いいえ、原則ございません。制作費から日々のテキスト・画像更新、サーバー・ドメインの保守管理まで月額料金にすべて含まれております。大幅なページ追加や特殊なシステム開発をご希望の場合のみ、事前にお見積りをご提示いたしますのでご安心ください。 Webの知識がなく、写真や文章も用意できていませんが大丈夫ですか？ arrow_drop_up もちろん大丈夫です。専門知識は一切不要です。ヒアリングでお伺いした内容をもとに、構成案や掲載する文章の作成からデザインまでプロがまるっと代行いたします。お持ちの写真がない場合も、貴社のイメージに合う素材をご提案いたします。 公開後の修正や更新は、どのように依頼すればよいですか？ arrow_drop_up チャットやメールで「ここの文章を変えたい」「新しい写真を載せたい」とご連絡いただくだけで完了します。面倒な操作や管理画面の習得は必要なく、ご連絡をいただいてから迅速にプロが反映作業を行います。 最低契約期間や解約時の縛りはありますか？ arrow_drop_up 初期費用を大幅に抑えてご提供しているため、12ヶ月間の最低契約期間を設けております（※期間はご契約条件に合わせてご記入ください）。期間満了後は1ヶ月単位でいつでもご解約いただけますので、まずはスモールスタートで始めたい企業様にも安心です。 KOMIKOMI 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 KOMIKOMI",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 8137,
+   "status": 200,
+   "health": {
+    "console": [],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/contact@1440": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 お問い合わせ"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": true,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": true,
+     "href": "/contact"
+    },
+    {
+     "t": "KOMIKOMI日々の業務を、もっと効率的に",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 2.61,
+     "complete": true
+    }
+   ],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "会社・組織名必須"
+     ],
+     "type": "text",
+     "name": "会社・組織名",
+     "required": "",
+     "placeholder": "サンプル株式会社"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "名前必須"
+     ],
+     "type": "text",
+     "name": "名前",
+     "required": "",
+     "placeholder": "山田太郎"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "メールアドレス必須"
+     ],
+     "type": "email",
+     "name": "メールアドレス",
+     "required": "",
+     "placeholder": "totonou@example.jp"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "電話番号必須"
+     ],
+     "type": "text",
+     "name": "電話番号",
+     "required": "",
+     "placeholder": "000-123-4567"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "サービスについて"
+     ],
+     "type": "radio",
+     "name": "お問い合わせ内容",
+     "value": "サービスについて"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "導入について"
+     ],
+     "type": "radio",
+     "name": "お問い合わせ内容",
+     "value": "導入について"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "お見積もりについて"
+     ],
+     "type": "radio",
+     "name": "お問い合わせ内容",
+     "value": "お見積もりについて"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "その他"
+     ],
+     "type": "radio",
+     "name": "お問い合わせ内容",
+     "value": "その他"
+    },
+    {
+     "tag": "textarea",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "お問い合わせ内容詳細必須"
+     ],
+     "name": "お問い合わせ内容詳細",
+     "required": "",
+     "placeholder": "テキストをご入力ください"
+    },
+    {
+     "tag": "button",
+     "t": "入力内容を送信する",
+     "where": "main",
+     "labels": [],
+     "type": "submit"
+    }
+   ],
+   "forms": [
+    {
+     "method": "post",
+     "name": "お問い合わせフォーム"
+    }
+   ],
+   "ids": [],
+   "roles": [],
+   "ariaLive": [],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 1,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 1,
+    "ul": 3,
+    "ol": 0,
+    "li": 15,
+    "dl": 0,
+    "table": 0,
+    "p": 25,
+    "h1": 1,
+    "h2": 0,
+    "h3": 0,
+    "h4": 0,
+    "label": 9,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 10
+   },
+   "bodyText": "KOMIKOMI 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ CONTACT お問い合わせ サービスにご興味をもっていただきありがとうございます。 ご質問・ご相談は、お気軽にお問い合わせください。 土日祝を除く３営業日内に担当者よりご連絡を差し上げます。 会社・組織名 必須 名前 必須 メールアドレス 必須 電話番号 必須 お問い合わせ内容 必須 サービスについて 導入について お見積もりについて その他 お問い合わせ内容詳細 必須 入力内容を送信する KOMIKOMI 日々の業務を、もっと効率的に 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 TOTONOU",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 2059,
+   "status": 200,
+   "health": {
+    "console": [
+     "warning: The resource http://localhost:3100/_next/static/chunks/3zoxp83xxsabv.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+     "warning: The resource http://localhost:3100/_next/static/chunks/2vhkoceg7urn0.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+    ],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/download@1440": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 資料ダウンロード",
+    "H2 この資料でわかること"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": true,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": true,
+     "href": "/contact"
+    },
+    {
+     "t": "プライバシーポリシー",
+     "where": "main",
+     "vis": true,
+     "href": "/privacy"
+    },
+    {
+     "t": "KOMIKOMI日々の業務を、もっと効率的に",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 4.27,
+     "complete": true
+    },
+    {
+     "alt": "TOTONOUのサービス内容の資料",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.78,
+     "complete": true
+    }
+   ],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "会社・組織名必須"
+     ],
+     "type": "text",
+     "name": "会社・組織名",
+     "required": "",
+     "placeholder": "サンプル株式会社"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "名前必須"
+     ],
+     "type": "text",
+     "name": "名前",
+     "required": "",
+     "placeholder": "山田太郎"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "メールアドレス必須"
+     ],
+     "type": "email",
+     "name": "メールアドレス",
+     "required": "",
+     "placeholder": "totonou@example.jp"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "電話番号必須"
+     ],
+     "type": "text",
+     "name": "電話番号",
+     "required": "",
+     "placeholder": "000-123-4567"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "プライバシーポリシーに同意します"
+     ],
+     "type": "checkbox",
+     "name": " 個人情報の取得について同意します",
+     "required": ""
+    },
+    {
+     "tag": "button",
+     "t": "入力内容を送信する",
+     "where": "main",
+     "labels": [],
+     "type": "submit"
+    }
+   ],
+   "forms": [
+    {
+     "method": "post",
+     "name": "資料ダウンロードフォーム"
+    }
+   ],
+   "ids": [],
+   "roles": [],
+   "ariaLive": [],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 1,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 1,
+    "ul": 4,
+    "ol": 0,
+    "li": 20,
+    "dl": 0,
+    "table": 0,
+    "p": 26,
+    "h1": 1,
+    "h2": 1,
+    "h3": 0,
+    "h4": 0,
+    "label": 5,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 5
+   },
+   "bodyText": "KOMIKOMI 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ DOWNLOAD 資料ダウンロード サービス内容や対応業務をまとめた資料を無料でダウンロードいただけます。 この資料でわかること brightness_1 KOMIKOMIについて brightness_1 対応できる業務 brightness_1 サービス導入までの流れ brightness_1 料金プラン brightness_1 ご利用事例 会社・組織名 必須 名前 必須 メールアドレス 必須 電話番号 必須 プライバシーポリシー に同意します 入力内容を送信する KOMIKOMI 日々の業務を、もっと効率的に 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 TOTONOU",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 1534,
+   "status": 200,
+   "health": {
+    "console": [
+     "warning: The resource http://localhost:3100/_next/static/chunks/3zoxp83xxsabv.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+     "warning: The resource http://localhost:3100/_next/static/chunks/2vhkoceg7urn0.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+    ],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/contact/thanks@1440": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 お問い合わせ",
+    "H2 お問い合わせありがとうございます"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": true,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": true,
+     "href": "/contact"
+    },
+    {
+     "t": "TOPページへ戻るnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "KOMIKOMI日々の業務を、もっと効率的に",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 2.61,
+     "complete": true
+    },
+    {
+     "alt": "紙飛行機",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    }
+   ],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    }
+   ],
+   "forms": [],
+   "ids": [],
+   "roles": [],
+   "ariaLive": [],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 1,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 0,
+    "ul": 3,
+    "ol": 0,
+    "li": 15,
+    "dl": 0,
+    "table": 0,
+    "p": 13,
+    "h1": 1,
+    "h2": 1,
+    "h3": 0,
+    "h4": 0,
+    "label": 0,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 4
+   },
+   "bodyText": "KOMIKOMI 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ CONTACT お問い合わせ お問い合わせありがとうございます お問い合わせただき、ありがとうございます。 3営業日以内に折り返しご連絡させていただきます。 経過後も弊社からの連絡が届かない場合は、再度お問合せをお願いいたします。 TOPページへ戻る navigate_next KOMIKOMI 日々の業務を、もっと効率的に 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 TOTONOU",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 1235,
+   "status": 200,
+   "health": {
+    "console": [
+     "warning: The resource http://localhost:3100/_next/static/chunks/2vhkoceg7urn0.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+    ],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/download/thanks@1440": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 資料ダウンロード",
+    "H2 ご回答ありがとうございます。"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": true,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": true,
+     "href": "/contact"
+    },
+    {
+     "t": "TOPページへ戻るnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "KOMIKOMI日々の業務を、もっと効率的に",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 4.27,
+     "complete": true
+    },
+    {
+     "alt": "紙飛行機",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    }
+   ],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    }
+   ],
+   "forms": [],
+   "ids": [],
+   "roles": [],
+   "ariaLive": [],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 1,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 0,
+    "ul": 3,
+    "ol": 0,
+    "li": 15,
+    "dl": 0,
+    "table": 0,
+    "p": 14,
+    "h1": 1,
+    "h2": 1,
+    "h3": 0,
+    "h4": 0,
+    "label": 0,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 2
+   },
+   "bodyText": "KOMIKOMI 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ DOWNLOAD 資料ダウンロード ご回答ありがとうございます。 以下のボタンより、PDFをダウンロードしてご利用ください 資料ダウンロード file_download TOPページへ戻る navigate_next KOMIKOMI 日々の業務を、もっと効率的に 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 TOTONOU",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 1286,
+   "status": 200,
+   "health": {
+    "console": [
+     "warning: The resource http://localhost:3100/_next/static/chunks/2vhkoceg7urn0.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+    ],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/zz-review-404@1440": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 404"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": true,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": true,
+     "href": "/contact"
+    },
+    {
+     "t": "TOPページへ戻るnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "KOMIKOMI日々の業務を、もっと効率的に",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    }
+   ],
+   "forms": [],
+   "ids": [],
+   "roles": [],
+   "ariaLive": [],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 0,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 0,
+    "ul": 3,
+    "ol": 0,
+    "li": 15,
+    "dl": 0,
+    "table": 0,
+    "p": 13,
+    "h1": 1,
+    "h2": 0,
+    "h3": 0,
+    "h4": 0,
+    "label": 0,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 4
+   },
+   "bodyText": "KOMIKOMI 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ 404 not found お探しのページは見当たりませんでした。 この場所に存在したページは、移動、もしくは削除された可能性があります。 お手数ですが、トップページからご覧になりたい情報をお探しください。 TOPページへ戻る navigate_next KOMIKOMI 日々の業務を、もっと効率的に 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 TOTONOU",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 953,
+   "status": 404,
+   "health": {
+    "console": [
+     "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [
+     "404 http://localhost:3100/zz-review-404"
+    ],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/@390": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 KOMIKOMI",
+    "H2 よくあるお悩み",
+    "H2 サポート内容",
+    "H3 ホームページ制作",
+    "H3 テキスト・画像の更新代行",
+    "H3 お知らせ・ブログ記事の投稿代行",
+    "H3 サーバー・ドメインの保守管理",
+    "H3 セキュリティ対策・SSL化対応",
+    "H3 Web運用・改善のチャット相談",
+    "H2 サービスの特徴",
+    "H3 初期費用を抑えた定額制で、導入リスクを最小限に",
+    "H3 「作って終わり」にしない、スピード更新＆保守サポート",
+    "H3 専任のWeb担当者を雇うより圧倒的に低コストで丸投げ可能",
+    "H2 料金",
+    "H3 Starter",
+    "H3 Standard",
+    "H3 Enterprise",
+    "H2 支援の流れ",
+    "H3 お問い合わせフォームより、ご相談ください。ご依頼内容やお悩みをお伺いします",
+    "H3 業務内容や現在の状況をヒアリングします。課題や必要なサポート内容を整理します",
+    "H3 最適なプランとお見積りをご案内します。内容をご確認いただき、ご契約へ進みます",
+    "H3 担当スタッフが業務を開始します。運用状況を確認しながら継続的にサポートします",
+    "H2 よくある質問"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "資料ダウンロードnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "main",
+     "vis": true,
+     "href": "/contact"
+    },
+    {
+     "t": "資料ダウンロードnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "ご相談はこちらnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/contact"
+    },
+    {
+     "t": "KOMIKOMI制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [
+    {
+     "alt": "",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.65,
+     "complete": true,
+     "aria-hidden": "true"
+    },
+    {
+     "alt": "顧客と打ち合わせをする男性",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "パソコンでデータの入力をすTOTONOUの男性",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "オフィスで電話応対をするTOTONOUの女性",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.38,
+     "complete": true
+    },
+    {
+     "alt": "顧客と打ち合わせをする男性",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "パソコンでデータの入力をすTOTONOUの男性",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "オフィスで電話応対をするTOTONOUの女性",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.38,
+     "complete": true
+    },
+    {
+     "alt": "顧客と打ち合わせをする男性",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": " ",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.82,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 18.57,
+     "complete": true
+    },
+    {
+     "alt": " ",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.5,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": false,
+     "ratio": 1.33,
+     "complete": true,
+     "aria-hidden": "true"
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 22.94,
+     "complete": true
+    },
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 22.94,
+     "complete": true
+    }
+   ],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    },
+    {
+     "tag": "button",
+     "t": "月額料金以外に、後から追加費用がかかることはありますか？arrow_drop_up",
+     "where": "main",
+     "labels": [],
+     "type": "button",
+     "aria-expanded": "false",
+     "aria-controls": "_R_d5lflb_"
+    },
+    {
+     "tag": "button",
+     "t": "Webの知識がなく、写真や文章も用意できていませんが大丈夫ですか？arrow_drop_up",
+     "where": "main",
+     "labels": [],
+     "type": "button",
+     "aria-expanded": "false",
+     "aria-controls": "_R_l5lflb_"
+    },
+    {
+     "tag": "button",
+     "t": "公開後の修正や更新は、どのように依頼すればよいですか？arrow_drop_up",
+     "where": "main",
+     "labels": [],
+     "type": "button",
+     "aria-expanded": "false",
+     "aria-controls": "_R_t5lflb_"
+    },
+    {
+     "tag": "button",
+     "t": "最低契約期間や解約時の縛りはありますか？arrow_drop_up",
+     "where": "main",
+     "labels": [],
+     "type": "button",
+     "aria-expanded": "false",
+     "aria-controls": "_R_155lflb_"
+    }
+   ],
+   "forms": [],
+   "ids": [
+    "support",
+    "feature",
+    "price",
+    "flow",
+    "faq"
+   ],
+   "roles": [],
+   "ariaLive": [
+    "off"
+   ],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 8,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 0,
+    "ul": 7,
+    "ol": 0,
+    "li": 32,
+    "dl": 0,
+    "table": 0,
+    "p": 84,
+    "h1": 1,
+    "h2": 6,
+    "h3": 16,
+    "h4": 0,
+    "label": 0,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 14
+   },
+   "bodyText": "KOMIKOMI clear_all 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円 KOMIKOMI 初期費用を抑えて、プロのホームページ制作から、 日々の修正・保守管理まで一気通貫でサポート。 Webのことはすべてお任せください。 資料ダウンロード navigate_next navigate_next お問い合わせ PROBLEM よくあるお悩み ホームページを作りたいが、初期費用が高くて手が出せない ちょっとした修正を頼むだけでも、毎回追加費用や時間がかかる 作ったきり放置しており、情報が古いままになっている サーバーやドメインなど、専門的な管理まで任せられる人が社内にいない そのお悩み KOMIKOMIにお任せください！ KOMIKOMIは、初期費用を抑えたプロ品質のホームページ制作から、公開後の日々の修正・保守管理まで、すべて月額9,800円〜の定額制で一気通貫サポートいたします。専門知識や社内のWeb担当者は不要ですので、面倒な運用はすべて丸投げして本業に集中していただけます。 SUPPORT サポート内容 01 ホームページ制作 貴社の強みや魅力が伝わる、スマホ対応（レスポンシブ）の洗練されたデザインを一から丁寧に制作します。 02 テキスト・画像の更新代行 「営業時間を変えたい」「新しい写真を載せたい」といった日々の変更も、チャットやメールで伝えるだけですぐに反映します。 03 お知らせ・ブログ記事の 投稿代行 キャンペーン情報や日々の新着お知らせなど、原稿をお送りいただくだけでページへの更新作業をまるっと代行します。 04 サーバー・ドメインの 保守管理 専門知識が必要なサーバー契約やドメインの更新手続き、システム管理まで、面倒なインフラ周りを一括でお任せいただけます。 05 セキュリティ対策・SSL化対応 サイトの安全性を守る常時SSL化（https化）や定期的なバックアップなど、万が一のトラブルを防ぐ環境を整えます。 06 Web運用・改善の チャット相談 「もっとアクセスを増やしたい」「こんなページを追加したい」など、公開後のちょっとした疑問や改善もいつでも気軽にご相談いただけます。 FEATURE サービスの特徴 POINT 01 初期費用を抑えた定額制で、導入リスクを最小限に 制作会社に依頼すると数十万円かかる初期費用を大幅に抑え、月額9,800円〜の定額制を実現しました。浮いた資金を広告や本業の設備投資に回せるため、スモールスタートしたい企業様や個人事業主様でも安心して導入いただけます。 POINT 02 「作って終わり」にしない、 スピード更新＆保守サポート 公開後のテキスト修正や画像の差し替え、面倒なサーバー・セキュリティ管理まで月額料金にすべて含まれています。修正のたびに追加見積もりを待つストレスがなく、連絡ひとつでプロが迅速に対応するため、常に最新の状態を維持できます。 POINT 03 専任のWeb担当者を雇うより 圧倒的に低コストで丸投げ可能 社内でWeb担当者を1名採用すれば月数十万円の人件費がかかりますが、KOMIKOMIならその何十分の1のコストで制作から運用まで一気通貫でお任せいただけます。専門知識は一切不要ですので、貴社は本来の業務だけに集中できます。 PRICE 料金 Starter 初期費用を抑えて始めたい方向け 15,000円〜 初期制作費・1ページあたりの目安 done テンプレートを活用したホームページ制作 done ページ数・内容に応じて個別見積もり done スマートフォン対応 check 月額9,800円〜の維持管理・更新サポート Standard 機能やデザインにこだわりたい方向け 個別お見積もり done オリジナルデザイン制作 done お問い合わせフォーム導入 done 予約機能などの追加開発 check ご希望に応じたカスタマイズ Enterprise 業務量の多い企業向け 要相談 done 月60時間まで done カスタマイズ対応 done 専属サポート FLOW 支援の流れ STEP01 お問い合わせ お問い合わせフォームより、ご相談ください。ご依頼内容やお悩みをお伺いします STEP02 ヒアリング 業務内容や現在の状況をヒアリングします。課題や必要なサポート内容を整理します STEP03 ご提案 最適なプランとお見積りをご案内します。内容をご確認いただき、ご契約へ進みます STEP04 サポート開始 担当スタッフが業務を開始します。運用状況を確認しながら継続的にサポートします 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円 まずはお気軽にご相談ください 資料ダウンロード navigate_next ご相談はこちら navigate_next FAQ よくある質問 月額料金以外に、後から追加費用がかかることはありますか？ arrow_drop_up いいえ、原則ございません。制作費から日々のテキスト・画像更新、サーバー・ドメインの保守管理まで月額料金にすべて含まれております。大幅なページ追加や特殊なシステム開発をご希望の場合のみ、事前にお見積りをご提示いたしますのでご安心ください。 Webの知識がなく、写真や文章も用意できていませんが大丈夫ですか？ arrow_drop_up もちろん大丈夫です。専門知識は一切不要です。ヒアリングでお伺いした内容をもとに、構成案や掲載する文章の作成からデザインまでプロがまるっと代行いたします。お持ちの写真がない場合も、貴社のイメージに合う素材をご提案いたします。 公開後の修正や更新は、どのように依頼すればよいですか？ arrow_drop_up チャットやメールで「ここの文章を変えたい」「新しい写真を載せたい」とご連絡いただくだけで完了します。面倒な操作や管理画面の習得は必要なく、ご連絡をいただいてから迅速にプロが反映作業を行います。 最低契約期間や解約時の縛りはありますか？ arrow_drop_up 初期費用を大幅に抑えてご提供しているため、12ヶ月間の最低契約期間を設けております（※期間はご契約条件に合わせてご記入ください）。期間満了後は1ヶ月単位でいつでもご解約いただけますので、まずはスモールスタートで始めたい企業様にも安心です。 KOMIKOMI 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 KOMIKOMI",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 10571,
+   "status": 200,
+   "health": {
+    "console": [],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/contact@390": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 お問い合わせ"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "KOMIKOMI日々の業務を、もっと効率的に",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 2.62,
+     "complete": true
+    }
+   ],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "会社・組織名必須"
+     ],
+     "type": "text",
+     "name": "会社・組織名",
+     "required": "",
+     "placeholder": "サンプル株式会社"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "名前必須"
+     ],
+     "type": "text",
+     "name": "名前",
+     "required": "",
+     "placeholder": "山田太郎"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "メールアドレス必須"
+     ],
+     "type": "email",
+     "name": "メールアドレス",
+     "required": "",
+     "placeholder": "totonou@example.jp"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "電話番号必須"
+     ],
+     "type": "text",
+     "name": "電話番号",
+     "required": "",
+     "placeholder": "000-123-4567"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "サービスについて"
+     ],
+     "type": "radio",
+     "name": "お問い合わせ内容",
+     "value": "サービスについて"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "導入について"
+     ],
+     "type": "radio",
+     "name": "お問い合わせ内容",
+     "value": "導入について"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "お見積もりについて"
+     ],
+     "type": "radio",
+     "name": "お問い合わせ内容",
+     "value": "お見積もりについて"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "その他"
+     ],
+     "type": "radio",
+     "name": "お問い合わせ内容",
+     "value": "その他"
+    },
+    {
+     "tag": "textarea",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "お問い合わせ内容詳細必須"
+     ],
+     "name": "お問い合わせ内容詳細",
+     "required": "",
+     "placeholder": "テキストをご入力ください"
+    },
+    {
+     "tag": "button",
+     "t": "入力内容を送信する",
+     "where": "main",
+     "labels": [],
+     "type": "submit"
+    }
+   ],
+   "forms": [
+    {
+     "method": "post",
+     "name": "お問い合わせフォーム"
+    }
+   ],
+   "ids": [],
+   "roles": [],
+   "ariaLive": [],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 1,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 1,
+    "ul": 3,
+    "ol": 0,
+    "li": 15,
+    "dl": 0,
+    "table": 0,
+    "p": 25,
+    "h1": 1,
+    "h2": 0,
+    "h3": 0,
+    "h4": 0,
+    "label": 9,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 10
+   },
+   "bodyText": "KOMIKOMI clear_all CONTACT お問い合わせ サービスにご興味をもっていただきありがとうございます。 ご質問・ご相談は、お気軽にお問い合わせください。 土日祝を除く３営業日内に担当者よりご連絡を差し上げます。 会社・組織名 必須 名前 必須 メールアドレス 必須 電話番号 必須 お問い合わせ内容 必須 サービスについて 導入について お見積もりについて その他 お問い合わせ内容詳細 必須 入力内容を送信する KOMIKOMI 日々の業務を、もっと効率的に 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 TOTONOU",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 2223,
+   "status": 200,
+   "health": {
+    "console": [],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/download@390": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 資料ダウンロード",
+    "H2 この資料でわかること"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "プライバシーポリシー",
+     "where": "main",
+     "vis": true,
+     "href": "/privacy"
+    },
+    {
+     "t": "KOMIKOMI日々の業務を、もっと効率的に",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 4.29,
+     "complete": true
+    },
+    {
+     "alt": "TOTONOUのサービス内容の資料",
+     "where": "main",
+     "vis": true,
+     "ratio": 1.78,
+     "complete": true
+    }
+   ],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "会社・組織名必須"
+     ],
+     "type": "text",
+     "name": "会社・組織名",
+     "required": "",
+     "placeholder": "サンプル株式会社"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "名前必須"
+     ],
+     "type": "text",
+     "name": "名前",
+     "required": "",
+     "placeholder": "山田太郎"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "メールアドレス必須"
+     ],
+     "type": "email",
+     "name": "メールアドレス",
+     "required": "",
+     "placeholder": "totonou@example.jp"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "電話番号必須"
+     ],
+     "type": "text",
+     "name": "電話番号",
+     "required": "",
+     "placeholder": "000-123-4567"
+    },
+    {
+     "tag": "input",
+     "t": "",
+     "where": "main",
+     "labels": [
+      "プライバシーポリシーに同意します"
+     ],
+     "type": "checkbox",
+     "name": " 個人情報の取得について同意します",
+     "required": ""
+    },
+    {
+     "tag": "button",
+     "t": "入力内容を送信する",
+     "where": "main",
+     "labels": [],
+     "type": "submit"
+    }
+   ],
+   "forms": [
+    {
+     "method": "post",
+     "name": "資料ダウンロードフォーム"
+    }
+   ],
+   "ids": [],
+   "roles": [],
+   "ariaLive": [],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 1,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 1,
+    "ul": 4,
+    "ol": 0,
+    "li": 20,
+    "dl": 0,
+    "table": 0,
+    "p": 26,
+    "h1": 1,
+    "h2": 1,
+    "h3": 0,
+    "h4": 0,
+    "label": 5,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 5
+   },
+   "bodyText": "KOMIKOMI clear_all DOWNLOAD 資料ダウンロード サービス内容や対応業務をまとめた資料を無料でダウンロードいただけます。 この資料でわかること brightness_1 KOMIKOMIについて brightness_1 対応できる業務 brightness_1 サービス導入までの流れ brightness_1 料金プラン brightness_1 ご利用事例 会社・組織名 必須 名前 必須 メールアドレス 必須 電話番号 必須 プライバシーポリシー に同意します 入力内容を送信する KOMIKOMI 日々の業務を、もっと効率的に 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 TOTONOU",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 2272,
+   "status": 200,
+   "health": {
+    "console": [],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/contact/thanks@390": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 お問い合わせ",
+    "H2 お問い合わせありがとうございます"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "TOPページへ戻るnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "KOMIKOMI日々の業務を、もっと効率的に",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 2.62,
+     "complete": true
+    },
+    {
+     "alt": "紙飛行機",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    }
+   ],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    }
+   ],
+   "forms": [],
+   "ids": [],
+   "roles": [],
+   "ariaLive": [],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 1,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 0,
+    "ul": 3,
+    "ol": 0,
+    "li": 15,
+    "dl": 0,
+    "table": 0,
+    "p": 13,
+    "h1": 1,
+    "h2": 1,
+    "h3": 0,
+    "h4": 0,
+    "label": 0,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 4
+   },
+   "bodyText": "KOMIKOMI clear_all CONTACT お問い合わせ お問い合わせありがとうございます お問い合わせただき、ありがとうございます。 3営業日以内に折り返しご連絡させていただきます。 経過後も弊社からの連絡が届かない場合は、再度お問合せをお願いいたします。 TOPページへ戻る navigate_next KOMIKOMI 日々の業務を、もっと効率的に 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 TOTONOU",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 1395,
+   "status": 200,
+   "health": {
+    "console": [],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/download/thanks@390": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 資料ダウンロード",
+    "H2 ご回答ありがとうございます。"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "TOPページへ戻るnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "KOMIKOMI日々の業務を、もっと効率的に",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [
+    {
+     "alt": "",
+     "where": "main",
+     "vis": true,
+     "ratio": 4.29,
+     "complete": true
+    },
+    {
+     "alt": "紙飛行機",
+     "where": "main",
+     "vis": true,
+     "ratio": 1,
+     "complete": true
+    }
+   ],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    }
+   ],
+   "forms": [],
+   "ids": [],
+   "roles": [],
+   "ariaLive": [],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 1,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 0,
+    "ul": 3,
+    "ol": 0,
+    "li": 15,
+    "dl": 0,
+    "table": 0,
+    "p": 14,
+    "h1": 1,
+    "h2": 1,
+    "h3": 0,
+    "h4": 0,
+    "label": 0,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 2
+   },
+   "bodyText": "KOMIKOMI clear_all DOWNLOAD 資料ダウンロード ご回答ありがとうございます。 以下のボタンより、PDFをダウンロードしてご利用ください 資料ダウンロード file_download TOPページへ戻る navigate_next KOMIKOMI 日々の業務を、もっと効率的に 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 TOTONOU",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 1438,
+   "status": 200,
+   "health": {
+    "console": [],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  },
+  "/zz-review-404@390": {
+   "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "lang": "ja",
+   "dir": "",
+   "headings": [
+    "H1 404"
+   ],
+   "links": [
+    {
+     "t": "KOMIKOMI",
+     "where": "header",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "navigate_nextお問い合わせ",
+     "where": "dialog",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "navigate_next資料ダウンロード",
+     "where": "dialog",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "内容",
+     "where": "header",
+     "vis": false,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "header",
+     "vis": false,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "header",
+     "vis": false,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "header",
+     "vis": false,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "header",
+     "vis": false,
+     "href": "/#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "header",
+     "vis": false,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "header",
+     "vis": false,
+     "href": "/contact"
+    },
+    {
+     "t": "TOPページへ戻るnavigate_next",
+     "where": "main",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "KOMIKOMI日々の業務を、もっと効率的に",
+     "where": "footer",
+     "vis": true,
+     "href": "/"
+    },
+    {
+     "t": "内容",
+     "where": "footer",
+     "vis": true,
+     "href": "/#support"
+    },
+    {
+     "t": "特徴",
+     "where": "footer",
+     "vis": true,
+     "href": "/#feature"
+    },
+    {
+     "t": "料金",
+     "where": "footer",
+     "vis": true,
+     "href": "/#price"
+    },
+    {
+     "t": "支援の流れ",
+     "where": "footer",
+     "vis": true,
+     "href": "/#flow"
+    },
+    {
+     "t": "FAQ",
+     "where": "footer",
+     "vis": true,
+     "href": "#faq"
+    },
+    {
+     "t": "資料ダウンロード",
+     "where": "footer",
+     "vis": true,
+     "href": "/download"
+    },
+    {
+     "t": "お問い合わせ",
+     "where": "footer",
+     "vis": true,
+     "href": "/contact"
+    }
+   ],
+   "images": [],
+   "ariaImages": [],
+   "controls": [
+    {
+     "tag": "button",
+     "t": "clear_all",
+     "where": "header",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを開く",
+     "aria-haspopup": "dialog"
+    },
+    {
+     "tag": "button",
+     "t": "close",
+     "where": "dialog",
+     "labels": [],
+     "type": "button",
+     "aria-label": "メニューを閉じる"
+    }
+   ],
+   "forms": [],
+   "ids": [],
+   "roles": [],
+   "ariaLive": [],
+   "tags": {
+    "header": 3,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 0,
+    "article": 0,
+    "aside": 0,
+    "dialog": 1,
+    "form": 0,
+    "ul": 3,
+    "ol": 0,
+    "li": 15,
+    "dl": 0,
+    "table": 0,
+    "p": 13,
+    "h1": 1,
+    "h2": 0,
+    "h3": 0,
+    "h4": 0,
+    "label": 0,
+    "fieldset": 0,
+    "legend": 0,
+    "iframe": 0,
+    "video": 0,
+    "svg": 0,
+    "picture": 0,
+    "br": 4
+   },
+   "bodyText": "KOMIKOMI clear_all 404 not found お探しのページは見当たりませんでした。 この場所に存在したページは、移動、もしくは削除された可能性があります。 お手数ですが、トップページからご覧になりたい情報をお探しください。 TOPページへ戻る navigate_next KOMIKOMI 日々の業務を、もっと効率的に 内容 特徴 料金 支援の流れ FAQ 資料ダウンロード お問い合わせ ©︎ 2026 TOTONOU",
+   "docTitle": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+   "scrollHeight": 1207,
+   "status": 404,
+   "health": {
+    "console": [
+     "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "pageErrors": [],
+    "failed": [],
+    "bad": [
+     "404 http://localhost:3100/zz-review-404"
+    ],
+    "hosts": [
+     "localhost:3100"
+    ]
+   }
+  }
+ },
+ "appear": {
+  "/@1440 start": [
+   {
+    "top": 254,
+    "h": 400,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 171,
+    "h": 567,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 254,
+    "h": 400,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 171,
+    "h": 567,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 254,
+    "h": 400,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 171,
+    "h": 567,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 254,
+    "h": 400,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 171,
+    "h": 567,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 254,
+    "h": 400,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 171,
+    "h": 567,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 254,
+    "h": 400,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 171,
+    "h": 567,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 254,
+    "h": 400,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 171,
+    "h": 567,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 1100,
+    "h": 256,
+    "opacity": "0",
+    "translate": "0px 20px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 1133,
+    "h": 230,
+    "opacity": "0",
+    "translate": "0px 20px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 1120,
+    "h": 256,
+    "opacity": "0",
+    "translate": "0px 20px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 1515,
+    "h": 480,
+    "opacity": "0",
+    "translate": "0px 20px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 2290,
+    "h": 821,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 3499,
+    "h": 353,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 3892,
+    "h": 354,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.5s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 4286,
+    "h": 353,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 6687,
+    "h": 102,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 6813,
+    "h": 56,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "cubic-bezier(0.4, 0.4, 0, 1)",
+    "tdl": "0s"
+   },
+   {
+    "top": 7302,
+    "h": 384,
+    "opacity": "0",
+    "translate": "0px 20px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   }
+  ],
+  "/@1440 reveal": {
+   "total": 25,
+   "beforeScroll": [
+    [
+     0,
+     116
+    ],
+    [
+     1,
+     116
+    ],
+    [
+     2,
+     116
+    ],
+    [
+     3,
+     116
+    ],
+    [
+     4,
+     116
+    ],
+    [
+     5,
+     116
+    ],
+    [
+     6,
+     116
+    ],
+    [
+     7,
+     116
+    ],
+    [
+     8,
+     116
+    ],
+    [
+     9,
+     116
+    ],
+    [
+     10,
+     116
+    ],
+    [
+     11,
+     116
+    ],
+    [
+     12,
+     116
+    ],
+    [
+     13,
+     116
+    ]
+   ],
+   "scrollAtReveal": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     13,
+     0
+    ],
+    [
+     14,
+     204
+    ],
+    [
+     16,
+     225
+    ],
+    [
+     15,
+     237
+    ],
+    [
+     17,
+     625
+    ],
+    [
+     18,
+     1394
+    ],
+    [
+     19,
+     2599
+    ],
+    [
+     20,
+     2994
+    ],
+    [
+     21,
+     3394
+    ],
+    [
+     22,
+     5794
+    ],
+    [
+     23,
+     5914
+    ],
+    [
+     24,
+     6404
+    ]
+   ],
+   "neverRevealed": []
+  },
+  "/contact@1440 start": [],
+  "/contact@1440 reveal": {
+   "total": 0,
+   "beforeScroll": [],
+   "scrollAtReveal": [],
+   "neverRevealed": []
+  },
+  "/download@1440 start": [],
+  "/download@1440 reveal": {
+   "total": 0,
+   "beforeScroll": [],
+   "scrollAtReveal": [],
+   "neverRevealed": []
+  },
+  "/contact/thanks@1440 start": [],
+  "/contact/thanks@1440 reveal": {
+   "total": 0,
+   "beforeScroll": [],
+   "scrollAtReveal": [],
+   "neverRevealed": []
+  },
+  "/download/thanks@1440 start": [],
+  "/download/thanks@1440 reveal": {
+   "total": 0,
+   "beforeScroll": [],
+   "scrollAtReveal": [],
+   "neverRevealed": []
+  },
+  "/zz-review-404@1440 start": [],
+  "/zz-review-404@1440 reveal": {
+   "total": 0,
+   "beforeScroll": [],
+   "scrollAtReveal": [],
+   "neverRevealed": []
+  },
+  "/@390 start": [
+   {
+    "top": 550,
+    "h": 300,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 535,
+    "h": 330,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 550,
+    "h": 300,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 535,
+    "h": 330,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 550,
+    "h": 300,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 535,
+    "h": 330,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 550,
+    "h": 300,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 535,
+    "h": 330,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 550,
+    "h": 300,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 535,
+    "h": 330,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 550,
+    "h": 300,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 535,
+    "h": 330,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 550,
+    "h": 300,
+    "opacity": "0",
+    "translate": "none",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1.4s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 535,
+    "h": 330,
+    "opacity": "1",
+    "translate": "none",
+    "transform": "none",
+    "scale": "1.1",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "6s",
+    "tf": "linear",
+    "tdl": "0s"
+   },
+   {
+    "top": 1140,
+    "h": 633,
+    "opacity": "0",
+    "translate": "0px 20px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 1160,
+    "h": 218,
+    "opacity": "0",
+    "translate": "0px 20px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 1575,
+    "h": 218,
+    "opacity": "0",
+    "translate": "0px 20px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 1890,
+    "h": 596,
+    "opacity": "0",
+    "translate": "0px 20px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "1s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 2674,
+    "h": 1943,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 4889,
+    "h": 509,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 5454,
+    "h": 538,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.5s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 6048,
+    "h": 509,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 8943,
+    "h": 98,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   },
+   {
+    "top": 9065,
+    "h": 128,
+    "opacity": "0",
+    "translate": "-50px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "cubic-bezier(0.4, 0.4, 0, 1)",
+    "tdl": "0s"
+   },
+   {
+    "top": 9486,
+    "h": 358,
+    "opacity": "0",
+    "translate": "0px 20px",
+    "transform": "none",
+    "scale": "none",
+    "rotate": "none",
+    "filter": "none",
+    "tp": "all",
+    "td": "0.7s",
+    "tf": "ease-in-out",
+    "tdl": "0s"
+   }
+  ],
+  "/@390 reveal": {
+   "total": 25,
+   "beforeScroll": [
+    [
+     0,
+     48
+    ],
+    [
+     1,
+     48
+    ],
+    [
+     2,
+     48
+    ],
+    [
+     3,
+     48
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     5,
+     48
+    ],
+    [
+     6,
+     48
+    ],
+    [
+     7,
+     48
+    ],
+    [
+     8,
+     48
+    ],
+    [
+     9,
+     48
+    ],
+    [
+     10,
+     48
+    ],
+    [
+     11,
+     48
+    ],
+    [
+     12,
+     48
+    ],
+    [
+     13,
+     48
+    ]
+   ],
+   "scrollAtReveal": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     13,
+     0
+    ],
+    [
+     14,
+     305
+    ],
+    [
+     15,
+     317
+    ],
+    [
+     16,
+     714
+    ],
+    [
+     17,
+     1065
+    ],
+    [
+     18,
+     1834
+    ],
+    [
+     19,
+     4065
+    ],
+    [
+     20,
+     4625
+    ],
+    [
+     21,
+     5204
+    ],
+    [
+     22,
+     8105
+    ],
+    [
+     23,
+     8225
+    ],
+    [
+     24,
+     8644
+    ]
+   ],
+   "neverRevealed": []
+  },
+  "/contact@390 start": [],
+  "/contact@390 reveal": {
+   "total": 0,
+   "beforeScroll": [],
+   "scrollAtReveal": [],
+   "neverRevealed": []
+  },
+  "/download@390 start": [],
+  "/download@390 reveal": {
+   "total": 0,
+   "beforeScroll": [],
+   "scrollAtReveal": [],
+   "neverRevealed": []
+  },
+  "/contact/thanks@390 start": [],
+  "/contact/thanks@390 reveal": {
+   "total": 0,
+   "beforeScroll": [],
+   "scrollAtReveal": [],
+   "neverRevealed": []
+  },
+  "/download/thanks@390 start": [],
+  "/download/thanks@390 reveal": {
+   "total": 0,
+   "beforeScroll": [],
+   "scrollAtReveal": [],
+   "neverRevealed": []
+  },
+  "/zz-review-404@390 start": [],
+  "/zz-review-404@390 reveal": {
+   "total": 0,
+   "beforeScroll": [],
+   "scrollAtReveal": [],
+   "neverRevealed": []
+  }
+ },
+ "anchors": {
+  "/@1440": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": true,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 6967,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 21,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 22,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 23,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 24,
+    "visible": true,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 6967,
+    "targetTop": 0,
+    "dialogOpen": false
+   }
+  ],
+  "/contact@1440": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": true,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 6967,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 16,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 17,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 18,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 19,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/contact#faq",
+    "scrollY": 1159,
+    "targetTop": null,
+    "dialogOpen": false
+   }
+  ],
+  "/download@1440": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": true,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 6967,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 17,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 18,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 19,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 21,
+    "visible": true,
+    "clicked": true,
+    "url": "/download#faq",
+    "scrollY": 634,
+    "targetTop": null,
+    "dialogOpen": false
+   }
+  ],
+  "/contact/thanks@1440": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": true,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 6967,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 17,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 18,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 19,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 21,
+    "visible": true,
+    "clicked": true,
+    "url": "/contact/thanks#faq",
+    "scrollY": 335,
+    "targetTop": null,
+    "dialogOpen": false
+   }
+  ],
+  "/download/thanks@1440": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": true,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 6967,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 17,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 18,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 19,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 21,
+    "visible": true,
+    "clicked": true,
+    "url": "/download/thanks#faq",
+    "scrollY": 386,
+    "targetTop": null,
+    "dialogOpen": false
+   }
+  ],
+  "/zz-review-404@1440": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "skipped": "menu button not shown at this width"
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": true,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 6967,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 17,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 1975,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 18,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 3111,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 19,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 4711,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 5402,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 21,
+    "visible": true,
+    "clicked": true,
+    "url": "/zz-review-404#faq",
+    "scrollY": 53,
+    "targetTop": null,
+    "dialogOpen": false
+   }
+  ],
+  "/@390": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 9258,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": false,
+    "clicked": false,
+    "url": "/",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": false,
+    "clicked": false,
+    "url": "/",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": false,
+    "clicked": false,
+    "url": "/",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": false,
+    "clicked": false,
+    "url": "/",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": false,
+    "clicked": false,
+    "url": "/",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 21,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 22,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 23,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 24,
+    "visible": true,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 9258,
+    "targetTop": 0,
+    "dialogOpen": false
+   }
+  ],
+  "/contact@390": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 9258,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": false,
+    "clicked": false,
+    "url": "/contact",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": false,
+    "clicked": false,
+    "url": "/contact",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": false,
+    "clicked": false,
+    "url": "/contact",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": false,
+    "clicked": false,
+    "url": "/contact",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": false,
+    "clicked": false,
+    "url": "/contact",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 16,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 17,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 18,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 19,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/contact#faq",
+    "scrollY": 1379,
+    "targetTop": null,
+    "dialogOpen": false
+   }
+  ],
+  "/download@390": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 9258,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": false,
+    "clicked": false,
+    "url": "/download",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": false,
+    "clicked": false,
+    "url": "/download",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": false,
+    "clicked": false,
+    "url": "/download",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": false,
+    "clicked": false,
+    "url": "/download",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": false,
+    "clicked": false,
+    "url": "/download",
+    "scrollY": 600,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 17,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 18,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 19,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 21,
+    "visible": true,
+    "clicked": true,
+    "url": "/download#faq",
+    "scrollY": 1428,
+    "targetTop": null,
+    "dialogOpen": false
+   }
+  ],
+  "/contact/thanks@390": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 9258,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": false,
+    "clicked": false,
+    "url": "/contact/thanks",
+    "scrollY": 551,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": false,
+    "clicked": false,
+    "url": "/contact/thanks",
+    "scrollY": 551,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": false,
+    "clicked": false,
+    "url": "/contact/thanks",
+    "scrollY": 551,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": false,
+    "clicked": false,
+    "url": "/contact/thanks",
+    "scrollY": 551,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": false,
+    "clicked": false,
+    "url": "/contact/thanks",
+    "scrollY": 551,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 17,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 18,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 19,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 21,
+    "visible": true,
+    "clicked": true,
+    "url": "/contact/thanks#faq",
+    "scrollY": 551,
+    "targetTop": null,
+    "dialogOpen": false
+   }
+  ],
+  "/download/thanks@390": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 9258,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": false,
+    "clicked": false,
+    "url": "/download/thanks",
+    "scrollY": 594,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": false,
+    "clicked": false,
+    "url": "/download/thanks",
+    "scrollY": 594,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": false,
+    "clicked": false,
+    "url": "/download/thanks",
+    "scrollY": 594,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": false,
+    "clicked": false,
+    "url": "/download/thanks",
+    "scrollY": 594,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": false,
+    "clicked": false,
+    "url": "/download/thanks",
+    "scrollY": 594,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 17,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 18,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 19,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 21,
+    "visible": true,
+    "clicked": true,
+    "url": "/download/thanks#faq",
+    "scrollY": 594,
+    "targetTop": null,
+    "dialogOpen": false
+   }
+  ],
+  "/zz-review-404@390": [
+   {
+    "where": "dialog",
+    "href": "/#support",
+    "n": 1,
+    "visible": false,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#feature",
+    "n": 2,
+    "visible": false,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#price",
+    "n": 3,
+    "visible": false,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#flow",
+    "n": 4,
+    "visible": false,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "dialog",
+    "href": "/#faq",
+    "n": 5,
+    "visible": false,
+    "clicked": true,
+    "url": "/#faq",
+    "scrollY": 9258,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#support",
+    "n": 8,
+    "visible": false,
+    "clicked": false,
+    "url": "/zz-review-404",
+    "scrollY": 363,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#feature",
+    "n": 9,
+    "visible": false,
+    "clicked": false,
+    "url": "/zz-review-404",
+    "scrollY": 363,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#price",
+    "n": 10,
+    "visible": false,
+    "clicked": false,
+    "url": "/zz-review-404",
+    "scrollY": 363,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#flow",
+    "n": 11,
+    "visible": false,
+    "clicked": false,
+    "url": "/zz-review-404",
+    "scrollY": 363,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "header",
+    "href": "/#faq",
+    "n": 12,
+    "visible": false,
+    "clicked": false,
+    "url": "/zz-review-404",
+    "scrollY": 363,
+    "targetTop": null,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#support",
+    "n": 17,
+    "visible": true,
+    "clicked": true,
+    "url": "/#support",
+    "scrollY": 2466,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#feature",
+    "n": 18,
+    "visible": true,
+    "clicked": true,
+    "url": "/#feature",
+    "scrollY": 4617,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#price",
+    "n": 19,
+    "visible": true,
+    "clicked": true,
+    "url": "/#price",
+    "scrollY": 6621,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "/#flow",
+    "n": 20,
+    "visible": true,
+    "clicked": true,
+    "url": "/#flow",
+    "scrollY": 7983,
+    "targetTop": 0,
+    "dialogOpen": false
+   },
+   {
+    "where": "footer",
+    "href": "#faq",
+    "n": 21,
+    "visible": true,
+    "clicked": true,
+    "url": "/zz-review-404#faq",
+    "scrollY": 363,
+    "targetTop": null,
+    "dialogOpen": false
+   }
+  ]
+ },
+ "hover": {
+  "/@500": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロードnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a navigate_nextお問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "1.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a 資料ダウンロードnavigate_next",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a ご相談はこちらnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(7, 87, 86, 0.2) 3px 3px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "button 月額料金以外に、後から追加費用がかかることはあり",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button Webの知識がなく、写真や文章も用意できていませ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button 公開後の修正や更新は、どのように依頼すればよいで",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button 最低契約期間や解約時の縛りはありますか？arro",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a KOMIKOMI制作も、更新も、管理も。ぜんぶ「",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/contact@500": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "label 会社・組織名必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label 名前必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label メールアドレス必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label 電話番号必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label サービスについて",
+    "cursor": "default",
+    "changes": [
+     "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+    ]
+   },
+   {
+    "label": "label 導入について",
+    "cursor": "default",
+    "changes": [
+     "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+    ]
+   },
+   {
+    "label": "label お見積もりについて",
+    "cursor": "default",
+    "changes": [
+     "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+    ]
+   },
+   {
+    "label": "label その他",
+    "cursor": "default",
+    "changes": [
+     "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+    ]
+   },
+   {
+    "label": "button 入力内容を送信する",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/download@500": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "label 会社・組織名必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label 名前必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label メールアドレス必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label 電話番号必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label プライバシーポリシーに同意します",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "a プライバシーポリシー",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button 入力内容を送信する",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/contact/thanks@500": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/download/thanks@500": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/zz-review-404@500": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/@350": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロードnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a navigate_nextお問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "1.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a 資料ダウンロードnavigate_next",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a ご相談はこちらnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(7, 87, 86, 0.2) 3px 3px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "button 月額料金以外に、後から追加費用がかかることはあり",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button Webの知識がなく、写真や文章も用意できていませ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button 公開後の修正や更新は、どのように依頼すればよいで",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button 最低契約期間や解約時の縛りはありますか？arro",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a KOMIKOMI制作も、更新も、管理も。ぜんぶ「",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/contact@350": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "label 会社・組織名必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label 名前必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label メールアドレス必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label 電話番号必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label サービスについて",
+    "cursor": "default",
+    "changes": [
+     "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+    ]
+   },
+   {
+    "label": "label 導入について",
+    "cursor": "default",
+    "changes": [
+     "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+    ]
+   },
+   {
+    "label": "label お見積もりについて",
+    "cursor": "default",
+    "changes": [
+     "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+    ]
+   },
+   {
+    "label": "label その他",
+    "cursor": "default",
+    "changes": [
+     "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+    ]
+   },
+   {
+    "label": "button 入力内容を送信する",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/download@350": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "label 会社・組織名必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label 名前必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label メールアドレス必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label 電話番号必須",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "label プライバシーポリシーに同意します",
+    "cursor": "default",
+    "changes": []
+   },
+   {
+    "label": "a プライバシーポリシー",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button 入力内容を送信する",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/contact/thanks@350": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/download/thanks@350": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/zz-review-404@350": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/contact/thanks@1440": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/zz-review-404@1440": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/contact/thanks@1100": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/zz-review-404@1100": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": [
+     "0.color: rgb(85, 85, 85) → rgb(0, 128, 134)",
+     "0.translate: none → 0px 3px",
+     "0.borderTopColor: rgb(85, 85, 85) → rgb(0, 128, 134)"
+    ]
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/contact/thanks@860": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ],
+  "/zz-review-404@860": [
+   {
+    "label": "a KOMIKOMI",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "button clear_all",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a TOPページへ戻るnavigate_next",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "2.scale: none → 1.3"
+    ]
+   },
+   {
+    "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 内容",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 特徴",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 料金",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 支援の流れ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a FAQ",
+    "cursor": "pointer",
+    "changes": []
+   },
+   {
+    "label": "a 資料ダウンロード",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: 0px → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   },
+   {
+    "label": "a お問い合わせ",
+    "cursor": "pointer",
+    "changes": [
+     "0.translate: none → 0px 3px",
+     "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    ]
+   }
+  ]
+ }
+}

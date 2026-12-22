@@ -1,0 +1,165 @@
+import { EMAIL_PATTERN, FIELD, FORM_IDS, HONEYPOT_FIELD, REQUIRED_FIELDS, type FormId } from "@/lib/form-schema";
+import type { FormEntry } from "@/lib/forms";
+
+/*
+ * Receives the contact and download forms.
+ *
+ * Submissions are checked and forwarded as JSON to FORM_WEBHOOK_URL (e.g. a
+ * mail-sending service, a Slack / Zapier / Make webhook or a CRM). When
+ * FORM_WEBHOOK_URL is not set, the submission is written to the server log
+ * instead — configure delivery before going live (see README.md).
+ *
+ * Spam protection: a honeypot field (filled in → accepted and dropped) and a
+ * per-address limit on submissions. The limit is kept in memory, so on
+ * serverless hosting it applies per instance: a brake, not a guarantee.
+ */
+
+const MAX_BODY_BYTES = 256 * 1024;
+const MAX_ENTRIES = 50;
+const MAX_NAME_LENGTH = 200;
+const MAX_VALUE_LENGTH = 10_000;
+const FIELD_TYPES = new Set(["TEXT", "EMAIL", "TEL", "RADIO", "CHECKBOX", "TEXTAREA", "SELECT"]);
+
+const RATE_LIMIT = 5;
+const RATE_WINDOW_MS = 10 * 60 * 1000;
+const recent = new Map<string, number[]>();
+
+/** True when this address has already sent RATE_LIMIT submissions in the window. */
+function isRateLimited(key: string, now: number) {
+  const times = (recent.get(key) ?? []).filter((time) => now - time < RATE_WINDOW_MS);
+  const limited = times.length >= RATE_LIMIT;
+  if (!limited) times.push(now);
+  recent.set(key, times);
+  // Keep the map small: forget addresses with no recent submissions.
+  if (recent.size > 5000) {
+    for (const [address, list] of recent) {
+      if (list.every((time) => now - time >= RATE_WINDOW_MS)) recent.delete(address);
+    }
+  }
+  return limited;
+}
+
+function clientAddress(request: Request) {
+  const forwarded = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim();
+  return forwarded || request.headers.get("x-real-ip") || "unknown";
+}
+
+/**
+ * Reads the body as JSON without holding more than MAX_BODY_BYTES in memory
+ * (a real submission is a few kilobytes).
+ */
+async function readJson(request: Request): Promise<{ value: unknown } | { status: 400 | 413 }> {
+  if (Number(request.headers.get("content-length") ?? 0) > MAX_BODY_BYTES) return { status: 413 };
+  const reader = request.body?.getReader();
+  if (!reader) return { status: 400 };
+  const decoder = new TextDecoder();
+  let text = "";
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > MAX_BODY_BYTES) {
+      await reader.cancel();
+      return { status: 413 };
+    }
+    text += decoder.decode(value, { stream: true });
+  }
+  text += decoder.decode();
+  try {
+    return { value: JSON.parse(text) };
+  } catch {
+    return { status: 400 };
+  }
+}
+
+function isFormId(value: string): value is FormId {
+  return (FORM_IDS as readonly string[]).includes(value);
+}
+
+function isEntry(value: unknown): value is FormEntry {
+  return (
+    Array.isArray(value) &&
+    value.length === 3 &&
+    typeof value[0] === "string" &&
+    value[0].length <= MAX_NAME_LENGTH &&
+    typeof value[1] === "string" &&
+    value[1].length <= MAX_VALUE_LENGTH &&
+    typeof value[2] === "string" &&
+    FIELD_TYPES.has(value[2])
+  );
+}
+
+/** The first problem with the submitted fields, if any. */
+function findProblem(form: FormId, data: FormEntry[]): string | null {
+  const values = new Map<string, string>();
+  for (const [name, value] of data) {
+    if (value.trim() !== "") values.set(name, value.trim());
+  }
+  const missing = REQUIRED_FIELDS[form].find((name) => !values.has(name));
+  if (missing) return `Missing field: ${missing}`;
+  const email = values.get(FIELD.email);
+  if (email !== undefined && (email.length > 254 || !EMAIL_PATTERN.test(email))) return "Invalid e-mail address";
+  return null;
+}
+
+export async function POST(request: Request, ctx: RouteContext<"/api/forms/[form]">) {
+  const { form } = await ctx.params;
+  if (!isFormId(form)) return Response.json({ error: "Unknown form" }, { status: 404 });
+
+  const body = await readJson(request);
+  if ("status" in body) {
+    const error = body.status === 413 ? "Submission too large" : "Invalid JSON";
+    return Response.json({ error }, { status: body.status });
+  }
+
+  const { formName, data } = (body.value ?? {}) as { formName?: unknown; data?: unknown };
+  if (
+    typeof formName !== "string" ||
+    formName.length > MAX_NAME_LENGTH ||
+    !Array.isArray(data) ||
+    data.length === 0 ||
+    data.length > MAX_ENTRIES ||
+    !data.every(isEntry)
+  ) {
+    return Response.json({ error: "Invalid submission" }, { status: 400 });
+  }
+
+  // Honeypot filled in: a bot. Answer as if it worked, deliver nothing.
+  if (data.some(([name, value]) => name === HONEYPOT_FIELD && value !== "")) {
+    console.info("[forms] honeypot filled in; submission dropped");
+    return Response.json({ ok: true });
+  }
+  const fields = data.filter(([name]) => name !== HONEYPOT_FIELD);
+
+  const problem = findProblem(form, fields);
+  if (problem) return Response.json({ error: problem }, { status: 400 });
+
+  const now = Date.now();
+  if (isRateLimited(`${form}:${clientAddress(request)}`, now)) {
+    return Response.json({ error: "Too many submissions" }, { status: 429, headers: { "Retry-After": "600" } });
+  }
+
+  const submission = { form, formName, data: fields, submittedAt: new Date(now).toISOString() };
+  const webhook = process.env.FORM_WEBHOOK_URL;
+
+  if (!webhook) {
+    console.info("[forms] FORM_WEBHOOK_URL is not set; submission received:", JSON.stringify(submission));
+    return Response.json({ ok: true });
+  }
+
+  try {
+    const response = await fetch(webhook, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(submission),
+      signal: AbortSignal.timeout(10_000),
+    });
+    if (!response.ok) throw new Error(`Webhook responded ${response.status}`);
+  } catch (error) {
+    console.error("[forms] delivery failed:", error);
+    return Response.json({ error: "Delivery failed" }, { status: 502 });
+  }
+
+  return Response.json({ ok: true });
+}

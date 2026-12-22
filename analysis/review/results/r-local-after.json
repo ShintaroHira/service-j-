@@ -1,0 +1,106 @@
+{
+ "hashload": {
+  "#support@1440": {
+   "exists": true,
+   "firstNonZeroAt": 554,
+   "distinctPositions": 1,
+   "glide": false,
+   "scrollY": 1975,
+   "targetTop": 0
+  },
+  "#feature@1440": {
+   "exists": true,
+   "firstNonZeroAt": 367,
+   "distinctPositions": 1,
+   "glide": false,
+   "scrollY": 3111,
+   "targetTop": 0
+  },
+  "#flow@1440": {
+   "exists": true,
+   "firstNonZeroAt": 915,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 5402,
+   "targetTop": 0
+  },
+  "#price@1440": {
+   "exists": true,
+   "firstNonZeroAt": 421,
+   "distinctPositions": 1,
+   "glide": false,
+   "scrollY": 4711,
+   "targetTop": 0
+  },
+  "#faq@1440": {
+   "exists": true,
+   "firstNonZeroAt": 349,
+   "distinctPositions": 1,
+   "glide": false,
+   "scrollY": 6967,
+   "targetTop": 0
+  },
+  "#support@390": {
+   "exists": true,
+   "firstNonZeroAt": 484,
+   "distinctPositions": 1,
+   "glide": false,
+   "scrollY": 2466,
+   "targetTop": 0
+  },
+  "#feature@390": {
+   "exists": true,
+   "firstNonZeroAt": 753,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 4617,
+   "targetTop": 0
+  },
+  "#flow@390": {
+   "exists": true,
+   "firstNonZeroAt": 879,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 7983,
+   "targetTop": 0
+  },
+  "#price@390": {
+   "exists": true,
+   "firstNonZeroAt": 455,
+   "distinctPositions": 2,
+   "glide": false,
+   "scrollY": 6621,
+   "targetTop": 0
+  },
+  "#faq@390": {
+   "exists": true,
+   "firstNonZeroAt": 537,
+   "distinctPositions": 1,
+   "glide": false,
+   "scrollY": 9258,
+   "targetTop": 0
+  }
+ },
+ "swipe": {
+  "390": [
+   "パソコンでデータの入力をすTOTONOUの男性",
+   "120:オフィスで電話応対をするTOTONOUの女性",
+   "120:顧客と打ち合わせをする男性",
+   "-120:オフィスで電話応対をするTOTONOUの女性",
+   "40:オフィスで電話応対をするTOTONOUの女性",
+   "-40:オフィスで電話応対をするTOTONOUの女性",
+   "51:顧客と打ち合わせをする男性",
+   "-51:オフィスで電話応対をするTOTONOUの女性"
+  ],
+  "1440": [
+   "パソコンでデータの入力をすTOTONOUの男性",
+   "120:オフィスで電話応対をするTOTONOUの女性",
+   "120:顧客と打ち合わせをする男性",
+   "-120:オフィスで電話応対をするTOTONOUの女性",
+   "40:オフィスで電話応対をするTOTONOUの女性",
+   "-40:オフィスで電話応対をするTOTONOUの女性",
+   "51:顧客と打ち合わせをする男性",
+   "-51:オフィスで電話応対をするTOTONOUの女性"
+  ]
+ }
+}

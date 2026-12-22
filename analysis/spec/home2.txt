@@ -1,0 +1,2326 @@
+#0 <div box _c0> 
+  box [0, 0, 1440, 8134.9] auth {'max-width': '100%', 'flex': '0 0 auto', 'min-height': '100dvh', 'width': '100%', 'height': '100%'}
+  cs dir:column; jc:flex-start; ai:center; bg:rgb(255, 255, 255); overflow:clip; overflowX:clip; overflowY:clip; color:rgb(0, 0, 0); ff:sans-serif; fs:16px; fw:400; lh:16px; ls:normal; textAlign:start
+  @350 box [0, 0, 350, 10797.8]   
+  @500 box [0, 0, 500, 10493.5]   
+  @860 box [0, 0, 860, 9223.3]   
+  @1100 box [0, 0, 1100, 7800]   
+  #1 <header box _c1> 
+    box [0, 0, 1440, 74] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '56px'}
+    cs border:1px solid rgb(225, 225, 225); position:fixed; bottom:826px; zIndex:2; jc:center; ai:center; bg:rgb(255, 255, 255)
+    @350 box [0, 0, 350, 56]  Δ bottom:844px 
+    @500 box [0, 0, 500, 56]  Δ bottom:844px 
+    @860 box [0, 0, 860, 56]  Δ bottom:844px 
+    @1100 box [0, 0, 1100, 74]   
+    #2 <div box _c4> 
+      box [80, 1, 1280, 72] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '1280px', 'height': '55px'}
+      cs pad:0px 40px 0px 40px; jc:space-between; ai:center
+      @350 box [1, 0.5, 348, 55]  Δ pad:0px 0px 0px 20px 
+      @500 box [1, 0.5, 498, 55]  Δ pad:0px 0px 0px 20px 
+      @860 box [1, 0.5, 858, 55]  Δ pad:0px 0px 0px 20px 
+      @1100 box [1, 1, 1098, 72]  Δ pad:0px 20px 0px 20px 
+      #3 <a box _c160> @href='/'
+        box [120, 19, 182, 36] auth {'max-width': '100%', 'flex': '0 0 auto'}
+        cs dir:column; jc:center; ai:center; color:rgb(51, 51, 51); cursor:pointer
+        @350 box [21, 13, 154, 30]   
+        @500 box [21, 13, 154, 30]   
+        @860 box [21, 13, 154, 30]   
+        @1100 box [21, 19, 182, 36]   
+        #4 <p text _c5> 
+          » KOMIKOMI
+          box [120, 19, 182, 36] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+          cs jc:flex-start; ai:center; color:rgb(7, 87, 86); ff:Raleway; fs:36px; fw:800; lh:36px; textAlign:left
+          @350 box [21, 13, 154, 30]  Δ fs:30px; lh:30px; wordBreak:auto-phrase; textWrap:pretty 
+          @500 box [21, 13, 154, 30]  Δ fs:30px; lh:30px; wordBreak:auto-phrase; textWrap:pretty 
+          @860 box [21, 13, 154, 30]  Δ fs:30px; lh:30px 
+          @1100 box [21, 19, 182, 36]   
+      #5 <button box _c2> @type='button'
+        box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '50px', 'height': '55px'}
+        cs radius:0px 0px 0px 24px; display:none; dir:column; jc:center; ai:center; bg:rgb(0, 128, 134); ff:Arial; lh:normal; textAlign:center; cursor:pointer; pointerEvents:all
+        @350 box [299, 0.5, 50, 55]   −display
+        @500 box [449, 0.5, 50, 55]   −display
+        @860 box [809, 0.5, 50, 55]   −display
+        @1100 box [0, 0, 0, 0]   
+        #6 <span icon _c6 material-symbols-outlined> 
+          » clear_all
+          box [0, 0, 0, 0] auth {'max-width': '50%', 'flex': '0 0 auto', 'width': '50%', 'height': 'auto'}
+          cs jc:center; ai:center; color:rgb(255, 255, 255); ff:"Material Symbols Outlined"; fs:40px; lh:40px; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 300
+          @350 box [311.5, 13, 25, 30]  Δ fs:30px; lh:30px 
+          @500 box [461.5, 13, 25, 30]  Δ fs:30px; lh:30px 
+          @860 box [821.5, 13, 25, 30]  Δ fs:30px; lh:30px 
+          @1100 box [0, 0, 0, 0]   
+      #7 <div box _c10> 
+        box [647, 1, 673, 72] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': '100%'}
+        cs gap:0px 32px; jc:space-between; ai:center
+        @350 box [0, 0, 0, 0]  Δ gap:0px 16px; display:none 
+        @500 box [0, 0, 0, 0]  Δ gap:0px 16px; display:none 
+        @860 box [0, 0, 0, 0]  Δ gap:0px 16px; display:none 
+        @1100 box [482, 1, 597, 72]  Δ gap:0px 16px 
+        #8 <ul box _c11> 
+          box [647, 1, 323, 72] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': '100%'}
+          cs gap:0px 32px; ai:center
+          @350 box [0, 0, 0, 0]  Δ gap:0px 24px 
+          @500 box [0, 0, 0, 0]  Δ gap:0px 24px 
+          @860 box [0, 0, 0, 0]  Δ gap:0px 24px 
+          @1100 box [482, 1, 291, 72]  Δ gap:0px 24px 
+          #9 <li box _c12> 
+            box [647, 1, 30, 72] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': '100%'}
+            cs dir:column; jc:center; ai:center
+            @350 box [0, 0, 0, 0]  Δ wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [0, 0, 0, 0]  Δ wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [0, 0, 0, 0]   
+            @1100 box [482, 1, 30, 72]   
+            #10 <a text _c13 theme-5e85f308> @href='/#support'
+              » 内容
+              box [647, 23.5, 30, 24] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+              cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:15px; fw:700; lh:24px; textAlign:left; cursor:pointer
+              @350 box [0, 0, 0, 0]   
+              @500 box [0, 0, 0, 0]   
+              @860 box [0, 0, 0, 0]   
+              @1100 box [482, 23.5, 30, 24]   
+            #11 <div box _c14> 
+              box [662, 47.5, 0, 3] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '3px'}
+              cs radius:80px; dir:column; ai:center; bg:rgb(0, 128, 134); scale:0 1
+              @350 box [0, 0, 0, 0]   
+              @500 box [0, 0, 0, 0]   
+              @860 box [0, 0, 0, 0]   
+              @1100 box [497, 47.5, 0, 3]   
+          #12 (repeat of previous sibling) texts=['特徴'] attrs={} box=[709, 1, 30, 72]
+          #15 (repeat of previous sibling) texts=['料金'] attrs={} box=[771, 1, 30, 72]
+          #18 (repeat of previous sibling) texts=['支援の流れ'] attrs={} box=[833, 1, 75, 72]
+          #21 (repeat of previous sibling) texts=['FAQ'] attrs={} box=[940, 1, 30, 72]
+        #24 <div box _c15> 
+          box [1002, 9, 318, 56] auth {'max-width': '100%', 'flex': '0 0 auto'}
+          cs gap:0px 16px; jc:space-between; ai:center
+          @350 box [0, 0, 0, 0]   
+          @500 box [0, 0, 0, 0]   
+          @860 box [0, 0, 0, 0]   
+          @1100 box [789, 9, 290, 56]   
+          #25 <a box _c16> @href='/download'
+            box [1002, 9, 164, 56] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '56px', 'min-width': '0px'}
+            cs pad:14px 22px 14px 22px; radius:16px; dir:column; jc:center; ai:center; bg:rgb(253, 238, 49); boxShadow:rgba(0, 0, 0, 0.2) 1px 1px 4px 0px; color:rgb(51, 51, 51); cursor:pointer
+            @350 box [0, 0, 0, 0]  Δ pad:14px 16px 14px 16px 
+            @500 box [0, 0, 0, 0]  Δ pad:14px 16px 14px 16px 
+            @860 box [0, 0, 0, 0]  Δ pad:14px 16px 14px 16px; grow:1; basis:0% 
+            @1100 box [789, 9, 152, 56]  Δ pad:14px 16px 14px 16px 
+            #26 <p text _c161 theme-5e85f308> 
+              » 資料ダウンロード
+              box [1024, 25, 120, 24] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+              cs jc:flex-start; ai:center; color:rgb(7, 87, 86); ff:"Noto Sans JP"; fs:15px; fw:700; lh:24px; textAlign:left
+              @350 box [0, 0, 0, 0]  Δ wordBreak:auto-phrase; textWrap:pretty 
+              @500 box [0, 0, 0, 0]  Δ wordBreak:auto-phrase; textWrap:pretty 
+              @860 box [0, 0, 0, 0]   
+              @1100 box [805, 25, 120, 24]   
+          #27 <a box _c17> @href='/contact'
+            box [1182, 9, 138, 56] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '56px', 'min-width': '0px'}
+            cs pad:14px 24px 14px 24px; radius:16px; dir:column; jc:center; ai:center; bg:rgb(0, 128, 134); boxShadow:rgba(0, 0, 0, 0.2) 1px 1px 4px 0px; color:rgb(51, 51, 51); cursor:pointer
+            @350 box [0, 0, 0, 0]  Δ pad:14px 16px 14px 16px 
+            @500 box [0, 0, 0, 0]  Δ pad:14px 16px 14px 16px 
+            @860 box [0, 0, 0, 0]  Δ pad:14px 16px 14px 16px; grow:1; basis:0% 
+            @1100 box [957, 9, 122, 56]  Δ pad:14px 16px 14px 16px 
+            #28 <p text _c154 theme-5e85f308> 
+              » お問い合わせ
+              box [1206, 25, 90, 24] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+              cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:15px; fw:700; lh:24px; textAlign:left
+              @350 box [0, 0, 0, 0]  Δ wordBreak:auto-phrase; textWrap:pretty 
+              @500 box [0, 0, 0, 0]  Δ wordBreak:auto-phrase; textWrap:pretty 
+              @860 box [0, 0, 0, 0]   
+              @1100 box [973, 25, 90, 24]   
+  #29 <img img _c113> @src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2403x1463_v-frms_webp_55ba22ec-b47c-4ea2-9b13-1c7068d92009_regular.webp' @alt='' @aria-hidden='true' @data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2403x1463_v-frms_webp_55ba22ec-b47c-4ea2-9b13-1c7068d92009.png'
+    box [0, 0, 1440, 876] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '100%', 'aspect-ratio': 'auto 2403 / 1463'}
+    cs position:fixed; bottom:24px; jc:center; ai:center; opacity:0.25; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 2403 / 1463
+    @350 box [0, 0, 350, 212.9]  Δ bottom:687.094px 
+    @500 box [0, 0, 500, 304.2]  Δ bottom:595.844px 
+    @860 box [0, 0, 860, 523.2]  Δ bottom:376.844px 
+    @1100 box [0, 0, 1100, 669.2]  Δ bottom:230.844px 
+  #30 <main box _c162> 
+    box [0, 0, 1440, 7791.5] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+    cs dir:column; jc:flex-start; ai:center
+    @350 box [0, 0, 350, 10178.8]   
+    @500 box [0, 0, 500, 9896.9]   
+    @860 box [0, 0, 860, 8786.8]   
+    @1100 box [0, 0, 1100, 7456.6]   
+    #31 <div box _c155> 
+      box [0, 0, 1440, 834] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+      cs dir:column; jc:center; ai:center
+      @350 box [0, 0, 350, 921.6]  Δ pad:60px 0px 0px 0px 
+      @500 box [0, 0, 500, 921.6]  Δ pad:60px 0px 0px 0px 
+      @860 box [0, 0, 860, 819.6]  Δ pad:60px 0px 0px 0px 
+      @1100 box [0, 0, 1100, 720]   
+      #32 <div box _c18> 
+        box [80, 0, 1280, 834] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '1280px', 'height': 'auto'}
+        cs pad:254px 80px 180px 80px; gap:96px 0px; dir:column; jc:center; ai:center
+        @350 box [0, 60, 350, 861.6]  Δ pad:64px 20px 72px 20px 
+        @500 box [0, 60, 500, 861.6]  Δ pad:64px 20px 72px 20px 
+        @860 box [0, 60, 860, 759.6]  Δ pad:80px 24px 80px 24px 
+        @1100 box [0, 0, 1100, 720]  Δ pad:160px 64px 160px 64px 
+        #33 <div box _c19> 
+          box [160, 254, 1120, 400] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+          cs gap:0px 98px; jc:space-between; ai:center
+          @350 box [20, 124, 310, 725.6]  Δ gap:80px 0px; dir:column; jc:center 
+          @500 box [20, 124, 460, 725.6]  Δ gap:80px 0px; dir:column; jc:center 
+          @860 box [24, 140, 812, 599.6]  Δ gap:80px 0px; dir:column; jc:center 
+          @1100 box [64, 160, 972, 400]  Δ gap:0px 72px 
+          #34 <div box _c20> 
+            box [160, 265.2, 530.3, 377.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '100%'}
+            cs gap:40px 0px; dir:column; jc:space-between; ai:flex-start; ac:flex-start
+            @350 box [20, 124, 310, 345.6]  Δ gap:16px 0px 
+            @500 box [20, 124, 460, 345.6]  Δ gap:16px 0px 
+            @860 box [24, 140, 812, 169.6]  Δ gap:16px 0px 
+            @1100 box [64, 171.2, 530.3, 377.6]   
+            #35 <div box _c21> 
+              box [160, 265.2, 530.3, 201.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '100%'}
+              cs gap:24px 0px; dir:column; jc:space-between; ai:flex-start; ac:flex-start
+              @350 box [20, 124, 310, 193.6]  Δ gap:8px 16px; ai:center −ac
+              @500 box [20, 124, 460, 193.6]  Δ gap:8px 16px; ai:center −ac
+              @860 box [24, 140, 812, 97.6]  Δ gap:8px 16px; ai:center −dir,ac
+              @1100 box [64, 171.2, 530.3, 201.6]   
+              #36 <div box _c22> 
+                box [160, 265.2, 530.3, 100.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto'}
+                cs gap:8px 0px; dir:column; jc:space-between; ai:flex-start; ac:flex-start
+                @350 box [20, 124, 310, 123.2]  Δ ai:center −ac
+                @500 box [20, 124, 460, 123.2]  Δ ai:center −ac
+                @860 box [24, 140, 469.9, 97.6]   
+                @1100 box [64, 171.2, 530.3, 100.8]   
+                #37 <p text _c163 theme-6490343d> 
+                  » 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円
+                  box [160, 265.2, 530.3, 28.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                  cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:18px; fw:700; lh:28.8px; ls:0.36px; textAlign:left
+                  @350 box [20, 124, 310, 51.2]  Δ lh:25.6px; ls:0.32px; wordBreak:auto-phrase; textWrap:pretty −fs
+                  @500 box [20, 124, 460, 51.2]  Δ lh:25.6px; ls:0.32px; wordBreak:auto-phrase; textWrap:pretty −fs
+                  @860 box [24, 140, 469.9, 25.6]  Δ lh:25.6px; ls:0.32px −fs
+                  @1100 box [64, 171.2, 530.3, 28.8]   
+                  #38 <br > 
+                    box [690.3, 266.2, 0, 26] auth {}
+                    cs 
+                    @350 box [245.1, 149.6, 0, 24]   
+                    @500 box [111.6, 149.6, 0, 24]   
+                    @860 box [493.9, 140, 0, 24]   
+                    @1100 box [594.3, 172.2, 0, 26]   
+                #39 <h1 text _c99> 
+                  » KOMIKOMI
+                  box [160, 302, 326, 64] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': '64px'}
+                  cs jc:flex-start; ai:center; color:rgb(7, 87, 86); ff:Raleway; fs:64px; fw:800; lh:64px; textAlign:left
+                  @350 box [31, 183.2, 288, 64]  Δ fs:56px; lh:56px; wordBreak:auto-phrase; textWrap:pretty 
+                  @500 box [106, 183.2, 288, 64]  Δ fs:56px; lh:56px; wordBreak:auto-phrase; textWrap:pretty 
+                  @860 box [24, 173.6, 288, 64]  Δ fs:56px; lh:56px 
+                  @1100 box [64, 208, 326, 64]   
+              #40 <p text _c100> 
+                » 初期費用を抑えて、プロのホームページ制作から、|日々の修正・保守管理まで一気通貫でサポート。|Webのことはすべてお任せください。
+                box [160, 390, 373.4, 76.8] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'height': 'auto', 'min-width': '0px'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [23.5, 255.2, 303, 62.4]  Δ grow:1; basis:0%; fs:13px; lh:20.8px; ls:0.26px; wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [98.5, 255.2, 303, 62.4]  Δ grow:1; basis:0%; fs:13px; lh:20.8px; ls:0.26px; wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [509.9, 144, 326.1, 89.6]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [64, 296, 373.4, 76.8]   
+                #41 <br > 
+                  box [533.4, 390, 0, 24] auth {}
+                  cs 
+                  @350 box [326.5, 255.2, 0, 19]   
+                  @500 box [401.5, 255.2, 0, 19]   
+                  @860 box [538.5, 167.4, 0, 20]   
+                  @1100 box [437.4, 296, 0, 24]   
+                #42 (repeat of previous sibling) texts=[] attrs={} box=[519, 415.6, 0, 24]
+            #43 <div box _c23> 
+              box [160, 506.8, 350, 136] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:24px 16px; dir:column; jc:space-between; ai:flex-start; ac:flex-start
+              @350 box [20, 333.6, 310, 136]  Δ ai:center −ac
+              @500 box [20, 333.6, 460, 136]  Δ ai:center −ac
+              @860 box [24, 253.6, 812, 56]   −dir
+              @1100 box [64, 412.8, 530.3, 136]   
+              #44 <a box _c24> @href='/download'
+                box [160, 506.8, 350, 56] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '350px', 'height': '56px', 'min-width': '0px'}
+                cs radius:16px; dir:column; jc:center; ai:center; bg:rgb(253, 238, 49); boxShadow:rgba(0, 0, 0, 0.2) 1px 1px 3px 0px; color:rgb(51, 51, 51); cursor:pointer
+                @350 box [20, 333.6, 310, 56]   
+                @500 box [75, 333.6, 350, 56]   
+                @860 box [24, 253.6, 398, 56]  Δ grow:1; basis:0% 
+                @1100 box [64, 412.8, 530.3, 56]   
+                #45 <p text _c164 theme-5c860e2c> 
+                  » 資料ダウンロード
+                  box [263, 522.2, 144, 25.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                  cs jc:flex-start; ai:center; color:rgb(7, 87, 86); ff:"Noto Sans JP"; fs:18px; fw:600; lh:25.2px; textAlign:left
+                  @350 box [111, 350.4, 128, 22.4]  Δ lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+                  @500 box [186, 350.4, 128, 22.4]  Δ lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+                  @860 box [159, 270.4, 128, 22.4]  Δ lh:22.4px −fs
+                  @1100 box [257.1, 428.2, 144, 25.2]   
+                #46 <div box _c25> 
+                  box [469, 524.8, 22, 22] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '22px', 'height': '22px'}
+                  cs radius:32px; position:absolute; top:18px; right:19px; bottom:16px; left:309px; zIndex:1; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+                  @350 box [289, 351.6, 22, 22]  Δ left:269px 
+                  @500 box [384, 351.6, 22, 22]   
+                  @860 box [381, 271.6, 22, 22]  Δ left:357px 
+                  @1100 box [553.3, 430.8, 22, 22]  Δ left:489.25px 
+                  #47 <span icon _c165 material-symbols-rounded> 
+                    » navigate_next
+                    box [472, 527.8, 16, 16] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                    cs jc:center; ai:center; color:rgb(7, 87, 86); ff:"Material Symbols Rounded"; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                    @350 box [292, 354.6, 16, 16]   
+                    @500 box [387, 354.6, 16, 16]   
+                    @860 box [384, 274.6, 16, 16]   
+                    @1100 box [556.3, 433.8, 16, 16]   
+              #48 <a box _c26> @href='/contact'
+                box [160, 586.8, 350, 56] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '350px', 'height': '56px', 'min-width': '0px'}
+                cs radius:16px; dir:column; jc:center; ai:center; bg:rgb(0, 128, 134); boxShadow:rgba(0, 0, 0, 0.2) 1px 1px 3px 0px; color:rgb(51, 51, 51); cursor:pointer
+                @350 box [20, 413.6, 310, 56]   
+                @500 box [75, 413.6, 350, 56]   
+                @860 box [438, 253.6, 398, 56]  Δ grow:1; basis:0% 
+                @1100 box [64, 492.8, 530.3, 56]   
+                #49 <div box _c27> 
+                  box [469, 602.8, 22, 22] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '22px', 'height': '22px'}
+                  cs radius:32px; position:absolute; top:16px; right:19px; bottom:18px; left:309px; zIndex:1; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+                  @350 box [289, 429.6, 22, 22]  Δ left:269px 
+                  @500 box [384, 429.6, 22, 22]   
+                  @860 box [795, 269.6, 22, 22]  Δ left:357px 
+                  @1100 box [553.3, 508.8, 22, 22]  Δ left:489.25px 
+                  #50 <span icon _c166 material-symbols-rounded> 
+                    » navigate_next
+                    box [472, 605.8, 16, 16] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                    cs jc:center; ai:center; color:rgb(0, 128, 134); ff:"Material Symbols Rounded"; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                    @350 box [292, 432.6, 16, 16]   
+                    @500 box [387, 432.6, 16, 16]   
+                    @860 box [798, 272.6, 16, 16]   
+                    @1100 box [556.3, 511.8, 16, 16]   
+                #51 <p text _c167 theme-5c860e2c> 
+                  » お問い合わせ
+                  box [281, 602.2, 108, 25.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                  cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:18px; fw:600; lh:25.2px; textAlign:left
+                  @350 box [127, 430.4, 96, 22.4]  Δ lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+                  @500 box [202, 430.4, 96, 22.4]  Δ lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+                  @860 box [589, 270.4, 96, 22.4]  Δ lh:22.4px −fs
+                  @1100 box [275.1, 508.2, 108, 25.2]   
+          #52 <div box _c108> 
+            box [788.3, 254, 560, 400] auth {'max-width': 'calc(90% - (var(--gap-h) * 0.1))', 'flex': '0 0 auto', 'width': 'calc(90% - (var(--gap-h) * 0.1))', 'height': '300px', 'min-width': '0px'}
+            cs radius:16px; dir:column; jc:center; ai:center
+            @350 box [35.5, 549.6, 279, 300]   
+            @500 box [43, 549.6, 414, 300]   
+            @860 box [105.2, 389.6, 649.6, 350]   
+            @1100 box [666.3, 160, 369.8, 400]  Δ grow:1; basis:0% 
+            #53 <sd-carousel box _c28> 
+              box [788.3, 254, 560, 400] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '100%'}
+              cs radius:16px; gap:0px 20px; zIndex:2; jc:center; ai:center; rotate:0deg; overflow:hidden; overflowX:hidden; overflowY:hidden; trans:all+g 0.3s ease
+              @350 box [35.5, 549.6, 279, 300]   
+              @500 box [43, 549.6, 414, 300]   
+              @860 box [105.2, 389.6, 649.6, 350]   
+              @1100 box [666.3, 160, 369.8, 400]   
+              #54 <div box _c29> @aria-label='' @aria-hidden='true' @style='transition-duration: 0ms; transform: none;'
+                box [788.3, 254, 560, 400] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '100%'}
+                cs radius:16px; position:absolute; zIndex:1; dir:column; jc:center; ai:center
+                @350 box [35.5, 549.6, 279, 300]   
+                @500 box [43, 549.6, 414, 300]   
+                @860 box [105.2, 389.6, 649.6, 350]   
+                @1100 box [666.3, 160, 369.8, 400]   
+                #55 <div box _c30> 
+                  box [788.3, 254, 560, 400] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '100%'}
+                  cs dir:column; jc:center; ai:center; trans:all+g 0.3s linear
+                  @350 box [35.5, 549.6, 279, 300]   
+                  @500 box [43, 549.6, 414, 300]   
+                  @860 box [105.2, 389.6, 649.6, 350]   
+                  @1100 box [666.3, 160, 369.8, 400]   
+                  #56 <div box image--horizontal _c31> @aria-label='オフィスで電話応対をするTOTONOUの女性' @role='img' @style='--img-origin:url(https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-5711x4125_v-frms_webp_4a44e0d2-3939-47bb-8f4d-d5ff4ed60d6e.webp);--img-small:url(https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-5711x4125_v-frms_webp_4a44e0d2-3939-47bb-8f4d-d5ff4ed60d6e_small.webp);--img-middle:url
+                    box [769.4, 179.2, 597.7, 549.7] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '100%'}
+                    cs radius:16px; zIndex:-1; dir:column; jc:flex-end; ai:flex-start; ac:flex-start; scale:1.06736; trans:all+g 0.3s linear
+                    @350 box [27.2, 540.7, 295.6, 317.8]  Δ scale:1.05945 
+                    @500 box [29.7, 539.9, 440.6, 319.3]  Δ scale:1.06431 
+                    @860 box [83.7, 378, 692.5, 373.1]  Δ scale:1.06611 
+                    @1100 box [653.8, 146.6, 394.6, 426.9]  Δ scale:1.06722 
+                    #57 <span > @aria-hidden='true'
+                      box [769.4, 179.2, 597.7, 549.7] auth {'width': '100%', 'height': '100%'}
+                      cs radius:16px; position:absolute; top:0px; right:0px; bottom:0px; left:0px; zIndex:-2; pointerEvents:none; trans:all+g 0.3s linear
+                      ::before {'content': '""', 'bg': 'rgba(0, 0, 0, 0)', 'bgi': 'url("https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-5711x4125_v-frms_webp_4a44e0d2-3939-47bb-8f4d-d5ff4ed60d6e_small.webp")', 'w': '560px', 'h': '515px', 'pos': 'absolute', 'color': 'rgb(0, 0, 0)', 'font': 'sans-serif 16px 400'}
+                      @350 box [27.2, 540.7, 295.6, 317.8]   
+                      @500 box [29.7, 539.9, 440.6, 319.3]   
+                      @860 box [83.7, 378, 692.5, 373.1]   
+                      @1100 box [653.8, 146.6, 394.6, 426.9]   
+              #58 (repeat of previous sibling) texts=[] attrs={'@aria-label': '', '@aria-hidden': 'true', '@style': 'transition-duration: 0ms; transform: none;'} box=[788.3, 254, 560, 400]
+              #62 (repeat of previous sibling) texts=[] attrs={'@aria-label': '', '@style': 'transition-duration: 0ms; transform: none;'} box=[788.3, 254, 560, 400]
+              #66 (repeat of previous sibling) texts=[] attrs={'@aria-label': '', '@style': 'transition-duration: 0ms; transform: none;'} box=[788.3, 254, 560, 400]
+              #70 (repeat of previous sibling) texts=[] attrs={'@aria-label': '', '@style': 'transition-duration: 0ms; transform: none;'} box=[788.3, 254, 560, 400]
+              #74 (repeat of previous sibling) texts=[] attrs={'@aria-label': '', '@aria-hidden': 'true', '@style': 'transition-duration: 0ms; transform: none;'} box=[788.3, 254, 560, 400]
+              #78 (repeat of previous sibling) texts=[] attrs={'@aria-label': '', '@aria-hidden': 'true', '@style': 'transition-duration: 0ms; transform: none;'} box=[788.3, 254, 560, 400]
+            #82 <div box _c92> 
+              box [755.2, 204.2, 626, 499.5] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '100%'}
+              cs radius:24px; position:absolute; zIndex:1; dir:column; ai:center; bg:rgba(1, 152, 159, 0.204); rotate:11deg
+              @350 box [23, 538, 304.1, 323.2]  Δ rotate:5deg 
+              @500 box [30.7, 532.1, 438.6, 334.9]  Δ rotate:5deg 
+              @860 box [91.2, 362, 677.6, 405.3]  Δ rotate:5deg 
+              @1100 box [0, 0, 0, 0]  Δ display:none; rotate:5deg 
+            #83 <div box _c93> 
+              box [771.9, 230.4, 592.7, 447.3] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '100%'}
+              cs radius:24px; position:absolute; bottom:33px; zIndex:1; dir:column; ai:center; bg:rgba(1, 152, 159, 0.4); rotate:5deg
+              @350 box [23, 538, 304.1, 323.2]   
+              @500 box [30.7, 532.1, 438.6, 334.9]   
+              @860 box [91.2, 362, 677.6, 405.3]   
+              @1100 box [649.5, 144.6, 403.2, 430.7]   
+    #84 <section box _c85> 
+      box [0, 834, 1440, 582.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+      cs radius:48px 48px 0px 0px; dir:column; jc:flex-start; ai:center; bg:rgb(225, 225, 225)
+      @350 box [0, 921.6, 350, 926.5]  Δ radius:40px 40px 0px 0px; jc:center 
+      @500 box [0, 921.6, 500, 904.1]  Δ radius:40px 40px 0px 0px; jc:center 
+      @860 box [0, 819.6, 860, 936.1]  Δ jc:center 
+      @1100 box [0, 720, 1100, 556.8]  Δ jc:center 
+      #85 <div box _c32> @aria-label='problem'
+        box [80, 834, 1280, 582.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '1280px'}
+        cs pad:80px; gap:48px 0px; dir:column; jc:flex-start; ai:center
+        @350 box [0, 921.6, 350, 926.5]  Δ pad:96px 24px 96px 24px; gap:40px 0px 
+        @500 box [0, 921.6, 500, 904.1]  Δ pad:96px 24px 96px 24px; gap:40px 0px 
+        @860 box [0, 819.6, 860, 936.1]  Δ pad:96px 24px 96px 24px; gap:40px 0px 
+        @1100 box [0, 720, 1100, 556.8]  Δ pad:80px 32px 80px 32px 
+        #86 <div box _c33> 
+          box [518, 914, 404, 118.4] auth {'max-width': '100%', 'flex': '0 0 auto'}
+          cs gap:0px 0px; dir:column; jc:flex-start; ai:center
+          @350 box [74, 1017.6, 202, 62.4]   
+          @500 box [149, 1017.6, 202, 62.4]   
+          @860 box [248.5, 915.6, 363, 94.4]   
+          @1100 box [348, 800, 404, 118.4]   
+          #87 <p text _c168 theme-d2b9404c> @aria-hidden='true'
+            » PROBLEM
+            box [518, 914, 404, 80] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Josefin Sans"; fs:80px; fw:700; lh:80px; textAlign:left
+            @350 box [74, 1017.6, 202, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [149, 1017.6, 202, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [248.5, 915.6, 363, 72]  Δ fs:72px; lh:72px 
+            @1100 box [348, 800, 404, 80]   
+          #88 <h2 text _c101> 
+            » よくあるお悩み
+            box [634.3, 994, 171.4, 38.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:24px; fw:700; lh:38.4px; ls:0.48px; textAlign:left
+            @350 box [125, 1057.6, 100, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [200, 1057.6, 100, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [380, 987.6, 100, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+            @1100 box [464.3, 880, 171.4, 38.4]   
+        #89 <div box _c34> 
+          box [160, 1080.4, 1120, 256] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+          cs gap:0px 40px; jc:flex-end; ai:center
+          @350 box [24, 1120, 302, 632.1]  Δ gap:16px 40px; dir:column 
+          @500 box [24, 1120, 452, 609.7]  Δ gap:16px 40px; dir:column 
+          @860 box [24, 1050, 812, 609.7]  Δ gap:16px 40px; dir:column 
+          @1100 box [32, 966.4, 1036, 230.4]  Δ gap:0px 16px 
+          #90 <div box _c35> 
+            box [160, 1093.2, 320, 230.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '408px', 'min-width': '0px'}
+            cs gap:24px 32px; dir:column; jc:center; ai:center; grow:1; basis:0%
+            @350 box [24, 1120, 302, 217.6]   −grow,basis
+            @500 box [46, 1120, 408, 217.6]   −grow,basis
+            @860 box [226, 1050, 408, 217.6]   −grow,basis
+            @1100 box [32, 966.4, 352, 230.4]   
+            #91 <div box _c86> 
+              box [160, 1093.2, 320, 103.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+              cs pad:24px; border:2px solid rgb(85, 85, 85); radius:16px 16px 0px 16px; dir:column; jc:center; ai:center
+              @350 box [24, 1120, 302, 96.8]  Δ pad:24px 16px 24px 16px; radius:16px 
+              @500 box [46, 1120, 408, 96.8]  Δ pad:24px 16px 24px 16px; radius:16px 
+              @860 box [226, 1050, 408, 96.8]  Δ pad:24px 16px 24px 16px; radius:24px 
+              @1100 box [32, 966.4, 352, 103.2]  Δ pad:24px 16px 24px 16px 
+              #92 <p text _c169 theme-27951d2b> 
+                » ホームページを作りたいが、初期費用が高くて手が出せない
+                box [186, 1119.2, 268, 51.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fw:700; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [42, 1146, 266, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [64, 1146, 372, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [244, 1076, 372, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [50, 992.4, 316, 51.2]   
+            #93 <div box _c87> 
+              box [160, 1220.4, 320, 103.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+              cs pad:24px; border:2px solid rgb(85, 85, 85); radius:16px 0px 16px 16px; dir:column; jc:center; ai:center
+              @350 box [24, 1240.8, 302, 96.8]  Δ pad:24px 16px 24px 16px; radius:16px 
+              @500 box [46, 1240.8, 408, 96.8]  Δ pad:24px 16px 24px 16px; radius:16px 
+              @860 box [226, 1170.8, 408, 96.8]  Δ pad:24px 16px 24px 16px; radius:24px 
+              @1100 box [32, 1093.6, 352, 103.2]  Δ pad:24px 16px 24px 16px 
+              #94 <p text _c170 theme-27951d2b> 
+                » ちょっとした修正を頼むだけでも、毎回追加費用や時間がかかる
+                box [186, 1246.4, 268, 51.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fw:700; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [42, 1266.8, 266, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [64, 1266.8, 372, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [244, 1196.8, 372, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [50, 1119.6, 316, 51.2]   
+          #95 <img img _c109> @src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1280x706_v-fms_webp_10670100-a5f0-4faa-a07f-413a06dc4dec_small.webp' @alt=' ' @data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1280x706_v-fms_webp_10670100-a5f0-4faa-a07f-413a06dc4dec.png'
+            box [520, 1098.4, 400, 220] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '300px', 'aspect-ratio': 'auto 1280 / 706'}
+            cs jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 1280 / 706
+            @350 box [25, 1353.5, 300, 165]   
+            @500 box [100, 1353.5, 300, 165]   
+            @860 box [280, 1283.5, 300, 165]   
+            @1100 box [400, 999.1, 300, 165]   
+          #96 <div box _c36> 
+            box [960, 1080.4, 320, 256] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '408px', 'min-width': '0px', 'height': 'auto'}
+            cs gap:24px 32px; dir:column; jc:center; ai:center; grow:1; basis:0%
+            @350 box [24, 1534.5, 302, 217.6]   −grow,basis
+            @500 box [46, 1534.5, 408, 195.2]   −grow,basis
+            @860 box [226, 1464.5, 408, 195.2]   −grow,basis
+            @1100 box [716, 966.4, 352, 230.4]   
+            #97 <div box _c88> 
+              box [960, 1080.4, 320, 103.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+              cs pad:24px; border:2px solid rgb(85, 85, 85); radius:16px 16px 16px 0px; dir:column; jc:center; ai:center
+              @350 box [24, 1534.5, 302, 96.8]  Δ pad:24px 16px 24px 16px; radius:16px 
+              @500 box [54.5, 1534.5, 391, 74.4]  Δ pad:24px 16px 24px 16px; radius:16px 
+              @860 box [234.5, 1464.5, 391, 74.4]  Δ pad:24px 16px 24px 16px; radius:24px 
+              @1100 box [716, 966.4, 352, 103.2]  Δ pad:24px 16px 24px 16px 
+              #98 <p text _c171 theme-27951d2b> 
+                » 作ったきり放置しており、情報が古いままになっている
+                box [986, 1106.4, 268, 51.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fw:700; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [42, 1560.5, 266, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [72.5, 1560.5, 355, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [252.5, 1490.5, 355, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [734, 992.4, 316, 51.2]   
+            #99 <div box _c89> 
+              box [960, 1207.6, 320, 128.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+              cs pad:24px; border:2px solid rgb(85, 85, 85); radius:0px 16px 16px 16px; dir:column; jc:center; ai:center
+              @350 box [24, 1655.3, 302, 96.8]  Δ pad:24px 16px 24px 16px; radius:16px 
+              @500 box [46, 1632.9, 408, 96.8]  Δ pad:24px 16px 24px 16px; radius:16px 
+              @860 box [226, 1562.9, 408, 96.8]  Δ pad:24px 16px 24px 16px; radius:24px 
+              @1100 box [716, 1093.6, 352, 103.2]  Δ pad:24px 16px 24px 16px 
+              #100 <p text _c153 theme-27951d2b> 
+                » サーバーやドメインなど、専門的な管理まで任せられる人が社内にいない
+                box [986, 1233.6, 268, 76.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fw:700; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [42, 1681.3, 266, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [64, 1658.9, 372, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [244, 1588.9, 372, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [734, 1119.6, 316, 51.2]   
+    #101 <img img _c114> @src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2880x157_v-frms_webp_5101e7c7-b322-4e39-85af-c685216a62d0_regular.webp' @alt='' @data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2880x157_v-frms_webp_5101e7c7-b322-4e39-85af-c685216a62d0.png'
+      box [0, 1416.4, 1440, 78.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '100%', 'aspect-ratio': 'auto 2880 / 157'}
+      cs jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 2880 / 157
+      @350 box [0, 1848.1, 350, 18.7]   
+      @500 box [0, 1825.7, 500, 26.7]   
+      @860 box [0, 1755.7, 860, 46.6]   
+      @1100 box [0, 1276.8, 1100, 59.6]   
+    #102 <section box _c37> 
+      box [0, 1494.8, 1440, 480] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+      cs gap:56px 0px; dir:column; jc:flex-start; ai:center
+      @350 box [0, 1866.8, 350, 589.1]  Δ gap:32px 0px 
+      @500 box [0, 1852.4, 500, 612.4]  Δ gap:32px 0px 
+      @860 box [0, 1802.3, 860, 712.7]  Δ gap:32px 0px 
+      @1100 box [0, 1336.3, 1100, 452]   
+      #103 <div box _c38> 
+        box [80, 1494.8, 1280, 480] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+        cs pad:120px 80px 0px 80px; gap:40px 40px; jc:space-between; ai:center
+        @350 box [0, 1866.8, 350, 589.1]  Δ pad:96px 24px 0px 24px; gap:46px 0px; dir:column 
+        @500 box [0, 1852.4, 500, 612.4]  Δ pad:96px 24px 0px 24px; gap:46px 0px; dir:column 
+        @860 box [0, 1802.3, 860, 712.7]  Δ pad:96px 24px 0px 24px; gap:46px 0px; dir:column 
+        @1100 box [0, 1336.3, 1100, 452]  Δ pad:120px 40px 0px 40px; gap:40px 24px 
+        #104 <div box _c39> 
+          box [160, 1679.9, 540, 229.8] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'min-width': '0px'}
+          cs gap:32px 0px; dir:column; jc:flex-start; ai:flex-start; ac:flex-start; grow:1; basis:0%
+          @350 box [24, 1962.8, 302, 245.7]  Δ ai:center −ac
+          @500 box [24, 1948.4, 452, 203.7]  Δ ai:center −ac
+          @860 box [24, 1898.3, 812, 191.8]  Δ ai:center −ac
+          @1100 box [40, 1506.2, 498, 232.3]  Δ gap:24px 0px 
+          #105 <div box _c40> 
+            box [160, 1679.9, 470.3, 95.4] auth {'max-width': '100%', 'flex': '0 0 auto'}
+            cs gap:0px 0px; dir:column; jc:flex-start; ai:center
+            @350 box [32.4, 1962.8, 285.2, 57]   
+            @500 box [100.8, 1948.4, 298.4, 59.8]   
+            @860 box [200.4, 1898.3, 459.1, 92.6]   
+            @1100 box [40, 1506.2, 398.5, 80.4]   
+            #106 <div richText _c41> 
+              box [160, 1679.9, 470.3, 95.4] auth {'flex': '0 0 auto', 'width': 'auto', 'height': 'auto', 'max-width': '100%'}
+              cs zIndex:1; dir:column; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fw:700; lh:22.4px; textAlign:left
+              @350 box [32.4, 1962.8, 285.2, 57]  Δ textAlign:center 
+              @500 box [100.8, 1948.4, 298.4, 59.8]  Δ textAlign:center 
+              @860 box [200.4, 1898.3, 459.1, 92.6]  Δ textAlign:center 
+              @1100 box [40, 1506.2, 398.5, 80.4]   
+              #107 <p > 
+                » そのお悩み|にお任せください！
+                box [160, 1679.9, 470.3, 95.4] auth {}
+                cs zIndex:0; fs:33px; lh:46.2px; wordSpacing:1px; boxSizing:border-box; trans:all+g 0.3s cubic-bezier(0.4, 0.4, 0, 1)
+                @350 box [32.4, 1962.8, 285.2, 57]  Δ fs:20px; lh:28px; wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [100.8, 1948.4, 298.4, 59.8]  Δ fs:21px; lh:29.4px; wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [200.4, 1898.3, 459.1, 92.6]  Δ fs:32px; lh:44.8px 
+                @1100 box [40, 1506.2, 398.5, 80.4]  Δ fs:28px; lh:39.2px 
+                #108 <br > 
+                  box [325, 1678.9, 0, 48] auth {}
+                  cs display:inline; zIndex:0; boxSizing:border-box; trans:all+g 0.3s cubic-bezier(0.4, 0.4, 0, 1)
+                  @350 box [225, 1961.8, 0, 29]   
+                  @500 box [302.5, 1947.4, 0, 30]   
+                  @860 box [510, 1897.3, 0, 46]   
+                  @1100 box [180, 1505.2, 0, 40]   
+                #109 <strong > 
+                  » KOMIKOMI
+                  box [160, 1732.1, 173.3, 39] auth {}
+                  cs display:inline; zIndex:0; color:rgb(7, 87, 86); ff:Raleway; fw:800; ls:0.66px; boxSizing:border-box; trans:all+g 0.3s cubic-bezier(0.4, 0.4, 0, 1)
+                  @350 box [32.4, 1993.8, 105.2, 24]  Δ ls:0.4px 
+                  @500 box [100.8, 1980.8, 109.4, 25]  Δ ls:0.42px 
+                  @860 box [200.4, 1949.1, 171.1, 37]  Δ ls:0.64px 
+                  @1100 box [40, 1550.4, 146.5, 33]  Δ ls:0.56px 
+            #110 <div box _c42> 
+              box [160, 1755.3, 470.3, 16] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '16px'}
+              cs gap:40px 0px; position:absolute; top:75.375px; bottom:4px; dir:column; jc:flex-start; ai:center; bg:rgb(253, 238, 49); opacity:0.64
+              @350 box [32.4, 1999.8, 285.2, 16]  Δ gap:32px 0px; top:37px 
+              @500 box [100.8, 1988.1, 298.4, 16]  Δ gap:32px 0px; top:39.7812px 
+              @860 box [200.4, 1970.9, 459.1, 16]  Δ gap:32px 0px; top:72.5938px 
+              @1100 box [40, 1566.5, 398.5, 16]  Δ top:60.375px 
+          #111 <p text _c172 theme-77b8fe55> 
+            » KOMIKOMIは、初期費用を抑えたプロ品質のホームページ制作から、公開後の日々の修正・保守管理まで、すべて月額9,800円〜の定額制で一気通貫サポートいたします。専門知識や社内のWeb担当者は不要ですので、面倒な運用はすべて丸投げして本業に集中していただけます。
+            box [160, 1807.3, 540, 102.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+            @350 box [24, 2051.8, 302, 156.7]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [24, 2040.1, 452, 112]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [24, 2022.9, 812, 67.2]  Δ fs:14px; lh:22.4px; ls:0.28px 
+            @1100 box [40, 1610.5, 498, 128]   
+        #112 <img img _c112> @src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-1920x1281_v-frms_webp_2560ad5f-75c1-4061-b9f1-624873c8f907_small.webp' @alt=' ' @data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-1920x1281_v-frms_webp_2560ad5f-75c1-4061-b9f1-624873c8f907.jpg'
+          box [740, 1614.8, 540, 360] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '400px', 'aspect-ratio': 'auto 1920 / 1281'}
+          cs radius:16px; jc:center; ai:center; boxShadow:rgba(1, 152, 159, 0.204) 20px 20px 0px 0px; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 1920 / 1281
+          @350 box [24, 2254.5, 302, 201.3]  Δ boxShadow:rgba(1, 152, 159, 0.204) 10px 10px 0px 0px 
+          @500 box [50, 2198.1, 400, 266.7]  Δ boxShadow:rgba(1, 152, 159, 0.204) 10px 10px 0px 0px 
+          @860 box [145.8, 2136.1, 568.4, 378.9]   
+          @1100 box [562, 1456.3, 498, 332]   
+    #113 <section box _c173> @id='support'
+      box [0, 1974.8, 1440, 1136.3] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+      cs dir:column; jc:flex-start; ai:center
+      @350 box [0, 2455.8, 350, 2240.1]   
+      @500 box [0, 2464.8, 500, 2083.4]   
+      @860 box [0, 2515, 860, 1188]   
+      @1100 box [0, 1788.3, 1100, 1133.1]   
+      #114 <div box _c43> 
+        box [170, 1974.8, 1100, 1136.3] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '1100px', 'height': 'auto'}
+        cs pad:160px 80px 0px 80px; gap:40px 0px; dir:column; jc:flex-start; ai:center
+        @350 box [0, 2455.8, 350, 2240.1]  Δ pad:96px 24px 0px 24px 
+        @500 box [0, 2464.8, 500, 2083.4]  Δ pad:96px 24px 0px 24px 
+        @860 box [0, 2515, 860, 1188]  Δ pad:96px 24px 0px 24px 
+        @1100 box [0, 1788.3, 1100, 1133.1]  Δ pad:160px 40px 0px 40px 
+        #115 <div box _c44> 
+          box [531, 2134.8, 378, 115.2] auth {'max-width': '100%', 'flex': '0 0 auto'}
+          cs gap:0px 0px; dir:column; jc:flex-start; ai:center
+          @350 box [82, 2551.8, 186, 72]   
+          @500 box [157, 2560.8, 186, 72]   
+          @860 box [260.5, 2611, 339, 104]   
+          @1100 box [361, 1948.3, 378, 112]   
+          #116 <p text _c95 theme-d2b9404c> @aria-hidden='true'
+            » SUPPORT
+            box [531, 2134.8, 378, 80] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(0, 152, 158); ff:"Josefin Sans"; fs:80px; fw:700; lh:80px; textAlign:left
+            @350 box [82, 2551.8, 186, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [157, 2560.8, 186, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [260.5, 2611, 339, 72]  Δ fs:72px; lh:72px 
+            @1100 box [361, 1948.3, 378, 80]   
+          #117 <h2 text _c174 theme-cbb0a73f> 
+            » サポート内容
+            box [652.7, 2214.8, 134.6, 35.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+            @350 box [113.8, 2591.8, 122.4, 32]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [188.8, 2600.8, 122.4, 32]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [368.8, 2683, 122.4, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+            @1100 box [488.8, 2028.3, 122.4, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+        #118 <ul box _c45> 
+          box [250, 2289.9, 940, 821.1] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '400px', 'height': 'auto'}
+          cs gap:32px 32px; flexWrap:wrap; jc:center; ai:stretch; ac:stretch
+          @350 box [24, 2663.8, 302, 2032.1]  Δ gap:24px 24px 
+          @500 box [50, 2672.8, 400, 1875.4]  Δ gap:24px 24px 
+          @860 box [24, 2755, 812, 948]  Δ gap:24px 24px 
+          @1100 box [40, 2100.3, 1020, 821.1]   
+          #119 <li box _c46> 
+            box [283, 2289.9, 270, 394.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+            cs pad:0px 24px 24px 24px; radius:16px; gap:16px 56px; dir:column; jc:flex-start; ai:center; bg:rgb(188, 237, 216)
+            @350 box [24, 2663.8, 302, 302.2]  Δ pad:0px 24px 32px 24px; gap:16px 40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [50, 2672.8, 400, 279.8]  Δ pad:0px 24px 32px 24px; gap:16px 40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [153, 2755, 265, 300]  Δ gap:16px 40px 
+            @1100 box [113, 2100.3, 270, 394.6]   
+            #120 <div box _c47> 
+              box [307, 2289.9, 222, 161] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:0px 56px; dir:column; jc:flex-start; ai:center
+              @350 box [48, 2663.8, 254, 131]   
+              @500 box [74, 2672.8, 352, 131]   
+              @860 box [177, 2755, 217, 161]   
+              @1100 box [137, 2100.3, 222, 161]   
+              #121 <div box _c48> 
+                box [307, 2289.9, 222, 44] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+                cs gap:0px 56px; jc:flex-start; ai:flex-start; ac:flex-start
+                @350 box [48, 2663.8, 254, 44]  Δ gap:32px 40px; dir:column 
+                @500 box [74, 2672.8, 352, 44]  Δ gap:32px 40px; dir:column 
+                @860 box [177, 2755, 217, 44]  Δ gap:32px 40px; dir:column 
+                @1100 box [137, 2100.3, 222, 44]   
+                #122 <div box _c90> 
+                  box [307, 2289.9, 56, 44] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '56px', 'height': 'auto'}
+                  cs pad:8px; radius:0px 0px 8px 8px; dir:column; jc:flex-start; ai:center; bg:rgb(0, 128, 134)
+                  @350 box [48, 2663.8, 56, 44]   
+                  @500 box [74, 2672.8, 56, 44]   
+                  @860 box [177, 2755, 56, 44]   
+                  @1100 box [137, 2100.3, 56, 44]   
+                  #123 <p text _c102 theme-e1b78766> 
+                    » 01
+                    box [322.6, 2297.9, 24.8, 28] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:20px; fw:600; lh:28px; ls:0.4px; textAlign:left
+                    @350 box [63.6, 2671.8, 24.8, 28]   
+                    @500 box [89.6, 2680.8, 24.8, 28]   
+                    @860 box [192.6, 2763, 24.8, 28]   
+                    @1100 box [152.6, 2108.3, 24.8, 28]   
+              #124 <div box _c91> 
+                box [359.5, 2333.9, 117, 117] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '87px', 'height': '87px'}
+                cs radius:800px; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+                @350 box [131.5, 2707.8, 87, 87]   
+                @500 box [206.5, 2716.8, 87, 87]   
+                @860 box [227, 2799, 117, 117]   
+                @1100 box [189.5, 2144.3, 117, 117]   
+                #125 <img img _c110> @src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_webp_eca033cc-b183-40de-a10e-80ae0b3705b2.webp' @alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_webp_eca033cc-b183-40de-a10e-80ae0b3705b2.png' @loading='lazy' @width='256' @height='256'
+                  box [386, 2360.4, 64, 64] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': '51px', 'width': '51px'}
+                  cs jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 256 / 256
+                  @350 box [149.5, 2725.8, 51, 51]   
+                  @500 box [224.5, 2734.8, 51, 51]   
+                  @860 box [253.5, 2825.5, 64, 64]   
+                  @1100 box [216, 2170.8, 64, 64]   
+            #126 <div box _c49> 
+              box [307, 2466.9, 222, 139.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:8px 56px; dir:column; jc:flex-start; ai:center
+              @350 box [48, 2810.8, 254, 123.2]   
+              @500 box [74, 2819.8, 352, 100.8]   
+              @860 box [177, 2932, 217, 123.2]   
+              @1100 box [137, 2277.3, 222, 139.2]   
+              #127 <h3 text _c175 theme-6490343d> 
+                » ホームページ制作
+                box [345, 2466.9, 145.9, 28.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:18px; fw:700; lh:28.8px; ls:0.36px; textAlign:left
+                @350 box [109.7, 2810.8, 130.6, 25.6]  Δ lh:25.6px; ls:0.32px −fs
+                @500 box [184.7, 2819.8, 130.6, 25.6]  Δ lh:25.6px; ls:0.32px −fs
+                @860 box [220.2, 2932, 130.6, 25.6]  Δ lh:25.6px; ls:0.32px −fs
+                @1100 box [175, 2277.3, 145.9, 28.8]   
+              #128 <p text _c176 theme-77b8fe55> 
+                » 貴社の強みや魅力が伝わる、スマホ対応（レスポンシブ）の洗練されたデザインを一から丁寧に制作します。
+                box [307, 2503.7, 222, 102.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [48, 2844.4, 254, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @500 box [74, 2853.3, 352, 67.2]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @860 box [177, 2965.6, 217, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [137, 2314.1, 222, 102.4]   
+          #129 (repeat of previous sibling) texts=['02', 'テキスト・画像の更新代行', '「営業時間を変えたい」「新しい写真を載せたい」といった日々の変更も、チャットやメールで伝えるだけですぐに反映します。'] attrs={} box=[585, 2289.9, 270, 394.6]
+          #139 <li box _c46> 
+            box [887, 2289.9, 270, 394.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+            cs pad:0px 24px 24px 24px; radius:16px; gap:16px 56px; dir:column; jc:flex-start; ai:center; bg:rgb(188, 237, 216)
+            @350 box [24, 3316.1, 302, 327.8]  Δ pad:0px 24px 32px 24px; gap:16px 40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [50, 3280.3, 400, 305.4]  Δ pad:0px 24px 32px 24px; gap:16px 40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [153, 3079, 265, 300]  Δ gap:16px 40px 
+            @1100 box [717, 2100.3, 270, 394.6]   
+            #140 <div box _c47> 
+              box [911, 2289.9, 222, 161] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:0px 56px; dir:column; jc:flex-start; ai:center
+              @350 box [48, 3316.1, 254, 131]   
+              @500 box [74, 3280.3, 352, 131]   
+              @860 box [177, 3079, 217, 161]   
+              @1100 box [741, 2100.3, 222, 161]   
+              #141 <div box _c48> 
+                box [911, 2289.9, 222, 44] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+                cs gap:0px 56px; jc:flex-start; ai:flex-start; ac:flex-start
+                @350 box [48, 3316.1, 254, 44]  Δ gap:32px 40px; dir:column 
+                @500 box [74, 3280.3, 352, 44]  Δ gap:32px 40px; dir:column 
+                @860 box [177, 3079, 217, 44]  Δ gap:32px 40px; dir:column 
+                @1100 box [741, 2100.3, 222, 44]   
+                #142 <div box _c90> 
+                  box [911, 2289.9, 56, 44] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '56px', 'height': 'auto'}
+                  cs pad:8px; radius:0px 0px 8px 8px; dir:column; jc:flex-start; ai:center; bg:rgb(0, 128, 134)
+                  @350 box [48, 3316.1, 56, 44]   
+                  @500 box [74, 3280.3, 56, 44]   
+                  @860 box [177, 3079, 56, 44]   
+                  @1100 box [741, 2100.3, 56, 44]   
+                  #143 <p text _c102 theme-e1b78766> 
+                    » 03
+                    box [926.6, 2297.9, 24.8, 28] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:20px; fw:600; lh:28px; ls:0.4px; textAlign:left
+                    @350 box [63.6, 3324.1, 24.8, 28]   
+                    @500 box [89.6, 3288.3, 24.8, 28]   
+                    @860 box [192.6, 3087, 24.8, 28]   
+                    @1100 box [756.6, 2108.3, 24.8, 28]   
+              #144 <div box _c91> 
+                box [963.5, 2333.9, 117, 117] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '87px', 'height': '87px'}
+                cs radius:800px; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+                @350 box [131.5, 3360.1, 87, 87]   
+                @500 box [206.5, 3324.3, 87, 87]   
+                @860 box [227, 3123, 117, 117]   
+                @1100 box [793.5, 2144.3, 117, 117]   
+                #145 <img img _c110> @src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_webp_4612c221-13a5-494b-804f-e16dca09ed2e.webp' @alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_webp_4612c221-13a5-494b-804f-e16dca09ed2e.png' @loading='lazy' @width='256' @height='256'
+                  box [990, 2360.4, 64, 64] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': '51px', 'width': '51px'}
+                  cs jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 256 / 256
+                  @350 box [149.5, 3378.1, 51, 51]   
+                  @500 box [224.5, 3342.3, 51, 51]   
+                  @860 box [253.5, 3149.5, 64, 64]   
+                  @1100 box [820, 2170.8, 64, 64]   
+            #146 <div box _c49> 
+              box [911, 2466.9, 222, 193.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:8px 56px; dir:column; jc:flex-start; ai:center
+              @350 box [48, 3463.1, 254, 148.8]   
+              @500 box [74, 3427.3, 352, 126.4]   
+              @860 box [177, 3256, 217, 148.8]   
+              @1100 box [741, 2277.3, 222, 193.6]   
+              #147 <h3 text _c175 theme-6490343d> 
+                » お知らせ・ブログ記事の|投稿代行
+                box [921, 2466.9, 202, 57.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:18px; fw:700; lh:28.8px; ls:0.36px; textAlign:left
+                @350 box [85.2, 3463.1, 179.5, 51.2]  Δ lh:25.6px; ls:0.32px −fs
+                @500 box [160.2, 3427.3, 179.5, 51.2]  Δ lh:25.6px; ls:0.32px −fs
+                @860 box [195.7, 3256, 179.5, 51.2]  Δ lh:25.6px; ls:0.32px −fs
+                @1100 box [751, 2277.3, 202, 57.6]   
+                #148 <br > 
+                  box [1123, 2467.9, 0, 26] auth {}
+                  cs 
+                  @350 box [264.8, 3463.1, 0, 24]   
+                  @500 box [339.8, 3427.3, 0, 24]   
+                  @860 box [375.3, 3256, 0, 24]   
+                  @1100 box [953, 2278.3, 0, 26]   
+              #149 <p text _c176 theme-77b8fe55> 
+                » キャンペーン情報や日々の新着お知らせなど、原稿をお送りいただくだけでページへの更新作業をまるっと代行します。
+                box [911, 2532.5, 222, 128] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [48, 3522.3, 254, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @500 box [74, 3486.5, 352, 67.2]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @860 box [177, 3315.2, 217, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [741, 2342.9, 222, 128]   
+          #150 <li box _c46> 
+            box [283, 2716.5, 270, 394.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+            cs pad:0px 24px 24px 24px; radius:16px; gap:16px 56px; dir:column; jc:flex-start; ai:center; bg:rgb(188, 237, 216)
+            @350 box [24, 3667.9, 302, 350.1]  Δ pad:0px 24px 32px 24px; gap:16px 40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [50, 3609.6, 400, 305.4]  Δ pad:0px 24px 32px 24px; gap:16px 40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [442, 3079, 265, 300]  Δ gap:16px 40px 
+            @1100 box [113, 2526.9, 270, 394.6]   
+            #151 <div box _c47> 
+              box [307, 2716.5, 222, 161] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:0px 56px; dir:column; jc:flex-start; ai:center
+              @350 box [48, 3667.9, 254, 131]   
+              @500 box [74, 3609.6, 352, 131]   
+              @860 box [466, 3079, 217, 161]   
+              @1100 box [137, 2526.9, 222, 161]   
+              #152 <div box _c48> 
+                box [307, 2716.5, 222, 44] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+                cs gap:0px 56px; jc:flex-start; ai:flex-start; ac:flex-start
+                @350 box [48, 3667.9, 254, 44]  Δ gap:32px 40px; dir:column 
+                @500 box [74, 3609.6, 352, 44]  Δ gap:32px 40px; dir:column 
+                @860 box [466, 3079, 217, 44]  Δ gap:32px 40px; dir:column 
+                @1100 box [137, 2526.9, 222, 44]   
+                #153 <div box _c90> 
+                  box [307, 2716.5, 56, 44] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '56px', 'height': 'auto'}
+                  cs pad:8px; radius:0px 0px 8px 8px; dir:column; jc:flex-start; ai:center; bg:rgb(0, 128, 134)
+                  @350 box [48, 3667.9, 56, 44]   
+                  @500 box [74, 3609.6, 56, 44]   
+                  @860 box [466, 3079, 56, 44]   
+                  @1100 box [137, 2526.9, 56, 44]   
+                  #154 <p text _c102 theme-e1b78766> 
+                    » 04
+                    box [322.6, 2724.5, 24.8, 28] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:20px; fw:600; lh:28px; ls:0.4px; textAlign:left
+                    @350 box [63.6, 3675.9, 24.8, 28]   
+                    @500 box [89.6, 3617.6, 24.8, 28]   
+                    @860 box [481.6, 3087, 24.8, 28]   
+                    @1100 box [152.6, 2534.9, 24.8, 28]   
+              #155 <div box _c91> 
+                box [359.5, 2760.5, 117, 117] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '87px', 'height': '87px'}
+                cs radius:800px; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+                @350 box [131.5, 3711.9, 87, 87]   
+                @500 box [206.5, 3653.6, 87, 87]   
+                @860 box [516, 3123, 117, 117]   
+                @1100 box [189.5, 2570.9, 117, 117]   
+                #156 <img img _c110> @src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_webp_fb94f90f-ba53-400a-82fa-bf61a2ca0d84.webp' @alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_webp_fb94f90f-ba53-400a-82fa-bf61a2ca0d84.png' @loading='lazy' @width='256' @height='256'
+                  box [386, 2787, 64, 64] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': '51px', 'width': '51px'}
+                  cs jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 256 / 256
+                  @350 box [149.5, 3729.9, 51, 51]   
+                  @500 box [224.5, 3671.6, 51, 51]   
+                  @860 box [542.5, 3149.5, 64, 64]   
+                  @1100 box [216, 2597.4, 64, 64]   
+            #157 <div box _c49> 
+              box [307, 2893.5, 222, 193.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:8px 56px; dir:column; jc:flex-start; ai:center
+              @350 box [48, 3814.9, 254, 171.1]   
+              @500 box [74, 3756.6, 352, 126.4]   
+              @860 box [466, 3256, 217, 148.8]   
+              @1100 box [137, 2703.9, 222, 193.6]   
+              #158 <h3 text _c175 theme-6490343d> 
+                » サーバー・ドメインの|保守管理
+                box [326.2, 2893.5, 183.6, 57.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:18px; fw:700; lh:28.8px; ls:0.36px; textAlign:left
+                @350 box [93.4, 3814.9, 163.2, 51.2]  Δ lh:25.6px; ls:0.32px −fs
+                @500 box [168.4, 3756.6, 163.2, 51.2]  Δ lh:25.6px; ls:0.32px −fs
+                @860 box [492.9, 3256, 163.2, 51.2]  Δ lh:25.6px; ls:0.32px −fs
+                @1100 box [156.2, 2703.9, 183.6, 57.6]   
+                #159 <br > 
+                  box [509.8, 2894.5, 0, 26] auth {}
+                  cs 
+                  @350 box [256.6, 3814.9, 0, 24]   
+                  @500 box [331.6, 3756.6, 0, 24]   
+                  @860 box [656.1, 3256, 0, 24]   
+                  @1100 box [339.8, 2704.9, 0, 26]   
+              #160 <p text _c176 theme-77b8fe55> 
+                » 専門知識が必要なサーバー契約やドメインの更新手続き、システム管理まで、面倒なインフラ周りを一括でお任せいただけます。
+                box [307, 2959.1, 222, 128] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [48, 3874.1, 254, 112]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @500 box [74, 3815.8, 352, 67.2]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @860 box [466, 3315.2, 217, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [137, 2769.5, 222, 128]   
+                #161 <br > 
+                  box [402.9, 3061.5, 0, 24] auth {}
+                  cs 
+                  @350 box [189.8, 3964.6, 0, 20]   
+                  @500 box [358.6, 3861.6, 0, 20]   
+                  @860 box [650.6, 3383.3, 0, 20]   
+                  @1100 box [232.9, 2871.9, 0, 24]   
+          #162 <li box _c46> 
+            box [585, 2716.5, 270, 394.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+            cs pad:0px 24px 24px 24px; radius:16px; gap:16px 56px; dir:column; jc:flex-start; ai:center; bg:rgb(188, 237, 216)
+            @350 box [24, 4042, 302, 302.2]  Δ pad:0px 24px 32px 24px; gap:16px 40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [50, 3939, 400, 279.8]  Δ pad:0px 24px 32px 24px; gap:16px 40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [153, 3403, 265, 300]  Δ gap:16px 40px 
+            @1100 box [415, 2526.9, 270, 394.6]   
+            #163 <div box _c47> 
+              box [609, 2716.5, 222, 161] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:0px 56px; dir:column; jc:flex-start; ai:center
+              @350 box [48, 4042, 254, 131]   
+              @500 box [74, 3939, 352, 131]   
+              @860 box [177, 3403, 217, 161]   
+              @1100 box [439, 2526.9, 222, 161]   
+              #164 <div box _c48> 
+                box [609, 2716.5, 222, 44] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+                cs gap:0px 56px; jc:flex-start; ai:flex-start; ac:flex-start
+                @350 box [48, 4042, 254, 44]  Δ gap:32px 40px; dir:column 
+                @500 box [74, 3939, 352, 44]  Δ gap:32px 40px; dir:column 
+                @860 box [177, 3403, 217, 44]  Δ gap:32px 40px; dir:column 
+                @1100 box [439, 2526.9, 222, 44]   
+                #165 <div box _c90> 
+                  box [609, 2716.5, 56, 44] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '56px', 'height': 'auto'}
+                  cs pad:8px; radius:0px 0px 8px 8px; dir:column; jc:flex-start; ai:center; bg:rgb(0, 128, 134)
+                  @350 box [48, 4042, 56, 44]   
+                  @500 box [74, 3939, 56, 44]   
+                  @860 box [177, 3403, 56, 44]   
+                  @1100 box [439, 2526.9, 56, 44]   
+                  #166 <p text _c102 theme-e1b78766> 
+                    » 05
+                    box [624.6, 2724.5, 24.8, 28] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:20px; fw:600; lh:28px; ls:0.4px; textAlign:left
+                    @350 box [63.6, 4050, 24.8, 28]   
+                    @500 box [89.6, 3947, 24.8, 28]   
+                    @860 box [192.6, 3411, 24.8, 28]   
+                    @1100 box [454.6, 2534.9, 24.8, 28]   
+              #167 <div box _c91> 
+                box [661.5, 2760.5, 117, 117] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '87px', 'height': '87px'}
+                cs radius:800px; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+                @350 box [131.5, 4086, 87, 87]   
+                @500 box [206.5, 3983, 87, 87]   
+                @860 box [227, 3447, 117, 117]   
+                @1100 box [491.5, 2570.9, 117, 117]   
+                #168 <img img _c110> @src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_webp_5f6701d6-555f-4e40-9808-8f4dd5df10b3.webp' @alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_webp_5f6701d6-555f-4e40-9808-8f4dd5df10b3.png' @loading='lazy' @width='256' @height='256'
+                  box [688, 2787, 64, 64] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': '51px', 'width': '51px'}
+                  cs jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 256 / 256
+                  @350 box [149.5, 4104, 51, 51]   
+                  @500 box [224.5, 4001, 51, 51]   
+                  @860 box [253.5, 3473.5, 64, 64]   
+                  @1100 box [518, 2597.4, 64, 64]   
+            #169 <div box _c49> 
+              box [609, 2893.5, 222, 193.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:8px 56px; dir:column; jc:flex-start; ai:center
+              @350 box [48, 4189, 254, 123.2]   
+              @500 box [74, 4086, 352, 100.8]   
+              @860 box [177, 3580, 217, 148.8]   
+              @1100 box [439, 2703.9, 222, 193.6]   
+              #170 <h3 text _c175 theme-6490343d> 
+                » セキュリティ対策・SSL化対応
+                box [609, 2893.5, 222, 57.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:18px; fw:700; lh:28.8px; ls:0.36px; textAlign:left
+                @350 box [62.6, 4189, 224.8, 25.6]  Δ lh:25.6px; ls:0.32px −fs
+                @500 box [137.6, 4086, 224.8, 25.6]  Δ lh:25.6px; ls:0.32px −fs
+                @860 box [177, 3580, 217, 51.2]  Δ lh:25.6px; ls:0.32px −fs
+                @1100 box [439, 2703.9, 222, 57.6]   
+              #171 <p text _c176 theme-77b8fe55> 
+                » サイトの安全性を守る常時SSL化（https化）や定期的なバックアップなど、万が一のトラブルを防ぐ環境を整えます。
+                box [609, 2959.1, 222, 128] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [48, 4222.6, 254, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @500 box [74, 4119.6, 352, 67.2]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @860 box [177, 3639.2, 217, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [439, 2769.5, 222, 128]   
+                #172 <br > 
+                  box [639.6, 3061.5, 0, 24] auth {}
+                  cs 
+                  @350 box [261.2, 4290.8, 0, 20]   
+                  @500 box [187.3, 4165.4, 0, 20]   
+                  @860 box [304.5, 3707.3, 0, 20]   
+                  @1100 box [469.6, 2871.9, 0, 24]   
+          #173 <li box _c46> 
+            box [887, 2716.5, 270, 394.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+            cs pad:0px 24px 24px 24px; radius:16px; gap:16px 56px; dir:column; jc:flex-start; ai:center; bg:rgb(188, 237, 216)
+            @350 box [24, 4368.2, 302, 327.8]  Δ pad:0px 24px 32px 24px; gap:16px 40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [50, 4242.8, 400, 305.4]  Δ pad:0px 24px 32px 24px; gap:16px 40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [442, 3403, 265, 300]  Δ gap:16px 40px 
+            @1100 box [717, 2526.9, 270, 394.6]   
+            #174 <div box _c47> 
+              box [911, 2716.5, 222, 161] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:0px 56px; dir:column; jc:flex-start; ai:center
+              @350 box [48, 4368.2, 254, 131]   
+              @500 box [74, 4242.8, 352, 131]   
+              @860 box [466, 3403, 217, 161]   
+              @1100 box [741, 2526.9, 222, 161]   
+              #175 <div box _c48> 
+                box [911, 2716.5, 222, 44] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+                cs gap:0px 56px; jc:flex-start; ai:flex-start; ac:flex-start
+                @350 box [48, 4368.2, 254, 44]  Δ gap:32px 40px; dir:column 
+                @500 box [74, 4242.8, 352, 44]  Δ gap:32px 40px; dir:column 
+                @860 box [466, 3403, 217, 44]  Δ gap:32px 40px; dir:column 
+                @1100 box [741, 2526.9, 222, 44]   
+                #176 <div box _c90> 
+                  box [911, 2716.5, 56, 44] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '56px', 'height': 'auto'}
+                  cs pad:8px; radius:0px 0px 8px 8px; dir:column; jc:flex-start; ai:center; bg:rgb(0, 128, 134)
+                  @350 box [48, 4368.2, 56, 44]   
+                  @500 box [74, 4242.8, 56, 44]   
+                  @860 box [466, 3403, 56, 44]   
+                  @1100 box [741, 2526.9, 56, 44]   
+                  #177 <p text _c102 theme-e1b78766> 
+                    » 06
+                    box [926.6, 2724.5, 24.8, 28] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:20px; fw:600; lh:28px; ls:0.4px; textAlign:left
+                    @350 box [63.6, 4376.2, 24.8, 28]   
+                    @500 box [89.6, 4250.8, 24.8, 28]   
+                    @860 box [481.6, 3411, 24.8, 28]   
+                    @1100 box [756.6, 2534.9, 24.8, 28]   
+              #178 <div box _c91> 
+                box [963.5, 2760.5, 117, 117] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '87px', 'height': '87px'}
+                cs radius:800px; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+                @350 box [131.5, 4412.2, 87, 87]   
+                @500 box [206.5, 4286.8, 87, 87]   
+                @860 box [516, 3447, 117, 117]   
+                @1100 box [793.5, 2570.9, 117, 117]   
+                #179 <img img _c110> @src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_webp_79be1a24-38d5-4f69-bc1f-a6970cc59724.webp' @alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_webp_79be1a24-38d5-4f69-bc1f-a6970cc59724.png' @loading='lazy' @width='256' @height='256'
+                  box [990, 2787, 64, 64] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': '51px', 'width': '51px'}
+                  cs jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 256 / 256
+                  @350 box [149.5, 4430.2, 51, 51]   
+                  @500 box [224.5, 4304.8, 51, 51]   
+                  @860 box [542.5, 3473.5, 64, 64]   
+                  @1100 box [820, 2597.4, 64, 64]   
+            #180 <div box _c49> 
+              box [911, 2893.5, 222, 193.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs gap:8px 56px; dir:column; jc:flex-start; ai:center
+              @350 box [48, 4515.2, 254, 148.8]   
+              @500 box [74, 4389.8, 352, 126.4]   
+              @860 box [466, 3580, 217, 171.1]   
+              @1100 box [741, 2703.9, 222, 193.6]   
+              #181 <h3 text _c175 theme-6490343d> 
+                » Web運用・改善の|チャット相談
+                box [947.4, 2893.5, 149.3, 57.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:18px; fw:700; lh:28.8px; ls:0.36px; textAlign:left
+                @350 box [108.5, 4515.2, 132.9, 51.2]  Δ lh:25.6px; ls:0.32px −fs
+                @500 box [183.5, 4389.8, 132.9, 51.2]  Δ lh:25.6px; ls:0.32px −fs
+                @860 box [508, 3580, 132.9, 51.2]  Δ lh:25.6px; ls:0.32px −fs
+                @1100 box [777.4, 2703.9, 149.3, 57.6]   
+                #182 <br > 
+                  box [1096.6, 2894.5, 0, 26] auth {}
+                  cs 
+                  @350 box [241.4, 4515.2, 0, 24]   
+                  @500 box [316.4, 4389.8, 0, 24]   
+                  @860 box [640.9, 3580, 0, 24]   
+                  @1100 box [926.6, 2704.9, 0, 26]   
+              #183 <p text _c176 theme-77b8fe55> 
+                » 「もっとアクセスを増やしたい」「こんなページを追加したい」など、公開後のちょっとした疑問や改善もいつでも気軽にご相談いただけます。
+                box [911, 2959.1, 222, 128] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [48, 4574.4, 254, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @500 box [74, 4449, 352, 67.2]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @860 box [466, 3639.2, 217, 112]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [741, 2769.5, 222, 128]   
+    #184 <section box _c50> @id='feature'
+      box [0, 3111.1, 1440, 1599.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+      cs gap:40px 0px; dir:column; jc:flex-start; ai:center
+      @350 box [0, 4695.9, 350, 2023.3]  Δ gap:32px 0px 
+      @500 box [0, 4548.1, 500, 2043.4]  Δ gap:32px 0px 
+      @860 box [0, 3703, 860, 2323.1]  Δ gap:32px 0px 
+      @1100 box [0, 2921.5, 1100, 1496]   
+      #185 <div box _c51> 
+        box [80, 3111.1, 1280, 1599.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '1280px'}
+        cs pad:160px 80px 0px 80px; gap:40px 0px; dir:column; jc:flex-start; ai:center
+        @350 box [0, 4695.9, 350, 2023.3]  Δ pad:96px 24px 0px 24px 
+        @500 box [0, 4548.1, 500, 2043.4]  Δ pad:96px 24px 0px 24px 
+        @860 box [0, 3703, 860, 2323.1]  Δ pad:96px 24px 0px 24px 
+        @1100 box [0, 2921.5, 1100, 1496]  Δ pad:160px 40px 0px 40px 
+        #186 <div box _c44> 
+          box [536.5, 3271.1, 367, 115.2] auth {'max-width': '100%', 'flex': '0 0 auto'}
+          cs gap:0px 0px; dir:column; jc:flex-start; ai:center
+          @350 box [83, 4791.9, 184, 72]   
+          @500 box [158, 4644.1, 184, 72]   
+          @860 box [265, 3799, 330, 104]   
+          @1100 box [366.5, 3081.5, 367, 112]   
+          #187 <p text _c95 theme-d2b9404c> @aria-hidden='true'
+            » FEATURE
+            box [536.5, 3271.1, 367, 80] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(0, 152, 158); ff:"Josefin Sans"; fs:80px; fw:700; lh:80px; textAlign:left
+            @350 box [83, 4791.9, 184, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [158, 4644.1, 184, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [265, 3799, 330, 72]  Δ fs:72px; lh:72px 
+            @1100 box [366.5, 3081.5, 367, 80]   
+          #188 <h2 text _c174 theme-cbb0a73f> 
+            » サービスの特徴
+            box [641.5, 3351.1, 157.1, 35.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+            @350 box [103.6, 4831.9, 142.8, 32]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [178.6, 4684.1, 142.8, 32]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [358.6, 3871, 142.8, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+            @1100 box [478.6, 3161.5, 142.8, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+        #189 <div box _c52> 
+          box [160, 3426.3, 1120, 1284] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+          cs pad:72px 40px 72px 40px; radius:16px; gap:40px 0px; dir:column; jc:center; ai:center; bg:rgb(0, 152, 158)
+          @350 box [24, 4903.9, 302, 1815.3]  Δ pad:64px 16px 64px 16px; radius:40px; gap:56px 0px 
+          @500 box [24, 4756.1, 452, 1835.4]  Δ pad:64px 20px 64px 20px; radius:40px; gap:56px 0px 
+          @860 box [64.6, 3943, 730.8, 2083.1]  Δ pad:64px 20px 64px 20px; gap:56px 0px 
+          @1100 box [40, 3233.5, 1020, 1184]   
+          #190 <div box _c53> 
+            box [200, 3498.3, 1040, 353.3] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+            cs pad:16px 20px 16px 20px; border:5px solid rgb(0, 152, 158); radius:16px; gap:0px 56px; jc:center; ai:center; bg:rgb(255, 255, 255)
+            @350 box [40, 4967.9, 270, 510.2]  Δ pad:24px 20px 24px 20px; gap:32px 40px; dir:column 
+            @500 box [44, 4820.1, 412, 513.7]  Δ pad:24px 20px 24px 20px; gap:32px 40px; dir:column 
+            @860 box [153.7, 4007, 552.6, 593]  Δ pad:32px; gap:32px 40px; dir:column 
+            @1100 box [80, 3305.5, 940, 320]   
+            #191 <div box _c54> 
+              box [225, 3550.9, 467, 247.9] auth {'max-width': '100%', 'flex': '3 1 0%', 'width': 'auto', 'min-width': '0px'}
+              cs pad:0px 0px 0px 40px; gap:16px 0px; dir:column; jc:flex-start; ai:flex-start; ac:flex-start; grow:3; basis:0%
+              @350 box [65, 4996.9, 220, 273.5]   −pad
+              @500 box [69, 4849.1, 362, 182.3]   −pad
+              @860 box [190.7, 4044, 478.6, 168]   −pad
+              @1100 box [105, 3344.7, 417, 241.6]   
+              #192 <div box _c55> 
+                box [265, 3550.9, 427, 104] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                cs gap:8px 0px; dir:column; jc:flex-start; ai:flex-start; ac:flex-start
+                @350 box [65, 4996.9, 220, 78.4]   
+                @500 box [69, 4849.1, 344, 54.4]   
+                @860 box [190.7, 4044, 468.2, 62.4]   
+                @1100 box [145, 3344.7, 377, 97.6]   
+                #193 <div box _c56> 
+                  box [265, 3550.9, 95.6, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto'}
+                  cs gap:16px 4px; jc:flex-start; ai:center
+                  @350 box [65, 4996.9, 86.3, 22.4]   
+                  @500 box [69, 4849.1, 86.3, 22.4]   
+                  @860 box [190.7, 4044, 86.3, 22.4]   
+                  @1100 box [145, 3344.7, 95.6, 25.6]   
+                  #194 <span icon _c177 fa-solid fa-circle> 
+                    box [265, 3555.7, 16, 16] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                    cs jc:center; ai:center; color:rgb(253, 238, 49); ff:"Font Awesome 6 Free"; fw:900
+                    ::before {'content': '"\uf111"', 'bg': 'rgba(0, 0, 0, 0)', 'bgi': 'none', 'w': '16px', 'h': '16px', 'pos': 'static', 'color': 'rgb(253, 238, 49)', 'font': '"Font Awesome 6 Free" 16px 900'}
+                    @350 box [65, 5000.1, 16, 16]   
+                    @500 box [69, 4852.3, 16, 16]   
+                    @860 box [190.7, 4047.2, 16, 16]   
+                    @1100 box [145, 3349.5, 16, 16]   
+                  #195 <p text _c178 theme-27951d2b> 
+                    » POINT 01
+                    box [285, 3550.9, 75.6, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fw:700; lh:25.6px; ls:0.32px; textAlign:left
+                    @350 box [85, 4996.9, 66.3, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                    @500 box [89, 4849.1, 66.3, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                    @860 box [210.7, 4044, 66.3, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                    @1100 box [165, 3344.7, 75.6, 25.6]   
+                #196 <h3 text _c158> 
+                  » 初期費用を抑えた定額制で、導入リスクを最小限に
+                  box [265, 3584.5, 427, 70.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                  cs jc:flex-start; ai:center; color:rgb(0, 128, 134); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+                  @350 box [65, 5027.3, 220, 48]  Δ fs:15px; lh:24px; wordBreak:auto-phrase; textWrap:pretty −ls
+                  @500 box [69, 4879.5, 344, 24]  Δ fs:15px; lh:24px; wordBreak:auto-phrase; textWrap:pretty −ls
+                  @860 box [190.7, 4074.4, 468.2, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+                  @1100 box [145, 3378.3, 377, 64]  Δ fs:20px; lh:32px; ls:0.4px 
+              #197 <p text _c179 theme-77b8fe55> 
+                » 制作会社に依頼すると数十万円かかる初期費用を大幅に抑え、月額9,800円〜の定額制を実現しました。浮いた資金を広告や本業の設備投資に回せるため、スモールスタートしたい企業様や個人事業主様でも安心して導入いただけます。
+                box [265, 3670.9, 427, 128] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [65, 5091.3, 220, 179.1]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [69, 4919.5, 362, 112]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [190.7, 4122.4, 478.6, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [145, 3458.3, 377, 128]   
+            #198 <img img _c180> @src='https://storage.stock.studio.design/optimized/XpCBFCmOnXe0yQF_6iAt-.webp' @alt=''
+              box [748, 3519.3, 467, 311.3] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '100%'}
+              cs radius:16px; jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip
+              @350 box [65, 5302.4, 220, 146.7]   
+              @500 box [69, 5063.5, 362, 241.3]   
+              @860 box [190.7, 4243.9, 478.6, 319.1]   
+              @1100 box [578, 3326.5, 417, 278]   
+          #199 <div box _c57> 
+            box [200, 3891.6, 1040, 353.3] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+            cs pad:16px 20px 16px 20px; border:5px solid rgb(0, 152, 158); radius:16px; gap:0px 56px; jc:center; ai:center; bg:rgb(255, 255, 255)
+            @350 box [40, 5534.1, 270, 532.6]  Δ pad:24px 20px 24px 20px; gap:32px 40px; dir:column-reverse 
+            @500 box [44, 5389.8, 412, 544]  Δ pad:24px 20px 24px 20px; gap:32px 40px; dir:column-reverse 
+            @860 box [153.7, 4656, 552.6, 625]  Δ pad:32px; gap:32px 40px; dir:column-reverse 
+            @1100 box [80, 3665.5, 940, 320]   
+            #200 <img img _c115> @src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-640x427_v-fs_webp_ea6c2601-834b-4a0e-b68b-85203aca5d7f_small.webp' @alt='' @data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-640x427_v-fs_webp_ea6c2601-834b-4a0e-b68b-85203aca5d7f.jpg'
+              box [225, 3912.6, 467, 311.3] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '100%', 'aspect-ratio': 'auto 640 / 427'}
+              cs radius:16px; jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 640 / 427
+              @350 box [65, 5891, 220, 146.7]   
+              @500 box [69, 5663.5, 362, 241.3]   
+              @860 box [190.7, 4925, 478.6, 319.1]   
+              @1100 box [105, 3686.5, 417, 278]   
+            #201 <div box _c58> 
+              box [748, 3944.3, 467, 247.9] auth {'max-width': '100%', 'flex': '3 1 0%', 'width': 'auto', 'min-width': '0px'}
+              cs pad:0px 40px 0px 0px; gap:16px 0px; dir:column; jc:flex-start; ai:flex-start; ac:flex-start; grow:3; basis:0%
+              @350 box [65, 5563.1, 220, 295.9]   −pad
+              @500 box [69, 5418.8, 362, 212.7]   −pad
+              @860 box [190.7, 4693, 478.6, 200]   −pad
+              @1100 box [578, 3704.7, 417, 241.6]   
+              #202 <div box _c59> 
+                box [748, 3944.3, 291.7, 104] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                cs gap:8px 0px; dir:column; jc:flex-start; ai:flex-start; ac:flex-start
+                @350 box [65, 5563.1, 195, 78.4]   
+                @500 box [69, 5418.8, 221, 84.8]   
+                @860 box [190.7, 4693, 265.2, 94.4]   
+                @1100 box [578, 3704.7, 265.2, 97.6]   
+                #203 <div box _c60> 
+                  box [748, 3944.3, 95.6, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                  cs gap:16px 4px; jc:flex-start; ai:center
+                  @350 box [65, 5563.1, 86.3, 22.4]   
+                  @500 box [69, 5418.8, 86.3, 22.4]   
+                  @860 box [190.7, 4693, 86.3, 22.4]   
+                  @1100 box [578, 3704.7, 95.6, 25.6]   
+                  #204 <span icon _c181 fa-solid fa-circle> 
+                    box [748, 3949.1, 16, 16] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                    cs jc:center; ai:center; color:rgb(253, 238, 49); ff:"Font Awesome 6 Free"; fw:900
+                    ::before {'content': '"\uf111"', 'bg': 'rgba(0, 0, 0, 0)', 'bgi': 'none', 'w': '16px', 'h': '16px', 'pos': 'static', 'color': 'rgb(253, 238, 49)', 'font': '"Font Awesome 6 Free" 16px 900'}
+                    @350 box [65, 5566.3, 16, 16]   
+                    @500 box [69, 5422, 16, 16]   
+                    @860 box [190.7, 4696.2, 16, 16]   
+                    @1100 box [578, 3709.5, 16, 16]   
+                  #205 <p text _c182 theme-27951d2b> 
+                    » POINT 02
+                    box [768, 3944.3, 75.6, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fw:700; lh:25.6px; ls:0.32px; textAlign:left
+                    @350 box [85, 5563.1, 66.3, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                    @500 box [89, 5418.8, 66.3, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                    @860 box [210.7, 4693, 66.3, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                    @1100 box [598, 3704.7, 75.6, 25.6]   
+                #206 <h3 text _c159> 
+                  » 「作って終わり」にしない、|スピード更新＆保守サポート
+                  box [748, 3977.9, 291.7, 70.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                  cs jc:flex-start; ai:center; color:rgb(0, 128, 134); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+                  @350 box [65, 5593.5, 195, 48]  Δ fs:15px; lh:24px; wordBreak:auto-phrase; textWrap:pretty −ls
+                  @500 box [69, 5449.2, 221, 54.4]  Δ fs:17px; lh:27.2px; wordBreak:auto-phrase; textWrap:pretty −ls
+                  @860 box [190.7, 4723.4, 265.2, 64]  Δ fs:20px; lh:32px; ls:0.4px 
+                  @1100 box [578, 3738.3, 265.2, 64]  Δ fs:20px; lh:32px; ls:0.4px 
+                  #207 <br > 
+                    box [1038.7, 3978.9, 0, 32] auth {}
+                    cs 
+                    @350 box [259, 5594.5, 0, 21]   
+                    @500 box [289, 5450.2, 0, 25]   
+                    @860 box [454.9, 4724.4, 0, 29]   
+                    @1100 box [842.2, 3739.3, 0, 29]   
+              #208 <p text _c183 theme-77b8fe55> 
+                » 公開後のテキスト修正や画像の差し替え、面倒なサーバー・セキュリティ管理まで月額料金にすべて含まれています。修正のたびに追加見積もりを待つストレスがなく、連絡ひとつでプロが迅速に対応するため、常に最新の状態を維持できます。
+                box [748, 4064.2, 427, 128] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [65, 5657.5, 220, 201.5]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [69, 5519.6, 362, 112]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [190.7, 4803.4, 478.6, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [578, 3818.3, 377, 128]   
+          #209 <div box _c53> 
+            box [200, 4284.9, 1040, 353.3] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+            cs pad:16px 20px 16px 20px; border:5px solid rgb(0, 152, 158); radius:16px; gap:0px 56px; jc:center; ai:center; bg:rgb(255, 255, 255)
+            @350 box [40, 6122.7, 270, 532.6]  Δ pad:24px 20px 24px 20px; gap:32px 40px; dir:column 
+            @500 box [44, 5989.8, 412, 537.7]  Δ pad:24px 20px 24px 20px; gap:32px 40px; dir:column 
+            @860 box [153.7, 5337, 552.6, 625]  Δ pad:32px; gap:32px 40px; dir:column 
+            @1100 box [80, 4025.5, 940, 320]   
+            #210 <div box _c54> 
+              box [225, 4337.6, 467, 247.9] auth {'max-width': '100%', 'flex': '3 1 0%', 'width': 'auto', 'min-width': '0px'}
+              cs pad:0px 0px 0px 40px; gap:16px 0px; dir:column; jc:flex-start; ai:flex-start; ac:flex-start; grow:3; basis:0%
+              @350 box [65, 6151.7, 220, 295.9]   −pad
+              @500 box [69, 6018.8, 362, 206.3]   −pad
+              @860 box [190.7, 5374, 478.6, 200]   −pad
+              @1100 box [105, 4064.7, 417, 241.6]   
+              #211 <div box _c55> 
+                box [265, 4337.6, 314.2, 104] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                cs gap:8px 0px; dir:column; jc:flex-start; ai:flex-start; ac:flex-start
+                @350 box [65, 6151.7, 210, 78.4]   
+                @500 box [69, 6018.8, 210, 78.4]   
+                @860 box [190.7, 5374, 285.6, 94.4]   
+                @1100 box [145, 4064.7, 285.6, 97.6]   
+                #212 <div box _c56> 
+                  box [265, 4337.6, 95.6, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto'}
+                  cs gap:16px 4px; jc:flex-start; ai:center
+                  @350 box [65, 6151.7, 86.3, 22.4]   
+                  @500 box [69, 6018.8, 86.3, 22.4]   
+                  @860 box [190.7, 5374, 86.3, 22.4]   
+                  @1100 box [145, 4064.7, 95.6, 25.6]   
+                  #213 <span icon _c177 fa-solid fa-circle> 
+                    box [265, 4342.4, 16, 16] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                    cs jc:center; ai:center; color:rgb(253, 238, 49); ff:"Font Awesome 6 Free"; fw:900
+                    ::before {'content': '"\uf111"', 'bg': 'rgba(0, 0, 0, 0)', 'bgi': 'none', 'w': '16px', 'h': '16px', 'pos': 'static', 'color': 'rgb(253, 238, 49)', 'font': '"Font Awesome 6 Free" 16px 900'}
+                    @350 box [65, 6154.8, 16, 16]   
+                    @500 box [69, 6022, 16, 16]   
+                    @860 box [190.7, 5377.2, 16, 16]   
+                    @1100 box [145, 4069.5, 16, 16]   
+                  #214 <p text _c178 theme-27951d2b> 
+                    » POINT 03
+                    box [285, 4337.6, 75.6, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fw:700; lh:25.6px; ls:0.32px; textAlign:left
+                    @350 box [85, 6151.7, 66.3, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                    @500 box [89, 6018.8, 66.3, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                    @860 box [210.7, 5374, 66.3, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                    @1100 box [165, 4064.7, 75.6, 25.6]   
+                #215 <h3 text _c158> 
+                  » 専任のWeb担当者を雇うより|圧倒的に低コストで丸投げ可能
+                  box [265, 4371.2, 314.2, 70.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                  cs jc:flex-start; ai:center; color:rgb(0, 128, 134); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+                  @350 box [65, 6182, 210, 48]  Δ fs:15px; lh:24px; wordBreak:auto-phrase; textWrap:pretty −ls
+                  @500 box [69, 6049.2, 210, 48]  Δ fs:15px; lh:24px; wordBreak:auto-phrase; textWrap:pretty −ls
+                  @860 box [190.7, 5404.4, 285.6, 64]  Δ fs:20px; lh:32px; ls:0.4px 
+                  @1100 box [145, 4098.3, 285.6, 64]  Δ fs:20px; lh:32px; ls:0.4px 
+                  #216 <br > 
+                    box [560.2, 4372.2, 0, 32] auth {}
+                    cs 
+                    @350 box [263, 6183, 0, 21]   
+                    @500 box [267, 6050.2, 0, 21]   
+                    @860 box [459.3, 5405.4, 0, 29]   
+                    @1100 box [413.6, 4099.3, 0, 29]   
+              #217 <p text _c179 theme-77b8fe55> 
+                » 社内でWeb担当者を1名採用すれば月数十万円の人件費がかかりますが、KOMIKOMIならその何十分の1のコストで制作から運用まで一気通貫でお任せいただけます。専門知識は一切不要ですので、貴社は本来の業務だけに集中できます。
+                box [265, 4457.6, 427, 128] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [65, 6246, 220, 201.5]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [69, 6113.2, 362, 112]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [190.7, 5484.4, 478.6, 89.6]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [145, 4178.3, 377, 128]   
+            #218 <img img _c180> @src='https://storage.stock.studio.design/optimized/UnPqZEsu0tdtQV6Alivwf.webp' @alt=''
+              box [748, 4305.9, 467, 311.3] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '100%'}
+              cs radius:16px; jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip
+              @350 box [65, 6479.6, 220, 146.7]   
+              @500 box [69, 6257.2, 362, 241.3]   
+              @860 box [190.7, 5606, 478.6, 319.1]   
+              @1100 box [578, 4046.5, 417, 278]   
+          #219 <img img _c94> @src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1600x1200_v-fms_webp_dca50bc5-6f25-40d0-a085-25fd349d98b6.webp' @alt='' @aria-hidden='true' @data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1600x1200_v-fms_webp_dca50bc5-6f25-40d0-a085-25fd349d98b6.png'
+            box [160, 3426.3, 1120, 1284] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': '100%', 'width': '100%', 'aspect-ratio': 'auto 1600 / 1200'}
+            cs position:absolute; right:-158px; zIndex:-3; jc:center; ai:center; opacity:0.03; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 1600 / 1200
+            @350 box [24, 4903.9, 302, 1815.3]   
+            @500 box [24, 4756.1, 452, 1835.4]   
+            @860 box [64.6, 3943, 730.8, 2083.1]   
+            @1100 box [40, 3233.5, 1020, 1184]   
+    #220 <section box _c61> @id='price'
+      box [0, 4710.2, 1440, 690.9] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+      cs gap:40px 0px; dir:column; jc:flex-start; ai:center
+      @350 box [0, 6719.2, 350, 1384.8]  Δ gap:56px 0px 
+      @500 box [0, 6591.5, 500, 1362.4]  Δ gap:56px 0px 
+      @860 box [0, 6026.1, 860, 695.7]   
+      @1100 box [0, 4417.5, 1100, 710.2]   
+      #221 <div box _c62> 
+        box [80, 4710.2, 1280, 690.9] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '1280px'}
+        cs pad:160px 80px 0px 80px; gap:40px 0px; dir:column; jc:flex-start; ai:center
+        @350 box [0, 6719.2, 350, 1384.8]  Δ pad:96px 24px 0px 24px 
+        @500 box [0, 6591.5, 500, 1362.4]  Δ pad:96px 24px 0px 24px 
+        @860 box [0, 6026.1, 860, 695.7]  Δ pad:96px 24px 0px 24px 
+        @1100 box [0, 4417.5, 1100, 710.2]  Δ pad:160px 40px 0px 40px 
+        #222 <div box _c44> 
+          box [599, 4870.2, 242, 115.2] auth {'max-width': '100%', 'flex': '0 0 auto'}
+          cs gap:0px 0px; dir:column; jc:flex-start; ai:center
+          @350 box [115, 6815.2, 120, 72]   
+          @500 box [190, 6687.5, 120, 72]   
+          @860 box [321.5, 6122.1, 217, 104]   
+          @1100 box [429, 4577.5, 242, 112]   
+          #223 <p text _c95 theme-d2b9404c> @aria-hidden='true'
+            » PRICE
+            box [599, 4870.2, 242, 80] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(0, 152, 158); ff:"Josefin Sans"; fs:80px; fw:700; lh:80px; textAlign:left
+            @350 box [115, 6815.2, 120, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [190, 6687.5, 120, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [321.5, 6122.1, 217, 72]  Δ fs:72px; lh:72px 
+            @1100 box [429, 4577.5, 242, 80]   
+          #224 <h2 text _c174 theme-cbb0a73f> 
+            » 料金
+            box [697.5, 4950.2, 44.9, 35.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+            @350 box [154.6, 6855.2, 40.8, 32]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [229.6, 6727.5, 40.8, 32]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [409.6, 6194.1, 40.8, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+            @1100 box [529.6, 4657.5, 40.8, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+        #225 <ul box _c63> 
+          box [160, 5025.4, 1120, 375.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+          cs gap:0px 16px; flexWrap:wrap; ai:stretch; ac:stretch
+          @350 box [24, 6927.2, 302, 1176.8]  Δ gap:32px 8px; dir:column −flexWrap
+          @500 box [24, 6799.5, 452, 1154.4]  Δ gap:32px 8px; dir:column −flexWrap
+          @860 box [24, 6266.1, 812, 455.7]  Δ gap:0px 8px 
+          @1100 box [40, 4729.5, 1020, 398.2]   
+          #226 <li box _c64> 
+            box [160, 5025.4, 362.7, 375.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto', 'min-width': '0px'}
+            cs radius:16px; gap:0px 56px; dir:column; jc:flex-start; ai:stretch; ac:stretch; grow:1; basis:0%; bg:rgb(255, 255, 255)
+            @350 box [24, 6927.2, 302, 410.9]  Δ gap:0px 40px; wordBreak:auto-phrase; textWrap:pretty −grow,basis
+            @500 box [24, 6799.5, 452, 388.5]  Δ gap:0px 40px; wordBreak:auto-phrase; textWrap:pretty −grow,basis
+            @860 box [24, 6266.1, 265.3, 455.7]  Δ gap:0px 40px 
+            @1100 box [40, 4729.5, 329.3, 398.2]   
+            #227 <div box _c65> 
+              box [160, 5025.4, 362.7, 92.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs pad:16px 24px 16px 24px; radius:16px 16px 0px 0px; gap:0px 56px; dir:column; jc:center; ai:center; bg:rgb(0, 128, 134)
+              @350 box [24, 6927.2, 302, 86.4]  Δ pad:16px 8px 16px 8px; gap:0px 40px 
+              @500 box [24, 6799.5, 452, 86.4]  Δ pad:16px 8px 16px 8px; gap:0px 40px 
+              @860 box [24, 6266.1, 265.3, 86.4]  Δ pad:16px 8px 16px 8px; gap:0px 40px 
+              @1100 box [40, 4729.5, 329.3, 89.6]   
+              #228 <h3 text _c184 theme-cbb0a73f> 
+                » Starter
+                box [302.3, 5041.4, 78.1, 35.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+                @350 box [140.1, 6943.2, 69.8, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+                @500 box [215.1, 6815.5, 69.8, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+                @860 box [121.8, 6282.1, 69.8, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+                @1100 box [169.8, 4745.5, 69.8, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+              #229 <p text _c185 theme-77b8fe55> 
+                » 初期費用を抑えて始めたい方向け
+                box [219.4, 5076.6, 243.8, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [68.4, 6975.2, 213.2, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @500 box [143.4, 6847.5, 213.2, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @860 box [50.1, 6314.1, 213.2, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [82.8, 4777.5, 243.8, 25.6]   
+            #230 <div box _c66> 
+              box [160, 5118.2, 362.7, 283] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': '100%', 'height': 'auto'}
+              cs gap:0px 56px; dir:column; jc:flex-start; ai:stretch; ac:stretch; grow:1; basis:0%
+              @350 box [24, 7013.6, 302, 324.5]  Δ gap:0px 40px 
+              @500 box [24, 6885.9, 452, 302.1]  Δ gap:0px 40px 
+              @860 box [24, 6352.5, 265.3, 369.3]  Δ gap:0px 40px 
+              @1100 box [40, 4819.1, 329.3, 308.6]   
+              #231 <div box _c67> 
+                box [160, 5118.2, 362.7, 283] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': '100%', 'height': 'auto'}
+                cs pad:8px 8px 28px 8px; border:0px 2px 2px 2px solid rgb(225, 225, 225); radius:0px 0px 16px 16px; gap:0px 56px; dir:column; jc:flex-start; ai:center; grow:1; basis:0%
+                @350 box [24, 7013.6, 302, 324.5]  Δ pad:8px 8px 24px 8px; gap:0px 40px 
+                @500 box [24, 6885.9, 452, 302.1]  Δ pad:8px 8px 24px 8px; gap:0px 40px 
+                @860 box [24, 6352.5, 265.3, 369.3]  Δ pad:8px 8px 24px 8px; gap:0px 40px 
+                @1100 box [40, 4819.1, 329.3, 308.6]   
+                #232 <div box _c68> 
+                  box [170, 5126.2, 342.7, 102.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+                  cs pad:16px 0px 16px 0px; border:0px 0px 1px 0px solid rgb(225, 225, 225); gap:4px 0px; dir:column; jc:center; ai:center
+                  @350 box [34, 7021.6, 282, 138.6]  Δ gap:32px 0px 
+                  @500 box [34, 6893.9, 432, 138.6]  Δ gap:32px 0px 
+                  @860 box [34, 6360.5, 245.3, 138.6]  Δ gap:32px 0px 
+                  @1100 box [50, 4827.1, 309.3, 102.6]   
+                  #233 <p text _c103> 
+                    » 15,000円〜
+                    box [264.1, 5142.2, 154.5, 44.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:28px; fw:700; lh:44.8px; ls:0.56px; textAlign:left
+                    @350 box [87.9, 7037.6, 174.1, 51.2]  Δ fs:32px; lh:51.2px; ls:0.64px 
+                    @500 box [162.9, 6909.9, 174.1, 51.2]  Δ fs:32px; lh:51.2px; ls:0.64px 
+                    @860 box [69.6, 6376.5, 174.1, 51.2]  Δ fs:32px; lh:51.2px; ls:0.64px 
+                    @1100 box [127.4, 4843.1, 154.5, 44.8]   
+                  #234 <p text _c96> 
+                    » 初期制作費・1ページあたりの目安
+                    box [240.3, 5191, 202, 20.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(136, 136, 136); ff:"Noto Sans JP"; fs:13px; lh:20.8px; textAlign:left
+                    @350 box [66, 7120.8, 218, 22.4]  Δ jc:center; color:rgb(85, 85, 85); fs:14px; lh:22.4px; textAlign:center 
+                    @500 box [141, 6993.1, 218, 22.4]  Δ jc:center; color:rgb(85, 85, 85); fs:14px; lh:22.4px; textAlign:center 
+                    @860 box [47.7, 6459.7, 218, 22.4]  Δ jc:center; color:rgb(85, 85, 85); fs:14px; lh:22.4px; textAlign:center 
+                    @1100 box [103.7, 4891.9, 202, 20.8]   
+                #235 <div box _c69> 
+                  box [175.3, 5228.8, 332.1, 142.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                  cs pad:16px 0px 0px 0px; gap:8px 0px; dir:column; jc:center; ai:flex-start; ac:flex-start
+                  @350 box [34, 7160.2, 282, 152]  Δ gap:8px 40px 
+                  @500 box [103.3, 7032.5, 293.3, 129.6]  Δ gap:8px 40px 
+                  @860 box [34, 6499, 245.3, 196.7]  Δ gap:8px 40px 
+                  @1100 box [50, 4929.7, 309.3, 168]   
+                  #236 <div box _c70> 
+                    box [175.3, 5244.8, 332.1, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                    cs gap:0px 4px; jc:center; ai:center
+                    @350 box [34, 7176.2, 282, 44.8]  Δ gap:32px 4px; jc:flex-start 
+                    @500 box [103.3, 7048.5, 293.3, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @860 box [34, 6515, 245.3, 44.8]  Δ gap:32px 4px; jc:flex-start 
+                    @1100 box [50, 4945.7, 309.3, 51.2]   
+                    #237 <span icon _c186 material-symbols-rounded> 
+                      » done
+                      box [175.3, 5248.6, 18, 18] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '18px', 'height': '18px'}
+                      cs jc:center; ai:center; color:rgb(0, 128, 134); ff:"Material Symbols Rounded"; fs:18px; lh:18px; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                      @350 box [34, 7189.6, 18, 18]  Δ textWrap:nowrap pretty 
+                      @500 box [103.3, 7050.7, 18, 18]  Δ textWrap:nowrap pretty 
+                      @860 box [34, 6528.4, 18, 18]   
+                      @1100 box [39, 4962.3, 18, 18]   
+                    #238 <p text _c187 theme-77b8fe55> 
+                      » テンプレートを活用したホームページ制作
+                      box [197.3, 5244.8, 310.1, 25.6] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'height': 'auto', 'min-width': '0px'}
+                      cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                      @350 box [56, 7176.2, 260, 44.8]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @500 box [125.3, 7048.5, 271.3, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @860 box [56, 6515, 223.3, 44.8]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @1100 box [61, 4945.7, 309.3, 51.2]   
+                  #239 <div box _c71> 
+                    box [175.3, 5278.4, 299.5, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto'}
+                    cs gap:0px 4px; jc:center; ai:center
+                    @350 box [34, 7229, 264.8, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @500 box [103.3, 7078.9, 264.8, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @860 box [34, 6567.8, 245.3, 44.8]  Δ gap:32px 4px; jc:flex-start 
+                    @1100 box [50, 5004.8, 299.5, 25.6]   
+                    #240 <span icon _c188 material-symbols-rounded> 
+                      » done
+                      box [175.3, 5282.2, 18, 18] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '18px', 'height': '18px'}
+                      cs jc:center; ai:center; color:rgb(0, 128, 134); ff:"Material Symbols Rounded"; fs:18px; lh:18px; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                      @350 box [34, 7231.2, 18, 18]  Δ textWrap:nowrap pretty 
+                      @500 box [103.3, 7081.1, 18, 18]  Δ textWrap:nowrap pretty 
+                      @860 box [34, 6581.2, 18, 18]   
+                      @1100 box [50, 5008.6, 18, 18]   
+                    #241 <p text _c189 theme-77b8fe55> 
+                      » ページ数・内容に応じて個別見積もり
+                      box [197.3, 5278.4, 277.5, 25.6] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'height': 'auto', 'min-width': '0px'}
+                      cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                      @350 box [56, 7229, 242.8, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @500 box [125.3, 7078.9, 242.8, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @860 box [56, 6567.8, 223.3, 44.8]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @1100 box [72, 5004.8, 277.5, 25.6]   
+                  #242 <div box _c72> 
+                    box [175.3, 5312, 168.9, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                    cs gap:0px 4px; jc:center; ai:center
+                    @350 box [34, 7259.4, 150.5, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @500 box [103.3, 7109.3, 150.5, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @860 box [34, 6620.6, 150.5, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @1100 box [50, 5038.4, 168.9, 25.6]   
+                    #243 <span icon _c190 material-symbols-rounded> 
+                      » done
+                      box [175.3, 5315.8, 18, 18] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '18px', 'height': '18px'}
+                      cs jc:center; ai:center; color:rgb(0, 128, 134); ff:"Material Symbols Rounded"; fs:18px; lh:18px; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                      @350 box [34, 7261.5, 18, 18]  Δ textWrap:nowrap pretty 
+                      @500 box [103.3, 7111.5, 18, 18]  Δ textWrap:nowrap pretty 
+                      @860 box [34, 6622.8, 18, 18]   
+                      @1100 box [50, 5042.2, 18, 18]   
+                    #244 <p text _c191 theme-77b8fe55> 
+                      » スマートフォン対応
+                      box [197.3, 5312, 146.9, 25.6] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'height': 'auto', 'min-width': '0px'}
+                      cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                      @350 box [56, 7259.4, 128.5, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @500 box [125.3, 7109.3, 128.5, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @860 box [56, 6620.6, 128.5, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @1100 box [72, 5038.4, 146.9, 25.6]   
+                  #245 <div box _c73> 
+                    box [175.3, 5345.6, 324.7, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                    cs gap:0px 4px; jc:center; ai:center; translate:0px
+                    @350 box [34, 7289.8, 282, 22.4]  Δ jc:flex-start 
+                    @500 box [103.3, 7139.7, 287.9, 22.4]  Δ jc:flex-start 
+                    @860 box [34, 6651, 245.3, 44.8]  Δ jc:flex-start 
+                    @1100 box [50, 5072, 309.3, 25.6]   
+                    #246 <span icon _c97 material-symbols-outlined> 
+                      » check
+                      box [175.3, 5349.4, 18, 18] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '18px', 'height': '18px'}
+                      cs jc:center; ai:center; color:rgb(6, 131, 136); ff:"Material Symbols Outlined"; fs:18px; lh:18px; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                      @350 box [34, 7291.9, 18, 18]  Δ textWrap:nowrap pretty 
+                      @500 box [103.3, 7141.8, 18, 18]  Δ textWrap:nowrap pretty 
+                      @860 box [34, 6664.4, 18, 18]   
+                      @1100 box [42.3, 5075.8, 18, 18]   
+                    #247 <p text _c192 theme-77b8fe55> 
+                      » 月額9,800円〜の維持管理・更新サポート
+                      box [197.3, 5345.6, 302.7, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                      cs jc:flex-start; ai:center; translate:0px; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                      @350 box [56, 7289.8, 265.9, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                      @500 box [125.3, 7139.7, 265.9, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                      @860 box [56, 6651, 245.3, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                      @1100 box [64.3, 5072, 302.7, 25.6]   
+          #248 (repeat of previous sibling) texts=['Standard', '機能やデザインにこだわりたい方向け', '個別お見積もり', 'done', 'オリジナルデザイン制作', 'done', 'お問い合わせフォーム導入', 'done', '予約機能などの追加開発', 'check', 'ご希望に応じたカスタマイズ'] attrs={} box=[538.7, 5025.4, 362.7, 375.8]
+          #270 <li box _c64> 
+            box [917.3, 5025.4, 362.7, 375.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto', 'min-width': '0px'}
+            cs radius:16px; gap:0px 56px; dir:column; jc:flex-start; ai:stretch; ac:stretch; grow:1; basis:0%; bg:rgb(255, 255, 255)
+            @350 box [24, 7768.3, 302, 335.8]  Δ gap:0px 40px; wordBreak:auto-phrase; textWrap:pretty −grow,basis
+            @500 box [24, 7618.2, 452, 335.8]  Δ gap:0px 40px; wordBreak:auto-phrase; textWrap:pretty −grow,basis
+            @860 box [570.7, 6266.1, 265.3, 455.7]  Δ gap:0px 40px 
+            @1100 box [730.7, 4729.5, 329.3, 398.2]   
+            #271 <div box _c65> 
+              box [917.3, 5025.4, 362.7, 92.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+              cs pad:16px 24px 16px 24px; radius:16px 16px 0px 0px; gap:0px 56px; dir:column; jc:center; ai:center; bg:rgb(0, 128, 134)
+              @350 box [24, 7768.3, 302, 86.4]  Δ pad:16px 8px 16px 8px; gap:0px 40px 
+              @500 box [24, 7618.2, 452, 86.4]  Δ pad:16px 8px 16px 8px; gap:0px 40px 
+              @860 box [570.7, 6266.1, 265.3, 86.4]  Δ pad:16px 8px 16px 8px; gap:0px 40px 
+              @1100 box [730.7, 4729.5, 329.3, 89.6]   
+              #272 <h3 text _c184 theme-cbb0a73f> 
+                » Enterprise
+                box [1039.5, 5041.4, 118.4, 35.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+                @350 box [121.5, 7784.3, 107, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+                @500 box [196.5, 7634.2, 107, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+                @860 box [649.8, 6282.1, 107, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+                @1100 box [841.8, 4745.5, 107, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+              #273 <p text _c185 theme-77b8fe55> 
+                » 業務量の多い企業向け
+                box [1017.1, 5076.6, 163.2, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                @350 box [103.6, 7816.3, 142.8, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @500 box [178.6, 7666.2, 142.8, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @860 box [631.9, 6314.1, 142.8, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                @1100 box [813.7, 4777.5, 163.2, 25.6]   
+            #274 <div box _c66> 
+              box [917.3, 5118.2, 362.7, 283] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': '100%', 'height': 'auto'}
+              cs gap:0px 56px; dir:column; jc:flex-start; ai:stretch; ac:stretch; grow:1; basis:0%
+              @350 box [24, 7854.7, 302, 249.4]  Δ gap:0px 40px 
+              @500 box [24, 7704.6, 452, 249.4]  Δ gap:0px 40px 
+              @860 box [570.7, 6352.5, 265.3, 369.3]  Δ gap:0px 40px 
+              @1100 box [730.7, 4819.1, 329.3, 308.6]   
+              #275 <div box _c67> 
+                box [917.3, 5118.2, 362.7, 283] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': '100%', 'height': 'auto'}
+                cs pad:8px 8px 28px 8px; border:0px 2px 2px 2px solid rgb(225, 225, 225); radius:0px 0px 16px 16px; gap:0px 56px; dir:column; jc:flex-start; ai:center; grow:1; basis:0%
+                @350 box [24, 7854.7, 302, 249.4]  Δ pad:8px 8px 24px 8px; gap:0px 40px 
+                @500 box [24, 7704.6, 452, 249.4]  Δ pad:8px 8px 24px 8px; gap:0px 40px 
+                @860 box [570.7, 6352.5, 265.3, 369.3]  Δ pad:8px 8px 24px 8px; gap:0px 40px 
+                @1100 box [730.7, 4819.1, 329.3, 308.6]   
+                #276 <div box _c68> 
+                  box [927.3, 5126.2, 342.7, 81.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+                  cs pad:16px 0px 16px 0px; border:0px 0px 1px 0px solid rgb(225, 225, 225); gap:4px 0px; dir:column; jc:center; ai:center
+                  @350 box [34, 7862.7, 282, 116.2]  Δ gap:32px 0px 
+                  @500 box [34, 7712.6, 432, 116.2]  Δ gap:32px 0px 
+                  @860 box [580.7, 6360.5, 245.3, 116.2]  Δ gap:32px 0px 
+                  @1100 box [740.7, 4827.1, 309.3, 81.8]   
+                  #277 <p text _c103> 
+                    » 要相談
+                    box [1055.8, 5142.2, 85.7, 44.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:28px; fw:700; lh:44.8px; ls:0.56px; textAlign:left
+                    @350 box [126, 7878.7, 97.9, 51.2]  Δ fs:32px; lh:51.2px; ls:0.64px 
+                    @500 box [201, 7728.6, 97.9, 51.2]  Δ fs:32px; lh:51.2px; ls:0.64px 
+                    @860 box [654.4, 6376.5, 97.9, 51.2]  Δ fs:32px; lh:51.2px; ls:0.64px 
+                    @1100 box [852.5, 4843.1, 85.7, 44.8]   
+                  #278 <p text _c96> 
+                    box [1098.7, 5191, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(136, 136, 136); ff:"Noto Sans JP"; fs:13px; lh:20.8px; textAlign:left
+                    @350 box [175, 7961.9, 0, 0]  Δ jc:center; color:rgb(85, 85, 85); fs:14px; lh:22.4px; textAlign:center 
+                    @500 box [250, 7811.8, 0, 0]  Δ jc:center; color:rgb(85, 85, 85); fs:14px; lh:22.4px; textAlign:center 
+                    @860 box [703.3, 6459.7, 0, 0]  Δ jc:center; color:rgb(85, 85, 85); fs:14px; lh:22.4px; textAlign:center 
+                    @1100 box [895.3, 4891.9, 0, 0]   
+                #279 <div box _c69> 
+                  box [1022.4, 5208, 152.6, 108.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                  cs pad:16px 0px 0px 0px; gap:8px 0px; dir:column; jc:center; ai:flex-start; ac:flex-start
+                  @350 box [106.9, 7978.9, 136.3, 99.2]  Δ gap:8px 40px 
+                  @500 box [181.9, 7828.8, 136.3, 99.2]  Δ gap:8px 40px 
+                  @860 box [580.7, 6476.7, 245.3, 99.2]  Δ gap:8px 40px 
+                  @1100 box [819, 4908.9, 152.6, 108.8]   
+                  #280 <div box _c70> 
+                    box [1022.4, 5224, 122.3, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                    cs gap:0px 4px; jc:center; ai:center
+                    @350 box [106.9, 7994.9, 110, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @500 box [181.9, 7844.8, 110, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @860 box [580.7, 6492.7, 110, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @1100 box [819, 4924.9, 122.3, 25.6]   
+                    #281 <span icon _c186 material-symbols-rounded> 
+                      » done
+                      box [1022.4, 5227.8, 18, 18] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '18px', 'height': '18px'}
+                      cs jc:center; ai:center; color:rgb(0, 128, 134); ff:"Material Symbols Rounded"; fs:18px; lh:18px; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                      @350 box [106.9, 7997, 18, 18]  Δ textWrap:nowrap pretty 
+                      @500 box [181.9, 7847, 18, 18]  Δ textWrap:nowrap pretty 
+                      @860 box [580.7, 6494.8, 18, 18]   
+                      @1100 box [819, 4928.7, 18, 18]   
+                    #282 <p text _c187 theme-77b8fe55> 
+                      » 月60時間まで
+                      box [1044.4, 5224, 100.3, 25.6] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'height': 'auto', 'min-width': '0px'}
+                      cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                      @350 box [128.9, 7994.9, 88, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @500 box [203.9, 7844.8, 88, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @860 box [602.7, 6492.7, 88, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @1100 box [841, 4924.9, 100.3, 25.6]   
+                  #283 <div box _c71> 
+                    box [1022.4, 5257.6, 152.6, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto'}
+                    cs gap:0px 4px; jc:center; ai:center
+                    @350 box [106.9, 8025.3, 136.3, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @500 box [181.9, 7875.2, 136.3, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @860 box [580.7, 6523, 136.3, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @1100 box [819, 4958.5, 152.6, 25.6]   
+                    #284 <span icon _c188 material-symbols-rounded> 
+                      » done
+                      box [1022.4, 5261.4, 18, 18] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '18px', 'height': '18px'}
+                      cs jc:center; ai:center; color:rgb(0, 128, 134); ff:"Material Symbols Rounded"; fs:18px; lh:18px; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                      @350 box [106.9, 8027.4, 18, 18]  Δ textWrap:nowrap pretty 
+                      @500 box [181.9, 7877.3, 18, 18]  Δ textWrap:nowrap pretty 
+                      @860 box [580.7, 6525.2, 18, 18]   
+                      @1100 box [819, 4962.3, 18, 18]   
+                    #285 <p text _c189 theme-77b8fe55> 
+                      » カスタマイズ対応
+                      box [1044.4, 5257.6, 130.6, 25.6] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'height': 'auto', 'min-width': '0px'}
+                      cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                      @350 box [128.9, 8025.3, 114.3, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @500 box [203.9, 7875.2, 114.3, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @860 box [602.7, 6523, 114.3, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @1100 box [841, 4958.5, 130.6, 25.6]   
+                  #286 <div box _c72> 
+                    box [1022.4, 5291.2, 119.9, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                    cs gap:0px 4px; jc:center; ai:center
+                    @350 box [106.9, 8055.6, 107.7, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @500 box [181.9, 7905.5, 107.7, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @860 box [580.7, 6553.4, 107.7, 22.4]  Δ gap:32px 4px; jc:flex-start 
+                    @1100 box [819, 4992, 119.9, 25.6]   
+                    #287 <span icon _c190 material-symbols-rounded> 
+                      » done
+                      box [1022.4, 5295, 18, 18] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '18px', 'height': '18px'}
+                      cs jc:center; ai:center; color:rgb(0, 128, 134); ff:"Material Symbols Rounded"; fs:18px; lh:18px; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                      @350 box [106.9, 8057.8, 18, 18]  Δ textWrap:nowrap pretty 
+                      @500 box [181.9, 7907.7, 18, 18]  Δ textWrap:nowrap pretty 
+                      @860 box [580.7, 6555.6, 18, 18]   
+                      @1100 box [819, 4995.8, 18, 18]   
+                    #288 <p text _c191 theme-77b8fe55> 
+                      » 専属サポート
+                      box [1044.4, 5291.2, 97.9, 25.6] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'height': 'auto', 'min-width': '0px'}
+                      cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                      @350 box [128.9, 8055.6, 85.7, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @500 box [203.9, 7905.5, 85.7, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @860 box [602.7, 6553.4, 85.7, 22.4]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                      @1100 box [841, 4992, 97.9, 25.6]   
+    #289 <section box _c74> @id='flow'
+      box [0, 5401.2, 1440, 1027.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+      cs gap:40px 0px; dir:column; jc:flex-start; ai:center
+      @350 box [0, 8104, 350, 889.4]  Δ gap:56px 0px 
+      @500 box [0, 7953.9, 500, 824]  Δ gap:56px 0px 
+      @860 box [0, 6721.8, 860, 952]  Δ gap:32px 0px 
+      @1100 box [0, 5127.6, 1100, 1024]   
+      #290 <div box _c75> 
+        box [180, 5401.2, 1080, 1027.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '1080px'}
+        cs pad:160px 80px 0px 80px; gap:40px 0px; dir:column; jc:flex-start; ai:center
+        @350 box [0, 8104, 350, 889.4]  Δ pad:96px 24px 0px 24px 
+        @500 box [0, 7953.9, 500, 824]  Δ pad:96px 24px 0px 24px 
+        @860 box [0, 6721.8, 860, 952]  Δ pad:96px 24px 0px 24px 
+        @1100 box [10, 5127.6, 1080, 1024]  Δ pad:160px 40px 0px 40px 
+        #291 <div box _c44> 
+          box [599, 5561.2, 242, 115.2] auth {'max-width': '100%', 'flex': '0 0 auto'}
+          cs gap:0px 0px; dir:column; jc:flex-start; ai:center
+          @350 box [114, 8200, 122, 72]   
+          @500 box [189, 8049.9, 122, 72]   
+          @860 box [320.5, 6817.8, 219, 104]   
+          @1100 box [429, 5287.6, 242, 112]   
+          #292 <p text _c95 theme-d2b9404c> @aria-hidden='true'
+            » FLOW
+            box [599, 5561.2, 242, 80] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(0, 152, 158); ff:"Josefin Sans"; fs:80px; fw:700; lh:80px; textAlign:left
+            @350 box [114, 8200, 122, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [189, 8049.9, 122, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [320.5, 6817.8, 219, 72]  Δ fs:72px; lh:72px 
+            @1100 box [429, 5287.6, 242, 80]   
+          #293 <h2 text _c174 theme-cbb0a73f> 
+            » 支援の流れ
+            box [663.9, 5641.2, 112.2, 35.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+            @350 box [124, 8240, 102, 32]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [199, 8089.9, 102, 32]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [379, 6889.8, 102, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+            @1100 box [499, 5367.6, 102, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+        #294 <ul box _c76> 
+          box [260, 5716.4, 920, 712] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '1100px'}
+          cs gap:24px 0px; dir:column; ai:center
+          @350 box [24, 8312, 302, 681.4]  Δ gap:32px 0px 
+          @500 box [24, 8161.9, 452, 616]  Δ gap:32px 0px 
+          @860 box [24, 6961.8, 812, 712]   
+          @1100 box [50, 5439.6, 1000, 712]   
+          #295 <li box _c77> 
+            box [260, 5716.4, 920, 160] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+            cs gap:0px 16px; jc:center; ai:center
+            @350 box [24, 8312, 302, 152]  Δ gap:32px 8px; dir:column; jc:flex-start; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [24, 8161.9, 452, 130]  Δ gap:32px 8px; dir:column; jc:flex-start; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [24, 6961.8, 812, 160]  Δ jc:flex-start 
+            @1100 box [50, 5439.6, 1000, 160]   
+            #296 <div box _c78> 
+              box [260, 5716.4, 920, 160] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+              cs gap:16px 40px; jc:flex-start; ai:center
+              @350 box [24, 8312, 302, 152]  Δ gap:16px 16px 
+              @500 box [24, 8161.9, 452, 130]  Δ gap:16px 16px 
+              @860 box [24, 6961.8, 727.4, 160]   
+              @1100 box [148.6, 5439.6, 802.8, 160]   
+              #297 <div box _c79> 
+                box [260, 5716.4, 160, 160] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto'}
+                cs gap:16px 0px; dir:column; jc:flex-start; ai:center
+                @350 box [24, 8328, 120, 120]  Δ gap:16px 16px 
+                @500 box [24, 8161.9, 130, 130]  Δ gap:16px 16px 
+                @860 box [24, 6961.8, 160, 160]   
+                @1100 box [148.6, 5439.6, 160, 160]   
+                #298 <div box _c80> 
+                  box [260, 5716.4, 160, 160] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '120px', 'height': '120px'}
+                  cs pad:8px; border:2px solid rgb(0, 152, 158); radius:16px; gap:8px 0px; dir:column; jc:center; ai:center; bg:rgb(240, 255, 248)
+                  @350 box [24, 8328, 120, 120]  Δ gap:16px 16px 
+                  @500 box [24, 8161.9, 130, 130]  Δ gap:16px 16px 
+                  @860 box [24, 6961.8, 160, 160]   
+                  @1100 box [148.6, 5439.6, 160, 160]   
+                  #299 <p text _c193 theme-27951d2b> 
+                    » STEP01
+                    box [309.5, 5743.8, 60.9, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(0, 128, 134); ff:"Noto Sans JP"; fw:700; lh:25.6px; ls:0.32px; textAlign:left
+                    @350 box [57.2, 8344.8, 53.7, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                    @500 box [62.2, 8183.7, 53.7, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                    @860 box [77.2, 6990.6, 53.7, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                    @1100 box [198.1, 5467, 60.9, 25.6]   
+                  #300 <img img _c111> @src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-600x597_v-fs_fcb5d944-7db2-4e9f-9b8e-cbf3f4638766_small.webp' @alt='' @data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-600x597_v-fs_fcb5d944-7db2-4e9f-9b8e-cbf3f4638766.webp'
+                    box [304, 5777.3, 72, 71.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': '48px', 'width': '48px'}
+                    cs jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip
+                    @350 box [60, 8383.2, 48, 48]   
+                    @500 box [65, 8222.1, 48, 48]   
+                    @860 box [68, 7021, 72, 72]   
+                    @1100 box [192.6, 5500.6, 72, 71.6]   
+              #301 <div box _c81> 
+                box [460, 5758, 720, 76.8] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'min-width': '0px'}
+                cs gap:16px 0px; dir:column; jc:flex-start; ai:flex-start; ac:flex-start; grow:1; basis:0%
+                @350 box [160, 8312, 166, 152]  Δ gap:8px 16px 
+                @500 box [170, 8184.5, 306, 84.8]  Δ gap:8px 16px 
+                @860 box [224, 7006.6, 527.4, 70.4]   
+                @1100 box [348.6, 5482.8, 602.8, 73.6]   
+                #302 <p text _c157 theme-cbb0a73f> 
+                  » お問い合わせ
+                  box [460, 5758, 134.6, 35.2] auth {'max-width': '100%', 'flex': '3 1 0%', 'width': 'auto', 'height': 'auto', 'min-width': '0px'}
+                  cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+                  @350 box [160, 8312, 122.4, 32]  Δ grow:3; basis:0%; fs:20px; lh:32px; ls:0.4px 
+                  @500 box [170, 8184.5, 122.4, 32]  Δ grow:3; basis:0%; fs:20px; lh:32px; ls:0.4px 
+                  @860 box [224, 7006.6, 122.4, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+                  @1100 box [348.6, 5482.8, 122.4, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+                #303 <h3 text _c194 theme-77b8fe55> 
+                  » お問い合わせフォームより、ご相談ください。ご依頼内容やお悩みをお伺いします
+                  box [460, 5809.2, 602.8, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                  cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+                  @350 box [160, 8352, 166, 112]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                  @500 box [170, 8224.5, 306, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                  @860 box [224, 7054.6, 527.4, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                  @1100 box [348.6, 5530.8, 602.8, 25.6]   
+          #304 (repeat of previous sibling) texts=['STEP02', 'ヒアリング', '業務内容や現在の状況をヒアリングします。課題や必要なサポート内容を整理します'] attrs={} box=[260, 5900.4, 920, 160]
+          #313 (repeat of previous sibling) texts=['STEP03', 'ご提案', '最適なプランとお見積りをご案内します。内容をご確認いただき、ご契約へ進みます'] attrs={} box=[260, 6084.4, 920, 160]
+          #322 (repeat of previous sibling) texts=['STEP04', 'サポート開始', '担当スタッフが業務を開始します。運用状況を確認しながら継続的にサポートします'] attrs={} box=[260, 6268.4, 920, 160]
+    #331 <section box _c106> 
+      box [0, 6428.4, 1440, 536] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+      cs pad:160px 0px 0px 0px; dir:column; jc:flex-start; ai:center
+      @350 box [0, 8993.5, 350, 447.1]  Δ pad:72px 0px 0px 0px 
+      @500 box [0, 8777.9, 500, 460.6]  Δ pad:72px 0px 0px 0px 
+      @860 box [0, 7673.8, 860, 461]  Δ pad:72px 0px 0px 0px 
+      @1100 box [0, 6151.6, 1100, 545]  Δ pad:112px 0px 0px 0px 
+      #332 <img img _c116> @src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2393x109_v-frms_webp_6ca549a7-a1ef-455f-b3ec-7a6a7941c11a_regular.webp' @alt='' @data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2393x109_v-frms_webp_6ca549a7-a1ef-455f-b3ec-7a6a7941c11a.png'
+        box [0, 6588.4, 1440, 64.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '100%', 'aspect-ratio': 'auto 2393 / 109'}
+        cs jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 2393 / 109
+        @350 box [0, 9065.5, 350, 15.8]  Δ mar:0px 0px -2px 0px 
+        @500 box [0, 8849.9, 500, 22.5]  Δ mar:0px 0px -2px 0px 
+        @860 box [0, 7745.8, 860, 38.7]  Δ mar:0px 0px -2px 0px 
+        @1100 box [0, 6263.6, 1100, 49.5]  Δ mar:0px 0px -2px 0px 
+      #333 <div box _c82> 
+        box [0, 6653.2, 1440, 246.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+        cs pad:32px 80px 32px 80px; gap:24px 0px; dir:column; jc:center; ai:center; bg:rgb(0, 152, 158)
+        @350 box [0, 9079.2, 350, 345.6]  Δ pad:48px 20px 48px 20px 
+        @500 box [0, 8870.4, 500, 345.6]  Δ pad:48px 20px 48px 20px 
+        @860 box [0, 7782.5, 860, 313.6]  Δ pad:48px 24px 48px 24px 
+        @1100 box [0, 6311.1, 1100, 336]  Δ pad:48px 40px 48px 40px 
+        #334 <div box _c83> 
+          box [187.8, 6685.2, 1064.5, 102.4] auth {'max-width': '100%', 'flex': '0 0 auto'}
+          cs gap:16px 0px; dir:column; jc:center; ai:center
+          @350 box [20, 9127.2, 310, 97.6]  Δ gap:8px 0px 
+          @500 box [20, 8918.4, 460, 97.6]  Δ gap:8px 0px 
+          @860 box [24, 7830.5, 812, 137.6]   
+          @1100 box [40, 6359.1, 1020, 160]   
+          #335 <p text _c117> 
+            » 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円
+            box [187.8, 6685.2, 1064.5, 57.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:36px; fw:700; lh:57.6px; ls:0.72px; textAlign:left
+            @350 box [20, 9127.2, 310, 64]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [20, 8918.4, 460, 64]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [24, 7830.5, 812, 96]  Δ fs:30px; lh:48px; ls:0.6px 
+            @1100 box [40, 6359.1, 1020, 115.2]   
+            #336 <br > 
+              box [1252.2, 6687.2, 0, 52] auth {}
+              cs 
+              @350 box [306.6, 9160.2, 0, 29]   
+              @500 box [158.6, 8951.4, 0, 29]   
+              @860 box [139.6, 7880.5, 0, 44]   
+              @1100 box [176.3, 6418.7, 0, 52]   
+          #337 <p text _c118 theme-6490343d> 
+            » まずはお気軽にご相談ください
+            box [591.5, 6758.8, 257, 28.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:18px; fw:700; lh:28.8px; ls:0.36px; textAlign:left
+            @350 box [60.8, 9199.2, 228.5, 25.6]  Δ lh:25.6px; ls:0.32px; wordBreak:auto-phrase; textWrap:pretty −fs
+            @500 box [135.8, 8990.4, 228.5, 25.6]  Δ lh:25.6px; ls:0.32px; wordBreak:auto-phrase; textWrap:pretty −fs
+            @860 box [315.8, 7942.5, 228.5, 25.6]  Δ lh:25.6px; ls:0.32px −fs
+            @1100 box [421.5, 6490.3, 257, 28.8]   
+        #338 <div box _c119> 
+          box [308, 6811.5, 824, 56] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+          cs gap:16px 24px; jc:space-between; ai:flex-start; ac:flex-start
+          @350 box [20, 9248.8, 310, 128]  Δ gap:16px 16px; dir:column; jc:flex-start; ai:center −ac
+          @500 box [20, 9040, 460, 128]  Δ gap:16px 16px; dir:column; jc:flex-start; ai:center −ac
+          @860 box [130, 7992.1, 600, 56]  Δ gap:16px 16px; jc:center 
+          @1100 box [190, 6543.1, 720, 56]  Δ jc:space-around 
+          #339 <a box _c120> @href='/download'
+            box [308, 6811.5, 400, 56] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '350px', 'height': '56px', 'min-width': '0px'}
+            cs radius:16px; dir:column; jc:center; ai:center; grow:1; basis:0%; bg:rgb(253, 238, 49); boxShadow:rgba(7, 87, 86, 0.2) 3px 3px 3px 0px; color:rgb(51, 51, 51); cursor:pointer
+            @350 box [20, 9248.8, 310, 56]   −grow,basis
+            @500 box [75, 9040, 350, 56]   −grow,basis
+            @860 box [130, 7992.1, 292, 56]   
+            @1100 box [190, 6543.1, 348, 56]   
+            #340 <p text _c156 theme-5c860e2c> 
+              » 資料ダウンロード
+              box [436, 6827, 144, 25.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+              cs jc:flex-start; ai:center; color:rgb(7, 87, 86); ff:"Noto Sans JP"; fs:18px; fw:600; lh:25.2px; textAlign:left
+              @350 box [111, 9265.6, 128, 22.4]  Δ color:rgb(0, 152, 158); lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+              @500 box [186, 9056.8, 128, 22.4]  Δ color:rgb(0, 152, 158); lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+              @860 box [212, 8008.9, 128, 22.4]  Δ color:rgb(0, 152, 158); lh:22.4px −fs
+              @1100 box [292, 6558.5, 144, 25.2]   
+            #341 <div box _c121> 
+              box [667, 6827.5, 22, 22] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '22px', 'height': '22px'}
+              cs radius:32px; position:absolute; top:16px; right:19px; bottom:18px; left:359px; zIndex:1; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+              @350 box [289, 9264.8, 22, 22]  Δ left:269px 
+              @500 box [384, 9056, 22, 22]  Δ left:309px 
+              @860 box [381, 8008.1, 22, 22]  Δ left:251px 
+              @1100 box [497, 6559.1, 22, 22]  Δ left:307px 
+              #342 <span icon _c195 material-symbols-rounded> 
+                » navigate_next
+                box [670, 6830.5, 16, 16] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                cs jc:center; ai:center; color:rgb(7, 87, 86); ff:"Material Symbols Rounded"; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                @350 box [292, 9267.8, 16, 16]   
+                @500 box [387, 9059, 16, 16]   
+                @860 box [384, 8011.1, 16, 16]   
+                @1100 box [500, 6562.1, 16, 16]   
+          #343 <a box _c122> @href='/contact'
+            box [732, 6811.5, 400, 56] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '350px', 'height': '56px', 'min-width': '0px'}
+            cs radius:16px; dir:column; jc:center; ai:center; grow:1; basis:0%; bg:rgb(188, 237, 216); boxShadow:rgba(7, 87, 86, 0.2) 3px 3px 3px 0px; color:rgb(51, 51, 51); cursor:pointer
+            @350 box [20, 9320.8, 310, 56]   −grow,basis
+            @500 box [75, 9112, 350, 56]   −grow,basis
+            @860 box [438, 7992.1, 292, 56]   
+            @1100 box [562, 6543.1, 348, 56]   
+            #344 <p text _c196 theme-5c860e2c> 
+              » ご相談はこちら
+              box [869, 6827, 126, 25.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+              cs jc:flex-start; ai:center; color:rgb(7, 87, 86); ff:"Noto Sans JP"; fs:18px; fw:600; lh:25.2px; textAlign:left
+              @350 box [119, 9337.6, 112, 22.4]  Δ lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+              @500 box [194, 9128.8, 112, 22.4]  Δ lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+              @860 box [528, 8008.9, 112, 22.4]  Δ lh:22.4px −fs
+              @1100 box [673, 6558.5, 126, 25.2]   
+            #345 <div box _c123> 
+              box [1091, 6826.5, 22, 22] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '22px', 'height': '22px'}
+              cs radius:32px; position:absolute; top:15px; right:19px; bottom:19px; left:359px; zIndex:1; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+              @350 box [289, 9335.8, 22, 22]  Δ left:269px 
+              @500 box [384, 9127, 22, 22]  Δ left:309px 
+              @860 box [689, 8007.1, 22, 22]  Δ left:251px 
+              @1100 box [869, 6558.1, 22, 22]  Δ left:307px 
+              #346 <span icon _c197 material-symbols-rounded> 
+                » navigate_next
+                box [1094, 6829.5, 16, 16] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                cs jc:center; ai:center; color:rgb(7, 87, 86); ff:"Material Symbols Rounded"; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                @350 box [292, 9338.8, 16, 16]   
+                @500 box [387, 9130, 16, 16]   
+                @860 box [692, 8010.1, 16, 16]   
+                @1100 box [872, 6561.1, 16, 16]   
+      #347 <img img _c151> @src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2393x109_v-frms_webp_0efaec44-ca50-42a5-8dfe-d6f66a9bcf7f_regular.webp' @alt='' @data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2393x109_v-frms_webp_0efaec44-ca50-42a5-8dfe-d6f66a9bcf7f.png'
+        box [0, 6899.5, 1440, 64.8] auth {'max-width': '100%', 'flex': '0 0 auto', 'height': 'auto', 'width': '100%', 'aspect-ratio': 'auto 2393 / 109'}
+        cs jc:center; ai:center; overflow:clip; overflowX:clip; overflowY:clip; aspectRatio:auto 2393 / 109
+        @350 box [0, 9424.8, 350, 15.8]   
+        @500 box [0, 9216, 500, 22.5]   
+        @860 box [0, 8096.1, 860, 38.7]   
+        @1100 box [0, 6647.1, 1100, 49.5]   
+    #348 <section box _c124> @id='faq'
+      box [0, 6964.3, 1440, 827.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+      cs gap:40px 0px; dir:column; jc:flex-start; ai:center
+      @350 box [0, 9440.5, 350, 738.3]   
+      @500 box [0, 9238.5, 500, 658.3]   
+      @860 box [0, 8134.8, 860, 652]   
+      @1100 box [0, 6696.6, 1100, 760]   
+      #349 <div box _c125> 
+        box [180, 6964.3, 1080, 827.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '1080px'}
+        cs pad:160px 80px 128px 80px; gap:40px 0px; dir:column; jc:flex-start; ai:center
+        @350 box [0, 9440.5, 350, 738.3]  Δ pad:96px 24px 128px 24px 
+        @500 box [0, 9238.5, 500, 658.3]  Δ pad:96px 24px 128px 24px 
+        @860 box [0, 8134.8, 860, 652]  Δ pad:96px 24px 128px 24px 
+        @1100 box [10, 6696.6, 1080, 760]  Δ pad:96px 40px 128px 40px 
+        #350 <div box _c44> 
+          box [637.5, 7124.3, 165, 115.2] auth {'max-width': '100%', 'flex': '0 0 auto'}
+          cs gap:0px 0px; dir:column; jc:flex-start; ai:center
+          @350 box [113.8, 9536.5, 122.4, 72]   
+          @500 box [188.8, 9334.5, 122.4, 72]   
+          @860 box [356, 8230.8, 148, 104]   
+          @1100 box [467.5, 6792.6, 165, 112]   
+          #351 <p text _c95 theme-d2b9404c> @aria-hidden='true'
+            » FAQ
+            box [637.5, 7124.3, 165, 80] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(0, 152, 158); ff:"Josefin Sans"; fs:80px; fw:700; lh:80px; textAlign:left
+            @350 box [133.5, 9536.5, 83, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [208.5, 9334.5, 83, 40]  Δ fs:40px; lh:40px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [356, 8230.8, 148, 72]  Δ fs:72px; lh:72px 
+            @1100 box [467.5, 6792.6, 165, 80]   
+          #352 <h2 text _c174 theme-cbb0a73f> 
+            » よくある質問
+            box [652.7, 7204.3, 134.6, 35.2] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:22px; fw:700; lh:35.2px; ls:0.44px; textAlign:left
+            @350 box [113.8, 9576.5, 122.4, 32]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [188.8, 9374.5, 122.4, 32]  Δ fs:20px; lh:32px; ls:0.4px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [368.8, 8302.8, 122.4, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+            @1100 box [488.8, 6872.6, 122.4, 32]  Δ fs:20px; lh:32px; ls:0.4px 
+        #353 <ul box _c126> 
+          box [260, 7279.5, 920, 384] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+          cs gap:24px 0px; dir:column; ai:center
+          @350 box [24, 9648.5, 302, 402.3]  Δ gap:16px 0px 
+          @500 box [24, 9446.5, 452, 322.3]  Δ gap:16px 0px 
+          @860 box [24, 8374.8, 812, 284]  Δ gap:16px 0px 
+          @1100 box [50, 6944.6, 1000, 384]   
+          #354 <li box _c127> 
+            box [260, 7279.5, 920, 78] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+            cs gap:24px 0px; dir:column; jc:flex-start; ai:center
+            @350 box [24, 9648.5, 302, 94.2]  Δ gap:16px 0px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [24, 9446.5, 452, 71.8]  Δ gap:16px 0px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [24, 8374.8, 812, 59]  Δ gap:16px 0px 
+            @1100 box [50, 6944.6, 1000, 78]   
+            #355 <sd-toggle _c130> 
+              box [260, 7279.5, 920, 78] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+              cs display:flex; position:relative; top:0px; right:0px; bottom:0px; left:0px; zIndex:0; dir:column; jc:flex-start; ai:flex-start; ac:flex-start; shrink:0; bg:rgb(255, 255, 255); boxSizing:border-box; trans:all+g 1e-05s cubic-bezier(0.4, 0.4, 0, 1)
+              @350 box [24, 9648.5, 302, 94.2]   
+              @500 box [24, 9446.5, 452, 71.8]   
+              @860 box [24, 8374.8, 812, 59]   
+              @1100 box [50, 6944.6, 1000, 78]   
+              #356 <button box _c128> @type='button'
+                box [260, 7279.5, 920, 80] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+                cs pad:16px 12px 16px 12px; radius:4px; gap:0px 0px; jc:space-between; ai:center; bg:rgb(188, 237, 216); ff:Arial; lh:normal; textAlign:center; cursor:pointer; pointerEvents:all; trans:all+g 1e-05s cubic-bezier(0.4, 0.4, 0, 1)
+                @350 box [24, 9648.5, 302, 99.2]  Δ radius:8px; gap:8px 8px 
+                @500 box [24, 9446.5, 452, 76.8]  Δ radius:8px; gap:8px 8px 
+                @860 box [24, 8374.8, 812, 64]  Δ radius:8px 
+                @1100 box [50, 6944.6, 1000, 80]   
+                #357 <div box _c129> 
+                  box [272, 7295.5, 872, 48] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'min-width': '0px'}
+                  cs gap:16px 16px; jc:flex-start; ai:center; grow:1; basis:0%; trans:all+g 1e-05s cubic-bezier(0.4, 0.4, 0, 1)
+                  @350 box [36, 9664.5, 246, 67.2]   
+                  @500 box [36, 9462.5, 396, 44.8]   
+                  @860 box [36, 8390.8, 764, 32]   
+                  @1100 box [62, 6960.6, 952, 48]   
+                  #358 <div box _c132> 
+                    box [272, 7295.5, 48, 48] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '32px', 'height': '32px'}
+                    cs radius:120px; dir:column; jc:center; ai:center; bg:rgb(253, 238, 49); trans:all+g 1e-05s cubic-bezier(0.4, 0.4, 0, 1)
+                    @350 box [36, 9682.1, 32, 32]   
+                    @500 box [36, 9468.9, 32, 32]   
+                    @860 box [36, 8390.8, 32, 32]   
+                    @1100 box [62, 6960.6, 48, 48]   
+                    #359 <span icon _c198 fa-solid fa-question> 
+                      box [288.5, 7307.5, 15, 24] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                      cs jc:center; ai:center; color:rgb(0, 128, 134); ff:"Font Awesome 6 Free"; fs:24px; fw:900; lh:24px; trans:all+g 1e-05s cubic-bezier(0.4, 0.4, 0, 1)
+                      ::before {'content': '"?"', 'bg': 'rgba(0, 0, 0, 0)', 'bgi': 'none', 'w': '15px', 'h': '24px', 'pos': 'static', 'color': 'rgb(0, 128, 134)', 'font': '"Font Awesome 6 Free" 24px 900'}
+                      @350 box [46, 9689.1, 12, 18]  Δ fs:18px; lh:18px 
+                      @500 box [46, 9475.9, 12, 18]  Δ fs:18px; lh:18px 
+                      @860 box [46, 8397.8, 12, 18]  Δ fs:18px; lh:18px 
+                      @1100 box [78.5, 6972.6, 15, 24]   
+                  #360 <p text _c133 theme-27951d2b> 
+                    » 月額料金以外に、後から追加費用がかかることはありますか？
+                    box [336, 7306.7, 457, 25.6] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'height': 'auto', 'min-width': '0px'}
+                    cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fw:700; lh:25.6px; ls:0.32px; textAlign:left; trans:all+g 1e-05s cubic-bezier(0.4, 0.4, 0, 1)
+                    @350 box [84, 9664.5, 198, 67.2]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                    @500 box [84, 9462.5, 348, 44.8]  Δ grow:1; basis:0%; fs:14px; lh:22.4px; ls:0.28px 
+                    @860 box [84, 8395.5, 399.8, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                    @1100 box [126, 6971.8, 457, 25.6]   
+                #361 <span icon _c131 material-icons> @aria-hidden='true'
+                  » arrow_drop_up
+                  box [1144, 7307.5, 24, 24] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                  cs jc:center; ai:center; transform:matrix(-1, 0, 0, -1, 0, 0); color:rgb(0, 128, 134); ff:"Material Icons"; fs:24px; lh:24px; whiteSpace:nowrap; textWrap:nowrap; trans:all+g 1e-05s cubic-bezier(0.4, 0.4, 0, 1)
+                  @350 box [290, 9686.1, 24, 24]  Δ textWrap:nowrap pretty 
+                  @500 box [440, 9472.9, 24, 24]  Δ textWrap:nowrap pretty 
+                  @860 box [800, 8394.8, 24, 24]   
+                  @1100 box [1014, 6972.6, 24, 24]   
+              #362 <div box _c134> @id='uid-d887de8da1b8f556f2a043a8aa428a8e' @aria-hidden='true'
+                box [260, 7357.5, 920, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '0px'}
+                cs mar:-2px 0px 0px 0px; dir:column; jc:flex-start; ai:center; overflow:hidden; overflowX:hidden; overflowY:hidden; trans:all+g 1e-05s cubic-bezier(0.4, 0.4, 0, 1)
+                @350 box [24, 9742.7, 302, 0]  Δ mar:-5px 0px 0px 0px 
+                @500 box [24, 9518.3, 452, 0]  Δ mar:-5px 0px 0px 0px 
+                @860 box [24, 8433.8, 812, 0]  Δ mar:-5px 0px 0px 0px 
+                @1100 box [50, 7022.6, 1000, 0]   
+                #363 <div box _c145> 
+                  box [260, 7357.5, 920, 101] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+                  cs pad:24px 32px 24px 32px; border:0px 2px 2px 2px solid rgb(225, 225, 225); radius:0px 0px 20px 20px; dir:column; jc:center; ai:flex-start; ac:flex-start; trans:all+g 1e-05s cubic-bezier(0.4, 0.4, 0, 1)
+                  @350 box [24, 9742.7, 302, 198.7]  Δ pad:20px 16px 20px 16px 
+                  @500 box [24, 9518.3, 452, 154]  Δ pad:20px 16px 20px 16px 
+                  @860 box [24, 8433.8, 812, 93]  Δ pad:20px 16px 20px 16px 
+                  @1100 box [50, 7022.6, 1000, 101]   
+                  #364 <p text _c152 theme-77b8fe55> 
+                    » いいえ、原則ございません。制作費から日々のテキスト・画像更新、サーバー・ドメインの保守管理まで月額料金にすべて含まれております。大幅なページ追加や特殊なシステム開発をご希望の場合のみ、事前にお見積りをご提示いたしますのでご安心ください。
+                    box [294, 7381.5, 852, 51] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                    cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left; trans:all+g 1e-05s cubic-bezier(0.4, 0.4, 0, 1)
+                    @350 box [42, 9762.7, 266, 156.7]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                    @500 box [42, 9538.3, 416, 112]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                    @860 box [42, 8453.8, 776, 51]  Δ fs:14px; lh:22.4px; ls:0.28px 
+                    @1100 box [84, 7046.6, 932, 51]   
+          #365 (repeat of previous sibling) texts=['Webの知識がなく、写真や文章も用意できていませんが大丈夫ですか？', 'arrow_drop_up', 'もちろん大丈夫です。専門知識は一切不要です。ヒアリングでお伺いした内容をもとに、構成案や掲載する文章の作成からデザインまでプロがまるっと代行いたします。お持ちの写真がない場合も、貴社のイメージに合う素材をご提案いたします。'] attrs={} box=[260, 7381.5, 920, 78]
+          #376 (repeat of previous sibling) texts=['公開後の修正や更新は、どのように依頼すればよいですか？', 'arrow_drop_up', 'チャットやメールで「ここの文章を変えたい」「新しい写真を載せたい」とご連絡いただくだけで完了します。面倒な操作や管理画面の習得は必要なく、ご連絡をいただいてから迅速にプロが反映作業を行います。'] attrs={} box=[260, 7483.5, 920, 78]
+          #387 (repeat of previous sibling) texts=['最低契約期間や解約時の縛りはありますか？', 'arrow_drop_up', '初期費用を大幅に抑えてご提供しているため、12ヶ月間の最低契約期間を設けております（※期間はご契約条件に合わせてご記入ください）。期間満了後は1ヶ月単位でいつでもご解約いただけますので、まずはスモールスタートで始めたい企業様にも安心です。'] attrs={} box=[260, 7585.5, 920, 78]
+  #398 <footer box _c147> 
+    box [0, 7791.5, 1440, 343.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+    cs radius:48px 48px 0px 0px; zIndex:1; dir:column; jc:flex-start; ai:center; bg:rgb(225, 225, 225)
+    @350 box [0, 10178.8, 350, 619]  Δ radius:40px 40px 0px 0px 
+    @500 box [0, 9896.9, 500, 596.6]  Δ radius:40px 40px 0px 0px 
+    @860 box [0, 8786.8, 860, 436.6]   
+    @1100 box [0, 7456.6, 1100, 343.4]   
+    #399 <div box _c135> 
+      box [80, 7791.5, 1280, 343.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '1280px', 'height': 'auto'}
+      cs pad:56px 40px 32px 40px; gap:0px 0px; dir:column; jc:flex-start; ai:center; ac:space-between
+      @350 box [0, 10178.8, 350, 619]  Δ pad:56px 24px 24px 24px 
+      @500 box [0, 9896.9, 500, 596.6]  Δ pad:56px 24px 24px 24px 
+      @860 box [0, 8786.8, 860, 436.6]  Δ pad:56px 24px 24px 24px 
+      @1100 box [0, 7456.6, 1100, 343.4]   
+      #400 <div box _c136> 
+        box [120, 7847.5, 1200, 216] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+        cs pad:0px 0px 32px 0px; gap:0px 0px; jc:space-between; ai:flex-start; ac:flex-start
+        @350 box [24, 10234.8, 302, 502.8]  Δ gap:48px 48px; dir:column 
+        @500 box [24, 9952.9, 452, 480.4]  Δ gap:48px 48px; dir:column 
+        @860 box [24, 8842.8, 812, 320.4]  Δ gap:48px 48px; dir:column 
+        @1100 box [40, 7512.6, 1020, 216]   
+        #401 <a box _c137> @href='/'
+          box [120, 7847.5, 466.9, 65.6] auth {'max-width': '100%', 'flex': '0 0 auto'}
+          cs gap:4px 16px; dir:column; jc:center; ai:flex-start; ac:flex-start; color:rgb(51, 51, 51); cursor:pointer
+          @350 box [24, 10234.8, 302, 78.8]   
+          @500 box [24, 9952.9, 407.5, 56.4]   
+          @860 box [24, 8842.8, 407.5, 56.4]   
+          @1100 box [40, 7512.6, 466.9, 65.6]   
+          #402 <p text _c149> 
+            » KOMIKOMI
+            box [120, 7847.5, 182, 36] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(7, 87, 86); ff:Raleway; fs:36px; fw:800; lh:36px; textAlign:left
+            @350 box [24, 10234.8, 154, 30]  Δ fs:30px; lh:30px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [24, 9952.9, 154, 30]  Δ fs:30px; lh:30px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [24, 8842.8, 154, 30]  Δ fs:30px; lh:30px 
+            @1100 box [40, 7512.6, 182, 36]   
+          #403 <p text _c199 theme-77b8fe55> 
+            » 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円
+            box [120, 7887.5, 466.9, 25.6] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+            cs jc:flex-start; ai:center; color:rgb(7, 87, 86); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left
+            @350 box [24, 10268.8, 302, 44.8]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [24, 9986.9, 407.5, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px; wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [24, 8876.8, 407.5, 22.4]  Δ fs:14px; lh:22.4px; ls:0.28px 
+            @1100 box [40, 7552.6, 466.9, 25.6]   
+        #404 <div box _c138> 
+          box [889, 7847.5, 431, 184] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+          cs gap:40px 40px; jc:space-between; ai:flex-start; ac:flex-start
+          @350 box [24, 10361.6, 302, 344]  Δ gap:32px 32px; dir:column 
+          @500 box [24, 10057.3, 452, 344]  Δ gap:32px 32px; dir:column 
+          @860 box [24, 8947.1, 474, 184]  Δ gap:32px 32px 
+          @1100 box [629, 7512.6, 431, 184]   
+          #405 <div box _c139> 
+            box [889, 7847.5, 211, 184] auth {'max-width': '100%', 'flex': '0 0 auto'}
+            cs gap:136px 136px; jc:space-between; ai:flex-start; ac:flex-start
+            @350 box [24, 10361.6, 107, 184]  Δ gap:32px 32px 
+            @500 box [24, 10057.3, 131, 184]  Δ gap:56px 56px 
+            @860 box [24, 8947.1, 131, 184]  Δ gap:56px 56px 
+            @1100 box [629, 7512.6, 211, 184]   
+            #406 <ul box _c140> 
+              box [889, 7847.5, 75, 184] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto'}
+              cs gap:16px 0px; dir:column; jc:flex-start; ai:flex-start; ac:flex-start
+              @350 box [24, 10361.6, 75, 184]   
+              @500 box [24, 10057.3, 75, 184]   
+              @860 box [24, 8947.1, 75, 184]   
+              @1100 box [629, 7512.6, 75, 184]   
+              #407 <li box _c200> 
+                box [889, 7847.5, 75, 24] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+                cs dir:column; jc:center; ai:center
+                @350 box [24, 10361.6, 75, 24]  Δ wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [24, 10057.3, 75, 24]  Δ wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [24, 8947.1, 75, 24]   
+                @1100 box [629, 7512.6, 30, 24]   
+                #408 <a text _c201 theme-5e85f308> @href='/#support'
+                  » 内容
+                  box [889, 7847.5, 75, 24] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+                  cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:15px; fw:700; lh:24px; textAlign:left; cursor:pointer
+                  @350 box [24, 10361.6, 75, 24]   
+                  @500 box [24, 10057.3, 75, 24]   
+                  @860 box [24, 8947.1, 75, 24]   
+                  @1100 box [629, 7512.6, 30, 24]   
+              #409 (repeat of previous sibling) texts=['特徴'] attrs={} box=[889, 7887.5, 75, 24]
+              #411 (repeat of previous sibling) texts=['料金'] attrs={} box=[889, 7927.5, 75, 24]
+              #413 (repeat of previous sibling) texts=['支援の流れ'] attrs={} box=[889, 7967.5, 75, 24]
+              #415 (repeat of previous sibling) texts=['FAQ'] attrs={} box=[889, 8007.5, 75, 24]
+            #417 <div box _c141> 
+              box [1100, 7847.5, 0, 0] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'min-width': '0px'}
+              cs gap:16px 16px; dir:column; jc:space-between; ai:flex-start; ac:flex-start
+              @350 box [131, 10361.6, 0, 0]  Δ grow:1; basis:0% 
+              @500 box [155, 10057.3, 0, 0]  Δ grow:1; basis:0% 
+              @860 box [155, 8947.1, 0, 0]  Δ grow:1; basis:0% 
+              @1100 box [840, 7512.6, 0, 0]   
+          #418 <div box _c142> 
+            box [1140, 7847.5, 180, 128] auth {'max-width': '100%', 'flex': '0 0 auto'}
+            cs gap:16px 16px; dir:column; jc:space-between; ai:center
+            @350 box [24, 10577.6, 180, 128]   
+            @500 box [24, 10273.3, 180, 128]   
+            @860 box [318, 8947.1, 180, 128]   
+            @1100 box [880, 7512.6, 180, 128]   
+            #419 <a box _c143> @href='/download'
+              box [1140, 7847.5, 180, 56] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '180px', 'height': '56px'}
+              cs pad:14px 22px 14px 22px; radius:16px; dir:column; jc:center; ai:center; bg:rgb(253, 238, 49); boxShadow:rgba(0, 0, 0, 0.1) 1px 1px 4px 0px; translate:0px; color:rgb(51, 51, 51); cursor:pointer
+              @350 box [24, 10577.6, 180, 56]  Δ pad:14px 8px 14px 8px 
+              @500 box [24, 10273.3, 180, 56]  Δ pad:14px 8px 14px 8px 
+              @860 box [318, 8947.1, 180, 56]   
+              @1100 box [880, 7512.6, 180, 56]   
+              #420 <p text _c202 theme-5e85f308> 
+                » 資料ダウンロード
+                box [1170, 7863.5, 120, 24] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(7, 87, 86); ff:"Noto Sans JP"; fs:15px; fw:700; lh:24px; textAlign:left
+                @350 box [54, 10593.6, 120, 24]  Δ wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [54, 10289.3, 120, 24]  Δ wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [348, 8963.1, 120, 24]   
+                @1100 box [910, 7528.6, 120, 24]   
+            #421 <a box _c144> @href='/contact'
+              box [1140, 7919.5, 180, 56] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '180px', 'height': '56px'}
+              cs pad:14px 24px 14px 24px; radius:16px; dir:column; jc:center; ai:center; bg:rgb(0, 128, 134); boxShadow:rgba(0, 0, 0, 0.1) 1px 1px 4px 0px; color:rgb(51, 51, 51); cursor:pointer
+              @350 box [24, 10649.6, 180, 56]  Δ pad:14px 16px 14px 16px 
+              @500 box [24, 10345.3, 180, 56]  Δ pad:14px 16px 14px 16px 
+              @860 box [318, 9019.1, 180, 56]   
+              @1100 box [880, 7584.6, 180, 56]   
+              #422 <p text _c148 theme-5e85f308> 
+                » お問い合わせ
+                box [1185, 7935.5, 90, 24] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+                cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:15px; fw:700; lh:24px; textAlign:left
+                @350 box [69, 10665.6, 90, 24]  Δ wordBreak:auto-phrase; textWrap:pretty 
+                @500 box [69, 10361.3, 90, 24]  Δ wordBreak:auto-phrase; textWrap:pretty 
+                @860 box [363, 9035.1, 90, 24]   
+                @1100 box [925, 7600.6, 90, 24]   
+      #423 <div box _c146> 
+        box [120, 8063.5, 1200, 39.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+        cs pad:16px 0px 0px 0px; border:1px 0px 0px 0px solid rgb(85, 85, 85); dir:column; jc:center; ai:center
+        @350 box [24, 10737.6, 302, 36.2]   
+        @500 box [24, 10433.3, 452, 36.2]   
+        @860 box [24, 9163.1, 812, 36.2]   
+        @1100 box [40, 7728.6, 1020, 39.4]   
+        #424 <p text _c150> 
+          » ©︎ 2026 KOMIKOMI
+          box [657.9, 8080.5, 124.2, 22.4] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+          cs jc:flex-start; ai:center; color:rgb(85, 85, 85); ff:"Noto Sans JP"; fs:14px; lh:22.4px; ls:0.28px; textAlign:left
+          @350 box [119.2, 10754.6, 111.6, 19.2]  Δ fs:12px; lh:19.2px; ls:0.24px; wordBreak:auto-phrase; textWrap:pretty 
+          @500 box [194.2, 10450.3, 111.6, 19.2]  Δ fs:12px; lh:19.2px; ls:0.24px; wordBreak:auto-phrase; textWrap:pretty 
+          @860 box [374.2, 9180.1, 111.6, 19.2]  Δ fs:12px; lh:19.2px; ls:0.24px 
+          @1100 box [487.9, 7745.6, 124.2, 22.4]   
+#425 <dialog _c203> @id='sd-modal-bc7111c9022163af'
+  box [0, 0, 0, 0] auth {'width': '100%', 'height': '100%', 'max-width': 'none', 'max-height': 'none'}
+  cs display:none; position:fixed; right:0px; left:0px; color:rgb(0, 0, 0); ff:sans-serif; fs:16px; fw:400; lh:16px; ls:normal; textAlign:start; boxSizing:border-box
+  @350 box [0, 0, 0, 0]   
+  @500 box [0, 0, 0, 0]   
+  @860 box [0, 0, 0, 0]   
+  @1100 box [0, 0, 0, 0]   
+  #426 <div _c3> 
+    box [0, 0, 0, 0] auth {}
+    cs position:absolute; top:0px; right:0px; bottom:0px; left:0px; zIndex:0; bg:rgba(0, 0, 0, 0.16); pointerEvents:none
+    @350 box [0, 0, 0, 0]   
+    @500 box [0, 0, 0, 0]   
+    @860 box [0, 0, 0, 0]   
+    @1100 box [0, 0, 0, 0]   
+  #427 <div _c7> 
+    box [0, 0, 0, 0] auth {'width': '100%', 'height': '100%'}
+    cs display:flex; position:relative; zIndex:1; dir:column; jc:flex-start; ai:flex-end; ac:flex-end; filter:blur(0px); pointerEvents:none; boxSizing:border-box
+    @350 box [0, 0, 0, 0]   
+    @500 box [0, 0, 0, 0]   
+    @860 box [0, 0, 0, 0]   
+    @1100 box [0, 0, 0, 0]   
+    #428 <header box _c204> 
+      box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+      cs position:fixed; zIndex:2; jc:space-between; ai:center
+      @350 box [0, 0, 0, 0]   
+      @500 box [0, 0, 0, 0]   
+      @860 box [0, 0, 0, 0]   
+      @1100 box [0, 0, 0, 0]   
+      #429 <header box _c104> 
+        box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '50px'}
+        cs pad:0px 0px 0px 24px; jc:flex-end; ai:center
+        @350 box [0, 0, 0, 0]  Δ ai:flex-start; ac:flex-start 
+        @500 box [0, 0, 0, 0]  Δ ai:flex-start; ac:flex-start 
+        @860 box [0, 0, 0, 0]  Δ ai:flex-start; ac:flex-start 
+        @1100 box [0, 0, 0, 0]   
+        #430 <button box _c107> @type='button'
+          box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '50px', 'height': '50px'}
+          cs radius:0px 0px 0px 24px; dir:column; jc:center; ai:center; bg:rgb(0, 128, 134); ff:Arial; lh:normal; textAlign:center; cursor:pointer; pointerEvents:all
+          @350 box [0, 0, 0, 0]  Δ radius:0px 0px 0px 16px 
+          @500 box [0, 0, 0, 0]  Δ radius:0px 0px 0px 16px 
+          @860 box [0, 0, 0, 0]  Δ radius:0px 0px 0px 16px 
+          @1100 box [0, 0, 0, 0]   
+          #431 <span icon _c205 material-symbols-rounded> 
+            » close
+            box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto'}
+            cs jc:center; ai:center; color:rgb(255, 255, 255); ff:"Material Symbols Rounded"; fs:40px; lh:40px; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+            @350 box [0, 0, 0, 0]  Δ fs:30px; lh:30px 
+            @500 box [0, 0, 0, 0]  Δ fs:30px; lh:30px 
+            @860 box [0, 0, 0, 0]  Δ fs:30px; lh:30px 
+            @1100 box [0, 0, 0, 0]   
+    #432 <div box _c105> 
+      box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '600px'}
+      cs pad:72px 24px 48px 24px; radius:0px 0px 0px 24px; dir:column; jc:flex-start; ai:center; bg:rgb(255, 255, 255); boxShadow:rgba(0, 0, 0, 0.2) 0px 6px 15px 0px; overflow:hidden auto; overflowX:hidden; overflowY:auto
+      @350 box [0, 0, 0, 0]  Δ pad:64px 24px 48px 24px −radius
+      @500 box [0, 0, 0, 0]  Δ pad:64px 24px 48px 24px −radius
+      @860 box [0, 0, 0, 0]  Δ pad:64px 24px 48px 24px 
+      @1100 box [0, 0, 0, 0]   
+      #433 <div box _c206> 
+        box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+        cs dir:column; jc:center; ai:center
+        @350 box [0, 0, 0, 0]   
+        @500 box [0, 0, 0, 0]   
+        @860 box [0, 0, 0, 0]   
+        @1100 box [0, 0, 0, 0]   
+        #434 <ul box _c8> 
+          box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+          cs gap:0px 0px; dir:column; jc:flex-end; ai:center
+          @350 box [0, 0, 0, 0]   
+          @500 box [0, 0, 0, 0]   
+          @860 box [0, 0, 0, 0]   
+          @1100 box [0, 0, 0, 0]   
+          #435 <li box _c207> 
+            box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%'}
+            cs border:0px 0px 1px 0px solid rgb(225, 225, 225); jc:space-between; ai:center
+            @350 box [0, 0, 0, 0]  Δ wordBreak:auto-phrase; textWrap:pretty 
+            @500 box [0, 0, 0, 0]  Δ wordBreak:auto-phrase; textWrap:pretty 
+            @860 box [0, 0, 0, 0]   
+            @1100 box [0, 0, 0, 0]   
+            #436 <a text _c84 theme-77b8fe55> @href='/#support'
+              » 内容
+              box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '1 1 0%', 'width': 'auto', 'height': 'auto', 'min-width': '0px'}
+              cs pad:16px 0px 16px 8px; jc:flex-start; ai:center; grow:1; basis:0%; color:rgb(85, 85, 85); ff:"Noto Sans JP"; lh:25.6px; ls:0.32px; textAlign:left; cursor:pointer
+              @350 box [0, 0, 0, 0]  Δ fs:14px; lh:22.4px; ls:0.28px 
+              @500 box [0, 0, 0, 0]  Δ fs:14px; lh:22.4px; ls:0.28px 
+              @860 box [0, 0, 0, 0]  Δ fs:14px; lh:22.4px; ls:0.28px 
+              @1100 box [0, 0, 0, 0]   
+            #437 <span icon _c98 material-symbols-rounded> 
+              » navigate_next
+              box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto'}
+              cs jc:center; ai:center; color:rgb(85, 85, 85); ff:"Material Symbols Rounded"; fs:20px; lh:20px; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+              @350 box [0, 0, 0, 0]  Δ textWrap:nowrap pretty 
+              @500 box [0, 0, 0, 0]  Δ textWrap:nowrap pretty 
+              @860 box [0, 0, 0, 0]   
+              @1100 box [0, 0, 0, 0]   
+          #438 (repeat of previous sibling) texts=['特徴', 'navigate_next'] attrs={} box=[0, 0, 0, 0]
+          #441 (repeat of previous sibling) texts=['料金', 'navigate_next'] attrs={} box=[0, 0, 0, 0]
+          #444 (repeat of previous sibling) texts=['支援の流れ', 'navigate_next'] attrs={} box=[0, 0, 0, 0]
+          #447 (repeat of previous sibling) texts=['FAQ', 'navigate_next'] attrs={} box=[0, 0, 0, 0]
+        #450 <div box _c9> 
+          box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': 'auto'}
+          cs pad:24px 0px 0px 0px; gap:24px 0px; dir:column; jc:center; ai:center
+          @350 box [0, 0, 0, 0]   
+          @500 box [0, 0, 0, 0]   
+          @860 box [0, 0, 0, 0]   
+          @1100 box [0, 0, 0, 0]   
+          #451 <a box _c208> @href='/contact'
+            box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '70px'}
+            cs radius:16px; dir:column; jc:center; ai:center; bg:rgb(0, 128, 134); color:rgb(51, 51, 51); cursor:pointer
+            @350 box [0, 0, 0, 0]   
+            @500 box [0, 0, 0, 0]   
+            @860 box [0, 0, 0, 0]   
+            @1100 box [0, 0, 0, 0]   
+            #452 <div box _c209> 
+              box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '22px', 'height': '22px'}
+              cs radius:32px; position:absolute; top:22px; right:19px; zIndex:1; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+              @350 box [0, 0, 0, 0]   
+              @500 box [0, 0, 0, 0]   
+              @860 box [0, 0, 0, 0]   
+              @1100 box [0, 0, 0, 0]   
+              #453 <span icon _c210 material-symbols-rounded> 
+                » navigate_next
+                box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                cs jc:center; ai:center; color:rgb(0, 128, 134); ff:"Material Symbols Rounded"; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                @350 box [0, 0, 0, 0]   
+                @500 box [0, 0, 0, 0]   
+                @860 box [0, 0, 0, 0]   
+                @1100 box [0, 0, 0, 0]   
+            #454 <p text _c211 theme-5c860e2c> 
+              » お問い合わせ
+              box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+              cs jc:flex-start; ai:center; color:rgb(255, 255, 255); ff:"Noto Sans JP"; fs:18px; fw:600; lh:25.2px; textAlign:left
+              @350 box [0, 0, 0, 0]  Δ lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+              @500 box [0, 0, 0, 0]  Δ lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+              @860 box [0, 0, 0, 0]  Δ lh:22.4px −fs
+              @1100 box [0, 0, 0, 0]   
+              #455 <br > 
+                box [0, 0, 0, 0] auth {}
+                cs 
+                @350 box [0, 0, 0, 0]   
+                @500 box [0, 0, 0, 0]   
+                @860 box [0, 0, 0, 0]   
+                @1100 box [0, 0, 0, 0]   
+          #456 <a box _c212> @href='/download'
+            box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '100%', 'height': '70px'}
+            cs radius:16px; dir:column; jc:center; ai:center; bg:rgb(253, 238, 49); color:rgb(51, 51, 51); cursor:pointer
+            @350 box [0, 0, 0, 0]   
+            @500 box [0, 0, 0, 0]   
+            @860 box [0, 0, 0, 0]   
+            @1100 box [0, 0, 0, 0]   
+            #457 <div box _c213> 
+              box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': '22px', 'height': '22px'}
+              cs radius:32px; position:absolute; top:22px; right:19px; zIndex:1; dir:column; jc:center; ai:center; bg:rgb(255, 255, 255)
+              @350 box [0, 0, 0, 0]   
+              @500 box [0, 0, 0, 0]   
+              @860 box [0, 0, 0, 0]   
+              @1100 box [0, 0, 0, 0]   
+              #458 <span icon _c214 material-symbols-rounded> 
+                » navigate_next
+                box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto'}
+                cs jc:center; ai:center; color:rgb(7, 87, 86); ff:"Material Symbols Rounded"; whiteSpace:nowrap; textWrap:nowrap; fontVariationSettings:"FILL" 0, "wght" 400
+                @350 box [0, 0, 0, 0]   
+                @500 box [0, 0, 0, 0]   
+                @860 box [0, 0, 0, 0]   
+                @1100 box [0, 0, 0, 0]   
+            #459 <p text _c215 theme-5c860e2c> 
+              » 資料ダウンロード
+              box [0, 0, 0, 0] auth {'max-width': '100%', 'flex': '0 0 auto', 'width': 'auto', 'height': 'auto'}
+              cs jc:flex-start; ai:center; color:rgb(7, 87, 86); ff:"Noto Sans JP"; fs:18px; fw:600; lh:25.2px; textAlign:left
+              @350 box [0, 0, 0, 0]  Δ lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+              @500 box [0, 0, 0, 0]  Δ lh:22.4px; wordBreak:auto-phrase; textWrap:pretty −fs
+              @860 box [0, 0, 0, 0]  Δ lh:22.4px −fs
+              @1100 box [0, 0, 0, 0]   
+              #460 <br > 
+                box [0, 0, 0, 0] auth {}
+                cs 
+                @350 box [0, 0, 0, 0]   
+                @500 box [0, 0, 0, 0]   
+                @860 box [0, 0, 0, 0]   
+                @1100 box [0, 0, 0, 0]   
+#461 <svg > @width='180' @height='14'
+  » |||||||||||||||||||
+  box [0, 0, 0, 0] auth {}
+  cs display:none; overflow:hidden; overflowX:hidden; overflowY:hidden; color:rgb(51, 51, 51); ff:sans-serif; fs:16px; fw:400; lh:16px; ls:normal; textAlign:start; cursor:pointer
+  @350 box [0, 0, 0, 0]   
+  @500 box [0, 0, 0, 0]   
+  @860 box [0, 0, 0, 0]   
+  @1100 box [0, 0, 0, 0]   
+#462 (repeat of previous sibling) texts=['|||||||||||'] attrs={'@width': '75', '@height': '11'} box=[24.5, 864.5, 75, 11]

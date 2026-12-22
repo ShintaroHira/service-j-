@@ -1,0 +1,977 @@
+{
+ "/@390": {
+  "pageHeight": 10570,
+  "screens": 12.5,
+  "fontSizes": {
+   "12": 1,
+   "13": 1,
+   "14": 46,
+   "15": 9,
+   "16": 16,
+   "17": 1,
+   "18": 11,
+   "20": 19,
+   "21": 2,
+   "30": 3,
+   "32": 3,
+   "56": 1
+  },
+  "small": [],
+  "lowContrast": [],
+  "taps": [
+   "154x30 a \"KOMIKOMI\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 124,
+     "bottom": 175,
+     "inFirstScreen": true
+    },
+    {
+     "t": "KOMIKOMIは、初期費用を抑えたプロ品質のホームページ制",
+     "top": 2077,
+     "bottom": 2211,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作会社に依頼すると数十万円かかる初期費用を大幅に抑え、月額",
+     "top": 5012,
+     "bottom": 5168,
+     "inFirstScreen": false
+    },
+    {
+     "t": "月額9,800円〜の維持管理・更新サポート",
+     "top": 7169,
+     "bottom": 7191,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 8943,
+     "bottom": 9007,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 10041,
+     "bottom": 10086,
+     "inFirstScreen": false
+    }
+   ],
+   "cta": [
+    {
+     "t": "資料ダウンロード navigate_ne",
+     "top": 334,
+     "inFirstScreen": true
+    },
+    {
+     "t": "navigate_next お問い合わせ",
+     "top": 414,
+     "inFirstScreen": true
+    },
+    {
+     "t": "資料ダウンロード navigate_ne",
+     "top": 9064,
+     "inFirstScreen": false
+    },
+    {
+     "t": "ご相談はこちら navigate_nex",
+     "top": 9136,
+     "inFirstScreen": false
+    },
+    {
+     "t": "資料ダウンロード",
+     "top": 10350,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 10422,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "KOMIKOMI"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 860,
+   "el": "SPAN ",
+   "size": 92742
+  },
+  "cls": 0.0014,
+  "transferKB": {
+   "document": 47,
+   "script": 0,
+   "stylesheet": 120,
+   "image": 269,
+   "font": 3385,
+   "other": 0
+  },
+  "requests": {
+   "document": 1,
+   "script": 0,
+   "stylesheet": 1,
+   "image": 11,
+   "font": 41,
+   "other": 1
+  },
+  "hosts": [
+   "komikomi-service.com",
+   "fonts.googleapis.com",
+   "storage.stock.studio.design",
+   "storage.googleapis.com",
+   "fonts.gstatic.com",
+   "analytics.studiodesignapp.com"
+  ]
+ },
+ "/contact@390": {
+  "pageHeight": 2223,
+  "screens": 2.6,
+  "fontSizes": {
+   "12": 1,
+   "14": 19,
+   "15": 7,
+   "16": 1,
+   "30": 3,
+   "48": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "1.00:1 (needs 3) 48px bold \"CONTACT\"",
+   "1.00:1 (needs 4.5) 14px bold \"お問い合わせ\""
+  ],
+  "taps": [
+   "154x30 a \"KOMIKOMI\"",
+   "350x34 label \"サービスについて\"",
+   "15x15 input[radio] \"サービスについて\"",
+   "350x34 label \"導入について\"",
+   "15x15 input[radio] \"導入について\"",
+   "350x34 label \"お見積もりについて\"",
+   "15x15 input[radio] \"お見積もりについて\"",
+   "350x34 label \"その他\"",
+   "15x15 input[radio] \"その他\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [],
+   "cta": [
+    {
+     "t": "資料ダウンロード",
+     "top": 2003,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 2075,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "お問い合わせ"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 640,
+   "el": "SPAN ",
+   "size": 124800
+  },
+  "cls": 0.0005,
+  "transferKB": {
+   "document": 33,
+   "script": 0,
+   "stylesheet": 90,
+   "image": 13,
+   "font": 1171,
+   "other": 0
+  },
+  "requests": {
+   "document": 1,
+   "script": 0,
+   "stylesheet": 1,
+   "image": 1,
+   "font": 21,
+   "other": 1
+  },
+  "hosts": [
+   "komikomi-service.com",
+   "storage.googleapis.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "analytics.studiodesignapp.com"
+  ]
+ },
+ "/download@390": {
+  "pageHeight": 2272,
+  "screens": 2.7,
+  "fontSizes": {
+   "12": 1,
+   "14": 18,
+   "15": 7,
+   "16": 7,
+   "30": 3,
+   "48": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "1.00:1 (needs 3) 48px bold \"DOWNLOAD\"",
+   "1.00:1 (needs 4.5) 14px bold \"資料ダウンロード\"",
+   "3.67:1 (needs 4.5) 16px bold \"この資料でわかること\"",
+   "3.67:1 (needs 4.5) 16px \"brightness_1\"",
+   "3.67:1 (needs 4.5) 16px \"brightness_1\"",
+   "3.67:1 (needs 4.5) 16px \"brightness_1\"",
+   "3.67:1 (needs 4.5) 16px \"brightness_1\"",
+   "3.67:1 (needs 4.5) 16px \"brightness_1\""
+  ],
+  "taps": [
+   "154x30 a \"KOMIKOMI\"",
+   "254x23 label \"プライバシーポリシー に同意します\"",
+   "15x15 input[checkbox] \"on\"",
+   "143x23 a \"プライバシーポリシー\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [],
+   "cta": [
+    {
+     "t": "資料ダウンロード",
+     "top": 2052,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 2124,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "資料ダウンロード"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 204,
+   "el": "SPAN ",
+   "size": 84600
+  },
+  "cls": 0.1173,
+  "transferKB": {
+   "document": 33,
+   "script": 0,
+   "stylesheet": 90,
+   "image": 77,
+   "font": 2506,
+   "other": 0
+  },
+  "requests": {
+   "document": 1,
+   "script": 0,
+   "stylesheet": 1,
+   "image": 2,
+   "font": 20,
+   "other": 1
+  },
+  "hosts": [
+   "komikomi-service.com",
+   "storage.googleapis.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "storage.stock.studio.design",
+   "analytics.studiodesignapp.com"
+  ]
+ },
+ "/contact/thanks@390": {
+  "pageHeight": 1395,
+  "screens": 1.7,
+  "fontSizes": {
+   "12": 1,
+   "14": 3,
+   "15": 7,
+   "16": 2,
+   "20": 1,
+   "30": 3,
+   "48": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "1.00:1 (needs 3) 48px bold \"CONTACT\"",
+   "1.00:1 (needs 4.5) 14px bold \"お問い合わせ\"",
+   "3.67:1 (needs 4.5) 16px \"TOPページへ戻る\""
+  ],
+  "taps": [
+   "154x30 a \"KOMIKOMI\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [],
+   "cta": [
+    {
+     "t": "資料ダウンロード",
+     "top": 1175,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 1247,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "お問い合わせ"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 448,
+   "el": "SPAN ",
+   "size": 124800
+  },
+  "cls": 0.0005,
+  "transferKB": {
+   "document": 29,
+   "script": 0,
+   "stylesheet": 90,
+   "image": 17,
+   "font": 2018,
+   "other": 0
+  },
+  "requests": {
+   "document": 1,
+   "script": 0,
+   "stylesheet": 1,
+   "image": 2,
+   "font": 20,
+   "other": 1
+  },
+  "hosts": [
+   "komikomi-service.com",
+   "fonts.googleapis.com",
+   "storage.googleapis.com",
+   "fonts.gstatic.com",
+   "analytics.studiodesignapp.com"
+  ]
+ },
+ "/download/thanks@390": {
+  "pageHeight": 1438,
+  "screens": 1.7,
+  "fontSizes": {
+   "12": 1,
+   "14": 3,
+   "15": 7,
+   "16": 4,
+   "20": 1,
+   "30": 3,
+   "48": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "1.00:1 (needs 3) 48px bold \"DOWNLOAD\"",
+   "1.00:1 (needs 4.5) 14px bold \"資料ダウンロード\"",
+   "3.94:1 (needs 4.5) 16px \"資料ダウンロード\"",
+   "3.67:1 (needs 4.5) 16px \"TOPページへ戻る\""
+  ],
+  "taps": [
+   "154x30 a \"KOMIKOMI\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [],
+   "cta": [
+    {
+     "t": "資料ダウンロード",
+     "top": 1218,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 1290,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "資料ダウンロード"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 252,
+   "el": "SPAN ",
+   "size": 84600
+  },
+  "cls": 0.0051,
+  "transferKB": {
+   "document": 29,
+   "script": 0,
+   "stylesheet": 90,
+   "image": 11,
+   "font": 2685,
+   "other": 0
+  },
+  "requests": {
+   "document": 1,
+   "script": 0,
+   "stylesheet": 1,
+   "image": 2,
+   "font": 16,
+   "other": 1
+  },
+  "hosts": [
+   "komikomi-service.com",
+   "storage.googleapis.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "analytics.studiodesignapp.com"
+  ]
+ },
+ "/@1440": {
+  "pageHeight": 8137,
+  "screens": 9,
+  "fontSizes": {
+   "13": 1,
+   "14": 1,
+   "15": 14,
+   "16": 49,
+   "18": 23,
+   "20": 6,
+   "22": 15,
+   "24": 1,
+   "28": 3,
+   "33": 2,
+   "36": 3,
+   "64": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "3.54:1 (needs 4.5) 13px \"初期制作費・1ページあたりの目安\""
+  ],
+  "taps": [
+   "178x36 a \"KOMIKOMI\"",
+   "30x24 a \"内容\"",
+   "30x24 a \"特徴\"",
+   "30x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "29x24 a \"FAQ\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 265,
+     "bottom": 294,
+     "inFirstScreen": true
+    },
+    {
+     "t": "KOMIKOMIは、初期費用を抑えたプロ品質のホームページ制",
+     "top": 1827,
+     "bottom": 1930,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作会社に依頼すると数十万円かかる初期費用を大幅に抑え、月額",
+     "top": 3671,
+     "bottom": 3799,
+     "inFirstScreen": false
+    },
+    {
+     "t": "月額9,800円〜の維持管理・更新サポート",
+     "top": 5346,
+     "bottom": 5371,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 6686,
+     "bottom": 6744,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 7889,
+     "bottom": 7915,
+     "inFirstScreen": false
+    }
+   ],
+   "cta": [
+    {
+     "t": "資料ダウンロード",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "資料ダウンロード navigate_ne",
+     "top": 507,
+     "inFirstScreen": true
+    },
+    {
+     "t": "navigate_next お問い合わせ",
+     "top": 587,
+     "inFirstScreen": true
+    },
+    {
+     "t": "資料ダウンロード navigate_ne",
+     "top": 6813,
+     "inFirstScreen": false
+    },
+    {
+     "t": "ご相談はこちら navigate_nex",
+     "top": 6813,
+     "inFirstScreen": false
+    },
+    {
+     "t": "資料ダウンロード",
+     "top": 7849,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 7921,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "KOMIKOMI"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 716,
+   "el": "IMG https://storage.googleapis.com/studio-design-asset-files/pro",
+   "size": 1261440
+  },
+  "cls": 0,
+  "transferKB": {
+   "document": 47,
+   "script": 0,
+   "stylesheet": 120,
+   "image": 342,
+   "font": 3385,
+   "other": 0
+  },
+  "requests": {
+   "document": 1,
+   "script": 0,
+   "stylesheet": 1,
+   "image": 15,
+   "font": 41,
+   "other": 1
+  },
+  "hosts": [
+   "komikomi-service.com",
+   "fonts.googleapis.com",
+   "storage.stock.studio.design",
+   "storage.googleapis.com",
+   "fonts.gstatic.com",
+   "analytics.studiodesignapp.com"
+  ]
+ },
+ "/contact@1440": {
+  "pageHeight": 2059,
+  "screens": 2.3,
+  "fontSizes": {
+   "14": 1,
+   "15": 14,
+   "16": 19,
+   "18": 1,
+   "36": 2,
+   "64": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "1.00:1 (needs 3) 64px bold \"CONTACT\"",
+   "1.00:1 (needs 4.5) 16px bold \"お問い合わせ\""
+  ],
+  "taps": [
+   "178x36 a \"KOMIKOMI\"",
+   "30x24 a \"内容\"",
+   "30x24 a \"特徴\"",
+   "30x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "29x24 a \"FAQ\"",
+   "650x38 label \"サービスについて\"",
+   "15x15 input[radio] \"サービスについて\"",
+   "650x38 label \"導入について\"",
+   "15x15 input[radio] \"導入について\"",
+   "650x38 label \"お見積もりについて\"",
+   "15x15 input[radio] \"お見積もりについて\"",
+   "650x38 label \"その他\"",
+   "15x15 input[radio] \"その他\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [],
+   "cta": [
+    {
+     "t": "資料ダウンロード",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "資料ダウンロード",
+     "top": 1772,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 1844,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "お問い合わせ"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 276,
+   "el": "SPAN ",
+   "size": 504000
+  },
+  "cls": 0.0002,
+  "transferKB": {
+   "document": 33,
+   "script": 0,
+   "stylesheet": 90,
+   "image": 99,
+   "font": 435,
+   "other": 0
+  },
+  "requests": {
+   "document": 1,
+   "script": 0,
+   "stylesheet": 1,
+   "image": 1,
+   "font": 20,
+   "other": 1
+  },
+  "hosts": [
+   "komikomi-service.com",
+   "storage.googleapis.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "analytics.studiodesignapp.com"
+  ]
+ },
+ "/download@1440": {
+  "pageHeight": 1534,
+  "screens": 1.7,
+  "fontSizes": {
+   "14": 1,
+   "15": 14,
+   "16": 23,
+   "18": 2,
+   "36": 2,
+   "64": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "1.00:1 (needs 3) 64px bold \"DOWNLOAD\"",
+   "1.00:1 (needs 4.5) 16px bold \"資料ダウンロード\"",
+   "3.67:1 (needs 4.5) 18px bold \"この資料でわかること\"",
+   "3.67:1 (needs 4.5) 16px \"brightness_1\"",
+   "3.67:1 (needs 4.5) 16px \"brightness_1\"",
+   "3.67:1 (needs 4.5) 16px \"brightness_1\"",
+   "3.67:1 (needs 4.5) 16px \"brightness_1\"",
+   "3.67:1 (needs 4.5) 16px \"brightness_1\""
+  ],
+  "taps": [
+   "178x36 a \"KOMIKOMI\"",
+   "30x24 a \"内容\"",
+   "30x24 a \"特徴\"",
+   "30x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "29x24 a \"FAQ\"",
+   "286x27 label \"プライバシーポリシー に同意します\"",
+   "15x15 input[checkbox] \"on\"",
+   "163x27 a \"プライバシーポリシー\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [],
+   "cta": [
+    {
+     "t": "資料ダウンロード",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "資料ダウンロード",
+     "top": 1246,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 1318,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "資料ダウンロード"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 204,
+   "el": "SPAN ",
+   "size": 385280
+  },
+  "cls": 0.0211,
+  "transferKB": {
+   "document": 33,
+   "script": 0,
+   "stylesheet": 90,
+   "image": 86,
+   "font": 1771,
+   "other": 0
+  },
+  "requests": {
+   "document": 1,
+   "script": 0,
+   "stylesheet": 1,
+   "image": 2,
+   "font": 19,
+   "other": 1
+  },
+  "hosts": [
+   "komikomi-service.com",
+   "storage.googleapis.com",
+   "fonts.googleapis.com",
+   "storage.stock.studio.design",
+   "fonts.gstatic.com",
+   "analytics.studiodesignapp.com"
+  ]
+ },
+ "/contact/thanks@1440": {
+  "pageHeight": 1235,
+  "screens": 1.4,
+  "fontSizes": {
+   "14": 1,
+   "15": 14,
+   "16": 3,
+   "18": 2,
+   "22": 1,
+   "36": 2,
+   "64": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "1.00:1 (needs 3) 64px bold \"CONTACT\"",
+   "1.00:1 (needs 4.5) 16px bold \"お問い合わせ\"",
+   "3.67:1 (needs 4.5) 18px \"TOPページへ戻る\""
+  ],
+  "taps": [
+   "178x36 a \"KOMIKOMI\"",
+   "30x24 a \"内容\"",
+   "30x24 a \"特徴\"",
+   "30x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "29x24 a \"FAQ\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [],
+   "cta": [
+    {
+     "t": "資料ダウンロード",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "資料ダウンロード",
+     "top": 948,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 1020,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "お問い合わせ"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 220,
+   "el": "SPAN ",
+   "size": 504000
+  },
+  "cls": 0.0002,
+  "transferKB": {
+   "document": 29,
+   "script": 0,
+   "stylesheet": 90,
+   "image": 103,
+   "font": 1283,
+   "other": 0
+  },
+  "requests": {
+   "document": 1,
+   "script": 0,
+   "stylesheet": 1,
+   "image": 2,
+   "font": 19,
+   "other": 1
+  },
+  "hosts": [
+   "komikomi-service.com",
+   "storage.googleapis.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "analytics.studiodesignapp.com"
+  ]
+ },
+ "/download/thanks@1440": {
+  "pageHeight": 1286,
+  "screens": 1.4,
+  "fontSizes": {
+   "14": 1,
+   "15": 14,
+   "16": 3,
+   "18": 4,
+   "22": 1,
+   "36": 2,
+   "64": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "1.00:1 (needs 3) 64px bold \"DOWNLOAD\"",
+   "1.00:1 (needs 4.5) 16px bold \"資料ダウンロード\"",
+   "3.94:1 (needs 4.5) 18px \"資料ダウンロード\"",
+   "3.67:1 (needs 4.5) 18px \"TOPページへ戻る\""
+  ],
+  "taps": [
+   "178x36 a \"KOMIKOMI\"",
+   "30x24 a \"内容\"",
+   "30x24 a \"特徴\"",
+   "30x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "29x24 a \"FAQ\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [],
+   "cta": [
+    {
+     "t": "資料ダウンロード",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "資料ダウンロード",
+     "top": 999,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 1071,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "資料ダウンロード"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 364,
+   "el": "SPAN ",
+   "size": 385280
+  },
+  "cls": 0.0002,
+  "transferKB": {
+   "document": 29,
+   "script": 0,
+   "stylesheet": 90,
+   "image": 20,
+   "font": 2685,
+   "other": 0
+  },
+  "requests": {
+   "document": 1,
+   "script": 0,
+   "stylesheet": 1,
+   "image": 2,
+   "font": 16,
+   "other": 1
+  },
+  "hosts": [
+   "komikomi-service.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "storage.googleapis.com",
+   "analytics.studiodesignapp.com"
+  ]
+ }
+}

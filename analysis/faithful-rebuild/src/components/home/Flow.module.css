@@ -1,0 +1,161 @@
+.section {
+  justify-content: flex-start;
+  width: 100%;
+  gap: 40px 0;
+  background: transparent;
+}
+
+.inner {
+  justify-content: flex-start;
+  width: 1080px;
+  padding: 160px 80px 0;
+  gap: 40px 0;
+}
+
+.list {
+  width: 1100px;
+  gap: 24px 0;
+}
+
+.step {
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  gap: 0 16px;
+}
+
+.row {
+  flex-direction: row;
+  justify-content: flex-start;
+  width: 100%;
+  gap: 16px 40px;
+}
+
+.badgeWrap {
+  justify-content: flex-start;
+  width: auto;
+  gap: 16px 0;
+}
+
+.badge {
+  justify-content: center;
+  width: 160px;
+  height: 160px;
+  padding: 8px;
+  gap: 8px 0;
+  border: 2px solid var(--color-teal-bright);
+  border-radius: 16px;
+  background: var(--color-mint-light);
+}
+
+.stepLabel {
+  color: var(--color-teal);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.icon {
+  width: 72px;
+}
+
+.text {
+  flex: 1;
+  align-content: flex-start;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: auto;
+  min-width: 0;
+  gap: 16px 0;
+}
+
+.title {
+  min-width: 0;
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.body {
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+@media (max-width: 1140px) {
+  .inner {
+    padding: 160px 40px 0;
+  }
+
+  .row {
+    width: auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .section {
+    gap: 32px 0;
+  }
+
+  .inner {
+    padding: 96px 24px 0;
+  }
+
+  .step {
+    justify-content: flex-start;
+  }
+
+  .icon {
+    width: 72px;
+    height: 72px;
+  }
+}
+
+@media (max-width: 540px) {
+  .section {
+    gap: 56px 0;
+  }
+
+  .list {
+    gap: 32px 0;
+  }
+
+  .step {
+    flex-direction: column;
+    gap: 32px 8px;
+  }
+
+  .row {
+    width: 100%;
+    gap: 16px 16px;
+  }
+
+  .badgeWrap {
+    gap: 16px 16px;
+  }
+
+  .badge {
+    width: 130px;
+    height: 130px;
+    gap: 16px 16px;
+  }
+
+  .icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .text {
+    gap: 8px 16px;
+  }
+
+  .title {
+    flex: 3;
+  }
+}
+
+@media (max-width: 360px) {
+  .badge {
+    width: 120px;
+    height: 120px;
+  }
+}

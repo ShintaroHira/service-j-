@@ -1,0 +1,138 @@
+/* Shared by the contact and download forms. */
+
+.field {
+  align-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  gap: 10px;
+}
+
+.head {
+  flex-direction: row;
+  justify-content: center;
+  gap: 6px;
+}
+
+.label {
+  color: var(--color-text);
+  text-align: center;
+  justify-content: center;
+}
+
+.badge,
+.badgeOptional {
+  padding: 0 6px;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+  justify-content: center;
+}
+
+.badge {
+  background: var(--color-teal);
+  color: var(--color-white);
+}
+
+.badgeOptional {
+  background: var(--color-gray);
+  color: var(--color-text);
+}
+
+/* 16px text: phones do not zoom in when a field gets focus. */
+.input {
+  justify-content: center;
+  width: 100%;
+  height: 50px;
+  padding: 10px 16px;
+  /* 3:1 against white, so the field stays visible (WCAG 1.4.11). */
+  border: 1px solid #949494;
+  border-radius: 8px;
+  background: var(--color-white);
+  font-family: var(--font-ja);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-text);
+  text-align: left;
+}
+
+.input::placeholder {
+  color: #999999;
+}
+
+.input:focus-visible {
+  border-color: var(--color-teal);
+  outline: 2px solid var(--color-teal);
+  outline-offset: 0;
+}
+
+.textarea {
+  height: 160px;
+}
+
+.honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.submitArea {
+  width: 100%;
+  gap: 16px 0;
+}
+
+.privacyNote {
+  margin: 0;
+  font-family: var(--font-ja);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--color-text);
+  text-align: center;
+}
+
+.privacyLink {
+  border-bottom: 1px solid var(--color-link);
+  color: var(--color-link);
+}
+
+.submit {
+  justify-content: center;
+  width: 320px;
+  padding: 15px 24px;
+  border-radius: 16px;
+  background: var(--color-teal);
+  box-shadow: var(--shadow-button);
+  font-family: var(--font-ja);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--color-text);
+  text-align: left;
+}
+
+.submit:hover {
+  box-shadow: 0 0 0 0 transparent;
+  translate: 0 3px;
+}
+
+.submit:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+.submitLabel {
+  padding: 0 0 2px;
+  color: var(--color-white);
+  text-align: center;
+  justify-content: center;
+}
+
+@media (max-width: 360px) {
+  .submit {
+    width: 100%;
+    padding: 15px 24px;
+  }
+}

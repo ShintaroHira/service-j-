@@ -1,0 +1,1 @@
+{"@context":"https://schema.org","@type":"WebSite","name":"KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円","url":"https://komikomi-service.com/"}

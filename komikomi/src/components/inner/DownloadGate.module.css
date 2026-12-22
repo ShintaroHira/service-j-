@@ -1,0 +1,9 @@
+.gate {
+  width: 100%;
+  gap: 32px 0;
+}
+
+.pending {
+  width: 100%;
+  min-height: 200px;
+}

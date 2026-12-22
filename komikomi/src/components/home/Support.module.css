@@ -1,0 +1,141 @@
+.section {
+  width: 100%;
+  justify-content: flex-start;
+}
+
+.inner {
+  width: 1100px;
+  padding: 160px 80px 0;
+  gap: 40px 0;
+  justify-content: flex-start;
+  background: transparent;
+}
+
+.list {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: stretch;
+  align-items: stretch;
+  justify-content: center;
+  gap: 32px 32px;
+}
+
+.list:global(.appear) {
+  opacity: 0;
+  translate: -50px 0;
+  transition-duration: 700ms;
+  transition-timing-function: ease-in-out;
+}
+
+.card {
+  justify-content: flex-start;
+  width: 270px;
+  padding: 0 24px 24px;
+  gap: 16px 56px;
+  margin: 0;
+  border-radius: 16px;
+  background: var(--color-mint);
+}
+
+.top {
+  justify-content: flex-start;
+  width: 100%;
+  margin: 0;
+  gap: 0 56px;
+}
+
+.numberRow {
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  gap: 0 56px;
+}
+
+.numberTag {
+  justify-content: flex-start;
+  width: 56px;
+  padding: 8px;
+  border-radius: 0 0 8px 8px;
+  background: var(--color-teal);
+}
+
+.number {
+  color: var(--color-white);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.iconCircle {
+  justify-content: center;
+  width: 117px;
+  height: 117px;
+  border-radius: 800px;
+  background: var(--color-white);
+}
+
+.icon {
+  width: 64px;
+}
+
+.body {
+  justify-content: flex-start;
+  width: 100%;
+  gap: 8px 56px;
+}
+
+.title,
+.description {
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+@media (max-width: 1140px) {
+  .inner {
+    padding: 160px 40px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .inner {
+    padding: 96px 24px 0;
+  }
+
+  .list {
+    gap: 24px 24px;
+  }
+
+  .card {
+    width: 265px;
+    min-height: 300px;
+    gap: 16px 40px;
+  }
+
+  .numberRow {
+    flex-direction: column;
+    gap: 32px 40px;
+  }
+}
+
+@media (max-width: 540px) {
+  .list {
+    width: 400px;
+  }
+
+  .card {
+    width: 100%;
+    height: auto;
+    padding: 0 24px 32px;
+  }
+
+  .iconCircle {
+    width: 87px;
+    height: 87px;
+  }
+
+  .icon {
+    width: 51px;
+    height: 51px;
+  }
+}

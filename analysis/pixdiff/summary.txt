@@ -1,0 +1,284 @@
+home@1440: live 1440x8135 local 1440x8135; 9178 px differ (0.078%)
+   y 260-660: 1230 px
+   y 1100-1320: 5699 px
+   y 1620-1720: 16 px
+   y 1740-1960: 144 px
+   y 3620-3640: 1 px
+   y 4020-4040: 4 px
+   y 4060-4220: 129 px
+   y 4400-4600: 100 px
+   y 5780-5840: 20 px
+   y 6000-6020: 13 px
+   y 6180-6200: 4 px
+   y 6340-6360: 3 px
+   y 6380-6400: 3 px
+   y 6580-6660: 776 px
+   y 6900-6980: 1036 px
+home@1141: live 1141x8049 local 1141x8049; 8199 px differ (0.089%)
+   y 260-480: 733 px
+   y 1100-1340: 5704 px
+   y 1620-1940: 137 px
+   y 3560-3600: 3 px
+   y 3840-3860: 1 px
+   y 3880-3900: 1 px
+   y 3920-4100: 96 px
+   y 4260-4440: 89 px
+   y 5660-5720: 30 px
+   y 5880-5900: 13 px
+   y 6060-6100: 4 px
+   y 6220-6240: 3 px
+   y 6260-6280: 3 px
+   y 6460-6540: 508 px
+   y 6840-6880: 874 px
+home@1140: live 1140x7833 local 1140x7833; 4671 px differ (0.052%)
+   y 240-420: 122 px
+   y 460-480: 1 px
+   y 1000-1180: 2801 px
+   y 1460-1520: 10 px
+   y 1540-1560: 7 px
+   y 1580-1800: 129 px
+   y 3460-3480: 2 px
+   y 3820-3840: 1 px
+   y 3860-4000: 101 px
+   y 4180-4380: 86 px
+   y 5540-5580: 30 px
+   y 5740-5780: 14 px
+   y 5920-5940: 2 px
+   y 6080-6100: 1 px
+   y 6120-6140: 3 px
+   y 6280-6360: 495 px
+   y 6680-6740: 866 px
+home@901: live 901x8338 local 901x8338; 3881 px differ (0.052%)
+   y 240-380: 39 px
+   y 1020-1200: 2799 px
+   y 1520-1600: 12 px
+   y 1620-1780: 95 px
+   y 3840-3860: 1 px
+   y 3940-3960: 3 px
+   y 4180-4200: 1 px
+   y 4240-4360: 98 px
+   y 4600-4740: 159 px
+   y 6060-6120: 20 px
+   y 6280-6300: 13 px
+   y 6460-6480: 4 px
+   y 6620-6640: 3 px
+   y 6660-6680: 3 px
+   y 6820-6860: 271 px
+   y 7180-7240: 360 px
+home@900: live 900x8981 local 900x8981; 4585 px differ (0.057%)
+   y 400-740: 656 px
+   y 1280-1460: 2791 px
+   y 2140-2160: 6 px
+   y 2180-2200: 2 px
+   y 2220-2540: 195 px
+   y 4040-4080: 2 px
+   y 4760-4780: 3 px
+   y 4820-4980: 149 px
+   y 5440-5660: 128 px
+   y 6780-6840: 20 px
+   y 7000-7020: 13 px
+   y 7180-7200: 4 px
+   y 7340-7360: 3 px
+   y 7380-7400: 3 px
+   y 7500-7540: 256 px
+   y 7840-7900: 354 px
+home@541: live 541x11414 local 541x11414; 3858 px differ (0.062%)
+   y 1760-2000: 657 px
+   y 2020-2060: 5 px
+   y 2600-2780: 2803 px
+   y 3460-3680: 84 px
+   y 6620-6640: 1 px
+   y 7200-7300: 29 px
+   y 7820-7840: 1 px
+   y 7860-7960: 95 px
+   y 9220-9280: 20 px
+   y 9440-9480: 13 px
+   y 9620-9660: 4 px
+   y 9780-9800: 3 px
+   y 9820-9840: 3 px
+   y 9940-9980: 36 px
+   y 10280-10320: 104 px
+home@540: live 540x10496 local 540x10496; 3254 px differ (0.057%)
+   y 580-680: 31 px
+   y 700-720: 1 px
+   y 740-780: 3 px
+   y 1320-1500: 2804 px
+   y 2180-2440: 105 px
+   y 5100-5120: 3 px
+   y 5680-5700: 1 px
+   y 5740-5760: 2 px
+   y 5780-5920: 81 px
+   y 6300-6500: 92 px
+   y 8240-8280: 3 px
+   y 8860-8900: 30 px
+   y 9220-9260: 98 px
+home@390: live 390x10569 local 390x10569; 4243 px differ (0.103%)
+   y 580-860: 1220 px
+   y 1340-1520: 2796 px
+   y 2240-2460: 76 px
+   y 5780-5800: 1 px
+   y 5840-5960: 25 px
+   y 6400-6520: 89 px
+   y 8240-8260: 2 px
+   y 8280-8300: 1 px
+   y 8880-8900: 15 px
+   y 9240-9260: 18 px
+home@360: live 360x10714 local 360x10714; 3959 px differ (0.103%)
+   y 600-740: 360 px
+   y 780-800: 6 px
+   y 820-860: 3 px
+   y 1340-1520: 2797 px
+   y 2260-2460: 631 px
+   y 5340-5360: 1 px
+   y 5400-5420: 1 px
+   y 5920-6000: 27 px
+   y 6480-6580: 79 px
+   y 8340-8380: 3 px
+   y 8980-9000: 18 px
+   y 9340-9360: 33 px
+home@320: live 320x11281 local 320x11281; 3956 px differ (0.110%)
+   y 640-900: 394 px
+   y 1380-1560: 3192 px
+   y 1900-1920: 1 px
+   y 2340-2540: 193 px
+   y 5500-5520: 1 px
+   y 6200-6260: 14 px
+   y 6800-6900: 49 px
+   y 8720-8760: 3 px
+   y 9480-9520: 30 px
+   y 9880-9900: 79 px
+contact@1440: live 1440x2059 local 1440x2059; 790 px differ (0.027%)
+   y 60-240: 779 px
+   y 300-340: 11 px
+contact@1141: live 1141x2059 local 1141x2059; 745 px differ (0.032%)
+   y 60-240: 559 px
+   y 260-340: 186 px
+contact@1140: live 1140x2059 local 1140x2059; 735 px differ (0.031%)
+   y 60-240: 583 px
+   y 260-340: 152 px
+contact@901: live 901x2059 local 901x2059; 38 px differ (0.002%)
+   y 140-160: 1 px
+   y 180-220: 16 px
+   y 280-340: 21 px
+contact@900: live 900x1986 local 900x1986; 27 px differ (0.002%)   [re-run; see note]
+contact@541: live 541x1986 local 541x1986; 451 px differ (0.042%)
+   y 40-240: 451 px
+contact@540: live 540x2178 local 540x2178; 240 px differ (0.020%)
+   y 40-240: 240 px
+contact@390: live 390x2223 local 390x2223; 165 px differ (0.019%)
+   y 40-240: 165 px
+contact@360: live 360x2245 local 360x2245; 172 px differ (0.021%)
+   y 40-240: 172 px
+contact@320: live 320x2245 local 320x2245; 172 px differ (0.024%)
+   y 40-240: 172 px
+download@1440: live 1440x1534 local 1440x1534; 15 px differ (0.001%)
+   y 600-620: 3 px
+   y 640-680: 12 px
+download@1141: live 1141x1523 local 1141x1523; 264 px differ (0.015%)
+   y 60-320: 251 px
+   y 580-600: 1 px
+   y 620-680: 11 px
+   y 700-720: 1 px
+download@1140: live 1140x1523 local 1140x1523; 504 px differ (0.029%)
+   y 60-320: 485 px
+   y 520-540: 1 px
+   y 580-640: 8 px
+   y 660-700: 10 px
+download@901: live 901x1523 local 901x1523; 104 px differ (0.008%)
+   y 60-80: 1 px
+   y 100-120: 3 px
+   y 160-240: 11 px
+   y 260-320: 74 px
+   y 580-660: 15 px
+download@900: live 900x1844 local 900x1844; 213 px differ (0.013%)
+   y 40-240: 183 px
+   y 440-580: 30 px
+download@541: live 541x1866 local 541x1866; 217 px differ (0.021%)
+   y 40-260: 215 px
+   y 540-560: 2 px
+download@540: live 540x2334 local 540x2334; 328 px differ (0.026%)
+   y 40-260: 303 px
+   y 400-420: 1 px
+   y 500-640: 24 px
+download@390: live 390x2272 local 390x2272; 268 px differ (0.030%)
+   y 40-260: 246 px
+   y 460-560: 21 px
+   y 580-600: 1 px
+download@360: live 360x2255 local 360x2255; 237 px differ (0.029%)   [re-run; see note]
+download@320: live 320x2233 local 320x2233; 205 px differ (0.029%)
+   y 40-240: 199 px
+   y 480-540: 6 px
+contact-thanks@1440: live 1440x1235 local 1440x1235; 790 px differ (0.044%)
+   y 60-240: 779 px
+   y 300-340: 11 px
+contact-thanks@1141: live 1141x1235 local 1141x1235; 745 px differ (0.053%)
+   y 60-240: 559 px
+   y 260-340: 186 px
+contact-thanks@1140: live 1140x1232 local 1140x1232; 735 px differ (0.052%)
+   y 60-240: 583 px
+   y 260-340: 152 px
+contact-thanks@901: live 901x1232 local 901x1232; 38 px differ (0.003%)
+   y 140-160: 1 px
+   y 180-220: 16 px
+   y 280-340: 21 px
+contact-thanks@900: live 900x1181 local 900x1181; 27 px differ (0.003%)
+   y 100-200: 27 px
+contact-thanks@541: live 541x1203 local 541x1203; 451 px differ (0.069%)
+   y 40-240: 451 px
+contact-thanks@540: live 540x1395 local 540x1395; 240 px differ (0.032%)
+   y 40-240: 240 px
+contact-thanks@390: live 390x1395 local 390x1395; 165 px differ (0.030%)
+   y 40-240: 165 px
+contact-thanks@360: live 360x1450 local 360x1450; 172 px differ (0.033%)
+   y 40-240: 172 px
+contact-thanks@320: live 320x1494 local 320x1494; 172 px differ (0.036%)
+   y 40-240: 172 px
+download-thanks@1440: live 1440x1286 local 1440x1286; 1 px differ (0.000%)
+   y 420-440: 1 px
+download-thanks@1141: live 1141x1286 local 1141x1286; 245 px differ (0.017%)
+   y 60-320: 244 px
+   y 420-440: 1 px
+download-thanks@1140: live 1140x1283 local 1140x1283; 482 px differ (0.033%)
+   y 60-320: 481 px
+   y 420-440: 1 px
+download-thanks@901: live 901x1283 local 901x1283; 87 px differ (0.008%)
+   y 60-80: 1 px
+   y 100-120: 3 px
+   y 160-240: 8 px
+   y 260-320: 74 px
+   y 420-440: 1 px
+download-thanks@900: live 900x1224 local 900x1224; 197 px differ (0.018%)
+   y 40-240: 196 px
+   y 300-320: 1 px
+download-thanks@541: live 541x1224 local 541x1224; 239 px differ (0.036%)
+   y 40-260: 238 px
+   y 300-320: 1 px
+download-thanks@540: live 540x1416 local 540x1416; 340 px differ (0.044%)
+   y 40-260: 339 px
+   y 340-360: 1 px
+download-thanks@390: live 390x1438 local 390x1438; 284 px differ (0.051%)
+   y 40-260: 283 px
+   y 340-360: 1 px
+download-thanks@360: live 360x1438 local 360x1438; 220 px differ (0.042%)
+   y 40-260: 219 px
+   y 340-360: 1 px
+download-thanks@320: live 320x1470 local 320x1470; 193 px differ (0.041%)   [re-run; see note]
+nope-404@1440: live 1440x953 local 1440x953; 0 px differ (0.000%)
+nope-404@1141: live 1141x953 local 1141x953; 0 px differ (0.000%)
+nope-404@1140: live 1140x953 local 1140x953; 0 px differ (0.000%)
+nope-404@901: live 901x953 local 901x953; 0 px differ (0.000%)
+nope-404@900: live 900x1047 local 900x1047; 0 px differ (0.000%)
+nope-404@541: live 541x1047 local 541x1047; 0 px differ (0.000%)
+nope-404@540: live 540x1207 local 540x1207; 0 px differ (0.000%)
+nope-404@390: live 390x1207 local 390x1207; 0 px differ (0.000%)
+nope-404@360: live 360x1207 local 360x1207; 0 px differ (0.000%)
+nope-404@320: live 320x1207 local 320x1207; 0 px differ (0.000%)
+
+Note (2026-12-21): home was re-run after the Font Awesome subset fix (FAQ "?" now hinted like the original).
+contact@900, download@360 and download-thanks@320 first showed 156 / 77 / 142 px of text anti-aliasing outside
+images. Re-captured: contact@900 seven times (six clean, one with the same text pixels), the other two twice
+(clean both times). Comparing each noisy sweep capture with a clean re-capture, the rebuild's screenshot was
+identical, while the original's own screenshot had changed (4,745 / 4,354 / 3,953 px). The variation is on the
+original's side; in its usual rendering the text matches exactly. The figures above are from clean re-runs.
+Every remaining differing pixel on every page and width lies inside an image or background-image box (checked
+against the original's element boxes at each width).

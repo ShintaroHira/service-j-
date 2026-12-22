@@ -1,0 +1,1283 @@
+<div box _c0> 
+   base: [._c0:where(:not(._c0 ._c0))] min-height:100vh;min-height:100dvh;overflow:clip | background:#ffffffff | align-content:center; align-items:center; justify-content:flex-start | height:100%; width:100%; max-width:100% | flex-direction:column; flex-wrap:nowrap
+  <header box _c1> 
+     base: background:var(--s-color-3bbfbb32) | height:auto; width:100%; max-width:100% | border-bottom:1px solid var(--s-color-7cadd11b); border-left:1px solid var(--s-color-7cadd11b); border-right:1px solid var(--s-color-7cadd11b); border-top:1px solid var(--s-color-7cadd11b) | bottom:auto; left:0px; right:0px; top:0px | align-content:center; align-items:center; justify-content:center | padding:0px | flex-direction:row; flex-wrap:nowrap | position:fixed | z-index:2
+     ≤1140px: bottom:auto; right:0px
+     ≤900px: height:56px | flex:none
+    <div box _c4> 
+       base: align-content:center; align-items:center; justify-content:space-between | height:72px; width:1280px; max-width:100% | padding:0px 40px | border-bottom:0px solid var(--s-color-7cadd11b); border-left:0px solid var(--s-color-7cadd11b); border-right:0px solid var(--s-color-7cadd11b); border-top:0px solid var(--s-color-7cadd11b) | flex:none; flex-direction:row; flex-wrap:nowrap
+       ≤1140px: padding:0px 20px
+       ≤900px: height:55px | padding:0px 0px 0px 20px | flex:none
+      <a box _c160> {'href': '/', 'data-current': ''}
+         base: align-content:center; align-items:center; justify-content:center | padding:0px | flex-direction:column; flex-wrap:nowrap
+        <p text _c5> 
+           base: justify-content:flex-start | height:auto; width:auto; max-width:100% | font-family:var(--s-font-0b82a1ad); font-size:36px; font-weight:800; letter-spacing:normal; line-height:1.00 | color:var(--s-color-6184b516) | text-align:left
+           ≤900px: font-size:30px
+          » KOMIKOMI
+      <button box _c2> {'data-modal': 'sd-modal-bc7111c9022163af', 'onclick': 'showModal("sd-modal-bc7111c9022163af",this)', 'type': 'button'}
+         base: background:var(--s-color-1bb5dab1) | height:80px; width:80px; max-width:100% | display:none | align-content:center; align-items:center; justify-content:center | flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:0px 0px 0px 24px
+         ≤1140px: display:none
+         ≤900px: height:55px; width:50px; max-width:100% | flex:none | display:flex
+         ≤540px: display:flex
+        <span icon _c6 material-symbols-outlined> 
+           base: height:auto; width:50%; max-width:50% | --material-symbol-weight:300 | flex:none | color:var(--s-color-3bbfbb32) | font-size:40px | --material-symbol-size:40px
+           ≤900px: --material-symbol-size:30px | font-size:30px
+          » clear_all
+      <div box _c10> 
+         base: flex:none; flex-direction:row; flex-wrap:nowrap | display:flex | align-content:center; align-items:center; justify-content:space-between | padding:0px | height:100% | gap:0px 32px
+         ≤1140px: display:flex | gap:0px 16px
+         ≤900px: display:none
+         ≤540px: display:none
+         ≤360px: display:none
+        <ul box _c11> 
+           base: flex:none; flex-direction:row; flex-wrap:nowrap | padding:0px | height:100% | gap:0px 32px
+           ≤1140px: gap:0px 24px
+          <li box _c12> 
+             base: [._c12:hover] opacity:1;--ha:1 | [._c12:hover ._c13] color:var(--s-color-1bb5dab1);translate:0px 3px | [._c12:hover ._c14] scale:1 1 | border-bottom:0px solid transparent; border-left:0px solid transparent; border-right:0px solid transparent; border-top:0px solid transparent | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | height:100%
+            <a text _c13 theme-5e85f308> {'href': '/#support', 'data-current': ''}
+               base: [._c12:hover ._c13] color:var(--s-color-1bb5dab1);translate:0px 3px | font-family:var(--s-font-9fbc63e7); font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | ★font-family:var(--s-font-9fbc63e7); font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+              » 内容
+            <div box _c14> 
+               base: [._c12:hover ._c14] scale:1 1 | border-radius:80px | height:3px; width:100%; max-width:100% | scale:0 1 | flex:none | background:var(--s-color-1bb5dab1)
+          … 4 more identical sibling(s): {'href': '/#feature', 'data-current': ''} / 特徴 ‖ {'href': '/#price', 'data-current': ''} / 料金 ‖ {'href': '/#flow', 'data-current': ''} / 支援の流れ ‖ {'href': '/#faq', 'data-current': ''} / FAQ
+        <div box _c15> 
+           base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:space-between | padding:0px | gap:0px 16px
+          <a box _c16> {'href': '/download'}
+             base: [._c16:hover] box-shadow:0px 0px 0px 0px transparent;translate:0px 3px;--ha:1 | padding:14px 22px | flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:center | height:56px; width:auto; max-width:100%; min-width:0 | box-shadow:1px 1px 4px 0px rgba(0,0,0,0.2) | background:var(--s-color-0b9532fe)
+             ≤1140px: padding:14px 16px
+             ≤900px: flex:1 | width:auto; max-width:100%
+             ≤540px: flex:none | width:100%; max-width:100%
+            <p text _c161 theme-5e85f308> 
+               base: ★font-family:var(--s-font-9fbc63e7); font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | color:var(--s-color-6184b516) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+              » 資料ダウンロード
+          <a box _c17> {'href': '/contact'}
+             base: [._c17:hover] box-shadow:0px 0px 0px 0px transparent;translate:0px 3px;--ha:1 | padding:14px 24px | flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:center | height:56px; width:auto; max-width:100%; min-width:0 | box-shadow:1px 1px 4px 0px rgba(0,0,0,0.2) | background:var(--s-color-1bb5dab1)
+             ≤1140px: padding:14px 16px
+             ≤900px: flex:1 | width:auto; max-width:100%
+             ≤540px: flex:none | width:100%; max-width:100%
+            <p text _c154 theme-5e85f308> 
+               base: ★font-family:var(--s-font-9fbc63e7); font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+               ≤900px: font-size:16px
+              » お問い合わせ
+  <img img _c113> {'aria-hidden': 'true', 'src': "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='2403' hei", 'data-sd-img-src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'alt': ''}
+     base: opacity:0.25 | aspect-ratio:auto 2403 / 1463 | flex:none | left:0px; top:0px | position:fixed | z-index:0 | display:flex | height:auto; width:100%; max-width:100%
+     ≤1140px: display:flex
+     ≤900px: display:flex
+     ≤540px: display:flex
+     ≤360px: display:flex
+    <img img _c113> {'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'alt': '', 'width': '2403', 'height': '1463', 'loading': 'lazy'}
+       base: opacity:0.25 | aspect-ratio:auto 2403 / 1463 | flex:none | left:0px; top:0px | position:fixed | z-index:0 | display:flex | height:auto; width:100%; max-width:100%
+       ≤1140px: display:flex
+       ≤900px: display:flex
+       ≤540px: display:flex
+       ≤360px: display:flex
+  <main box _c162> 
+     base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | height:auto; width:100%; max-width:100%
+    <div box _c155> 
+       base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | height:auto; width:100%; max-width:100%
+       ≤900px: height:auto; width:100%; max-width:100% | padding:60px 0px 0px
+       ≤540px: height:auto
+      <div box _c18> 
+         base: padding:254px 80px 180px | height:auto; width:1280px; max-width:100% | gap:96px 0px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | background:transparent | margin:0px
+         ≤1140px: padding:160px 64px
+         ≤900px: padding:80px 24px | height:auto
+         ≤540px: padding:64px 20px 72px
+        <div box _c19> 
+           base: height:400px; width:auto; max-width:100% | gap:0px 98px | flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:space-between | padding:0px
+           ≤1140px: height:400px; width:100%; max-width:100% | gap:0px 72px | flex:none
+           ≤900px: align-content:center; align-items:center; justify-content:center | gap:80px 0px | flex-direction:column; flex-wrap:nowrap | height:auto
+          <div box _c20> 
+             base: flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:space-between | padding:0px | height:auto | gap:40px 0px
+             ≤900px: max-width:100% | padding:0px | gap:16px 0px | margin:0px
+             ≤540px: flex:none | width:100%; max-width:100%
+            <div box _c21> 
+               base: flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:space-between | padding:0px | height:auto | gap:24px 0px
+               ≤900px: align-content:center; align-items:center; justify-content:space-between | gap:8px 16px | flex:none; flex-direction:row; flex-wrap:nowrap | width:100%; max-width:100%
+               ≤540px: flex-direction:column; flex-wrap:nowrap
+              <div box _c22> 
+                 base: flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:space-between | padding:0px | gap:8px 0px
+                 ≤900px: flex:none | width:auto; max-width:100%
+                 ≤540px: align-content:center; align-items:center; justify-content:space-between
+                <p text _c163 theme-6490343d> 
+                   base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                   ≤900px: ★font-size:16px
+                  » 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円
+                  <br > 
+                <h1 text _c99> 
+                   base: font-family:var(--s-font-0b82a1ad); font-size:64px; font-weight:800; letter-spacing:normal; line-height:1.00 | color:var(--s-color-6184b516) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                   ≤1140px: height:64px; width:auto; max-width:100% | flex:none
+                   ≤900px: font-size:56px
+                   ≤540px: font-size:56px
+                   ≤360px: font-size:56px
+                  » KOMIKOMI
+              <p text _c100> 
+                 base: font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%; min-width:0
+                 ≤900px: font-size:14px | flex:1 | width:auto; max-width:100%
+                 ≤540px: font-size:13px
+                » 初期費用を抑えて、プロのホームページ制作から、
+                <br > 
+                » 日々の修正・保守管理まで一気通貫でサポート。
+                <br > 
+                » Webのことはすべてお任せください。
+            <div box _c23> 
+               base: gap:24px 16px | flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:space-between | padding:0px | width:auto; max-width:100%
+               ≤1140px: flex:none; flex-direction:column; flex-wrap:nowrap | width:100%; max-width:100%
+               ≤900px: flex-direction:row; flex-wrap:nowrap
+               ≤540px: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:space-between
+              <a box _c24> {'href': '/download'}
+                 base: [._c24:hover] box-shadow:0px 0px 0px 0px transparent;opacity:1;translate:0px 3px;--ha:1 | [._c24:hover ._c25] scale:1.3 1.3 | flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:center | height:56px; width:350px; max-width:100%; min-width:0 | box-shadow:1px 1px 3px 0px rgba(0,0,0,0.2) | background:var(--s-color-0b9532fe)
+                 ≤1140px: flex:none | width:100%; max-width:100%
+                 ≤900px: flex:1 | width:auto; max-width:100%
+                 ≤540px: flex:none | width:350px; max-width:100%
+                <p text _c164 theme-5c860e2c> 
+                   base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:600; line-height:1.4 | color:var(--s-color-6184b516) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                   ≤900px: ★font-size:16px
+                  » 資料ダウンロード
+                <div box _c25> 
+                   base: [._c24:hover ._c25] scale:1.3 1.3 | bottom:NaNpx; left:auto; right:19px; top:18px | flex-direction:column; flex-wrap:nowrap | border-radius:32px | height:22px; width:22px | position:absolute | z-index:1 | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32)
+                  <span icon _c165 material-symbols-rounded> 
+                     base: color:var(--s-color-6184b516) | font-size:16px | --material-symbol-size:16px | --material-symbol-weight:400
+                    » navigate_next
+              <a box _c26> {'href': '/contact'}
+                 base: [._c26:hover] box-shadow:0px 0px 0px 0px transparent;translate:0px 3px;--ha:1 | [._c26:hover ._c27] scale:1.3 1.3 | flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:center | height:56px; width:350px; max-width:100%; min-width:0 | box-shadow:1px 1px 3px 0px rgba(0,0,0,0.2) | background:var(--s-color-1bb5dab1)
+                 ≤1140px: flex:none | width:100%; max-width:100%
+                 ≤900px: flex:1 | width:auto; max-width:100%
+                 ≤540px: flex:none | width:350px; max-width:100%
+                <div box _c27> 
+                   base: [._c26:hover ._c27] scale:1.3 1.3 | bottom:NaNpx; left:auto; right:19px; top:16px | flex-direction:column; flex-wrap:nowrap | border-radius:32px | height:22px; width:22px | position:absolute | z-index:1 | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32)
+                  <span icon _c166 material-symbols-rounded> 
+                     base: color:var(--s-color-1bb5dab1) | font-size:16px | --material-symbol-size:16px | --material-symbol-weight:400
+                    » navigate_next
+                <p text _c167 theme-5c860e2c> 
+                   base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:600; line-height:1.4 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                   ≤900px: ★font-size:16px
+                  » お問い合わせ
+          <div box _c108> 
+             base: height:100%; width:560px; max-width:100%; min-width:0 | flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:center | padding:0px | margin:0px
+             ≤1140px: flex:1 | width:auto; max-width:100%
+             ≤900px: height:350px; width:calc(80% - (var(--gap-h) * 0.2)); max-width:calc(80% - (var(--gap-h) * 0.2)) | flex:none
+             ≤540px: height:300px; width:calc(90% - (var(--gap-h) * 0.1)); max-width:calc(90% - (var(--gap-h) * 0.1)) | flex:none
+            <sd-carousel box _c28> {'data-type': 'carousel', 'data-animate-duration': '1', 'data-interval-duration': '3000', 'data-autoplay': '', 'data-max-length': '7', 'data-sd-carousel-runtime-id': 'uid-ceab9822f443b464e1d74339354fa713'}
+               base: overflow-x:hidden; overflow-y:hidden | gap:0px 20px | rotate:0deg | transition-timing-function:ease | flex:none; flex-direction:row; flex-wrap:nowrap | border-radius:16px | z-index:2 | align-content:center; align-items:center; justify-content:center | height:100%; width:100%; max-width:100%
+              <template > 
+                <div box _c29> {'aria-label': '', 'data-appear-manual': ''}
+                   base: [._c29:focus-visible] outline:2px solid black | [[data-animatingNext]._c29] transform:translateX(-100%) | [[data-animatingPrev]._c29] transform:translateX(100%) | transition-property:transform; transition-timing-function:ease | outline-offset:-4px | will-change:transform | flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:16px | left:0px; top:0px | position:absolute | z-index:1 | align-content:center; align-items:center; justify-content:center | height:100%; width:100%; max-width:100%
+                  <div box _c30 appear> 
+                     base: [._c30.appear] opacity:0;transition-duration:1400ms | border-radius:0px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | height:100%; width:100%; max-width:100% | transition-timing-function:linear
+                    <div box image image--horizontal _c31 appear> {'aria-label': 'パソコンでデータの入力をすTOTONOUの男性', 'role': 'img'}
+                       base: [._c31.appear] scale:1.1 1.1;transition-duration:6000ms | z-index:-1 | align-content:flex-start; align-items:flex-start; justify-content:flex-end | height:515px; width:100%; max-width:100% | scale:1.05 1.05 | flex-direction:column; flex-wrap:nowrap | border-radius:16px | padding:0px | transition-timing-function:linear
+                       ≤1140px: height:100% | flex:none
+                      <span image__bg-container> {'aria-hidden': 'true'}
+                … 2 more identical sibling(s): {'aria-label': '', 'data-appear-manual': ''} / {'aria-label': 'オフィスで電話応対をするTOTONOUの女性', 'role': 'img'} / {'aria-hidden': 'true'} ‖ {'aria-label': '', 'data-appear-manual': ''} / {'aria-label': '顧客と打ち合わせをする男性', 'role': 'img'} / {'aria-hidden': 'true'}
+            <div box _c92> 
+               base: bottom:auto; left:0px; right:auto; top:0px | background:var(--s-color-29816cdd) | rotate:11deg | flex:none | border-radius:24px | position:absolute | z-index:1 | display:flex | height:100%; width:100%; max-width:100%
+               ≤1140px: rotate:5deg | display:none
+               ≤900px: display:flex
+               ≤540px: display:flex
+               ≤360px: display:flex
+            <div box _c93> 
+               base: bottom:33px; left:0px; top:0px | background:var(--s-color-d2b7678e) | rotate:5deg | flex:none | border-radius:24px | position:absolute | z-index:1 | display:flex | height:100%; width:100%; max-width:100%
+               ≤1140px: display:flex
+               ≤900px: display:flex
+               ≤540px: display:flex
+               ≤360px: display:flex
+    <section box _c85> 
+       base: border-radius:48px 48px 0px 0px | background:var(--s-color-7cadd11b) | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100%
+       ≤1140px: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center
+       ≤540px: border-radius:40px 40px 0px 0px
+      <div box _c32> {'aria-label': 'problem'}
+         base: padding:80px | gap:48px 0px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | width:1280px; max-width:100% | background:transparent
+         ≤1140px: padding:80px 32px
+         ≤900px: padding:96px 24px | gap:40px 0px
+        <div box _c33> 
+           base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | gap:0px 0px
+          <p text _c168 theme-d2b9404c> {'aria-hidden': 'true'}
+             base: ★font-family:var(--s-font-f9b78531); font-size:80px; font-weight:700; line-height:1.00 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+             ≤900px: ★font-size:72px
+             ≤540px: ★font-size:40px
+            » PROBLEM
+          <h2 text _c101> 
+             base: font-family:var(--s-font-9fbc63e7); font-size:24px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100% | margin:0px
+             ≤900px: font-size:14px
+            » よくあるお悩み
+        <div box _c34 appear> 
+           base: [._c34.appear] opacity:0;transition-duration:1000ms;transition-timing-function:ease-in-out;translate:0px 20px | [._c34:hover] transition-duration:700ms;--ha:1 | gap:0px 40px | flex:none; flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-end | padding:0px | width:100%; max-width:100%
+           ≤1140px: gap:0px 16px
+           ≤900px: flex-direction:column; flex-wrap:nowrap | width:100%; max-width:100% | gap:16px 40px | margin:0px
+          <div box _c35 appear> 
+             base: [._c35.appear] opacity:0;transition-duration:1000ms;transition-timing-function:ease-in-out;translate:0px 20px | flex:1; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | width:auto; max-width:100%; min-width:0 | gap:24px 32px
+             ≤900px: width:408px; max-width:100% | flex:none
+            <div box _c86> 
+               base: border-bottom:2px solid var(--s-color-6c991c78); border-left:2px solid var(--s-color-6c991c78); border-radius:16px 16px 0px; border-right:2px solid var(--s-color-6c991c78); border-top:2px solid var(--s-color-6c991c78) | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:24px | height:auto; width:100%; max-width:100% | background:transparent
+               ≤1140px: padding:24px 16px
+               ≤900px: border-radius:24px
+               ≤540px: border-radius:16px
+              <p text _c169 theme-27951d2b> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | font-size:14px; letter-spacing:0.05em
+                » ホームページを作りたいが、初期費用が高くて手が出せない
+            <div box _c87> 
+               base: border-bottom:2px solid var(--s-color-6c991c78); border-left:2px solid var(--s-color-6c991c78); border-radius:16px 0px 16px 16px; border-right:2px solid var(--s-color-6c991c78); border-top:2px solid var(--s-color-6c991c78) | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:24px | height:auto; width:100%; max-width:100% | background:transparent
+               ≤1140px: padding:24px 16px
+               ≤900px: border-radius:24px
+               ≤540px: border-radius:16px
+              <p text _c170 theme-27951d2b> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | font-size:14px; letter-spacing:0.05em
+                » ちょっとした修正を頼むだけでも、毎回追加費用や時間がかかる
+          <img img _c109> {'src': "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1280' hei", 'data-sd-img-src': 'https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1', 'alt': ' '}
+             base: height:auto; width:400px; max-width:100% | aspect-ratio:auto 1280 / 706 | flex:none
+             ≤1140px: width:300px; max-width:100% | flex:none
+            <img img _c109> {'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1', 'alt': ' ', 'width': '1280', 'height': '706', 'loading': 'lazy'}
+               base: height:auto; width:400px; max-width:100% | aspect-ratio:auto 1280 / 706 | flex:none
+               ≤1140px: width:300px; max-width:100% | flex:none
+          <div box _c36 appear> 
+             base: [._c36.appear] opacity:0;transition-duration:1000ms;transition-timing-function:ease-in-out;translate:0px 20px | flex:1; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | width:auto; max-width:100%; min-width:0 | gap:24px 32px
+             ≤900px: height:auto; width:408px; max-width:100% | flex:none
+            <div box _c88> 
+               base: border-bottom:2px solid var(--s-color-6c991c78); border-left:2px solid var(--s-color-6c991c78); border-radius:16px 16px 16px 0px; border-right:2px solid var(--s-color-6c991c78); border-top:2px solid var(--s-color-6c991c78) | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:24px | height:auto; width:100%; max-width:100% | background:transparent
+               ≤1140px: padding:24px 16px
+               ≤900px: padding:24px 16px | border-radius:24px | width:auto; max-width:100%
+               ≤540px: border-radius:16px
+              <p text _c171 theme-27951d2b> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px
+                » 作ったきり放置しており、情報が古いままになっている
+            <div box _c89> 
+               base: border-bottom:2px solid var(--s-color-6c991c78); border-left:2px solid var(--s-color-6c991c78); border-radius:0px 16px 16px; border-right:2px solid var(--s-color-6c991c78); border-top:2px solid var(--s-color-6c991c78) | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:24px | height:auto; width:100%; max-width:100% | background:transparent
+               ≤1140px: padding:24px 16px
+               ≤900px: border-radius:24px | flex:none | width:100%; max-width:100%
+               ≤540px: border-radius:16px
+              <p text _c153 theme-27951d2b> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤1140px: color:var(--s-color-6c991c78)
+                 ≤900px: ★font-size:14px
+                » サーバーやドメインなど、専門的な管理まで任せられる人が社内にいない
+    <img img _c114> {'src': "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='2880' hei", 'data-sd-img-src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'alt': ''}
+       base: aspect-ratio:auto 2880 / 157 | flex:none | height:auto; width:100%; max-width:100%
+      <img img _c114> {'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'alt': '', 'width': '2880', 'height': '157', 'loading': 'lazy'}
+         base: aspect-ratio:auto 2880 / 157 | flex:none | height:auto; width:100%; max-width:100%
+    <section box _c37> 
+       base: gap:56px 0px | flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | height:auto; width:100%; max-width:100% | background:transparent
+       ≤900px: gap:32px 0px
+      <div box _c38 appear> 
+         base: [._c38.appear] opacity:0;transition-duration:1000ms;transition-timing-function:ease-in-out;translate:0px 20px | [._c38:hover] transition-duration:700ms;--ha:1 | padding:120px 80px 0px | gap:40px 40px | flex:none; flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:space-between | width:1280px; max-width:100%
+         ≤1140px: padding:120px 40px 0px | gap:40px 24px
+         ≤900px: gap:46px 0px | flex:none; flex-direction:column; flex-wrap:nowrap | width:100%; max-width:100% | padding:96px 24px 0px
+        <div box _c39> 
+           base: gap:32px 0px | flex:1; flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | width:auto; max-width:100%; min-width:0
+           ≤1140px: padding:0px | gap:24px 0px | flex:1 | width:auto; max-width:100%
+           ≤900px: align-content:center; align-items:center; justify-content:flex-start | gap:32px 0px
+          <div box _c40> 
+             base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | gap:0px 0px
+             ≤900px: gap:0px 0px
+            <div richText _c41> 
+               base: [.richText._c41 > p] font-size:33px;margin:0px | [.richText._c41 strong] color:var(--s-color-6184b516);font-family:var(--s-font-0b82a1ad);font-weight:800;letter-spacing:0.02em | font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; line-height:1.4 | z-index:1 | color:var(--s-color-6c991c78) | text-align:left | height:auto; width:auto; max-width:100%
+               ≤1140px: [.richText._c41 > p] font-size:28px | font-size:16px
+               ≤900px: [.richText._c41 > p] font-size:32px | text-align:center
+               ≤540px: [.richText._c41 > p] font-size:21px
+               ≤360px: [.richText._c41 > p] font-size:20px
+              <p > 
+                » そのお悩み
+                <br > 
+                <strong > 
+                  » KOMIKOMI
+                » にお任せください！
+            <div box _c42> 
+               base: bottom:4px; left:0px; right:auto; top:auto | height:16px; width:100%; max-width:100% | opacity:0.64 | flex:none; flex-direction:column; flex-wrap:nowrap | position:absolute | z-index:0 | align-content:center; align-items:center; justify-content:flex-start | padding:0px | background:var(--s-color-0b9532fe) | gap:40px 0px
+               ≤900px: gap:32px 0px
+          <p text _c172 theme-77b8fe55> 
+             base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+             ≤900px: ★font-size:14px
+            » KOMIKOMIは、初期費用を抑えたプロ品質のホームページ制作から、公開後の日々の修正・保守管理まで、すべて月額9,800円〜の定額制で一気通貫サポートいたします。専門知識や社内のWeb担当者は不要ですので、面倒な運用はすべて丸投げして本業に集中していただけます。
+        <img img _c112> {'src': "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1920' hei", 'data-sd-img-src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-1', 'alt': ' '}
+           base: box-shadow:20px 20px 0px 0px var(--s-color-29816cdd) | aspect-ratio:auto 1920 / 1281 | flex:none | border-radius:16px | height:auto; width:calc(50% - (var(--gap-h) * 0.5)); max-width:calc(50% - (var(--gap-h) * 0.5))
+           ≤1140px: height:auto
+           ≤900px: width:calc(70% - (var(--gap-h) * 0.3)); max-width:calc(70% - (var(--gap-h) * 0.3)) | flex:none
+           ≤540px: box-shadow:10px 10px 0px 0px var(--s-color-29816cdd) | flex:none | width:400px; max-width:100%
+          <img img _c112> {'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-1', 'alt': ' ', 'width': '1920', 'height': '1281', 'loading': 'lazy'}
+             base: box-shadow:20px 20px 0px 0px var(--s-color-29816cdd) | aspect-ratio:auto 1920 / 1281 | flex:none | border-radius:16px | height:auto; width:calc(50% - (var(--gap-h) * 0.5)); max-width:calc(50% - (var(--gap-h) * 0.5))
+             ≤1140px: height:auto
+             ≤900px: width:calc(70% - (var(--gap-h) * 0.3)); max-width:calc(70% - (var(--gap-h) * 0.3)) | flex:none
+             ≤540px: box-shadow:10px 10px 0px 0px var(--s-color-29816cdd) | flex:none | width:400px; max-width:100%
+    <section box _c173> {'id': 'support'}
+       base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100%
+      <div box _c43> 
+         base: height:auto; width:1100px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:160px 80px 0px | background:transparent | gap:40px 0px
+         ≤1140px: padding:160px 40px 0px
+         ≤900px: padding:96px 24px 0px
+         ≤540px: gap:40px 0px
+        <div box _c44> 
+           base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | gap:0px 0px
+          <p text _c95 theme-d2b9404c> {'aria-hidden': 'true'}
+             base: color:var(--s-color-6fa03733) | opacity:1 | ★font-family:var(--s-font-f9b78531); font-size:80px; font-weight:700; line-height:1.00 | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+             ≤900px: [._c95@mini] font-size:72px | ★font-size:72px
+             ≤540px: [._c95@mini] font-size:64px | ★font-size:40px
+             ≤360px: [._c95@mobile] font-size:64px | [._c95@tablet] font-size:72px
+            » SUPPORT
+          <h2 text _c174 theme-cbb0a73f> 
+             base: ★font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100% | margin:0px
+             ≤1140px: ★font-size:20px
+             ≤900px: ★font-size:20px
+            » サポート内容
+        <ul box _c45 appear> 
+           base: [._c45.appear] opacity:0;transition-duration:700ms;transition-timing-function:ease-in-out;translate:-50px 0px | align-content:stretch; align-items:stretch; justify-content:center | gap:32px 32px | flex-direction:row; flex-wrap:wrap | height:auto; width:auto; max-width:100%
+           ≤900px: gap:24px 24px
+           ≤540px: flex:none | width:400px; max-width:100%
+          <li box _c46> 
+             base: padding:0px 24px 24px | height:auto; width:270px; max-width:100% | background:var(--s-color-459eca4c) | gap:16px 56px | flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:flex-start | margin:0px
+             ≤900px: height:300px; width:265px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | gap:16px 40px
+             ≤540px: padding:0px 24px 32px | height:auto; width:100%; max-width:100%
+            <div box _c47> 
+               base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100% | margin:0px | gap:0px 56px
+               ≤900px: flex-direction:column
+              <div box _c48> 
+                 base: flex:none; flex-direction:row; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | width:100%; max-width:100% | gap:0px 56px
+                 ≤900px: flex-direction:column | gap:32px 40px
+                <div box _c90> 
+                   base: border-radius:0px 0px 8px 8px | height:auto; width:56px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:8px | background:var(--s-color-1bb5dab1)
+                   ≤1140px: background:var(--s-color-1bb5dab1)
+                  <p text _c102 theme-e1b78766> 
+                     base: font-family:var(--s-font-9fbc63e7); font-size:20px; font-weight:600; letter-spacing:0.02em; line-height:1.4 | ★font-family:var(--s-font-9fbc63e7); font-size:20px; font-weight:600; letter-spacing:0.02em; line-height:1.4 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                     ≤900px: font-size:16px
+                    » 01
+              <div box _c91> 
+                 base: border-radius:800px | height:117px; width:117px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32)
+                 ≤540px: height:87px; width:87px; max-width:100%
+                <img img _c110> {'width': '256', 'height': '256', 'alt': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'loading': 'lazy'}
+                   base: height:auto; width:64px; max-width:100% | flex:none
+                   ≤540px: height:51px; width:51px; max-width:100% | flex:none
+            <div box _c49> 
+               base: gap:8px 56px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100%
+               ≤900px: flex-direction:column
+              <h3 text _c175 theme-6490343d> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:16px | height:auto
+                » ホームページ制作
+              <p text _c176 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | font-size:20px
+                » 貴社の強みや魅力が伝わる、スマホ対応（レスポンシブ）の洗練されたデザインを一から丁寧に制作します。
+          … 1 more identical sibling(s): 02 / {'width': '256', 'height': '256', 'alt': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'loading': 'lazy'} / テキスト・画像の更新代行 / 「営業時間を変えたい」「新しい写真を載せたい」といった日々の変更も、チャットやメールで伝えるだけですぐに反映します。
+          <li box _c46> 
+             base: padding:0px 24px 24px | height:auto; width:270px; max-width:100% | background:var(--s-color-459eca4c) | gap:16px 56px | flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:flex-start | margin:0px
+             ≤900px: height:300px; width:265px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | gap:16px 40px
+             ≤540px: padding:0px 24px 32px | height:auto; width:100%; max-width:100%
+            <div box _c47> 
+               base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100% | margin:0px | gap:0px 56px
+               ≤900px: flex-direction:column
+              <div box _c48> 
+                 base: flex:none; flex-direction:row; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | width:100%; max-width:100% | gap:0px 56px
+                 ≤900px: flex-direction:column | gap:32px 40px
+                <div box _c90> 
+                   base: border-radius:0px 0px 8px 8px | height:auto; width:56px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:8px | background:var(--s-color-1bb5dab1)
+                   ≤1140px: background:var(--s-color-1bb5dab1)
+                  <p text _c102 theme-e1b78766> 
+                     base: font-family:var(--s-font-9fbc63e7); font-size:20px; font-weight:600; letter-spacing:0.02em; line-height:1.4 | ★font-family:var(--s-font-9fbc63e7); font-size:20px; font-weight:600; letter-spacing:0.02em; line-height:1.4 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                     ≤900px: font-size:16px
+                    » 03
+              <div box _c91> 
+                 base: border-radius:800px | height:117px; width:117px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32)
+                 ≤540px: height:87px; width:87px; max-width:100%
+                <img img _c110> {'width': '256', 'height': '256', 'alt': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'loading': 'lazy'}
+                   base: height:auto; width:64px; max-width:100% | flex:none
+                   ≤540px: height:51px; width:51px; max-width:100% | flex:none
+            <div box _c49> 
+               base: gap:8px 56px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100%
+               ≤900px: flex-direction:column
+              <h3 text _c175 theme-6490343d> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:16px | height:auto
+                » お知らせ・ブログ記事の
+                <br > 
+                » 投稿代行
+              <p text _c176 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | font-size:20px
+                » キャンペーン情報や日々の新着お知らせなど、原稿をお送りいただくだけでページへの更新作業をまるっと代行します。
+          <li box _c46> 
+             base: padding:0px 24px 24px | height:auto; width:270px; max-width:100% | background:var(--s-color-459eca4c) | gap:16px 56px | flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:flex-start | margin:0px
+             ≤900px: height:300px; width:265px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | gap:16px 40px
+             ≤540px: padding:0px 24px 32px | height:auto; width:100%; max-width:100%
+            <div box _c47> 
+               base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100% | margin:0px | gap:0px 56px
+               ≤900px: flex-direction:column
+              <div box _c48> 
+                 base: flex:none; flex-direction:row; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | width:100%; max-width:100% | gap:0px 56px
+                 ≤900px: flex-direction:column | gap:32px 40px
+                <div box _c90> 
+                   base: border-radius:0px 0px 8px 8px | height:auto; width:56px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:8px | background:var(--s-color-1bb5dab1)
+                   ≤1140px: background:var(--s-color-1bb5dab1)
+                  <p text _c102 theme-e1b78766> 
+                     base: font-family:var(--s-font-9fbc63e7); font-size:20px; font-weight:600; letter-spacing:0.02em; line-height:1.4 | ★font-family:var(--s-font-9fbc63e7); font-size:20px; font-weight:600; letter-spacing:0.02em; line-height:1.4 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                     ≤900px: font-size:16px
+                    » 04
+              <div box _c91> 
+                 base: border-radius:800px | height:117px; width:117px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32)
+                 ≤540px: height:87px; width:87px; max-width:100%
+                <img img _c110> {'width': '256', 'height': '256', 'alt': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'loading': 'lazy'}
+                   base: height:auto; width:64px; max-width:100% | flex:none
+                   ≤540px: height:51px; width:51px; max-width:100% | flex:none
+            <div box _c49> 
+               base: gap:8px 56px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100%
+               ≤900px: flex-direction:column
+              <h3 text _c175 theme-6490343d> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:16px | height:auto
+                » サーバー・ドメインの
+                <br > 
+                » 保守管理
+              <p text _c176 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | font-size:20px
+                » 専門知識が必要なサーバー契約やドメインの更新手続き、システム管理まで、面倒なインフラ周りを一括でお任せいただけます。
+                <br > 
+          <li box _c46> 
+             base: padding:0px 24px 24px | height:auto; width:270px; max-width:100% | background:var(--s-color-459eca4c) | gap:16px 56px | flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:flex-start | margin:0px
+             ≤900px: height:300px; width:265px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | gap:16px 40px
+             ≤540px: padding:0px 24px 32px | height:auto; width:100%; max-width:100%
+            <div box _c47> 
+               base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100% | margin:0px | gap:0px 56px
+               ≤900px: flex-direction:column
+              <div box _c48> 
+                 base: flex:none; flex-direction:row; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | width:100%; max-width:100% | gap:0px 56px
+                 ≤900px: flex-direction:column | gap:32px 40px
+                <div box _c90> 
+                   base: border-radius:0px 0px 8px 8px | height:auto; width:56px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:8px | background:var(--s-color-1bb5dab1)
+                   ≤1140px: background:var(--s-color-1bb5dab1)
+                  <p text _c102 theme-e1b78766> 
+                     base: font-family:var(--s-font-9fbc63e7); font-size:20px; font-weight:600; letter-spacing:0.02em; line-height:1.4 | ★font-family:var(--s-font-9fbc63e7); font-size:20px; font-weight:600; letter-spacing:0.02em; line-height:1.4 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                     ≤900px: font-size:16px
+                    » 05
+              <div box _c91> 
+                 base: border-radius:800px | height:117px; width:117px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32)
+                 ≤540px: height:87px; width:87px; max-width:100%
+                <img img _c110> {'width': '256', 'height': '256', 'alt': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'loading': 'lazy'}
+                   base: height:auto; width:64px; max-width:100% | flex:none
+                   ≤540px: height:51px; width:51px; max-width:100% | flex:none
+            <div box _c49> 
+               base: gap:8px 56px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100%
+               ≤900px: flex-direction:column
+              <h3 text _c175 theme-6490343d> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:16px | height:auto
+                » セキュリティ対策・SSL化対応
+              <p text _c176 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | font-size:20px
+                » サイトの安全性を守る常時SSL化（https化）や定期的なバックアップなど、万が一のトラブルを防ぐ環境を整えます。
+                <br > 
+          <li box _c46> 
+             base: padding:0px 24px 24px | height:auto; width:270px; max-width:100% | background:var(--s-color-459eca4c) | gap:16px 56px | flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:flex-start | margin:0px
+             ≤900px: height:300px; width:265px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | gap:16px 40px
+             ≤540px: padding:0px 24px 32px | height:auto; width:100%; max-width:100%
+            <div box _c47> 
+               base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100% | margin:0px | gap:0px 56px
+               ≤900px: flex-direction:column
+              <div box _c48> 
+                 base: flex:none; flex-direction:row; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | width:100%; max-width:100% | gap:0px 56px
+                 ≤900px: flex-direction:column | gap:32px 40px
+                <div box _c90> 
+                   base: border-radius:0px 0px 8px 8px | height:auto; width:56px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:8px | background:var(--s-color-1bb5dab1)
+                   ≤1140px: background:var(--s-color-1bb5dab1)
+                  <p text _c102 theme-e1b78766> 
+                     base: font-family:var(--s-font-9fbc63e7); font-size:20px; font-weight:600; letter-spacing:0.02em; line-height:1.4 | ★font-family:var(--s-font-9fbc63e7); font-size:20px; font-weight:600; letter-spacing:0.02em; line-height:1.4 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                     ≤900px: font-size:16px
+                    » 06
+              <div box _c91> 
+                 base: border-radius:800px | height:117px; width:117px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32)
+                 ≤540px: height:87px; width:87px; max-width:100%
+                <img img _c110> {'width': '256', 'height': '256', 'alt': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'loading': 'lazy'}
+                   base: height:auto; width:64px; max-width:100% | flex:none
+                   ≤540px: height:51px; width:51px; max-width:100% | flex:none
+            <div box _c49> 
+               base: gap:8px 56px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:100%; max-width:100%
+               ≤900px: flex-direction:column
+              <h3 text _c175 theme-6490343d> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:16px | height:auto
+                » Web運用・改善の
+                <br > 
+                » チャット相談
+              <p text _c176 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | font-size:20px
+                » 「もっとアクセスを増やしたい」「こんなページを追加したい」など、公開後のちょっとした疑問や改善もいつでも気軽にご相談いただけます。
+    <section box _c50> {'id': 'feature'}
+       base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | height:auto; width:100%; max-width:100% | background:transparent | gap:40px 0px
+       ≤900px: gap:32px 0px
+      <div box _c51> 
+         base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:160px 80px 0px | width:1280px; max-width:100% | gap:40px 0px
+         ≤1140px: padding:160px 40px 0px
+         ≤900px: padding:96px 24px 0px
+        <div box _c44> 
+           base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | gap:0px 0px
+          <p text _c95 theme-d2b9404c> {'aria-hidden': 'true'}
+             base: color:var(--s-color-6fa03733) | opacity:1 | ★font-family:var(--s-font-f9b78531); font-size:80px; font-weight:700; line-height:1.00 | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+             ≤900px: [._c95@mini] font-size:72px | ★font-size:72px
+             ≤540px: [._c95@mini] font-size:64px | ★font-size:40px
+             ≤360px: [._c95@mobile] font-size:64px | [._c95@tablet] font-size:72px
+            » FEATURE
+          <h2 text _c174 theme-cbb0a73f> 
+             base: ★font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100% | margin:0px
+             ≤1140px: ★font-size:20px
+             ≤900px: ★font-size:20px
+            » サービスの特徴
+        <div box _c52> 
+           base: border-bottom:0px solid var(--s-color-6c991c78); border-left:0px solid var(--s-color-6c991c78); border-radius:16px; border-right:0px solid var(--s-color-6c991c78); border-top:0px solid var(--s-color-6c991c78) | padding:72px 40px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | height:auto; width:100%; max-width:100% | background:var(--s-color-6fa03733) | margin:0px | gap:40px 0px
+           ≤1140px: border-radius:16px
+           ≤900px: width:calc(90% - (var(--gap-h) * 0.1)); max-width:calc(90% - (var(--gap-h) * 0.1)) | padding:64px 20px | gap:56px 0px | flex:none
+           ≤540px: border-radius:40px | flex:none | width:100%; max-width:100%
+           ≤360px: padding:64px 16px
+          <div box _c53 appear> 
+             base: [._c53.appear] opacity:0;transition-duration:700ms;transition-timing-function:ease-in-out;translate:-50px 0px | flex-direction:row; flex-wrap:nowrap | border-bottom:5px solid var(--s-color-6fa03733); border-left:5px solid var(--s-color-6fa03733); border-radius:16px; border-right:5px solid var(--s-color-6fa03733); border-top:5px solid var(--s-color-6fa03733) | padding:16px 20px | align-content:center; align-items:center; justify-content:center | height:auto; width:100%; max-width:100% | background:var(--s-color-3bbfbb32) | gap:0px 56px
+             ≤900px: width:calc(80% - (var(--gap-h) * 0.2)); max-width:calc(80% - (var(--gap-h) * 0.2)) | padding:32px | flex:none; flex-direction:column; flex-wrap:nowrap | gap:32px 40px
+             ≤540px: padding:24px 20px | flex:none | width:100%; max-width:100%
+            <div box _c54> 
+               base: padding:0px 0px 0px 40px | flex:3; flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | width:auto; max-width:100%; min-width:0 | gap:16px 0px
+               ≤1140px: padding:0px 0px 0px 40px
+               ≤900px: padding:0px
+               ≤540px: padding:0px
+              <div box _c55> 
+                 base: flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | gap:8px 0px
+                <div box _c56> 
+                   base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | height:auto | gap:16px 4px
+                  <span icon _c177 fa-solid fa-circle> 
+                     base: color:var(--s-color-0b9532fe) | font-size:16px
+                  <p text _c178 theme-27951d2b> 
+                     base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                     ≤900px: ★font-size:14px
+                    » POINT 01
+                <h3 text _c158> 
+                   base: color:var(--s-color-1bb5dab1) | font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                   ≤1140px: font-size:20px
+                   ≤900px: font-size:20px
+                   ≤540px: font-size:15px; letter-spacing:normal
+                   ≤360px: font-size:15px
+                  » 初期費用を抑えた定額制で、導入リスクを最小限に
+              <p text _c179 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | padding:0px
+                » 制作会社に依頼すると数十万円かかる初期費用を大幅に抑え、月額9,800円〜の定額制を実現しました。浮いた資金を広告や本業の設備投資に回せるため、スモールスタートしたい企業様や個人事業主様でも安心して導入いただけます。
+            <img img _c180> {'alt': '', 'src': 'https://storage.stock.studio.design/optimized/XpCBFCmOnXe0yQF_6iAt-.webp'}
+               base: flex:none | border-radius:16px | height:auto; width:calc(50% - (var(--gap-h) * 0.5)); max-width:calc(50% - (var(--gap-h) * 0.5)) | margin:0px
+               ≤900px: flex:none | width:100%; max-width:100%
+               ≤540px: flex:none | width:100%; max-width:100%
+          <div box _c57 appear> 
+             base: [._c57.appear] opacity:0;transition-duration:500ms;transition-timing-function:ease-in-out;translate:-50px 0px | flex-direction:row; flex-wrap:nowrap | border-bottom:5px solid var(--s-color-6fa03733); border-left:5px solid var(--s-color-6fa03733); border-radius:16px; border-right:5px solid var(--s-color-6fa03733); border-top:5px solid var(--s-color-6fa03733) | padding:16px 20px | align-content:center; align-items:center; justify-content:center | height:auto; width:100%; max-width:100% | background:var(--s-color-3bbfbb32) | gap:0px 56px
+             ≤900px: flex:none; flex-direction:column-reverse; flex-wrap:nowrap | width:calc(80% - (var(--gap-h) * 0.2)); max-width:calc(80% - (var(--gap-h) * 0.2)) | padding:32px | gap:32px 40px
+             ≤540px: padding:24px 20px | flex:none | width:100%; max-width:100%
+            <img img _c115> {'src': "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' heig", 'data-sd-img-src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-6', 'alt': ''}
+               base: aspect-ratio:auto 640 / 427 | flex:none | border-radius:16px | height:auto; width:calc(50% - (var(--gap-h) * 0.5)); max-width:calc(50% - (var(--gap-h) * 0.5)) | margin:0px
+               ≤900px: flex:none | width:100%; max-width:100%
+               ≤540px: flex:none | width:100%; max-width:100%
+              <img img _c115> {'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-6', 'alt': '', 'width': '640', 'height': '427', 'loading': 'lazy'}
+                 base: aspect-ratio:auto 640 / 427 | flex:none | border-radius:16px | height:auto; width:calc(50% - (var(--gap-h) * 0.5)); max-width:calc(50% - (var(--gap-h) * 0.5)) | margin:0px
+                 ≤900px: flex:none | width:100%; max-width:100%
+                 ≤540px: flex:none | width:100%; max-width:100%
+            <div box _c58> 
+               base: padding:0px 40px 0px 0px | flex:3; flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | width:auto; max-width:100%; min-width:0 | gap:16px 0px
+               ≤900px: padding:0px
+               ≤540px: padding:0px
+              <div box _c59> 
+                 base: flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | gap:8px 0px
+                <div box _c60> 
+                   base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | gap:16px 4px
+                  <span icon _c181 fa-solid fa-circle> 
+                     base: color:var(--s-color-0b9532fe) | font-size:16px
+                  <p text _c182 theme-27951d2b> 
+                     base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                     ≤900px: ★font-size:14px
+                    » POINT 02
+                <h3 text _c159> 
+                   base: color:var(--s-color-1bb5dab1) | font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                   ≤1140px: font-size:20px
+                   ≤900px: font-size:20px
+                   ≤540px: font-size:17px; letter-spacing:normal
+                   ≤360px: font-size:15px
+                  » 「作って終わり」にしない、
+                  <br > 
+                  » スピード更新＆保守サポート
+              <p text _c183 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | padding:0px
+                » 公開後のテキスト修正や画像の差し替え、面倒なサーバー・セキュリティ管理まで月額料金にすべて含まれています。修正のたびに追加見積もりを待つストレスがなく、連絡ひとつでプロが迅速に対応するため、常に最新の状態を維持できます。
+          <div box _c53 appear> 
+             base: [._c53.appear] opacity:0;transition-duration:700ms;transition-timing-function:ease-in-out;translate:-50px 0px | flex-direction:row; flex-wrap:nowrap | border-bottom:5px solid var(--s-color-6fa03733); border-left:5px solid var(--s-color-6fa03733); border-radius:16px; border-right:5px solid var(--s-color-6fa03733); border-top:5px solid var(--s-color-6fa03733) | padding:16px 20px | align-content:center; align-items:center; justify-content:center | height:auto; width:100%; max-width:100% | background:var(--s-color-3bbfbb32) | gap:0px 56px
+             ≤900px: width:calc(80% - (var(--gap-h) * 0.2)); max-width:calc(80% - (var(--gap-h) * 0.2)) | padding:32px | flex:none; flex-direction:column; flex-wrap:nowrap | gap:32px 40px
+             ≤540px: padding:24px 20px | flex:none | width:100%; max-width:100%
+            <div box _c54> 
+               base: padding:0px 0px 0px 40px | flex:3; flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | width:auto; max-width:100%; min-width:0 | gap:16px 0px
+               ≤1140px: padding:0px 0px 0px 40px
+               ≤900px: padding:0px
+               ≤540px: padding:0px
+              <div box _c55> 
+                 base: flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | gap:8px 0px
+                <div box _c56> 
+                   base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | height:auto | gap:16px 4px
+                  <span icon _c177 fa-solid fa-circle> 
+                     base: color:var(--s-color-0b9532fe) | font-size:16px
+                  <p text _c178 theme-27951d2b> 
+                     base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                     ≤900px: ★font-size:14px
+                    » POINT 03
+                <h3 text _c158> 
+                   base: color:var(--s-color-1bb5dab1) | font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                   ≤1140px: font-size:20px
+                   ≤900px: font-size:20px
+                   ≤540px: font-size:15px; letter-spacing:normal
+                   ≤360px: font-size:15px
+                  » 専任のWeb担当者を雇うより
+                  <br > 
+                  » 圧倒的に低コストで丸投げ可能
+              <p text _c179 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | padding:0px
+                » 社内でWeb担当者を1名採用すれば月数十万円の人件費がかかりますが、KOMIKOMIならその何十分の1のコストで制作から運用まで一気通貫でお任せいただけます。専門知識は一切不要ですので、貴社は本来の業務だけに集中できます。
+            <img img _c180> {'alt': '', 'src': 'https://storage.stock.studio.design/optimized/UnPqZEsu0tdtQV6Alivwf.webp'}
+               base: flex:none | border-radius:16px | height:auto; width:calc(50% - (var(--gap-h) * 0.5)); max-width:calc(50% - (var(--gap-h) * 0.5)) | margin:0px
+               ≤900px: flex:none | width:100%; max-width:100%
+               ≤540px: flex:none | width:100%; max-width:100%
+          <img img _c94> {'aria-hidden': 'true', 'src': "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' hei", 'data-sd-img-src': 'https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1', 'alt': ''}
+             base: bottom:0px; left:0px; right:-158px; top:0px | z-index:-3 | opacity:0.03 | aspect-ratio:auto 1600 / 1200 | flex:none | position:absolute | height:100%; width:100%; max-width:100%
+            <img img _c94> {'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1', 'alt': '', 'width': '1600', 'height': '1200', 'loading': 'lazy'}
+               base: bottom:0px; left:0px; right:-158px; top:0px | z-index:-3 | opacity:0.03 | aspect-ratio:auto 1600 / 1200 | flex:none | position:absolute | height:100%; width:100%; max-width:100%
+    <section box _c61> {'id': 'price'}
+       base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | height:auto; width:100%; max-width:100% | background:transparent | gap:40px 0px
+       ≤900px: gap:40px 0px
+       ≤540px: gap:56px 0px
+      <div box _c62> 
+         base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:160px 80px 0px | width:1280px; max-width:100% | gap:40px 0px
+         ≤1140px: padding:160px 40px 0px
+         ≤900px: padding:96px 24px 0px
+        <div box _c44> 
+           base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | gap:0px 0px
+          <p text _c95 theme-d2b9404c> {'aria-hidden': 'true'}
+             base: color:var(--s-color-6fa03733) | opacity:1 | ★font-family:var(--s-font-f9b78531); font-size:80px; font-weight:700; line-height:1.00 | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+             ≤900px: [._c95@mini] font-size:72px | ★font-size:72px
+             ≤540px: [._c95@mini] font-size:64px | ★font-size:40px
+             ≤360px: [._c95@mobile] font-size:64px | [._c95@tablet] font-size:72px
+            » PRICE
+          <h2 text _c174 theme-cbb0a73f> 
+             base: ★font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100% | margin:0px
+             ≤1140px: ★font-size:20px
+             ≤900px: ★font-size:20px
+            » 料金
+        <ul box _c63> 
+           base: align-content:stretch; align-items:stretch | flex-direction:row; flex-wrap:wrap | height:auto; width:100%; max-width:100% | gap:0px 16px
+           ≤900px: flex-direction:row; flex-wrap:wrap | gap:0px 8px
+           ≤540px: flex-direction:column; flex-wrap:nowrap | gap:32px 8px
+          <li box _c64> 
+             base: height:auto; width:auto; max-width:100%; min-width:auto | flex:1; flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:stretch; align-items:stretch; justify-content:flex-start | padding:0px | background:var(--s-color-3bbfbb32) | gap:0px 56px
+             ≤900px: flex-direction:column; flex-wrap:nowrap | gap:0px 40px
+             ≤540px: width:100%; max-width:100%; min-width:0 | flex:none
+            <div box _c65> 
+               base: border-radius:16px 16px 0px 0px | padding:16px 24px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | width:100%; max-width:100% | background:var(--s-color-1bb5dab1) | gap:0px 56px
+               ≤900px: padding:16px 8px | flex-direction:column | gap:0px 40px
+              <h3 text _c184 theme-cbb0a73f> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                 ≤1140px: ★font-size:20px
+                 ≤900px: ★font-size:20px | padding:0px
+                » Starter
+              <p text _c185 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | padding:0px
+                » 初期費用を抑えて始めたい方向け
+            <div box _c66> 
+               base: flex:1; flex-direction:column; flex-wrap:nowrap | align-content:stretch; align-items:stretch; justify-content:flex-start | padding:0px | height:auto; width:100%; max-width:100% | gap:0px 56px
+               ≤900px: flex-direction:column | gap:0px 40px
+              <div box _c67> 
+                 base: border-bottom:2px solid var(--s-color-7cadd11b); border-left:2px solid var(--s-color-7cadd11b); border-radius:0px 0px 16px 16px; border-right:2px solid var(--s-color-7cadd11b); border-top:0px solid var(--s-color-7cadd11b) | padding:8px 8px 28px | flex:1; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | height:auto; width:100%; max-width:100% | gap:0px 56px
+                 ≤900px: padding:8px 8px 24px | flex-direction:column | gap:0px 40px
+                <div box _c68> 
+                   base: padding:16px 0px | gap:4px 0px | flex:none; flex-direction:column; flex-wrap:nowrap | border-bottom:1px solid var(--s-color-7cadd11b); border-left:0px solid var(--s-color-7cadd11b); border-right:0px solid var(--s-color-7cadd11b); border-top:0px solid var(--s-color-7cadd11b) | align-content:center; align-items:center; justify-content:center | width:100%; max-width:100%
+                   ≤900px: flex-direction:column; flex-wrap:nowrap | gap:32px 0px
+                   ≤540px: flex-direction:column; flex-wrap:nowrap
+                  <p text _c103> 
+                     base: font-family:var(--s-font-9fbc63e7); font-size:28px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                     ≤900px: font-size:32px | padding:0px | color:var(--s-color-6c991c78)
+                    » 15,000円〜
+                  <p text _c96> 
+                     base: color:#888888ff | font-family:var(--s-font-9fbc63e7); font-size:13px; font-weight:400; letter-spacing:normal; line-height:1.60 | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                     ≤900px: justify-content:center | padding:0px | text-align:center | font-size:14px | color:var(--s-color-6c991c78)
+                     ≤540px: justify-content:center | text-align:center | font-size:14px
+                    » 初期制作費・1ページあたりの目安
+                <div box _c69> 
+                   base: align-content:flex-start; align-items:flex-start; justify-content:center | padding:16px 0px 0px | flex-direction:column; flex-wrap:nowrap | height:auto; width:auto; max-width:100% | gap:8px 0px
+                   ≤900px: flex:none; flex-direction:column | gap:8px 40px | width:100%; max-width:100%
+                   ≤540px: width:auto; max-width:100%
+                  <div box _c70> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | gap:0px 4px
+                     ≤900px: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:32px 4px
+                    <span icon _c186 material-symbols-rounded> 
+                       base: flex:none | color:var(--s-color-1bb5dab1) | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » done
+                    <p text _c187 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                       ≤900px: ★font-size:14px | flex:1 | width:auto; max-width:100% | padding:0px
+                      » テンプレートを活用したホームページ制作
+                  <div box _c71> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | height:auto | gap:0px 4px
+                     ≤900px: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:32px 4px
+                    <span icon _c188 material-symbols-rounded> 
+                       base: flex:none | color:var(--s-color-1bb5dab1) | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » done
+                    <p text _c189 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                       ≤900px: ★font-size:14px | flex:1 | width:auto; max-width:100% | padding:0px
+                      » ページ数・内容に応じて個別見積もり
+                  <div box _c72> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | gap:0px 4px
+                     ≤900px: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:32px 4px
+                    <span icon _c190 material-symbols-rounded> 
+                       base: flex:none | color:var(--s-color-1bb5dab1) | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » done
+                    <p text _c191 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                       ≤900px: ★font-size:14px | flex:1 | width:auto; max-width:100% | padding:0px | font-size:14px
+                      » スマートフォン対応
+                  <div box _c73> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | gap:0px 4px | translate:0px 0px
+                     ≤900px: flex-direction:row | gap:0px 4px | align-content:center; align-items:center; justify-content:flex-start
+                    <span icon _c97 material-symbols-outlined> 
+                       base: color:#068388 | flex:none | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » check
+                    <p text _c192 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100% | translate:0px 0px
+                       ≤900px: ★font-size:14px
+                      » 月額9,800円〜の維持管理・更新サポート
+          <li box _c64> 
+             base: height:auto; width:auto; max-width:100%; min-width:auto | flex:1; flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:stretch; align-items:stretch; justify-content:flex-start | padding:0px | background:var(--s-color-3bbfbb32) | gap:0px 56px
+             ≤900px: flex-direction:column; flex-wrap:nowrap | gap:0px 40px
+             ≤540px: width:100%; max-width:100%; min-width:0 | flex:none
+            <div box _c65> 
+               base: border-radius:16px 16px 0px 0px | padding:16px 24px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | width:100%; max-width:100% | background:var(--s-color-1bb5dab1) | gap:0px 56px
+               ≤900px: padding:16px 8px | flex-direction:column | gap:0px 40px
+              <h3 text _c184 theme-cbb0a73f> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                 ≤1140px: ★font-size:20px
+                 ≤900px: ★font-size:20px | padding:0px
+                » Standard
+              <p text _c185 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | padding:0px
+                » 機能やデザインにこだわりたい方向け
+            <div box _c66> 
+               base: flex:1; flex-direction:column; flex-wrap:nowrap | align-content:stretch; align-items:stretch; justify-content:flex-start | padding:0px | height:auto; width:100%; max-width:100% | gap:0px 56px
+               ≤900px: flex-direction:column | gap:0px 40px
+              <div box _c67> 
+                 base: border-bottom:2px solid var(--s-color-7cadd11b); border-left:2px solid var(--s-color-7cadd11b); border-radius:0px 0px 16px 16px; border-right:2px solid var(--s-color-7cadd11b); border-top:0px solid var(--s-color-7cadd11b) | padding:8px 8px 28px | flex:1; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | height:auto; width:100%; max-width:100% | gap:0px 56px
+                 ≤900px: padding:8px 8px 24px | flex-direction:column | gap:0px 40px
+                <div box _c68> 
+                   base: padding:16px 0px | gap:4px 0px | flex:none; flex-direction:column; flex-wrap:nowrap | border-bottom:1px solid var(--s-color-7cadd11b); border-left:0px solid var(--s-color-7cadd11b); border-right:0px solid var(--s-color-7cadd11b); border-top:0px solid var(--s-color-7cadd11b) | align-content:center; align-items:center; justify-content:center | width:100%; max-width:100%
+                   ≤900px: flex-direction:column; flex-wrap:nowrap | gap:32px 0px
+                   ≤540px: flex-direction:column; flex-wrap:nowrap
+                  <p text _c103> 
+                     base: font-family:var(--s-font-9fbc63e7); font-size:28px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                     ≤900px: font-size:32px | padding:0px | color:var(--s-color-6c991c78)
+                    » 個別お見積もり
+                  <p text _c96> 
+                     base: color:#888888ff | font-family:var(--s-font-9fbc63e7); font-size:13px; font-weight:400; letter-spacing:normal; line-height:1.60 | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                     ≤900px: justify-content:center | padding:0px | text-align:center | font-size:14px | color:var(--s-color-6c991c78)
+                     ≤540px: justify-content:center | text-align:center | font-size:14px
+                <div box _c69> 
+                   base: align-content:flex-start; align-items:flex-start; justify-content:center | padding:16px 0px 0px | flex-direction:column; flex-wrap:nowrap | height:auto; width:auto; max-width:100% | gap:8px 0px
+                   ≤900px: flex:none; flex-direction:column | gap:8px 40px | width:100%; max-width:100%
+                   ≤540px: width:auto; max-width:100%
+                  <div box _c70> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | gap:0px 4px
+                     ≤900px: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:32px 4px
+                    <span icon _c186 material-symbols-rounded> 
+                       base: flex:none | color:var(--s-color-1bb5dab1) | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » done
+                    <p text _c187 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                       ≤900px: ★font-size:14px | flex:1 | width:auto; max-width:100% | padding:0px
+                      » オリジナルデザイン制作
+                  <div box _c71> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | height:auto | gap:0px 4px
+                     ≤900px: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:32px 4px
+                    <span icon _c188 material-symbols-rounded> 
+                       base: flex:none | color:var(--s-color-1bb5dab1) | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » done
+                    <p text _c189 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                       ≤900px: ★font-size:14px | flex:1 | width:auto; max-width:100% | padding:0px
+                      » お問い合わせフォーム導入
+                  <div box _c72> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | gap:0px 4px
+                     ≤900px: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:32px 4px
+                    <span icon _c190 material-symbols-rounded> 
+                       base: flex:none | color:var(--s-color-1bb5dab1) | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » done
+                    <p text _c191 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                       ≤900px: ★font-size:14px | flex:1 | width:auto; max-width:100% | padding:0px | font-size:14px
+                      » 予約機能などの追加開発
+                  <div box _c73> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | gap:0px 4px | translate:0px 0px
+                     ≤900px: flex-direction:row | gap:0px 4px | align-content:center; align-items:center; justify-content:flex-start
+                    <span icon _c97 material-symbols-outlined> 
+                       base: color:#068388 | flex:none | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » check
+                    <p text _c192 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100% | translate:0px 0px
+                       ≤900px: ★font-size:14px
+                      » ご希望に応じたカスタマイズ
+          <li box _c64> 
+             base: height:auto; width:auto; max-width:100%; min-width:auto | flex:1; flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:stretch; align-items:stretch; justify-content:flex-start | padding:0px | background:var(--s-color-3bbfbb32) | gap:0px 56px
+             ≤900px: flex-direction:column; flex-wrap:nowrap | gap:0px 40px
+             ≤540px: width:100%; max-width:100%; min-width:0 | flex:none
+            <div box _c65> 
+               base: border-radius:16px 16px 0px 0px | padding:16px 24px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | width:100%; max-width:100% | background:var(--s-color-1bb5dab1) | gap:0px 56px
+               ≤900px: padding:16px 8px | flex-direction:column | gap:0px 40px
+              <h3 text _c184 theme-cbb0a73f> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                 ≤1140px: ★font-size:20px
+                 ≤900px: ★font-size:20px | padding:0px
+                » Enterprise
+              <p text _c185 theme-77b8fe55> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                 ≤900px: ★font-size:14px | padding:0px
+                » 業務量の多い企業向け
+            <div box _c66> 
+               base: flex:1; flex-direction:column; flex-wrap:nowrap | align-content:stretch; align-items:stretch; justify-content:flex-start | padding:0px | height:auto; width:100%; max-width:100% | gap:0px 56px
+               ≤900px: flex-direction:column | gap:0px 40px
+              <div box _c67> 
+                 base: border-bottom:2px solid var(--s-color-7cadd11b); border-left:2px solid var(--s-color-7cadd11b); border-radius:0px 0px 16px 16px; border-right:2px solid var(--s-color-7cadd11b); border-top:0px solid var(--s-color-7cadd11b) | padding:8px 8px 28px | flex:1; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | height:auto; width:100%; max-width:100% | gap:0px 56px
+                 ≤900px: padding:8px 8px 24px | flex-direction:column | gap:0px 40px
+                <div box _c68> 
+                   base: padding:16px 0px | gap:4px 0px | flex:none; flex-direction:column; flex-wrap:nowrap | border-bottom:1px solid var(--s-color-7cadd11b); border-left:0px solid var(--s-color-7cadd11b); border-right:0px solid var(--s-color-7cadd11b); border-top:0px solid var(--s-color-7cadd11b) | align-content:center; align-items:center; justify-content:center | width:100%; max-width:100%
+                   ≤900px: flex-direction:column; flex-wrap:nowrap | gap:32px 0px
+                   ≤540px: flex-direction:column; flex-wrap:nowrap
+                  <p text _c103> 
+                     base: font-family:var(--s-font-9fbc63e7); font-size:28px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                     ≤900px: font-size:32px | padding:0px | color:var(--s-color-6c991c78)
+                    » 要相談
+                  <p text _c96> 
+                     base: color:#888888ff | font-family:var(--s-font-9fbc63e7); font-size:13px; font-weight:400; letter-spacing:normal; line-height:1.60 | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                     ≤900px: justify-content:center | padding:0px | text-align:center | font-size:14px | color:var(--s-color-6c991c78)
+                     ≤540px: justify-content:center | text-align:center | font-size:14px
+                <div box _c69> 
+                   base: align-content:flex-start; align-items:flex-start; justify-content:center | padding:16px 0px 0px | flex-direction:column; flex-wrap:nowrap | height:auto; width:auto; max-width:100% | gap:8px 0px
+                   ≤900px: flex:none; flex-direction:column | gap:8px 40px | width:100%; max-width:100%
+                   ≤540px: width:auto; max-width:100%
+                  <div box _c70> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | gap:0px 4px
+                     ≤900px: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:32px 4px
+                    <span icon _c186 material-symbols-rounded> 
+                       base: flex:none | color:var(--s-color-1bb5dab1) | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » done
+                    <p text _c187 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                       ≤900px: ★font-size:14px | flex:1 | width:auto; max-width:100% | padding:0px
+                      » 月60時間まで
+                  <div box _c71> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | height:auto | gap:0px 4px
+                     ≤900px: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:32px 4px
+                    <span icon _c188 material-symbols-rounded> 
+                       base: flex:none | color:var(--s-color-1bb5dab1) | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » done
+                    <p text _c189 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                       ≤900px: ★font-size:14px | flex:1 | width:auto; max-width:100% | padding:0px
+                      » カスタマイズ対応
+                  <div box _c72> 
+                     base: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | gap:0px 4px
+                     ≤900px: flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:32px 4px
+                    <span icon _c190 material-symbols-rounded> 
+                       base: flex:none | color:var(--s-color-1bb5dab1) | font-size:18px | --material-symbol-size:18px | height:18px; width:18px; max-width:100% | --material-symbol-weight:400
+                       ≤900px: --material-symbol-size:18px | font-size:18px
+                       ≤540px: font-size:18px | --material-symbol-size:18px
+                      » done
+                    <p text _c191 theme-77b8fe55> 
+                       base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                       ≤900px: ★font-size:14px | flex:1 | width:auto; max-width:100% | padding:0px | font-size:14px
+                      » 専属サポート
+    <section box _c74> {'id': 'flow'}
+       base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | height:auto; width:100%; max-width:100% | background:transparent | gap:40px 0px
+       ≤900px: gap:32px 0px
+       ≤540px: gap:56px 0px
+      <div box _c75> 
+         base: width:1080px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:160px 80px 0px | gap:40px 0px
+         ≤1140px: padding:160px 40px 0px
+         ≤900px: padding:96px 24px 0px
+        <div box _c44> 
+           base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | gap:0px 0px
+          <p text _c95 theme-d2b9404c> {'aria-hidden': 'true'}
+             base: color:var(--s-color-6fa03733) | opacity:1 | ★font-family:var(--s-font-f9b78531); font-size:80px; font-weight:700; line-height:1.00 | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+             ≤900px: [._c95@mini] font-size:72px | ★font-size:72px
+             ≤540px: [._c95@mini] font-size:64px | ★font-size:40px
+             ≤360px: [._c95@mobile] font-size:64px | [._c95@tablet] font-size:72px
+            » FLOW
+          <h2 text _c174 theme-cbb0a73f> 
+             base: ★font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100% | margin:0px
+             ≤1140px: ★font-size:20px
+             ≤900px: ★font-size:20px
+            » 支援の流れ
+        <ul box _c76> 
+           base: width:1100px; max-width:100% | flex:none | gap:24px 0px
+           ≤540px: gap:32px 0px
+          <li box _c77> 
+             base: flex:none; flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | width:100%; max-width:100% | gap:0px 16px
+             ≤900px: gap:0px 16px | align-content:center; align-items:center; justify-content:flex-start
+             ≤540px: flex-direction:column; flex-wrap:nowrap | gap:32px 8px
+            <div box _c78> 
+               base: gap:16px 40px | flex:none; flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | height:auto; width:100%; max-width:100%
+               ≤1140px: width:auto; max-width:100%
+               ≤540px: flex-direction:row; flex-wrap:nowrap | height:auto; width:100%; max-width:100% | gap:16px 16px
+              <div box _c79> 
+                 base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:auto; max-width:100% | gap:16px 0px
+                 ≤540px: gap:16px 16px
+                <div box _c80> 
+                   base: border-bottom:2px solid var(--s-color-6fa03733); border-left:2px solid var(--s-color-6fa03733); border-radius:16px; border-right:2px solid var(--s-color-6fa03733); border-top:2px solid var(--s-color-6fa03733) | height:160px; width:160px; max-width:100% | background:var(--s-color-d2ba92d8) | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:8px | gap:8px 0px
+                   ≤540px: height:130px; width:130px; max-width:100% | flex:none | gap:16px 16px
+                   ≤360px: height:120px; width:120px; max-width:100% | flex:none
+                  <p text _c193 theme-27951d2b> 
+                     base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-1bb5dab1) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                     ≤900px: ★font-size:14px
+                    » STEP01
+                  <img img _c111> {'src': "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' heig", 'data-sd-img-src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-6', 'alt': ''}
+                     base: height:auto; width:72px; max-width:100% | flex:none
+                     ≤900px: height:72px; width:72px; max-width:100%
+                     ≤540px: height:48px; width:48px; max-width:100%
+                    <img img _c111> {'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-6', 'alt': '', 'width': '600', 'height': '597', 'loading': 'lazy'}
+                       base: height:auto; width:72px; max-width:100% | flex:none
+                       ≤900px: height:72px; width:72px; max-width:100%
+                       ≤540px: height:48px; width:48px; max-width:100%
+              <div box _c81> 
+                 base: flex:1; flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | width:auto; max-width:100%; min-width:0 | gap:16px 0px
+                 ≤540px: gap:8px 16px
+                <p text _c157 theme-cbb0a73f> 
+                   base: ★font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                   ≤1140px: ★font-size:20px
+                   ≤900px: ★font-size:20px
+                   ≤540px: flex:3 | width:auto; max-width:100%
+                  » お問い合わせ
+                <h3 text _c194 theme-77b8fe55> 
+                   base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                   ≤900px: ★font-size:14px
+                   ≤540px: font-size:14px
+                  » お問い合わせフォームより、ご相談ください。ご依頼内容やお悩みをお伺いします
+          <li box _c77> 
+             base: flex:none; flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | width:100%; max-width:100% | gap:0px 16px
+             ≤900px: gap:0px 16px | align-content:center; align-items:center; justify-content:flex-start
+             ≤540px: flex-direction:column; flex-wrap:nowrap | gap:32px 8px
+            <div box _c78> 
+               base: gap:16px 40px | flex:none; flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | height:auto; width:100%; max-width:100%
+               ≤1140px: width:auto; max-width:100%
+               ≤540px: flex-direction:row; flex-wrap:nowrap | height:auto; width:100%; max-width:100% | gap:16px 16px
+              <div box _c79> 
+                 base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | width:auto; max-width:100% | gap:16px 0px
+                 ≤540px: gap:16px 16px
+                <div box _c80> 
+                   base: border-bottom:2px solid var(--s-color-6fa03733); border-left:2px solid var(--s-color-6fa03733); border-radius:16px; border-right:2px solid var(--s-color-6fa03733); border-top:2px solid var(--s-color-6fa03733) | height:160px; width:160px; max-width:100% | background:var(--s-color-d2ba92d8) | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:8px | gap:8px 0px
+                   ≤540px: height:130px; width:130px; max-width:100% | flex:none | gap:16px 16px
+                   ≤360px: height:120px; width:120px; max-width:100% | flex:none
+                  <p text _c193 theme-27951d2b> 
+                     base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-1bb5dab1) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%
+                     ≤900px: ★font-size:14px
+                    » STEP02
+                  <img img _c111> {'width': '256', 'height': '256', 'alt': '', 'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'loading': 'lazy'}
+                     base: height:auto; width:72px; max-width:100% | flex:none
+                     ≤900px: height:72px; width:72px; max-width:100%
+                     ≤540px: height:48px; width:48px; max-width:100%
+              <div box _c81> 
+                 base: flex:1; flex-direction:column; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | width:auto; max-width:100%; min-width:0 | gap:16px 0px
+                 ≤540px: gap:8px 16px
+                <p text _c157 theme-cbb0a73f> 
+                   base: ★font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100%; min-width:0
+                   ≤1140px: ★font-size:20px
+                   ≤900px: ★font-size:20px
+                   ≤540px: flex:3 | width:auto; max-width:100%
+                  » ヒアリング
+                <h3 text _c194 theme-77b8fe55> 
+                   base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+                   ≤900px: ★font-size:14px
+                   ≤540px: font-size:14px
+                  » 業務内容や現在の状況をヒアリングします。課題や必要なサポート内容を整理します
+          … 2 more identical sibling(s): STEP03 / {'width': '256', 'height': '256', 'alt': '', 'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'loading': 'lazy'} / ご提案 / 最適なプランとお見積りをご案内します。内容をご確認いただき、ご契約へ進みます ‖ STEP04 / {'width': '256', 'height': '256', 'alt': '', 'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2', 'loading': 'lazy'} / サポート開始 / 担当スタッフが業務を開始します。運用状況を確認しながら継続的にサポートします
+    <section box _c106> 
+       base: padding:160px 0px 0px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | width:100%; max-width:100%
+       ≤1140px: padding:112px 0px 0px
+       ≤900px: padding:72px 0px 0px
+      <img img _c116> {'src': "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='2393' hei", 'data-sd-img-src': 'https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2', 'alt': ''}
+         base: aspect-ratio:auto 2393 / 109 | flex:none | height:auto; width:100%; max-width:100%
+         ≤1140px: margin:0px 0px -2px | width:100%; max-width:100%
+        <img img _c116> {'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2', 'alt': '', 'width': '2393', 'height': '109', 'loading': 'lazy'}
+           base: aspect-ratio:auto 2393 / 109 | flex:none | height:auto; width:100%; max-width:100%
+           ≤1140px: margin:0px 0px -2px | width:100%; max-width:100%
+      <div box _c82> 
+         base: padding:32px 80px | flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | height:auto; width:100%; max-width:100% | background:var(--s-color-6fa03733) | gap:24px 0px
+         ≤1140px: padding:48px 40px
+         ≤900px: padding:48px 24px | width:100%; max-width:100% | margin:0px
+         ≤540px: padding:48px 20px | gap:24px 0px
+        <div box _c83 appear> 
+           base: [._c83.appear] opacity:0;transition-duration:700ms;transition-timing-function:ease-in-out;translate:-50px 0px | flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | gap:16px 0px
+           ≤540px: gap:8px 0px
+          <p text _c117> 
+             base: color:var(--s-color-3bbfbb32); font-family:var(--s-font-9fbc63e7); font-size:36px; font-weight:700; height:auto; letter-spacing:0.02em; line-height:1.60; text-align:left; text-shadow:1px 1px 0px rgba(0,0,0,0.2); width:auto; justify-content:flex-start; max-width:100%
+             ≤900px: font-size:30px
+             ≤540px: font-size:20px
+            » 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円
+            <br > 
+          <p text _c118 theme-6490343d> 
+             base: color:var(--s-color-3bbfbb32); height:auto; text-align:left; text-shadow:1px 1px 0px rgba(0,0,0,0.2); width:auto; justify-content:flex-start; max-width:100% | ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:700; letter-spacing:0.02em; line-height:1.60
+             ≤900px: ★font-size:16px
+            » まずはお気軽にご相談ください
+        <div box _c119 appear> 
+           base: [._c119.appear] opacity:0;transition-duration:700ms;translate:-50px 0px | flex:none; flex-direction:row; flex-wrap:nowrap | width:824px; max-width:100% | gap:16px 24px | align-content:flex-start; align-items:flex-start; justify-content:space-between | padding:0px
+           ≤1140px: [._c119:hover] opacity:1;--ha:1 | width:720px; max-width:100% | align-content:flex-start; align-items:flex-start; justify-content:space-around | flex:none
+           ≤900px: width:600px; max-width:100% | align-content:flex-start; align-items:flex-start; justify-content:center | gap:16px 16px | flex:none
+           ≤540px: align-content:center; align-items:center; justify-content:flex-start | flex-direction:column; flex-wrap:nowrap
+           ≤360px: width:100%; max-width:100% | flex:none
+          <a box _c120> {'href': '/download'}
+             base: [._c120:hover] opacity:1;translate:0px 3px;--ha:1 | [._c120:hover ._c121] scale:1.3 1.3 | flex:1; flex-direction:column; flex-wrap:nowrap | height:56px; width:auto; max-width:100%; min-width:0 | box-shadow:3px 3px 3px 0px #07575633 | align-content:center; align-items:center; justify-content:center | background:var(--s-color-0b9532fe) | border-radius:16px
+             ≤900px: flex:1 | width:auto; max-width:100%
+             ≤540px: flex:none | width:350px; max-width:100%
+            <p text _c156 theme-5c860e2c> 
+               base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:600; line-height:1.4 | height:auto; width:auto; max-width:100% | justify-content:flex-start | text-align:left | color:var(--s-color-6184b516)
+               ≤900px: color:var(--s-color-6fa03733) | ★font-size:16px
+              » 資料ダウンロード
+            <div box _c121> 
+               base: [._c120:hover ._c121] scale:1.3 1.3 | bottom:NaNpx; left:auto; right:19px; top:16px | flex-direction:column; flex-wrap:nowrap | height:22px; width:22px | border-radius:32px | position:absolute | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32) | z-index:1
+              <span icon _c195 material-symbols-rounded> 
+                 base: color:var(--s-color-6184b516) | font-size:16px | --material-symbol-size:16px | --material-symbol-weight:400
+                » navigate_next
+          <a box _c122> {'href': '/contact'}
+             base: [._c122:hover] box-shadow:0px 0px 0px 0px transparent;opacity:1;translate:0px 3px;--ha:1 | [._c122:hover ._c123] scale:1.3 1.3 | flex:1; flex-direction:column; flex-wrap:nowrap | height:56px; width:auto; max-width:100%; min-width:0 | box-shadow:3px 3px 3px 0px #07575633 | align-content:center; align-items:center; justify-content:center | background:var(--s-color-459eca4c) | border-radius:16px
+             ≤900px: flex:1 | width:auto; max-width:100%
+             ≤540px: flex:none | width:350px; max-width:100%
+            <p text _c196 theme-5c860e2c> 
+               base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:600; line-height:1.4 | height:auto; width:auto; max-width:100% | justify-content:flex-start | text-align:left | color:var(--s-color-6184b516)
+               ≤900px: ★font-size:16px
+              » ご相談はこちら
+            <div box _c123> 
+               base: [._c122:hover ._c123] scale:1.3 1.3 | bottom:NaNpx; left:auto; right:19px; top:15px | flex-direction:column; flex-wrap:nowrap | height:22px; width:22px | border-radius:32px | position:absolute | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32) | z-index:1
+              <span icon _c197 material-symbols-rounded> 
+                 base: color:var(--s-color-6184b516) | font-size:16px | --material-symbol-size:16px | --material-symbol-weight:400
+                » navigate_next
+      <img img _c151> {'src': "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='2393' hei", 'data-sd-img-src': 'https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2', 'alt': ''}
+         base: aspect-ratio:auto 2393 / 109 | height:auto; width:100%; max-width:100%
+        <img img _c151> {'src': 'https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2', 'alt': '', 'width': '2393', 'height': '109', 'loading': 'lazy'}
+           base: aspect-ratio:auto 2393 / 109 | height:auto; width:100%; max-width:100%
+    <section box _c124> {'id': 'faq'}
+       base: flex-direction:column; flex-wrap:nowrap | height:auto; width:100%; max-width:100% | align-content:center; align-items:center; justify-content:flex-start | gap:40px 0px | padding:0px | background:transparent
+      <div box _c125> 
+         base: width:1080px; max-width:100% | padding:160px 80px 128px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:40px 0px
+         ≤1140px: padding:96px 40px 128px
+         ≤900px: padding:96px 24px 128px
+        <div box _c44> 
+           base: flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | padding:0px | gap:0px 0px
+          <p text _c95 theme-d2b9404c> {'aria-hidden': 'true'}
+             base: color:var(--s-color-6fa03733) | opacity:1 | ★font-family:var(--s-font-f9b78531); font-size:80px; font-weight:700; line-height:1.00 | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+             ≤900px: [._c95@mini] font-size:72px | ★font-size:72px
+             ≤540px: [._c95@mini] font-size:64px | ★font-size:40px
+             ≤360px: [._c95@mobile] font-size:64px | [._c95@tablet] font-size:72px
+            » FAQ
+          <h2 text _c174 theme-cbb0a73f> 
+             base: ★font-family:var(--s-font-9fbc63e7); font-size:22px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | padding:0px | height:auto; width:auto; max-width:100% | margin:0px
+             ≤1140px: ★font-size:20px
+             ≤900px: ★font-size:20px
+            » よくある質問
+        <ul box _c126 appear> 
+           base: [._c126.appear] opacity:0;transition-duration:700ms;transition-timing-function:ease-in-out;translate:0px 20px | flex:none | height:auto; width:100%; max-width:100% | gap:24px 0px
+           ≤900px: gap:16px 0px
+          <li box _c127> 
+             base: width:100%; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-start | gap:24px 0px | padding:0px
+             ≤900px: gap:16px 0px
+            <sd-toggle toggle _c130> 
+               base: [._c130:not([open]) ._c131, ._c130[data-toggle-closing] ._c131, ._c130 > [data-toggle-closing] ._c131, ._c130 > ._c131[data-toggle-closing]] transform:rotate(180deg) | [._c130:not([open]) ._c134, ._c130[data-toggle-closing] ._c134, ._c130 > [data-toggle-closing] ._c134, ._c130 > ._c134[data-toggle-closing]] flex:none;height:0px | border-radius:0px | flex:none; flex-direction:column; flex-wrap:nowrap | height:auto; width:100%; max-width:100% | align-content:flex-start; align-items:flex-start; justify-content:flex-start | padding:0px | background:var(--s-color-3bbfbb32)
+               ≤900px: flex:none | width:100%; max-width:100%
+              <button box _c128> {'data-toggle-trigger': '', 'aria-expanded': 'false', 'aria-controls': 'uid-d887de8da1b8f556f2a043a8aa428a8e', 'type': 'button'}
+                 base: flex-direction:row; flex-wrap:nowrap | padding:16px 12px | border-radius:4px | height:auto; width:100%; max-width:100% | align-content:center; align-items:center; justify-content:space-between | gap:0px | background:var(--s-color-459eca4c) | margin:0px
+                 ≤900px: padding:16px 12px | border-radius:8px
+                 ≤540px: gap:8px
+                <div box _c129> 
+                   base: flex:1; flex-direction:row; flex-wrap:nowrap | width:auto; max-width:100%; min-width:0 | align-content:center; align-items:center; justify-content:flex-start | gap:16px | padding:0px
+                   ≤540px: flex:1 | width:auto; max-width:100%
+                   ≤360px: flex:1 | width:auto; max-width:100%
+                  <div box _c132> 
+                     base: height:48px; width:48px; max-width:100% | border-radius:120px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | background:var(--s-color-0b9532fe)
+                     ≤900px: height:32px; width:32px; max-width:100% | flex:none
+                    <span icon _c198 fa-solid fa-question> 
+                       base: color:var(--s-color-1bb5dab1) | font-size:24px
+                       ≤900px: font-size:18px
+                  <p text _c133 theme-27951d2b> 
+                     base: height:auto; width:auto; max-width:100%; min-width:0 | ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:700; letter-spacing:0.02em; line-height:1.60 | flex:none | justify-content:flex-start | text-align:left | color:var(--s-color-6c991c78)
+                     ≤900px: ★font-size:14px
+                     ≤540px: justify-content:flex-start | text-align:left | flex:1 | width:auto; max-width:100%
+                     ≤360px: text-align:left | justify-content:flex-start | flex:1 | width:auto; max-width:100%
+                    » 月額料金以外に、後から追加費用がかかることはありますか？
+                <span icon _c131 material-icons> {'aria-hidden': 'true'}
+                   base: [._c130:not([open]) ._c131, ._c130[data-toggle-closing] ._c131, ._c130 > [data-toggle-closing] ._c131, ._c130 > ._c131[data-toggle-closing]] transform:rotate(180deg) | max-width:100% | padding:0px | color:var(--s-color-1bb5dab1) | font-size:24px | margin:0px
+                  » arrow_drop_up
+              <div box _c134> {'id': 'uid-d887de8da1b8f556f2a043a8aa428a8e', 'data-toggle-content': '', 'aria-hidden': 'true', 'inert': ''}
+                 base: [._c130:not([open]) ._c134, ._c130[data-toggle-closing] ._c134, ._c130 > [data-toggle-closing] ._c134, ._c130 > ._c134[data-toggle-closing]] flex:none;height:0px | margin:-2px 0px 0px | overflow-x:hidden; overflow-y:hidden | flex:none; flex-direction:column; flex-wrap:nowrap | height:auto; width:100%; max-width:100% | align-content:center; align-items:center; justify-content:flex-start | padding:0px | background:transparent | opacity:1
+                 ≤1140px: background:transparent
+                 ≤900px: margin:-5px 0px 0px | width:100%; max-width:100%
+                <div box _c145> 
+                   base: padding:24px 32px | border-bottom:2px solid var(--s-color-7cadd11b); border-left:2px solid var(--s-color-7cadd11b); border-radius:0px 0px 20px 20px; border-right:2px solid var(--s-color-7cadd11b); border-top:0px solid var(--s-color-7cadd11b) | align-content:flex-start; align-items:flex-start; justify-content:center | background:transparent | opacity:1 | flex:none; flex-direction:column; flex-wrap:nowrap | height:auto; width:100%; max-width:100%
+                   ≤1140px: background:transparent
+                   ≤900px: padding:20px 16px
+                  <p text _c152 theme-77b8fe55> 
+                     base: height:51px; width:auto; max-width:100% | ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | justify-content:flex-start | text-align:left | color:var(--s-color-6c991c78) | flex:none
+                     ≤900px: ★font-size:14px
+                     ≤540px: height:auto
+                    » いいえ、原則ございません。制作費から日々のテキスト・画像更新、サーバー・ドメインの保守管理まで月額料金にすべて含まれております。大幅なページ追加や特殊なシステム開発をご希望の場合のみ、事前にお見積りをご提示いたしますのでご安心ください。
+          … 3 more identical sibling(s): {'data-toggle-trigger': '', 'aria-expanded': 'false', 'aria-controls': 'uid-306e56737981d75250729acc055a7e5c', 'type': 'button'} / Webの知識がなく、写真や文章も用意できていませんが大丈夫ですか？ / {'aria-hidden': 'true'} / arrow_drop_up / {'id': 'uid-306e56737981d75250729acc055a7e5c', 'data-toggle-content': '', 'aria-hidden': 'true', 'inert': ''} / もちろん大丈夫です。専門知識は一切不要です。ヒアリングでお伺いした内容をもとに、構成案や掲載する文章の作成からデザインまでプロがまるっと代行いたします。お持ちの写真がない場合も、貴社のイメージに合う素材をご提案いたします。 ‖ {'data-toggle-trigger': '', 'aria-expanded': 'false', 'aria-controls': 'uid-39c4a3ecb1ff943fb4dc2a0511edfaff', 'type': 'button'} / 公開後の修正や更新は、どのように依頼すればよいですか？ / {'aria-hidden': 'true'} / arrow_drop_up / {'id': 'uid-39c4a3ecb1ff943fb4dc2a0511edfaff', 'data-toggle-content': '', 'aria-hidden': 'true', 'inert': ''} / チャットやメールで「ここの文章を変えたい」「新しい写真を載せたい」とご連絡いただくだけで完了します。面倒な操作や管理画面の習得は必要なく、ご連絡をいただいてから迅速にプロが反映作業を行います。 ‖ {'data-toggle-trigger': '', 'aria-expanded': 'false', 'aria-controls': 'uid-13521c4ae032846d9d556a6993862648', 'type': 'button'} / 最低契約期間や解約時の縛りはありますか？ / {'aria-hidden': 'true'} / arrow_drop_up / {'id': 'uid-13521c4ae032846d9d556a6993862648', 'data-toggle-content': '', 'aria-hidden': 'true', 'inert': ''} / 初期費用を大幅に抑えてご提供しているため、12ヶ月間の最低契約期間を設けております（※期間はご契約条件に合わせてご記入ください）。期間満了後は1ヶ月単位でいつでもご解約いただけますので、まずはスモールスタートで始めたい企業様にも安心です。
+  <footer box _c147> 
+     base: background:var(--s-color-7cadd11b) | border-radius:48px 48px 0px 0px | align-content:center; align-items:center; justify-content:flex-start | padding:0px | z-index:1 | flex:none; flex-direction:column; flex-wrap:nowrap | width:100%; max-width:100%
+     ≤540px: border-radius:40px 40px 0px 0px
+    <div box _c135> 
+       base: align-content:space-between; align-items:space-between; justify-content:flex-start | padding:56px 40px 32px | height:auto; width:1280px; max-width:100% | gap:0px | background:transparent | flex:none; flex-direction:column; flex-wrap:nowrap
+       ≤900px: padding:56px 24px 24px | gap:0px | flex-direction:column; flex-wrap:nowrap
+      <div box _c136> 
+         base: padding:0px 0px 32px | flex:none; flex-direction:row; flex-wrap:nowrap | align-content:flex-start; align-items:flex-start; justify-content:space-between | gap:0px | width:100%; max-width:100%
+         ≤1140px: align-content:flex-start; align-items:flex-start; justify-content:space-between
+         ≤900px: gap:48px | flex-direction:column
+        <a box _c137> {'href': '/', 'data-current': ''}
+           base: gap:4px 16px | align-content:flex-start; align-items:flex-start; justify-content:center | padding:0px | flex-direction:column; flex-wrap:nowrap
+          <p text _c149> 
+             base: font-family:var(--s-font-0b82a1ad); font-size:36px; font-weight:800; letter-spacing:normal; line-height:1.00 | justify-content:flex-start | text-align:left | color:var(--s-color-6184b516) | height:auto; width:auto; max-width:100%
+             ≤900px: font-size:30px
+            » KOMIKOMI
+          <p text _c199 theme-77b8fe55> 
+             base: ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | justify-content:flex-start | text-align:left | color:var(--s-color-6184b516) | height:auto; width:auto; max-width:100%
+             ≤900px: ★font-size:14px
+            » 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円
+        <div box _c138> 
+           base: gap:40px | align-content:flex-start; align-items:flex-start; justify-content:space-between | padding:0px | flex-direction:row; flex-wrap:nowrap
+           ≤900px: width:calc(58.372093023255815% - (var(--gap-h) * 0.42)); max-width:calc(58.372093023255815% - (var(--gap-h) * 0.42)) | gap:32px | flex:none; flex-direction:row; flex-wrap:nowrap
+           ≤540px: flex:none; flex-direction:column; flex-wrap:nowrap | width:100%; max-width:100%
+           ≤360px: padding:0px
+          <div box _c139> 
+             base: gap:136px | align-content:flex-start; align-items:flex-start; justify-content:space-between | padding:0px | flex-direction:row; flex-wrap:nowrap
+             ≤900px: gap:56px | flex-direction:row; flex-wrap:nowrap
+             ≤360px: gap:32px
+            <ul box _c140> 
+               base: gap:16px 0px | width:auto; max-width:100% | align-content:flex-start; align-items:flex-start; justify-content:flex-start | flex:none
+              <li box _c200> 
+                 base: align-content:center; align-items:center; justify-content:center | padding:0px | flex:none; flex-direction:column; flex-wrap:nowrap | width:100%; max-width:100%
+                 ≤1140px: width:auto; max-width:100%
+                 ≤900px: flex:none | width:100%; max-width:100%
+                <a text _c201 theme-5e85f308> {'href': '/#support', 'data-current': ''}
+                   base: ★font-family:var(--s-font-9fbc63e7); font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | justify-content:flex-start | text-align:left | color:var(--s-color-6c991c78) | flex:none | height:auto; width:100%; max-width:100%
+                  » 内容
+              … 4 more identical sibling(s): {'href': '/#feature', 'data-current': ''} / 特徴 ‖ {'href': '/#price', 'data-current': ''} / 料金 ‖ {'href': '/#flow', 'data-current': ''} / 支援の流れ ‖ {'href': '#faq'} / FAQ
+            <div box _c141> 
+               base: width:auto; max-width:100%; min-width:0 | align-content:flex-start; align-items:flex-start; justify-content:space-between | gap:16px | padding:0px | flex-direction:column; flex-wrap:nowrap
+               ≤900px: flex:1 | width:auto; max-width:100%
+          <div box _c142> 
+             base: gap:16px 16px | align-content:center; align-items:center; justify-content:space-between | padding:0px | flex-direction:column; flex-wrap:nowrap
+             ≤900px: flex-direction:column; flex-wrap:nowrap
+             ≤540px: flex-direction:column; flex-wrap:nowrap
+             ≤360px: flex-direction:column; flex-wrap:nowrap
+            <a box _c143> {'href': '/download'}
+               base: [._c143:hover] box-shadow:0px 0px 0px 0px transparent;translate:0px 3px;--ha:1 | padding:14px 22px | translate:0px 0px | align-content:center; align-items:center; justify-content:center | background:var(--s-color-0b9532fe) | border-radius:16px | box-shadow:1px 1px 4px 0px rgba(0, 0, 0, 0.1) | height:56px; width:180px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap
+               ≤540px: padding:14px 8px
+              <p text _c202 theme-5e85f308> 
+                 base: ★font-family:var(--s-font-9fbc63e7); font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | justify-content:flex-start | text-align:left | color:var(--s-color-6184b516) | height:auto; width:auto; max-width:100%
+                 ≤900px: font-size:14px
+                » 資料ダウンロード
+            <a box _c144> {'href': '/contact'}
+               base: [._c144:hover] box-shadow:0px 0px 0px 0px transparent;translate:0px 3px;--ha:1 | padding:14px 24px | background:var(--s-color-1bb5dab1) | align-content:center; align-items:center; justify-content:center | border-radius:16px | box-shadow:1px 1px 4px 0px rgba(0, 0, 0, 0.1) | height:56px; width:180px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap
+               ≤540px: padding:14px 16px
+              <p text _c148 theme-5e85f308> 
+                 base: color:var(--s-color-3bbfbb32) | ★font-family:var(--s-font-9fbc63e7); font-size:15px; font-weight:700; letter-spacing:normal; line-height:1.60 | justify-content:flex-start | text-align:left | height:auto; width:auto; max-width:100%
+                 ≤900px: font-size:14px
+                » お問い合わせ
+      <div box _c146> 
+         base: padding:16px 0px 0px | border-bottom:0px solid var(--s-color-6c991c78); border-left:0px solid var(--s-color-6c991c78); border-right:0px solid var(--s-color-6c991c78); border-top:1px solid var(--s-color-6c991c78) | align-content:center; align-items:center; justify-content:center | background:transparent | flex-direction:column; flex-wrap:nowrap | height:auto; width:100%; max-width:100%
+        <p text _c150> 
+           base: font-family:var(--s-font-9fbc63e7); font-size:14px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | justify-content:flex-start | text-align:left | color:var(--s-color-6c991c78) | height:auto; width:auto; max-width:100%
+           ≤900px: font-size:12px
+          » ©︎ 2026 KOMIKOMI
+<dialog _c203> {'autofocus': '', 'data-modal-transition-base': '{"opacity":0,"transform":"translateY(-100px)"}', 'id': 'sd-modal-bc7111c9022163af'}
+  <div _c3> 
+     base: background:rgba(0,0,0,0.16)
+  <div _c7> 
+     base: align-content:flex-end; align-items:flex-end; filter:blur(0px); height:100%; justify-content:flex-start; mix-blend-mode:normal; padding:0px; width:100%
+    <header box _c204> 
+       base: flex:none; flex-direction:row; flex-wrap:nowrap | left:0px; top:0px | position:fixed | z-index:2 | align-content:center; align-items:center; justify-content:space-between | padding:0px | width:100%; max-width:100%
+      <header box _c104> 
+         base: padding:0px 0px 0px 24px | height:72px; width:100%; max-width:100% | flex:none; flex-direction:row; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-end | background:transparent
+         ≤900px: height:50px | align-content:flex-start; align-items:flex-start; justify-content:flex-end | flex:none
+        <button box _c107> {'data-action': 'modal-close', 'onclick': 'hideCurrentModal(this)', 'type': 'button'}
+           base: height:80px; width:80px; max-width:100% | flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:0px 0px 0px 24px | align-content:center; align-items:center; justify-content:center | background:var(--s-color-1bb5dab1)
+           ≤900px: height:50px; width:50px; max-width:100% | border-radius:0px 0px 0px 16px | flex:none
+          <span icon _c205 material-symbols-rounded> 
+             base: color:var(--s-color-3bbfbb32) | font-size:40px | --material-symbol-size:40px | --material-symbol-weight:400
+             ≤900px: --material-symbol-size:30px | font-size:30px
+            » close
+    <div box _c105> 
+       base: padding:72px 24px 48px | height:600px; width:494px; max-width:100% | box-shadow:0px 6px 15px 0px rgba(0,0,0,0.2) | overflow-x:hidden; overflow-y:auto | flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:0px 0px 0px 24px | align-content:center; align-items:center; justify-content:flex-start | background:var(--s-color-3bbfbb32) | margin:0px
+       ≤900px: width:50%; max-width:50% | padding:64px 24px 48px | flex:none
+       ≤540px: border-radius:0px | flex:none | width:100%; max-width:100%
+      <div box _c206> 
+         base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | padding:0px | height:auto; width:100%; max-width:100% | background:transparent
+         ≤900px: flex:none | width:100%; max-width:100%
+        <ul box _c8> 
+           base: flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:flex-end | width:100%; max-width:100% | gap:0px 0px
+          <li box _c207> 
+             base: flex:none; flex-direction:row; flex-wrap:nowrap | border-bottom:1px solid var(--s-color-7cadd11b); border-left:0px solid var(--s-color-7cadd11b); border-right:0px solid var(--s-color-7cadd11b); border-top:0px solid var(--s-color-7cadd11b) | align-content:center; align-items:center; justify-content:space-between | padding:0px | width:100%; max-width:100%
+            <a text _c84 theme-77b8fe55> {'href': '/#support', 'data-current': ''}
+               base: flex:1 | padding:16px 0px 16px 8px | ★font-family:var(--s-font-9fbc63e7); font-size:16px; font-weight:400; letter-spacing:0.02em; line-height:1.60 | color:var(--s-color-6c991c78) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%; min-width:0
+               ≤900px: ★font-size:14px
+               ≤540px: color:var(--s-color-6c991c78)
+              » 内容
+            <span icon _c98 material-symbols-rounded> 
+               base: font-size:20px | --material-symbol-size:20px | color:var(--s-color-6c991c78) | --material-symbol-weight:400
+              » navigate_next
+          … 4 more identical sibling(s): {'href': '/#feature', 'data-current': ''} / 特徴 / navigate_next ‖ {'href': '/#price', 'data-current': ''} / 料金 / navigate_next ‖ {'href': '/#flow', 'data-current': ''} / 支援の流れ / navigate_next ‖ {'href': '/#faq', 'data-current': ''} / FAQ / navigate_next
+        <div box _c9> 
+           base: padding:24px 0px 0px | flex:none; flex-direction:column; flex-wrap:nowrap | align-content:center; align-items:center; justify-content:center | height:auto; width:100%; max-width:100% | gap:24px 0px
+          <a box _c208> {'href': '/contact'}
+             base: flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:center | height:70px; width:100%; max-width:100% | background:var(--s-color-1bb5dab1)
+             ≤1140px: flex:none | width:100%; max-width:100%
+             ≤540px: flex:none | width:100%; max-width:100%
+            <div box _c209> 
+               base: flex-direction:column; flex-wrap:nowrap | border-radius:32px | height:22px; width:22px | bottom:auto; left:auto; right:19px; top:22px | position:absolute | z-index:1 | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32)
+              <span icon _c210 material-symbols-rounded> 
+                 base: color:var(--s-color-1bb5dab1) | font-size:16px | --material-symbol-size:16px | --material-symbol-weight:400
+                » navigate_next
+            <p text _c211 theme-5c860e2c> 
+               base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:600; line-height:1.4 | color:var(--s-color-3bbfbb32) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+               ≤900px: ★font-size:16px
+              » お問い合わせ
+              <br > 
+          <a box _c212> {'href': '/download'}
+             base: flex:none; flex-direction:column; flex-wrap:nowrap | border-radius:16px | align-content:center; align-items:center; justify-content:center | height:70px; width:100%; max-width:100% | background:var(--s-color-0b9532fe)
+             ≤1140px: flex:none | width:100%; max-width:100%
+             ≤540px: flex:none | width:100%; max-width:100%
+            <div box _c213> 
+               base: flex-direction:column; flex-wrap:nowrap | border-radius:32px | height:22px; width:22px | bottom:auto; left:auto; right:19px; top:22px | position:absolute | z-index:1 | align-content:center; align-items:center; justify-content:center | padding:0px | background:var(--s-color-3bbfbb32)
+              <span icon _c214 material-symbols-rounded> 
+                 base: color:var(--s-color-6184b516) | font-size:16px | --material-symbol-size:16px | --material-symbol-weight:400
+                » navigate_next
+            <p text _c215 theme-5c860e2c> 
+               base: ★font-family:var(--s-font-9fbc63e7); font-size:18px; font-weight:600; line-height:1.4 | color:var(--s-color-6184b516) | text-align:left | justify-content:flex-start | height:auto; width:auto; max-width:100%
+               ≤900px: ★font-size:16px
+              » 資料ダウンロード
+              <br > 
+<a > {'href': 'https://studio.design/?utm_source=/state-carouse&utm_medium=STUDIO%20Banner&utm_', 'target': '_blank', 'aria-label': 'Created in Studio'}

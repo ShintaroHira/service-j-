@@ -1,0 +1,167 @@
+.section {
+  width: 100%;
+  justify-content: flex-start;
+  border-radius: 48px 48px 0 0;
+  background: var(--color-gray);
+}
+
+.inner {
+  width: 1280px;
+  padding: 80px;
+  gap: 48px 0;
+  justify-content: flex-start;
+  background: transparent;
+}
+
+.heading {
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.label {
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.title {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+  margin: 0;
+}
+
+/* Speech bubbles on both sides of the illustration. */
+.row {
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  gap: 0 40px;
+}
+
+.row:hover {
+  transition-duration: 700ms;
+}
+
+.row:global(.appear),
+.column:global(.appear) {
+  opacity: 0;
+  translate: 0 20px;
+  transition-duration: 1000ms;
+  transition-timing-function: ease-in-out;
+}
+
+.column {
+  flex: 1;
+  justify-content: center;
+  width: auto;
+  min-width: 0;
+  gap: 24px 32px;
+}
+
+.bubble {
+  justify-content: center;
+  width: 100%;
+  padding: 24px;
+  border: 2px solid var(--color-text);
+  background: transparent;
+}
+
+.bubbleTopLeft {
+  border-radius: 16px 16px 0 16px;
+}
+
+.bubbleBottomLeft {
+  border-radius: 16px 0 16px 16px;
+}
+
+.bubbleTopRight {
+  border-radius: 16px 16px 16px 0;
+}
+
+.bubbleBottomRight {
+  border-radius: 0 16px 16px 16px;
+}
+
+.bubbleText {
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.illustration {
+  width: 400px;
+}
+
+.divider {
+  width: 100%;
+}
+
+@media (max-width: 1140px) {
+  .section {
+    justify-content: center;
+  }
+
+  .inner {
+    padding: 80px 32px;
+  }
+
+  .row {
+    gap: 0 16px;
+  }
+
+  .bubble {
+    padding: 24px 16px;
+  }
+
+  .illustration {
+    width: 300px;
+  }
+}
+
+@media (max-width: 900px) {
+  .inner {
+    padding: 96px 24px;
+    gap: 40px 0;
+  }
+
+  .title {
+    font-size: 14px;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 16px 40px;
+    margin: 0;
+  }
+
+  .column {
+    flex: none;
+    width: 408px;
+  }
+
+  .bubble {
+    border-radius: 24px;
+  }
+
+  /* The third bubble shrinks to its text on tablets and phones. */
+  .bubbleTopRight {
+    width: auto;
+  }
+}
+
+@media (max-width: 540px) {
+  .section {
+    border-radius: 40px 40px 0 0;
+  }
+
+  .bubble {
+    border-radius: 16px;
+  }
+}

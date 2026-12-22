@@ -1,0 +1,78 @@
+{
+ "menu": {
+  "t0": {
+   "open": true,
+   "display": "flex",
+   "containerOpacity": 0,
+   "containerTransform": "matrix(1, 0, 0, 1, 0, -100)",
+   "backdropOpacity": 0,
+   "scrollY": 0
+  },
+  "t200": {
+   "open": true,
+   "display": "flex",
+   "containerOpacity": 0.91,
+   "containerTransform": "matrix(1, 0, 0, 1, 0, -8.81562)",
+   "backdropOpacity": 0.91,
+   "scrollY": 0
+  },
+  "t600": {
+   "open": true,
+   "display": "flex",
+   "containerOpacity": 1,
+   "containerTransform": "none",
+   "backdropOpacity": 1,
+   "scrollY": 0
+  },
+  "focusAfterOpen": "dialog:close内容navigate_next",
+  "panelRect": [
+   0,
+   0,
+   390,
+   900
+  ],
+  "escT100": {
+   "open": true,
+   "display": "flex",
+   "containerOpacity": 0.59,
+   "containerTransform": "matrix(1, 0, 0, 1, 0, -41.0743)",
+   "backdropOpacity": 0.59,
+   "scrollY": 0
+  },
+  "escT700": {
+   "open": false,
+   "display": "none",
+   "containerOpacity": 1,
+   "containerTransform": "none",
+   "backdropOpacity": 1,
+   "scrollY": 0
+  },
+  "focusAfterEsc": "button:clear_all",
+  "afterBackdropClick": {
+   "open": false,
+   "display": "none",
+   "containerOpacity": 1,
+   "containerTransform": "none",
+   "backdropOpacity": 1,
+   "scrollY": 0
+  },
+  "afterCloseButton": {
+   "open": false,
+   "display": "none",
+   "containerOpacity": 1,
+   "containerTransform": "none",
+   "backdropOpacity": 1,
+   "scrollY": 0
+  },
+  "focusAfterCloseButton": "button:clear_all",
+  "afterLinkClick": {
+   "open": false,
+   "display": "none",
+   "containerOpacity": 1,
+   "containerTransform": "none",
+   "backdropOpacity": 1,
+   "scrollY": 4617
+  },
+  "featureTop": 0
+ }
+}

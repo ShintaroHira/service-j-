@@ -1,0 +1,656 @@
+<div .box _c0 _p2
+  <header .box _c1 _p0 _p1 _p3 _pi _pk _p3m
+    <div .box _c4 _p4 _p3m
+      <a .box _c160 _p0 _p1 _p2 href='/' data-current
+        <p .text _c5 _pn _pw _p3j
+          » KOMIKOMI
+      <button .box _c2 _p0 _p5 _pa _p3c _p3m _p3y data-modal='sd-modal-bc7111c9022163af' onclick='showModal("sd-modal-bc7111c9022163af",this)' type='button'
+        <span .icon _c6 material-symbols-outlined _p6 _po _ps _p3j
+          » clear_all
+      <div .box _c10 _p4 _px _p10 _p18 _p1h _p1y _p3d _p3i
+        <ul .box _c11 _p4 _p18 _p1h _p1y
+          <li .box _c12 _p5 _p12 _p18 _p1h
+            <a .text _c13 theme-5e85f308 _pp _pw _p14 _p18 _p1g href='/#support' data-current
+              » 内容
+            <div .box _c14 _p6 _p1r
+          <li .box _c12 _p5 _p12 _p18 _p1h
+            <a .text _c13 theme-5e85f308 _pp _pw _p14 _p18 _p1g href='/#feature' data-current
+              » 特徴
+            <div .box _c14 _p6 _p1r
+          <li .box _c12 _p5 _p12 _p18 _p1h
+            <a .text _c13 theme-5e85f308 _pp _pw _p14 _p18 _p1g href='/#price' data-current
+              » 料金
+            <div .box _c14 _p6 _p1r
+          <li .box _c12 _p5 _p12 _p18 _p1h
+            <a .text _c13 theme-5e85f308 _pp _pw _p14 _p18 _p1g href='/#flow' data-current
+              » 支援の流れ
+            <div .box _c14 _p6 _p1r
+          <li .box _c12 _p5 _p12 _p18 _p1h
+            <a .text _c13 theme-5e85f308 _pp _pw _p14 _p18 _p1g href='/#faq' data-current
+              » FAQ
+            <div .box _c14 _p6 _p1r
+        <div .box _c15 _p3 _p10 _p18 _p1z
+          <a .box _c16 _p5 _pc _p12 _p1i _p1t _p3n _p3u _p4f _p4i href='/download'
+            <p .text _c161 theme-5e85f308 _pn _pw _p14 _p1g
+              » 資料ダウンロード
+          <a .box _c17 _p5 _pc _p12 _p1i _p1r _p3n _p3u _p4f _p4i href='/contact'
+            <p .text _c154 theme-5e85f308 _po _pw _p14 _p1g
+              » お問い合わせ
+  <img .img _c113 _p6 _pg _pi _pm _px _p1d _p3d _p3y _p4t aria-hidden='true' src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='2403' height='1463'" data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2403x1463_v' alt=''
+  <noscript .
+    <img .img _c113 _p6 _pg _pi _pm _px _p1d _p3d _p3y _p4t src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2403x1463_v' alt='' width='2403' height='1463' loading='lazy'
+  <main .box _c162 _p5 _p13 _p18 _p1d
+    <div .box _c155 _p2 _p12 _p18 _p1d _p4j
+      <div .box _c18 _p5 _p12 _p1q _p1v _p3v
+        <div .box _c19 _p3 _p10 _p18 _p3e _p3o _p3v
+          <div .box _c20 _p2 _p15 _p18 _p1j _p20 _p3w _p40 _p47 _p4f _p4i
+            <div .box _c21 _p2 _p15 _p18 _p1j _p1x _p3p _p3t _p4g
+              <div .box _c22 _p2 _p15 _p18 _p21 _p3m _p3u _p4o
+                <p .text _c163 theme-6490343d _pp _pw _p14 _p1g
+                  » 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円
+                  <br .
+                <h1 .text _c99 _pn _pw _p14 _p1g _p3e
+                  » KOMIKOMI
+              <p .text _c100 _pp _pw _p14 _p1e _p3k _p3n _p3u
+                » 初期費用を抑えて、プロのホームページ制作から、
+                <br .
+                » 日々の修正・保守管理まで一気通貫でサポート。
+                <br .
+                » Webのことはすべてお任せください。
+            <div .box _c23 _p2 _p15 _p18 _p1k _p3g _p3q _p4g _p4o
+              <a .box _c24 _p5 _pc _p12 _p1l _p1t _p3e _p3g _p3n _p3u _p4f _p4k href='/download'
+                <p .text _c164 theme-5c860e2c _pn _pw _p14 _p1g
+                  » 資料ダウンロード
+                <div .box _c25 _p2 _pd _pj _pl _p12 _p18 _p1s
+                  <span .icon _c165 material-symbols-rounded _pn _pt _py _pz
+                    » navigate_next
+              <a .box _c26 _p5 _pc _p12 _p1l _p1r _p3e _p3g _p3n _p3u _p4f _p4k href='/contact'
+                <div .box _c27 _p2 _pd _pj _pl _p12 _p18 _p1s
+                  <span .icon _c166 material-symbols-rounded _pq _pt _py _pz
+                    » navigate_next
+                <p .text _c167 theme-5c860e2c _po _pw _p14 _p1g
+                  » お問い合わせ
+          <div .box _c108 _p5 _pc _p12 _p18 _p1v _p3f _p3h _p3m _p4f
+            <sd-carousel .box _c28 _p4 _pc _pk _p12 _p1m data-type='carousel' data-animate-duration='1' data-interval-duration='3000' data-autoplay data-max-length='7' data-sd-carousel-runtime-id='uid-ceab9822f443b464e1d74339354fa713'
+              <template .sd-carousel__template
+                <div .sd-carousel__slide box _c29 _p5 _pc _pg _pj _pl _p12 _p1m aria-label='' data-sd-carousel-transform='uid-ceab9822f443b464e1d74339354fa713' data-sd-carousel-duration='uid-ceab9822f443b464e1d74339354fa713' data-appear-manual=''
+                  <div .box _c30 appear _p5 _p12 _p18 _p1m _p28
+                    <div .box image image--horizontal _c31 appear _p2 _pc _p18 _p28 _p3e aria-label='パソコンでデータの入力をすTOTONOUの男性' role='img' style='--img-origin:url(https://storage.stock.studio.design/optimized/PM2Qoh05L-pvi-V8ua8op.webp);--img-small:url(https://storage.stock.studio.design/optimized/PM2Qoh0'
+                      <span .image__bg-container aria-hidden='true'
+                <div .sd-carousel__slide box _c29 _p5 _pc _pg _pj _pl _p12 _p1m aria-label='' data-sd-carousel-transform='uid-ceab9822f443b464e1d74339354fa713' data-sd-carousel-duration='uid-ceab9822f443b464e1d74339354fa713' data-appear-manual=''
+                  <div .box _c30 appear _p5 _p12 _p18 _p1m _p28
+                    <div .box image image--horizontal _c31 appear _p2 _pc _p18 _p28 _p3e aria-label='オフィスで電話応対をするTOTONOUの女性' role='img' style='--img-origin:url(https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-5711x4125_v-frms_webp_4a44e0d2-3939-47bb-8f4d-d5ff4ed60d6e.webp)'
+                      <span .image__bg-container aria-hidden='true'
+                <div .sd-carousel__slide box _c29 _p5 _pc _pg _pj _pl _p12 _p1m aria-label='' data-sd-carousel-transform='uid-ceab9822f443b464e1d74339354fa713' data-sd-carousel-duration='uid-ceab9822f443b464e1d74339354fa713' data-appear-manual=''
+                  <div .box _c30 appear _p5 _p12 _p18 _p1m _p28
+                    <div .box image image--horizontal _c31 appear _p2 _pc _p18 _p28 _p3e aria-label='顧客と打ち合わせをする男性' role='img' style='--img-origin:url(https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-7008x4672_v-frms_webp_6731d3d4-1c64-41b7-8542-c9409e7ddba5.webp)'
+                      <span .image__bg-container aria-hidden='true'
+            <div .box _c92 _p6 _pe _pj _pl _px _p1m _p3c _p3y _p4t
+            <div .box _c93 _p6 _pe _pj _pl _px _p1m _p3d _p3y _p4t
+    <section .box _c85 _p5 _p13 _p18 _p1c _p4e
+      <div .box _c32 _p5 _p13 _p1n _p1q _p41 aria-label='problem'
+        <div .box _c33 _p2 _p13 _p18 _p1w
+          <p .text _c168 theme-d2b9404c _pp _pw _p14 _p1g aria-hidden='true'
+            » PROBLEM
+          <h2 .text _c101 _pp _pw _p14 _p18 _p1g _p1v _p3k
+            » よくあるお悩み
+        <div .box _c34 appear _p4 _p11 _p18 _p1c _p3i _p3o _p3t _p42 _p47
+          <div .box _c35 appear _p7 _p12 _p18 _p1o _p22 _p3m
+            <div .box _c86 _p5 _p12 _p19 _p1d _p1q
+              <p .text _c169 theme-27951d2b _pp _pw _p14 _p1g _p3l
+                » ホームページを作りたいが、初期費用が高くて手が出せない
+            <div .box _c87 _p5 _p12 _p19 _p1d _p1q
+              <p .text _c170 theme-27951d2b _pp _pw _p14 _p1g _p3l
+                » ちょっとした修正を頼むだけでも、毎回追加費用や時間がかかる
+          <img .img _c109 _p6 _p3e src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1280' height='706' " data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1280x706_v-' alt=' '
+          <noscript .
+            <img .img _c109 _p6 _p3e src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1280x706_v-' alt=' ' width='1280' height='706' loading='lazy'
+          <div .box _c36 appear _p7 _p12 _p18 _p1o _p22 _p3m
+            <div .box _c88 _p5 _p12 _p19 _p1d _p1q _p3u
+              <p .text _c171 theme-27951d2b _pp _pw _p14 _p1g
+                » 作ったきり放置しており、情報が古いままになっている
+            <div .box _c89 _p5 _p12 _p19 _p1d _p1q _p3m _p3t
+              <p .text _c153 theme-27951d2b _pp _pw _p14 _p1g
+                » サーバーやドメインなど、専門的な管理まで任せられる人が社内にいない
+    <img .img _c114 _p6 _p1d src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='2880' height='157' " data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2880x157_v-' alt=''
+    <noscript .
+      <img .img _c114 _p6 _p1d src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-2880x157_v-' alt='' width='2880' height='157' loading='lazy'
+    <section .box _c37 _p2 _p13 _p18 _p1d _p1q _p43
+      <div .box _c38 appear _p4 _p10 _p1n _p3r _p3t _p3x
+        <div .box _c39 _p7 _p16 _p18 _p1o _p3f _p3h _p3z _p43
+          <div .box _c40 _p2 _p13 _p18 _p1w
+            <div .richText _c41 _pl _pp _pw _p1g _p48
+              <p .
+                » そのお悩み
+                <br .
+                <strong .
+                  » KOMIKOMI
+                » にお任せください！
+            <div .box _c42 _p5 _pj _pm _p13 _p18 _p1t _p20 _p43
+          <p .text _c172 theme-77b8fe55 _pp _pw _p14 _p1g
+            » KOMIKOMIは、初期費用を抑えたプロ品質のホームページ制作から、公開後の日々の修正・保守管理まで、すべて月額9,800円〜の定額制で一気通貫サポートいたします。専門知識や社内のWeb担当者は不要ですので、面倒な運用はすべて丸投げして本業に集中していただけます。
+        <img .img _c112 _p6 _pc _p1p _p3m _p4f _p4l src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1281'" data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-1920x1281_v' alt=' '
+        <noscript .
+          <img .img _c112 _p6 _pc _p1p _p3m _p4f _p4l src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-1920x1281_v' alt=' ' width='1920' height='1281' loading='lazy'
+    <section .box _c173 _p5 _p13 _p18 _p1c id='support'
+      <div .box _c43 _p5 _p13 _p1a _p1q _p20 _p3x
+        <div .box _c44 _p2 _p13 _p18 _p1w
+          <p .text _c95 theme-d2b9404c _pw _p14 _p1g aria-hidden='true'
+            » SUPPORT
+          <h2 .text _c174 theme-cbb0a73f _pp _pw _p14 _p18 _p1g _p1v
+            » サポート内容
+        <ul .box _c45 appear _p8 _p1g _p4f _p4l
+          <li .box _c46 _p2 _pc _p13 _p1v _p3r _p42 _p4m
+            <div .box _c47 _p5 _p13 _p18 _p1c _p1v _p23 _p3s
+              <div .box _c48 _p4 _p16 _p18 _p1c _p23 _p3s _p44
+                <div .box _c90 _p5 _p13 _p1b _p1r
+                  <p .text _c102 theme-e1b78766 _po _pw _p14 _p1g
+                    » 01
+              <div .box _c91 _p5 _p12 _p18 _p1s
+                <img .img _c110 _p6 _p4f width='256' height='256' alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' loading='lazy'
+            <div .box _c49 _p5 _p13 _p18 _p1c _p3s
+              <h3 .text _c175 theme-6490343d _pp _pw _p14 _p1g _p3v
+                » ホームページ制作
+              <p .text _c176 theme-77b8fe55 _pp _pw _p14 _p1g _p49
+                » 貴社の強みや魅力が伝わる、スマホ対応（レスポンシブ）の洗練されたデザインを一から丁寧に制作します。
+          <li .box _c46 _p2 _pc _p13 _p1v _p3r _p42 _p4m
+            <div .box _c47 _p5 _p13 _p18 _p1c _p1v _p23 _p3s
+              <div .box _c48 _p4 _p16 _p18 _p1c _p23 _p3s _p44
+                <div .box _c90 _p5 _p13 _p1b _p1r
+                  <p .text _c102 theme-e1b78766 _po _pw _p14 _p1g
+                    » 02
+              <div .box _c91 _p5 _p12 _p18 _p1s
+                <img .img _c110 _p6 _p4f width='256' height='256' alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' loading='lazy'
+            <div .box _c49 _p5 _p13 _p18 _p1c _p3s
+              <h3 .text _c175 theme-6490343d _pp _pw _p14 _p1g _p3v
+                » テキスト・画像の更新代行
+              <p .text _c176 theme-77b8fe55 _pp _pw _p14 _p1g _p49
+                » 「営業時間を変えたい」「新しい写真を載せたい」といった日々の変更も、チャットやメールで伝えるだけですぐに反映します。
+          <li .box _c46 _p2 _pc _p13 _p1v _p3r _p42 _p4m
+            <div .box _c47 _p5 _p13 _p18 _p1c _p1v _p23 _p3s
+              <div .box _c48 _p4 _p16 _p18 _p1c _p23 _p3s _p44
+                <div .box _c90 _p5 _p13 _p1b _p1r
+                  <p .text _c102 theme-e1b78766 _po _pw _p14 _p1g
+                    » 03
+              <div .box _c91 _p5 _p12 _p18 _p1s
+                <img .img _c110 _p6 _p4f width='256' height='256' alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' loading='lazy'
+            <div .box _c49 _p5 _p13 _p18 _p1c _p3s
+              <h3 .text _c175 theme-6490343d _pp _pw _p14 _p1g _p3v
+                » お知らせ・ブログ記事の
+                <br .
+                » 投稿代行
+              <p .text _c176 theme-77b8fe55 _pp _pw _p14 _p1g _p49
+                » キャンペーン情報や日々の新着お知らせなど、原稿をお送りいただくだけでページへの更新作業をまるっと代行します。
+          <li .box _c46 _p2 _pc _p13 _p1v _p3r _p42 _p4m
+            <div .box _c47 _p5 _p13 _p18 _p1c _p1v _p23 _p3s
+              <div .box _c48 _p4 _p16 _p18 _p1c _p23 _p3s _p44
+                <div .box _c90 _p5 _p13 _p1b _p1r
+                  <p .text _c102 theme-e1b78766 _po _pw _p14 _p1g
+                    » 04
+              <div .box _c91 _p5 _p12 _p18 _p1s
+                <img .img _c110 _p6 _p4f width='256' height='256' alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' loading='lazy'
+            <div .box _c49 _p5 _p13 _p18 _p1c _p3s
+              <h3 .text _c175 theme-6490343d _pp _pw _p14 _p1g _p3v
+                » サーバー・ドメインの
+                <br .
+                » 保守管理
+              <p .text _c176 theme-77b8fe55 _pp _pw _p14 _p1g _p49
+                » 専門知識が必要なサーバー契約やドメインの更新手続き、システム管理まで、面倒なインフラ周りを一括でお任せいただけます。
+                <br .
+          <li .box _c46 _p2 _pc _p13 _p1v _p3r _p42 _p4m
+            <div .box _c47 _p5 _p13 _p18 _p1c _p1v _p23 _p3s
+              <div .box _c48 _p4 _p16 _p18 _p1c _p23 _p3s _p44
+                <div .box _c90 _p5 _p13 _p1b _p1r
+                  <p .text _c102 theme-e1b78766 _po _pw _p14 _p1g
+                    » 05
+              <div .box _c91 _p5 _p12 _p18 _p1s
+                <img .img _c110 _p6 _p4f width='256' height='256' alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' loading='lazy'
+            <div .box _c49 _p5 _p13 _p18 _p1c _p3s
+              <h3 .text _c175 theme-6490343d _pp _pw _p14 _p1g _p3v
+                » セキュリティ対策・SSL化対応
+              <p .text _c176 theme-77b8fe55 _pp _pw _p14 _p1g _p49
+                » サイトの安全性を守る常時SSL化（https化）や定期的なバックアップなど、万が一のトラブルを防ぐ環境を整えます。
+                <br .
+          <li .box _c46 _p2 _pc _p13 _p1v _p3r _p42 _p4m
+            <div .box _c47 _p5 _p13 _p18 _p1c _p1v _p23 _p3s
+              <div .box _c48 _p4 _p16 _p18 _p1c _p23 _p3s _p44
+                <div .box _c90 _p5 _p13 _p1b _p1r
+                  <p .text _c102 theme-e1b78766 _po _pw _p14 _p1g
+                    » 06
+              <div .box _c91 _p5 _p12 _p18 _p1s
+                <img .img _c110 _p6 _p4f width='256' height='256' alt='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' loading='lazy'
+            <div .box _c49 _p5 _p13 _p18 _p1c _p3s
+              <h3 .text _c175 theme-6490343d _pp _pw _p14 _p1g _p3v
+                » Web運用・改善の
+                <br .
+                » チャット相談
+              <p .text _c176 theme-77b8fe55 _pp _pw _p14 _p1g _p49
+                » 「もっとアクセスを増やしたい」「こんなページを追加したい」など、公開後のちょっとした疑問や改善もいつでも気軽にご相談いただけます。
+    <section .box _c50 _p2 _p13 _p18 _p1d _p1q _p20 _p43 id='feature'
+      <div .box _c51 _p5 _p13 _p1a _p1n _p20 _p3x
+        <div .box _c44 _p2 _p13 _p18 _p1w
+          <p .text _c95 theme-d2b9404c _pw _p14 _p1g aria-hidden='true'
+            » FEATURE
+          <h2 .text _c174 theme-cbb0a73f _pp _pw _p14 _p18 _p1g _p1v
+            » サービスの特徴
+        <div .box _c52 _p5 _p12 _p1d _p1u _p1v _p20 _p3m _p4f _p4i
+          <div .box _c53 appear _p3 _pf _p12 _p1d _p1s _p23 _p3r _p44 _p4f _p4i
+            <div .box _c54 _p9 _p16 _p1o _p24 _p3w
+              <div .box _c55 _p2 _p16 _p18 _p21
+                <div .box _c56 _p3 _p13 _p18 _p1j _p25
+                  <span .icon _c177 fa-solid fa-circle _pr _pt
+                  <p .text _c178 theme-27951d2b _pp _pw _p14 _p1g
+                    » POINT 01
+                <h3 .text _c158 _pq _pu _pw _p14 _p1g _p49
+                  » 初期費用を抑えた定額制で、導入リスクを最小限に
+              <p .text _c179 theme-77b8fe55 _pp _pw _p14 _p18 _p1g _p3w
+                » 制作会社に依頼すると数十万円かかる初期費用を大幅に抑え、月額9,800円〜の定額制を実現しました。浮いた資金を広告や本業の設備投資に回せるため、スモールスタートしたい企業様や個人事業主様でも安心して導入いただけます。
+            <img .img _c180 _p6 _pc _p1p _p1v _p3m _p3t _p4f _p4i alt='' src='https://storage.stock.studio.design/optimized/XpCBFCmOnXe0yQF_6iAt-.webp'
+          <div .box _c57 appear _p3 _pf _p12 _p1d _p1s _p23 _p44 _p4f _p4i
+            <img .img _c115 _p6 _pc _p1p _p1v _p3m _p3t _p4f _p4i src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='427' v" data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-640x427_v-f' alt=''
+            <noscript .
+              <img .img _c115 _p6 _pc _p1p _p1v _p3m _p3t _p4f _p4i src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-640x427_v-f' alt='' width='640' height='427' loading='lazy'
+            <div .box _c58 _p9 _p16 _p1o _p24 _p3w
+              <div .box _c59 _p2 _p16 _p18 _p21
+                <div .box _c60 _p3 _p13 _p18 _p25
+                  <span .icon _c181 fa-solid fa-circle _pr _pt
+                  <p .text _c182 theme-27951d2b _pp _pw _p14 _p1g
+                    » POINT 02
+                <h3 .text _c159 _pq _pu _pw _p14 _p1g _p49
+                  » 「作って終わり」にしない、
+                  <br .
+                  » スピード更新＆保守サポート
+              <p .text _c183 theme-77b8fe55 _pp _pw _p14 _p18 _p1g _p3w
+                » 公開後のテキスト修正や画像の差し替え、面倒なサーバー・セキュリティ管理まで月額料金にすべて含まれています。修正のたびに追加見積もりを待つストレスがなく、連絡ひとつでプロが迅速に対応するため、常に最新の状態を維持できます。
+          <div .box _c53 appear _p3 _pf _p12 _p1d _p1s _p23 _p3r _p44 _p4f _p4i
+            <div .box _c54 _p9 _p16 _p1o _p24 _p3w
+              <div .box _c55 _p2 _p16 _p18 _p21
+                <div .box _c56 _p3 _p13 _p18 _p1j _p25
+                  <span .icon _c177 fa-solid fa-circle _pr _pt
+                  <p .text _c178 theme-27951d2b _pp _pw _p14 _p1g
+                    » POINT 03
+                <h3 .text _c158 _pq _pu _pw _p14 _p1g _p49
+                  » 専任のWeb担当者を雇うより
+                  <br .
+                  » 圧倒的に低コストで丸投げ可能
+              <p .text _c179 theme-77b8fe55 _pp _pw _p14 _p18 _p1g _p3w
+                » 社内でWeb担当者を1名採用すれば月数十万円の人件費がかかりますが、KOMIKOMIならその何十分の1のコストで制作から運用まで一気通貫でお任せいただけます。専門知識は一切不要ですので、貴社は本来の業務だけに集中できます。
+            <img .img _c180 _p6 _pc _p1p _p1v _p3m _p3t _p4f _p4i alt='' src='https://storage.stock.studio.design/optimized/UnPqZEsu0tdtQV6Alivwf.webp'
+          <img .img _c94 _p6 _pj _p1m aria-hidden='true' src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='1200'" data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1600x1200_v' alt=''
+          <noscript .
+            <img .img _c94 _p6 _pj _p1m src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-1600x1200_v' alt='' width='1600' height='1200' loading='lazy'
+    <section .box _c61 _p2 _p13 _p18 _p1d _p1q _p20 _p41 _p4p id='price'
+      <div .box _c62 _p5 _p13 _p1a _p1n _p20 _p3x
+        <div .box _c44 _p2 _p13 _p18 _p1w
+          <p .text _c95 theme-d2b9404c _pw _p14 _p1g aria-hidden='true'
+            » PRICE
+          <h2 .text _c174 theme-cbb0a73f _pp _pw _p14 _p18 _p1g _p1v
+            » 料金
+        <ul .box _c63 _p8 _p1d _p1z _p4g _p4q
+          <li .box _c64 _p7 _pc _p17 _p18 _p1s _p23 _p3o _p45 _p4f
+            <div .box _c65 _p5 _p12 _p1c _p1r _p23 _p3s _p45
+              <h3 .text _c184 theme-cbb0a73f _po _pw _p14 _p18 _p1g _p3w
+                » Starter
+              <p .text _c185 theme-77b8fe55 _po _pw _p14 _p18 _p1g _p3w
+                » 初期費用を抑えて始めたい方向け
+            <div .box _c66 _p7 _p17 _p18 _p1d _p23 _p3s _p45
+              <div .box _c67 _p7 _p13 _p1d _p23 _p3s _p45
+                <div .box _c68 _p5 _pb _p12 _p1c _p3o _p43 _p4g
+                  <p .text _c103 _pp _pw _p14 _p18 _p1g _p3w _p4d
+                    » 15,000円〜
+                  <p .text _c96 _pw _p14 _p18 _p1g _p3w _p48 _p4a _p4d _p4s
+                    » 初期制作費・1ページあたりの目安
+                <div .box _c69 _p2 _p1g _p21 _p3t _p4n
+                  <div .box _c70 _p3 _p12 _p18 _p26 _p3q _p3z _p46
+                    <span .icon _c186 material-symbols-rounded _p6 _pq _pv _pz _p4b
+                      » done
+                    <p .text _c187 theme-77b8fe55 _pp _pw _p14 _p18 _p1e _p3n _p3u _p3w
+                      » テンプレートを活用したホームページ制作
+                  <div .box _c71 _p3 _p12 _p18 _p1j _p26 _p3q _p3z _p46
+                    <span .icon _c188 material-symbols-rounded _p6 _pq _pv _pz _p4b
+                      » done
+                    <p .text _c189 theme-77b8fe55 _pp _pw _p14 _p18 _p1e _p3n _p3u _p3w
+                      » ページ数・内容に応じて個別見積もり
+                  <div .box _c72 _p3 _p12 _p18 _p26 _p3q _p3z _p46
+                    <span .icon _c190 material-symbols-rounded _p6 _pq _pv _pz _p4b
+                      » done
+                    <p .text _c191 theme-77b8fe55 _pp _pw _p14 _p18 _p1e _p3n _p3u _p3w _p4a
+                      » スマートフォン対応
+                  <div .box _c73 _p3 _p12 _p18 _p26 _p27 _p3z
+                    <span .icon _c97 material-symbols-outlined _p6 _pv _pz _p4b
+                      » check
+                    <p .text _c192 theme-77b8fe55 _pp _pw _p14 _p18 _p1g _p27
+                      » 月額9,800円〜の維持管理・更新サポート
+          <li .box _c64 _p7 _pc _p17 _p18 _p1s _p23 _p3o _p45 _p4f
+            <div .box _c65 _p5 _p12 _p1c _p1r _p23 _p3s _p45
+              <h3 .text _c184 theme-cbb0a73f _po _pw _p14 _p18 _p1g _p3w
+                » Standard
+              <p .text _c185 theme-77b8fe55 _po _pw _p14 _p18 _p1g _p3w
+                » 機能やデザインにこだわりたい方向け
+            <div .box _c66 _p7 _p17 _p18 _p1d _p23 _p3s _p45
+              <div .box _c67 _p7 _p13 _p1d _p23 _p3s _p45
+                <div .box _c68 _p5 _pb _p12 _p1c _p3o _p43 _p4g
+                  <p .text _c103 _pp _pw _p14 _p18 _p1g _p3w _p4d
+                    » 個別お見積もり
+                  <p .text _c96 _pw _p14 _p18 _p1g _p3w _p48 _p4a _p4d _p4s
+                <div .box _c69 _p2 _p1g _p21 _p3t _p4n
+                  <div .box _c70 _p3 _p12 _p18 _p26 _p3q _p3z _p46
+                    <span .icon _c186 material-symbols-rounded _p6 _pq _pv _pz _p4b
+                      » done
+                    <p .text _c187 theme-77b8fe55 _pp _pw _p14 _p18 _p1e _p3n _p3u _p3w
+                      » オリジナルデザイン制作
+                  <div .box _c71 _p3 _p12 _p18 _p1j _p26 _p3q _p3z _p46
+                    <span .icon _c188 material-symbols-rounded _p6 _pq _pv _pz _p4b
+                      » done
+                    <p .text _c189 theme-77b8fe55 _pp _pw _p14 _p18 _p1e _p3n _p3u _p3w
+                      » お問い合わせフォーム導入
+                  <div .box _c72 _p3 _p12 _p18 _p26 _p3q _p3z _p46
+                    <span .icon _c190 material-symbols-rounded _p6 _pq _pv _pz _p4b
+                      » done
+                    <p .text _c191 theme-77b8fe55 _pp _pw _p14 _p18 _p1e _p3n _p3u _p3w _p4a
+                      » 予約機能などの追加開発
+                  <div .box _c73 _p3 _p12 _p18 _p26 _p27 _p3z
+                    <span .icon _c97 material-symbols-outlined _p6 _pv _pz _p4b
+                      » check
+                    <p .text _c192 theme-77b8fe55 _pp _pw _p14 _p18 _p1g _p27
+                      » ご希望に応じたカスタマイズ
+          <li .box _c64 _p7 _pc _p17 _p18 _p1s _p23 _p3o _p45 _p4f
+            <div .box _c65 _p5 _p12 _p1c _p1r _p23 _p3s _p45
+              <h3 .text _c184 theme-cbb0a73f _po _pw _p14 _p18 _p1g _p3w
+                » Enterprise
+              <p .text _c185 theme-77b8fe55 _po _pw _p14 _p18 _p1g _p3w
+                » 業務量の多い企業向け
+            <div .box _c66 _p7 _p17 _p18 _p1d _p23 _p3s _p45
+              <div .box _c67 _p7 _p13 _p1d _p23 _p3s _p45
+                <div .box _c68 _p5 _pb _p12 _p1c _p3o _p43 _p4g
+                  <p .text _c103 _pp _pw _p14 _p18 _p1g _p3w _p4d
+                    » 要相談
+                  <p .text _c96 _pw _p14 _p18 _p1g _p3w _p48 _p4a _p4d _p4s
+                <div .box _c69 _p2 _p1g _p21 _p3t _p4n
+                  <div .box _c70 _p3 _p12 _p18 _p26 _p3q _p3z _p46
+                    <span .icon _c186 material-symbols-rounded _p6 _pq _pv _pz _p4b
+                      » done
+                    <p .text _c187 theme-77b8fe55 _pp _pw _p14 _p18 _p1e _p3n _p3u _p3w
+                      » 月60時間まで
+                  <div .box _c71 _p3 _p12 _p18 _p1j _p26 _p3q _p3z _p46
+                    <span .icon _c188 material-symbols-rounded _p6 _pq _pv _pz _p4b
+                      » done
+                    <p .text _c189 theme-77b8fe55 _pp _pw _p14 _p18 _p1e _p3n _p3u _p3w
+                      » カスタマイズ対応
+                  <div .box _c72 _p3 _p12 _p18 _p26 _p3q _p3z _p46
+                    <span .icon _c190 material-symbols-rounded _p6 _pq _pv _pz _p4b
+                      » done
+                    <p .text _c191 theme-77b8fe55 _pp _pw _p14 _p18 _p1e _p3n _p3u _p3w _p4a
+                      » 専属サポート
+    <section .box _c74 _p2 _p13 _p18 _p1d _p1q _p20 _p43 _p4p id='flow'
+      <div .box _c75 _p5 _p13 _p1a _p20 _p3x
+        <div .box _c44 _p2 _p13 _p18 _p1w
+          <p .text _c95 theme-d2b9404c _pw _p14 _p1g aria-hidden='true'
+            » FLOW
+          <h2 .text _c174 theme-cbb0a73f _pp _pw _p14 _p18 _p1g _p1v
+            » 支援の流れ
+        <ul .box _c76 _p6 _p1x
+          <li .box _c77 _p4 _p12 _p18 _p1c _p1z _p3z _p4g _p4q
+            <div .box _c78 _p4 _p13 _p18 _p1d _p3h _p4m _p4r
+              <div .box _c79 _p2 _p13 _p18 _p1k _p24 _p4r
+                <div .box _c80 _p5 _p12 _p1b _p21 _p4f _p4r _p4u
+                  <p .text _c193 theme-27951d2b _pq _pw _p14 _p18 _p1g
+                    » STEP01
+                  <img .img _c111 _p6 src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='597' v" data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-600x597_v-f' alt=''
+                  <noscript .
+                    <img .img _c111 _p6 src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-600x597_v-f' alt='' width='600' height='597' loading='lazy'
+              <div .box _c81 _p7 _p16 _p18 _p1o _p24
+                <p .text _c157 theme-cbb0a73f _pp _pw _p14 _p18 _p1e _p4n
+                  » お問い合わせ
+                <h3 .text _c194 theme-77b8fe55 _pp _pw _p14 _p1g _p4s
+                  » お問い合わせフォームより、ご相談ください。ご依頼内容やお悩みをお伺いします
+          <li .box _c77 _p4 _p12 _p18 _p1c _p1z _p3z _p4g _p4q
+            <div .box _c78 _p4 _p13 _p18 _p1d _p3h _p4m _p4r
+              <div .box _c79 _p2 _p13 _p18 _p1k _p24 _p4r
+                <div .box _c80 _p5 _p12 _p1b _p21 _p4f _p4r _p4u
+                  <p .text _c193 theme-27951d2b _pq _pw _p14 _p18 _p1g
+                    » STEP02
+                  <img .img _c111 _p6 width='256' height='256' alt='' src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' loading='lazy'
+              <div .box _c81 _p7 _p16 _p18 _p1o _p24
+                <p .text _c157 theme-cbb0a73f _pp _pw _p14 _p18 _p1e _p4n
+                  » ヒアリング
+                <h3 .text _c194 theme-77b8fe55 _pp _pw _p14 _p1g _p4s
+                  » 業務内容や現在の状況をヒアリングします。課題や必要なサポート内容を整理します
+          <li .box _c77 _p4 _p12 _p18 _p1c _p1z _p3z _p4g _p4q
+            <div .box _c78 _p4 _p13 _p18 _p1d _p3h _p4m _p4r
+              <div .box _c79 _p2 _p13 _p18 _p1k _p24 _p4r
+                <div .box _c80 _p5 _p12 _p1b _p21 _p4f _p4r _p4u
+                  <p .text _c193 theme-27951d2b _pq _pw _p14 _p18 _p1g
+                    » STEP03
+                  <img .img _c111 _p6 width='256' height='256' alt='' src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' loading='lazy'
+              <div .box _c81 _p7 _p16 _p18 _p1o _p24
+                <p .text _c157 theme-cbb0a73f _pp _pw _p14 _p18 _p1e _p4n
+                  » ご提案
+                <h3 .text _c194 theme-77b8fe55 _pp _pw _p14 _p1g _p4s
+                  » 最適なプランとお見積りをご案内します。内容をご確認いただき、ご契約へ進みます
+          <li .box _c77 _p4 _p12 _p18 _p1c _p1z _p3z _p4g _p4q
+            <div .box _c78 _p4 _p13 _p18 _p1d _p3h _p4m _p4r
+              <div .box _c79 _p2 _p13 _p18 _p1k _p24 _p4r
+                <div .box _c80 _p5 _p12 _p1b _p21 _p4f _p4r _p4u
+                  <p .text _c193 theme-27951d2b _pq _pw _p14 _p18 _p1g
+                    » STEP04
+                  <img .img _c111 _p6 width='256' height='256' alt='' src='https://storage.googleapis.com/studio-design-asset-files/projects/EXawebkyOD/s-256x256_web' loading='lazy'
+              <div .box _c81 _p7 _p16 _p18 _p1o _p24
+                <p .text _c157 theme-cbb0a73f _pp _pw _p14 _p18 _p1e _p4n
+                  » サポート開始
+                <h3 .text _c194 theme-77b8fe55 _pp _pw _p14 _p1g _p4s
+                  » 担当スタッフが業務を開始します。運用状況を確認しながら継続的にサポートします
+    <section .box _c106 _p5 _p13 _p1c
+      <img .img _c116 _p6 _p1d _p3g src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='2393' height='109' " data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2393x109_v-' alt=''
+      <noscript .
+        <img .img _c116 _p6 _p1d _p3g src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2393x109_v-' alt='' width='2393' height='109' loading='lazy'
+      <div .box _c82 _p2 _p12 _p1d _p1u _p1x _p3t _p47
+        <div .box _c83 appear _p2 _p12 _p18 _p24
+          <p .text _c117 _p4c
+            » 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円
+            <br .
+          <p .text _c118 theme-6490343d
+            » まずはお気軽にご相談ください
+        <div .box _c119 appear _p2g _p2r _p3e _p3m _p4g _p4u
+          <a .box _c120 _p29 _p2h _p2s _p2w _p3n _p3u _p4f _p4k href='/download'
+            <p .text _c156 theme-5c860e2c _p2d _p2i _p2y
+              » 資料ダウンロード
+            <div .box _c121 _p2a _p2e _p2h _p2r _p2t _p31
+              <span .icon _c195 material-symbols-rounded _p2y _p32
+                » navigate_next
+          <a .box _c122 _p29 _p2h _p2u _p2w _p3n _p3u _p4f _p4k href='/contact'
+            <p .text _c196 theme-5c860e2c _p2d _p2i _p2y
+              » ご相談はこちら
+            <div .box _c123 _p2a _p2e _p2h _p2r _p2t _p31
+              <span .icon _c197 material-symbols-rounded _p2y _p32
+                » navigate_next
+      <img .img _c151 _p2f src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='2393' height='109' " data-sd-img-src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2393x109_v-' alt=''
+      <noscript .
+        <img .img _c151 _p2f src='https://storage.googleapis.com/studio-design-asset-files/projects/XKOk8pAPq4/s-2393x109_v-' alt='' width='2393' height='109' loading='lazy'
+    <section .box _c124 _p2a _p2f _p2j _p2n _p2r _p2v id='faq'
+      <div .box _c125 _p2b _p2j _p2n
+        <div .box _c44 _p2 _p13 _p18 _p1w
+          <p .text _c95 theme-d2b9404c _pw _p14 _p1g aria-hidden='true'
+            » FAQ
+          <h2 .text _c174 theme-cbb0a73f _pp _pw _p14 _p18 _p1g _p1v
+            » よくある質問
+        <ul .box _c126 appear _p2c _p2f _p2o _p40
+          <li .box _c127 _p2b _p2j _p2o _p2r _p40
+            <sd-toggle .toggle _c130 _p2b _p2f _p2k _p2r _p2t _p3m _p3t
+              <button .box _c128 _p2f _p2l _p2p _p2u _p33 data-toggle-trigger='' aria-expanded='false' aria-controls='uid-d887de8da1b8f556f2a043a8aa428a8e' type='button'
+                <div .box _c129 _p2j _p2q _p2r _p4h _p4n
+                  <div .box _c132 _p2b _p2h _p2s _p3m
+                    <span .icon _c198 fa-solid fa-question _p2z _p4b
+                  <p .text _c133 theme-27951d2b _p2c _p2i _p30 _p4h _p4n
+                    » 月額料金以外に、後から追加費用がかかることはありますか？
+                <span .icon _c131 material-icons _p2r _p2z _p33 aria-hidden='true'
+                  » arrow_drop_up
+              <div .box _c134 _p2b _p2f _p2j _p2r _p2v _p34 _p3t id='uid-d887de8da1b8f556f2a043a8aa428a8e' data-toggle-content='' aria-hidden='true' inert=''
+                <div .box _c145 _p2m _p2v _p34 _p35 _p39
+                  <p .text _c152 theme-77b8fe55 _p2i _p30 _p36 _p4j
+                    » いいえ、原則ございません。制作費から日々のテキスト・画像更新、サーバー・ドメインの保守管理まで月額料金にすべて含まれております。大幅なページ追加や特殊なシステム開発をご希望の場合のみ、事前にお見積りをご提示いたしますのでご安心ください。
+          <li .box _c127 _p2b _p2j _p2o _p2r _p40
+            <sd-toggle .toggle _c130 _p2b _p2f _p2k _p2r _p2t _p3m _p3t
+              <button .box _c128 _p2f _p2l _p2p _p2u _p33 data-toggle-trigger='' aria-expanded='false' aria-controls='uid-306e56737981d75250729acc055a7e5c' type='button'
+                <div .box _c129 _p2j _p2q _p2r _p4h _p4n
+                  <div .box _c132 _p2b _p2h _p2s _p3m
+                    <span .icon _c198 fa-solid fa-question _p2z _p4b
+                  <p .text _c133 theme-27951d2b _p2c _p2i _p30 _p4h _p4n
+                    » Webの知識がなく、写真や文章も用意できていませんが大丈夫ですか？
+                <span .icon _c131 material-icons _p2r _p2z _p33 aria-hidden='true'
+                  » arrow_drop_up
+              <div .box _c134 _p2b _p2f _p2j _p2r _p2v _p34 _p3t id='uid-306e56737981d75250729acc055a7e5c' data-toggle-content='' aria-hidden='true' inert=''
+                <div .box _c145 _p2m _p2v _p34 _p35 _p39
+                  <p .text _c152 theme-77b8fe55 _p2i _p30 _p36 _p4j
+                    » もちろん大丈夫です。専門知識は一切不要です。ヒアリングでお伺いした内容をもとに、構成案や掲載する文章の作成からデザインまでプロがまるっと代行いたします。お持ちの写真がない場合も、貴社のイメージに合う素材をご提案いたします。
+          <li .box _c127 _p2b _p2j _p2o _p2r _p40
+            <sd-toggle .toggle _c130 _p2b _p2f _p2k _p2r _p2t _p3m _p3t
+              <button .box _c128 _p2f _p2l _p2p _p2u _p33 data-toggle-trigger='' aria-expanded='false' aria-controls='uid-39c4a3ecb1ff943fb4dc2a0511edfaff' type='button'
+                <div .box _c129 _p2j _p2q _p2r _p4h _p4n
+                  <div .box _c132 _p2b _p2h _p2s _p3m
+                    <span .icon _c198 fa-solid fa-question _p2z _p4b
+                  <p .text _c133 theme-27951d2b _p2c _p2i _p30 _p4h _p4n
+                    » 公開後の修正や更新は、どのように依頼すればよいですか？
+                <span .icon _c131 material-icons _p2r _p2z _p33 aria-hidden='true'
+                  » arrow_drop_up
+              <div .box _c134 _p2b _p2f _p2j _p2r _p2v _p34 _p3t id='uid-39c4a3ecb1ff943fb4dc2a0511edfaff' data-toggle-content='' aria-hidden='true' inert=''
+                <div .box _c145 _p2m _p2v _p34 _p35 _p39
+                  <p .text _c152 theme-77b8fe55 _p2i _p30 _p36 _p4j
+                    » チャットやメールで「ここの文章を変えたい」「新しい写真を載せたい」とご連絡いただくだけで完了します。面倒な操作や管理画面の習得は必要なく、ご連絡をいただいてから迅速にプロが反映作業を行います。
+          <li .box _c127 _p2b _p2j _p2o _p2r _p40
+            <sd-toggle .toggle _c130 _p2b _p2f _p2k _p2r _p2t _p3m _p3t
+              <button .box _c128 _p2f _p2l _p2p _p2u _p33 data-toggle-trigger='' aria-expanded='false' aria-controls='uid-13521c4ae032846d9d556a6993862648' type='button'
+                <div .box _c129 _p2j _p2q _p2r _p4h _p4n
+                  <div .box _c132 _p2b _p2h _p2s _p3m
+                    <span .icon _c198 fa-solid fa-question _p2z _p4b
+                  <p .text _c133 theme-27951d2b _p2c _p2i _p30 _p4h _p4n
+                    » 最低契約期間や解約時の縛りはありますか？
+                <span .icon _c131 material-icons _p2r _p2z _p33 aria-hidden='true'
+                  » arrow_drop_up
+              <div .box _c134 _p2b _p2f _p2j _p2r _p2v _p34 _p3t id='uid-13521c4ae032846d9d556a6993862648' data-toggle-content='' aria-hidden='true' inert=''
+                <div .box _c145 _p2m _p2v _p34 _p35 _p39
+                  <p .text _c152 theme-77b8fe55 _p2i _p30 _p36 _p4j
+                    » 初期費用を大幅に抑えてご提供しているため、12ヶ月間の最低契約期間を設けております（※期間はご契約条件に合わせてご記入ください）。期間満了後は1ヶ月単位でいつでもご解約いただけますので、まずはスモールスタートで始めたい企業様にも安心です。
+  <footer .box _c147 _p2j _p2r _p31 _p35 _p3a _p4e
+    <div .box _c135 _p2p _p2v _p35 _p3o
+      <div .box _c136 _p2g _p2p _p3a _p3s
+        <a .box _c137 _p2m _p2r _p37 href='/' data-current
+          <p .text _c149 _p2i _p2y _p3b _p4c
+            » KOMIKOMI
+          <p .text _c199 theme-77b8fe55 _p2i _p2y _p3b
+            » 制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円
+        <div .box _c138 _p2g _p2r _p38 _p3p _p4i
+          <div .box _c139 _p2g _p2r _p38 _p3q
+            <ul .box _c140 _p2k _p36
+              <li .box _c200 _p2h _p2r _p35 _p3a _p3h _p3m _p3t
+                <a .text _c201 theme-5e85f308 _p2i _p30 _p36 _p39 href='/#support' data-current
+                  » 内容
+              <li .box _c200 _p2h _p2r _p35 _p3a _p3h _p3m _p3t
+                <a .text _c201 theme-5e85f308 _p2i _p30 _p36 _p39 href='/#feature' data-current
+                  » 特徴
+              <li .box _c200 _p2h _p2r _p35 _p3a _p3h _p3m _p3t
+                <a .text _c201 theme-5e85f308 _p2i _p30 _p36 _p39 href='/#price' data-current
+                  » 料金
+              <li .box _c200 _p2h _p2r _p35 _p3a _p3h _p3m _p3t
+                <a .text _c201 theme-5e85f308 _p2i _p30 _p36 _p39 href='/#flow' data-current
+                  » 支援の流れ
+              <li .box _c200 _p2h _p2r _p35 _p3a _p3h _p3m _p3t
+                <a .text _c201 theme-5e85f308 _p2i _p30 _p36 _p39 href='#faq'
+                  » FAQ
+            <div .box _c141 _p2g _p2q _p2r _p37 _p3n _p3u
+          <div .box _c142 _p2l _p2r _p37 _p3o _p4g
+            <a .box _c143 _p2h _p2s _p2w _p2x _p35 href='/download'
+              <p .text _c202 theme-5e85f308 _p2i _p2y _p3b _p4a
+                » 資料ダウンロード
+            <a .box _c144 _p2h _p2w _p2x _p35 href='/contact'
+              <p .text _c148 theme-5e85f308 _p2i _p3b _p4a
+                » お問い合わせ
+      <div .box _c146 _p2h _p2v _p37 _p39
+        <p .text _c150 _p2i _p30 _p3b
+          » ©︎ 2026 KOMIKOMI
+<dialog ._c203 autofocus='' data-modal-transition-base='{"opacity":0,"transform":"translateY(-100px)"}' id='sd-modal-bc7111c9022163af'
+  <div .modal-backdrop _c3
+  <div .modal-container _c7
+    <header .box _c204 _p4 _pg _pi _pk _p10 _p18 _p1c
+      <header .box _c104 _p4 _p11 _p1q _p3m
+        <button .box _c107 _p5 _pa _p12 _p1r _p3m data-action='modal-close' onclick='hideCurrentModal(this)' type='button'
+          <span .icon _c205 material-symbols-rounded _po _ps _pz _p3j
+            » close
+    <div .box _c105 _p5 _pa _p13 _p1s _p1v _p3m _p4f _p4i
+      <div .box _c206 _p5 _p12 _p18 _p1d _p1q _p3m _p3t
+        <ul .box _c8 _p5 _p11 _p1c _p1w
+          <li .box _c207 _p4 _pb _p10 _p18 _p1c
+            <a .text _c84 theme-77b8fe55 _pp _pw _p14 _p1e href='/#support' data-current
+              » 内容
+            <span .icon _c98 material-symbols-rounded _pp _pz
+              » navigate_next
+          <li .box _c207 _p4 _pb _p10 _p18 _p1c
+            <a .text _c84 theme-77b8fe55 _pp _pw _p14 _p1e href='/#feature' data-current
+              » 特徴
+            <span .icon _c98 material-symbols-rounded _pp _pz
+              » navigate_next
+          <li .box _c207 _p4 _pb _p10 _p18 _p1c
+            <a .text _c84 theme-77b8fe55 _pp _pw _p14 _p1e href='/#price' data-current
+              » 料金
+            <span .icon _c98 material-symbols-rounded _pp _pz
+              » navigate_next
+          <li .box _c207 _p4 _pb _p10 _p18 _p1c
+            <a .text _c84 theme-77b8fe55 _pp _pw _p14 _p1e href='/#flow' data-current
+              » 支援の流れ
+            <span .icon _c98 material-symbols-rounded _pp _pz
+              » navigate_next
+          <li .box _c207 _p4 _pb _p10 _p18 _p1c
+            <a .text _c84 theme-77b8fe55 _pp _pw _p14 _p1e href='/#faq' data-current
+              » FAQ
+            <span .icon _c98 material-symbols-rounded _pp _pz
+              » navigate_next
+        <div .box _c9 _p5 _p12 _p1d _p1x
+          <a .box _c208 _p5 _pc _p12 _p1f _p1r _p3e _p3g _p4f _p4i href='/contact'
+            <div .box _c209 _p2 _pd _ph _pj _pl _p12 _p18 _p1s
+              <span .icon _c210 material-symbols-rounded _pq _pt _py _pz
+                » navigate_next
+            <p .text _c211 theme-5c860e2c _po _pw _p14 _p1g
+              » お問い合わせ
+              <br .
+          <a .box _c212 _p5 _pc _p12 _p1f _p1t _p3e _p3g _p4f _p4i href='/download'
+            <div .box _c213 _p2 _pd _ph _pj _pl _p12 _p18 _p1s
+              <span .icon _c214 material-symbols-rounded _pn _pt _py _pz
+                » navigate_next
+            <p .text _c215 theme-5c860e2c _pn _pw _p14 _p1g
+              » 資料ダウンロード
+              <br .
+<a .apps-studio-banner href='https://studio.design/?utm_source=/state-carouse&utm_medium=STUDIO%20Banner&utm_campaign=S' target='_blank' aria-label='Created in Studio'
+  <svg .long-banner width='180' height='14' viewbox='0 0 180 14' fill='none' xmlns='http://www.w3.org/2000/svg'
+    <path . d='M175.324 6.72785V10.8937H173.648V3.78398L175.25 3.78398V4.99208H175.333C175.497 4.59401 17'
+    <path . d='M169.243 13.708C168.641 13.708 168.124 13.6262 167.692 13.4627C167.26 13.3022 166.913 13.0'
+    <path . d='M164.241 3.09908C163.99 3.09908 163.775 3.01035 163.595 2.83289C163.416 2.65543 163.327 2.'
+    <path . d='M163.404 10.8871V3.77734L165.08 3.77734V10.8871H163.404Z'
+    <path . d='M162.563 5.82988H160.993C160.95 5.67559 160.875 5.53056 160.767 5.39478C160.662 5.259 160.'
+    <path . d='M160.994 5.65625H162.518V5.83344H160.994V5.65625Z'
+    <path . d='M152.976 11.0326C152.264 11.0326 151.648 10.8845 151.13 10.5882C150.614 10.2889 150.218 9.'
+    <path . d='M144.32 10.8859H141.107V1.40625L144.385 1.40625C145.326 1.40625 146.134 1.59603 146.81 1.9'
+    <path . d='M138.936 10.9922C138.656 10.9922 138.415 10.8935 138.214 10.696C138.014 10.4985 137.915 10'
+    <path . fill-rule='evenodd' clip-rule='evenodd' d='M101.065 2.46885L92.548 10.9855L91.3242 9.76172L99.8408 1.24509L101.065 2.46885Z'
+    <path . d='M133.725 11.0358C133.031 11.0358 132.429 10.8831 131.92 10.5776C131.411 10.2721 131.016 9.'
+    <path . d='M127.873 10.902V3.79297L129.548 3.79297V10.902H127.873Z'
+    <path . d='M122.955 11.0192C122.397 11.0192 121.897 10.8757 121.456 10.5888C121.014 10.3018 120.666 9'
+    <path . d='M117.57 7.91215V3.79297H119.246V10.902H117.621V9.63851H117.547C117.387 10.0365 117.123 10.'
+    <path . d='M112.293 3.79306V5.08898L108.197 5.08237V3.78645L112.293 3.79306ZM109.216 2.08984L110.891 '
+    <path . fill-rule='evenodd' clip-rule='evenodd' d='M106.511 3.78593C106.431 3.49609 106.264 3.26215 106.01 3.08412C105.692 2.85888 105.279 2.'
+    <path . d='M128.714 3.11454C128.462 3.11454 128.247 3.02581 128.068 2.84837C127.888 2.67093 127.8 2.4'
+    <path . fill-rule='evenodd' clip-rule='evenodd' d='M101.064 2.47734L92.5479 10.9932L91.3242 9.76953L99.84 1.2537L101.064 2.47734Z'
+    <path . d='M6.07067 4.07812C6.02758 3.67495 5.846 3.36103 5.52592 3.13636C5.20893 2.91169 4.79652 2.7'
+  <svg .short-banner width='75' height='11' viewbox='0 0 75 11' fill='none' xmlns='http://www.w3.org/2000/svg'
+    <path . fill-rule='evenodd' clip-rule='evenodd' d='M72.5601 3.52827C72.4834 3.24795 72.3236 3.0217 72.0808 2.84951C71.7765 2.63167 71.3806 2.'
+    <path . fill-rule='evenodd' clip-rule='evenodd' d='M67.3444 2.26762L59.1911 10.5038L58.0195 9.32031L66.1728 1.08417L67.3444 2.26762Z'
+    <path . d='M50.3175 6.35328V10.4125H48.7012V3.48474H50.246V4.66192H50.3264C50.4842 4.27404 50.7357 3.'
+    <path . d='M46.1758 10.4141V3.48625H47.7921V10.4141H46.1758ZM46.9884 2.50301C46.7324 2.50301 46.5122 '
+    <path . d='M39.1915 10.5346C38.6528 10.5346 38.1706 10.3948 37.7449 10.1152C37.3192 9.83554 36.9829 9'
+    <path . d='M32.9832 10.5478C32.2956 10.5478 31.7017 10.4035 31.2017 10.1149C30.7046 9.82319 30.3221 9'
+    <path . d='M29.425 3.48791V4.75079H25.4824V3.48791H29.425ZM26.4558 1.82812H28.0721V8.33196C28.0721 8.'
+    <path . d='M21.5059 10.5524C21.0713 10.5524 20.6799 10.4742 20.3316 10.3178C19.9863 10.1585 19.7125 9'
+    <path . d='M15.8718 10.5478C15.1843 10.5478 14.5904 10.4035 14.0903 10.1149C13.5932 9.82319 13.2108 9'
+    <path . d='M8.88672 10.4137V3.48595H10.4539V4.64058H10.5253C10.6504 4.24067 10.8647 3.93246 11.1683 3'
+    <path . d='M8.19591 4.29368H6.52603C6.4784 4.01705 6.39059 3.77199 6.2626 3.5585C6.1346 3.34201 5.975'
+<script .
+  » if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){materialSymbolsLoader();sdImg();},{once:true})}else{materialSymbolsLoader();sdImg();}⏎function initModules() {⏎    try{modal();}catch(e){console.error(e);}try{appear();}catch(e){console.error(e);}try{sendAnal

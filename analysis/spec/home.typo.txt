@@ -1,0 +1,151 @@
+#4 p _c5 «KOMIKOMI» @350: Raleway 30px/30px w800 lsnormal (7, 87, 86) left auto-phrase | @500: = | @860: Raleway 30px/30px w800 lsnormal (7, 87, 86) left | @1100: Raleway 36px/36px w800 lsnormal (7, 87, 86) left | @1440: =
+#6 span _c6 «clear_all» @350: MS-Outlined 30px/30px w400 lsnormal (255, 255, 255) center wsnowrap | @500: = | @860: = | @1100: hidden | @1440: =
+#10 a _c13 «内容» @350: hidden | @500: = | @860: = | @1100: Noto 15px/24px w700 lsnormal (85, 85, 85) left | @1440: =
+#13 a _c13 «特徴» @350: hidden | @500: = | @860: = | @1100: Noto 15px/24px w700 lsnormal (85, 85, 85) left | @1440: =
+#16 a _c13 «料金» @350: hidden | @500: = | @860: = | @1100: Noto 15px/24px w700 lsnormal (85, 85, 85) left | @1440: =
+#19 a _c13 «支援の流れ» @350: hidden | @500: = | @860: = | @1100: Noto 15px/24px w700 lsnormal (85, 85, 85) left | @1440: =
+#22 a _c13 «FAQ» @350: hidden | @500: = | @860: = | @1100: Noto 15px/24px w700 lsnormal (85, 85, 85) left | @1440: =
+#26 p _c161 «資料ダウンロード» @350: hidden | @500: = | @860: = | @1100: Noto 15px/24px w700 lsnormal (7, 87, 86) left | @1440: =
+#28 p _c154 «お問い合わせ» @350: hidden | @500: = | @860: = | @1100: Noto 15px/24px w700 lsnormal (255, 255, 255) left | @1440: =
+#37 p _c163 «制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額» @350: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1100: Noto 18px/28.8px w700 ls0.36px (85, 85, 85) left | @1440: =
+#39 h1 _c99 «KOMIKOMI» @350: Raleway 56px/56px w800 lsnormal (7, 87, 86) left auto-phrase | @500: = | @860: Raleway 56px/56px w800 lsnormal (7, 87, 86) left | @1100: Raleway 64px/64px w800 lsnormal (7, 87, 86) left | @1440: =
+#40 p _c100 «初期費用を抑えて、プロのホームページ制作から、|日々の修» @350: Noto 13px/20.8px w400 ls0.26px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#45 p _c164 «資料ダウンロード» @350: Noto 16px/22.4px w600 lsnormal (7, 87, 86) left auto-phrase | @500: = | @860: Noto 16px/22.4px w600 lsnormal (7, 87, 86) left | @1100: Noto 18px/25.2px w600 lsnormal (7, 87, 86) left | @1440: =
+#47 span _c165 «navigate_next» @350: MS-Rounded 16px/16px w400 lsnormal (7, 87, 86) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#50 span _c166 «navigate_next» @350: MS-Rounded 16px/16px w400 lsnormal (0, 128, 134) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#51 p _c167 «お問い合わせ» @350: Noto 16px/22.4px w600 lsnormal (255, 255, 255) left auto-phrase | @500: = | @860: Noto 16px/22.4px w600 lsnormal (255, 255, 255) left | @1100: Noto 18px/25.2px w600 lsnormal (255, 255, 255) left | @1440: =
+#87 p _c168 «PROBLEM» @350: Josefin Sans 40px/40px w700 lsnormal (85, 85, 85) left auto-phrase | @500: = | @860: Josefin Sans 72px/72px w700 lsnormal (85, 85, 85) left | @1100: Josefin Sans 80px/80px w700 lsnormal (85, 85, 85) left | @1440: =
+#88 h2 _c101 «よくあるお悩み» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 24px/38.4px w700 ls0.48px (85, 85, 85) left | @1440: =
+#92 p _c169 «ホームページを作りたいが、初期費用が高くて手が出せない» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#94 p _c170 «ちょっとした修正を頼むだけでも、毎回追加費用や時間がかか» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#98 p _c171 «作ったきり放置しており、情報が古いままになっている» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#100 p _c153 «サーバーやドメインなど、専門的な管理まで任せられる人が社» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#107 p  «そのお悩み|にお任せください！» @350: Noto 20px/28px w700 lsnormal (85, 85, 85) center auto-phrase | @500: Noto 21px/29.4px w700 lsnormal (85, 85, 85) center auto-phrase | @860: Noto 32px/44.8px w700 lsnormal (85, 85, 85) center | @1100: Noto 28px/39.2px w700 lsnormal (85, 85, 85) left | @1440: Noto 33px/46.2px w700 lsnormal (85, 85, 85) left
+#109 strong  «KOMIKOMI» @350: Raleway 20px/28px w800 ls0.4px (7, 87, 86) center auto-phrase | @500: Raleway 21px/29.4px w800 ls0.42px (7, 87, 86) center auto-phrase | @860: Raleway 32px/44.8px w800 ls0.64px (7, 87, 86) center | @1100: Raleway 28px/39.2px w800 ls0.56px (7, 87, 86) left | @1440: Raleway 33px/46.2px w800 ls0.66px (7, 87, 86) left
+#111 p _c172 «KOMIKOMIは、初期費用を抑えたプロ品質のホームペー» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#116 p _c95 «SUPPORT» @350: Josefin Sans 40px/40px w700 lsnormal (0, 152, 158) left auto-phrase | @500: = | @860: Josefin Sans 72px/72px w700 lsnormal (0, 152, 158) left | @1100: Josefin Sans 80px/80px w700 lsnormal (0, 152, 158) left | @1440: =
+#117 h2 _c174 «サポート内容» @350: Noto 20px/32px w700 ls0.4px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (85, 85, 85) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (85, 85, 85) left
+#123 p _c102 «01» @350: Noto 20px/28px w600 ls0.4px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 20px/28px w600 ls0.4px (255, 255, 255) left | @1100: = | @1440: =
+#127 h3 _c175 «ホームページ制作» @350: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1100: Noto 18px/28.8px w700 ls0.36px (85, 85, 85) left | @1440: =
+#128 p _c176 «貴社の強みや魅力が伝わる、スマホ対応（レスポンシブ）の洗» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#133 p _c102 «02» @350: Noto 20px/28px w600 ls0.4px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 20px/28px w600 ls0.4px (255, 255, 255) left | @1100: = | @1440: =
+#137 h3 _c175 «テキスト・画像の更新代行» @350: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1100: Noto 18px/28.8px w700 ls0.36px (85, 85, 85) left | @1440: =
+#138 p _c176 «「営業時間を変えたい」「新しい写真を載せたい」といった日» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#143 p _c102 «03» @350: Noto 20px/28px w600 ls0.4px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 20px/28px w600 ls0.4px (255, 255, 255) left | @1100: = | @1440: =
+#147 h3 _c175 «お知らせ・ブログ記事の|投稿代行» @350: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1100: Noto 18px/28.8px w700 ls0.36px (85, 85, 85) left | @1440: =
+#149 p _c176 «キャンペーン情報や日々の新着お知らせなど、原稿をお送りい» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#154 p _c102 «04» @350: Noto 20px/28px w600 ls0.4px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 20px/28px w600 ls0.4px (255, 255, 255) left | @1100: = | @1440: =
+#158 h3 _c175 «サーバー・ドメインの|保守管理» @350: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1100: Noto 18px/28.8px w700 ls0.36px (85, 85, 85) left | @1440: =
+#160 p _c176 «専門知識が必要なサーバー契約やドメインの更新手続き、シス» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#166 p _c102 «05» @350: Noto 20px/28px w600 ls0.4px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 20px/28px w600 ls0.4px (255, 255, 255) left | @1100: = | @1440: =
+#170 h3 _c175 «セキュリティ対策・SSL化対応» @350: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1100: Noto 18px/28.8px w700 ls0.36px (85, 85, 85) left | @1440: =
+#171 p _c176 «サイトの安全性を守る常時SSL化（https化）や定期的» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#177 p _c102 «06» @350: Noto 20px/28px w600 ls0.4px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 20px/28px w600 ls0.4px (255, 255, 255) left | @1100: = | @1440: =
+#181 h3 _c175 «Web運用・改善の|チャット相談» @350: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1100: Noto 18px/28.8px w700 ls0.36px (85, 85, 85) left | @1440: =
+#183 p _c176 «「もっとアクセスを増やしたい」「こんなページを追加したい» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#187 p _c95 «FEATURE» @350: Josefin Sans 40px/40px w700 lsnormal (0, 152, 158) left auto-phrase | @500: = | @860: Josefin Sans 72px/72px w700 lsnormal (0, 152, 158) left | @1100: Josefin Sans 80px/80px w700 lsnormal (0, 152, 158) left | @1440: =
+#188 h2 _c174 «サービスの特徴» @350: Noto 20px/32px w700 ls0.4px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (85, 85, 85) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (85, 85, 85) left
+#195 p _c178 «POINT 01» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#196 h3 _c158 «初期費用を抑えた定額制で、導入リスクを最小限に» @350: Noto 15px/24px w700 lsnormal (0, 128, 134) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (0, 128, 134) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (0, 128, 134) left
+#197 p _c179 «制作会社に依頼すると数十万円かかる初期費用を大幅に抑え、» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#205 p _c182 «POINT 02» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#206 h3 _c159 «「作って終わり」にしない、|スピード更新＆保守サポート» @350: Noto 15px/24px w700 lsnormal (0, 128, 134) left auto-phrase | @500: Noto 17px/27.2px w700 lsnormal (0, 128, 134) left auto-phrase | @860: Noto 20px/32px w700 ls0.4px (0, 128, 134) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (0, 128, 134) left
+#208 p _c183 «公開後のテキスト修正や画像の差し替え、面倒なサーバー・セ» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#214 p _c178 «POINT 03» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#215 h3 _c158 «専任のWeb担当者を雇うより|圧倒的に低コストで丸投げ可» @350: Noto 15px/24px w700 lsnormal (0, 128, 134) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (0, 128, 134) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (0, 128, 134) left
+#217 p _c179 «社内でWeb担当者を1名採用すれば月数十万円の人件費がか» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#223 p _c95 «PRICE» @350: Josefin Sans 40px/40px w700 lsnormal (0, 152, 158) left auto-phrase | @500: = | @860: Josefin Sans 72px/72px w700 lsnormal (0, 152, 158) left | @1100: Josefin Sans 80px/80px w700 lsnormal (0, 152, 158) left | @1440: =
+#224 h2 _c174 «料金» @350: Noto 20px/32px w700 ls0.4px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (85, 85, 85) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (85, 85, 85) left
+#228 h3 _c184 «Starter» @350: Noto 20px/32px w700 ls0.4px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (255, 255, 255) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (255, 255, 255) left
+#229 p _c185 «初期費用を抑えて始めたい方向け» @350: Noto 14px/22.4px w400 ls0.28px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (255, 255, 255) left | @1100: Noto 16px/25.6px w400 ls0.32px (255, 255, 255) left | @1440: =
+#233 p _c103 «15,000円〜» @350: Noto 32px/51.2px w700 ls0.64px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 32px/51.2px w700 ls0.64px (85, 85, 85) left | @1100: Noto 28px/44.8px w700 ls0.56px (85, 85, 85) left | @1440: =
+#234 p _c96 «初期制作費・1ページあたりの目安» @350: Noto 14px/22.4px w400 lsnormal (85, 85, 85) center auto-phrase | @500: = | @860: Noto 14px/22.4px w400 lsnormal (85, 85, 85) center | @1100: Noto 13px/20.8px w400 lsnormal (136, 136, 136) left | @1440: =
+#237 span _c186 «done» @350: MS-Rounded 18px/18px w400 lsnormal (0, 128, 134) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#238 p _c187 «テンプレートを活用したホームページ制作» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#240 span _c188 «done» @350: MS-Rounded 18px/18px w400 lsnormal (0, 128, 134) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#241 p _c189 «ページ数・内容に応じて個別見積もり» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#243 span _c190 «done» @350: MS-Rounded 18px/18px w400 lsnormal (0, 128, 134) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#244 p _c191 «スマートフォン対応» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#246 span _c97 «check» @350: MS-Outlined 18px/18px w400 lsnormal (6, 131, 136) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#247 p _c192 «月額9,800円〜の維持管理・更新サポート» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#250 h3 _c184 «Standard» @350: Noto 20px/32px w700 ls0.4px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (255, 255, 255) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (255, 255, 255) left
+#251 p _c185 «機能やデザインにこだわりたい方向け» @350: Noto 14px/22.4px w400 ls0.28px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (255, 255, 255) left | @1100: Noto 16px/25.6px w400 ls0.32px (255, 255, 255) left | @1440: =
+#255 p _c103 «個別お見積もり» @350: Noto 32px/51.2px w700 ls0.64px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 32px/51.2px w700 ls0.64px (85, 85, 85) left | @1100: Noto 28px/44.8px w700 ls0.56px (85, 85, 85) left | @1440: =
+#259 span _c186 «done» @350: MS-Rounded 18px/18px w400 lsnormal (0, 128, 134) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#260 p _c187 «オリジナルデザイン制作» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#262 span _c188 «done» @350: MS-Rounded 18px/18px w400 lsnormal (0, 128, 134) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#263 p _c189 «お問い合わせフォーム導入» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#265 span _c190 «done» @350: MS-Rounded 18px/18px w400 lsnormal (0, 128, 134) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#266 p _c191 «予約機能などの追加開発» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#268 span _c97 «check» @350: MS-Outlined 18px/18px w400 lsnormal (6, 131, 136) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#269 p _c192 «ご希望に応じたカスタマイズ» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#272 h3 _c184 «Enterprise» @350: Noto 20px/32px w700 ls0.4px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (255, 255, 255) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (255, 255, 255) left
+#273 p _c185 «業務量の多い企業向け» @350: Noto 14px/22.4px w400 ls0.28px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (255, 255, 255) left | @1100: Noto 16px/25.6px w400 ls0.32px (255, 255, 255) left | @1440: =
+#277 p _c103 «要相談» @350: Noto 32px/51.2px w700 ls0.64px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 32px/51.2px w700 ls0.64px (85, 85, 85) left | @1100: Noto 28px/44.8px w700 ls0.56px (85, 85, 85) left | @1440: =
+#281 span _c186 «done» @350: MS-Rounded 18px/18px w400 lsnormal (0, 128, 134) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#282 p _c187 «月60時間まで» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#284 span _c188 «done» @350: MS-Rounded 18px/18px w400 lsnormal (0, 128, 134) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#285 p _c189 «カスタマイズ対応» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#287 span _c190 «done» @350: MS-Rounded 18px/18px w400 lsnormal (0, 128, 134) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#288 p _c191 «専属サポート» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#292 p _c95 «FLOW» @350: Josefin Sans 40px/40px w700 lsnormal (0, 152, 158) left auto-phrase | @500: = | @860: Josefin Sans 72px/72px w700 lsnormal (0, 152, 158) left | @1100: Josefin Sans 80px/80px w700 lsnormal (0, 152, 158) left | @1440: =
+#293 h2 _c174 «支援の流れ» @350: Noto 20px/32px w700 ls0.4px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (85, 85, 85) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (85, 85, 85) left
+#299 p _c193 «STEP01» @350: Noto 14px/22.4px w700 ls0.28px (0, 128, 134) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (0, 128, 134) left | @1100: Noto 16px/25.6px w700 ls0.32px (0, 128, 134) left | @1440: =
+#302 p _c157 «お問い合わせ» @350: Noto 20px/32px w700 ls0.4px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (85, 85, 85) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (85, 85, 85) left
+#303 h3 _c194 «お問い合わせフォームより、ご相談ください。ご依頼内容やお» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#308 p _c193 «STEP02» @350: Noto 14px/22.4px w700 ls0.28px (0, 128, 134) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (0, 128, 134) left | @1100: Noto 16px/25.6px w700 ls0.32px (0, 128, 134) left | @1440: =
+#311 p _c157 «ヒアリング» @350: Noto 20px/32px w700 ls0.4px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (85, 85, 85) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (85, 85, 85) left
+#312 h3 _c194 «業務内容や現在の状況をヒアリングします。課題や必要なサポ» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#317 p _c193 «STEP03» @350: Noto 14px/22.4px w700 ls0.28px (0, 128, 134) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (0, 128, 134) left | @1100: Noto 16px/25.6px w700 ls0.32px (0, 128, 134) left | @1440: =
+#320 p _c157 «ご提案» @350: Noto 20px/32px w700 ls0.4px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (85, 85, 85) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (85, 85, 85) left
+#321 h3 _c194 «最適なプランとお見積りをご案内します。内容をご確認いただ» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#326 p _c193 «STEP04» @350: Noto 14px/22.4px w700 ls0.28px (0, 128, 134) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (0, 128, 134) left | @1100: Noto 16px/25.6px w700 ls0.32px (0, 128, 134) left | @1440: =
+#329 p _c157 «サポート開始» @350: Noto 20px/32px w700 ls0.4px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (85, 85, 85) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (85, 85, 85) left
+#330 h3 _c194 «担当スタッフが業務を開始します。運用状況を確認しながら継» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#335 p _c117 «制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額» @350: Noto 20px/32px w700 ls0.4px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 30px/48px w700 ls0.6px (255, 255, 255) left | @1100: Noto 36px/57.6px w700 ls0.72px (255, 255, 255) left | @1440: =
+#337 p _c118 «まずはお気軽にご相談ください» @350: Noto 16px/25.6px w700 ls0.32px (255, 255, 255) left auto-phrase | @500: = | @860: Noto 16px/25.6px w700 ls0.32px (255, 255, 255) left | @1100: Noto 18px/28.8px w700 ls0.36px (255, 255, 255) left | @1440: =
+#340 p _c156 «資料ダウンロード» @350: Noto 16px/22.4px w600 lsnormal (0, 152, 158) left auto-phrase | @500: = | @860: Noto 16px/22.4px w600 lsnormal (0, 152, 158) left | @1100: Noto 18px/25.2px w600 lsnormal (7, 87, 86) left | @1440: =
+#342 span _c195 «navigate_next» @350: MS-Rounded 16px/16px w400 lsnormal (7, 87, 86) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#344 p _c196 «ご相談はこちら» @350: Noto 16px/22.4px w600 lsnormal (7, 87, 86) left auto-phrase | @500: = | @860: Noto 16px/22.4px w600 lsnormal (7, 87, 86) left | @1100: Noto 18px/25.2px w600 lsnormal (7, 87, 86) left | @1440: =
+#346 span _c197 «navigate_next» @350: MS-Rounded 16px/16px w400 lsnormal (7, 87, 86) start wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#351 p _c95 «FAQ» @350: Josefin Sans 40px/40px w700 lsnormal (0, 152, 158) left auto-phrase | @500: = | @860: Josefin Sans 72px/72px w700 lsnormal (0, 152, 158) left | @1100: Josefin Sans 80px/80px w700 lsnormal (0, 152, 158) left | @1440: =
+#352 h2 _c174 «よくある質問» @350: Noto 20px/32px w700 ls0.4px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 20px/32px w700 ls0.4px (85, 85, 85) left | @1100: = | @1440: Noto 22px/35.2px w700 ls0.44px (85, 85, 85) left
+#360 p _c133 «月額料金以外に、後から追加費用がかかることはありますか？» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#361 span _c131 «arrow_drop_up» @350: Material Icons 24px/24px w400 lsnormal (0, 128, 134) center wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#364 p _c152 «いいえ、原則ございません。制作費から日々のテキスト・画像» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#371 p _c133 «Webの知識がなく、写真や文章も用意できていませんが大丈» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#372 span _c131 «arrow_drop_up» @350: Material Icons 24px/24px w400 lsnormal (0, 128, 134) center wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#375 p _c152 «もちろん大丈夫です。専門知識は一切不要です。ヒアリングで» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#382 p _c133 «公開後の修正や更新は、どのように依頼すればよいですか？» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#383 span _c131 «arrow_drop_up» @350: Material Icons 24px/24px w400 lsnormal (0, 128, 134) center wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#386 p _c152 «チャットやメールで「ここの文章を変えたい」「新しい写真を» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#393 p _c133 «最低契約期間や解約時の縛りはありますか？» @350: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w700 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w700 ls0.32px (85, 85, 85) left | @1440: =
+#394 span _c131 «arrow_drop_up» @350: Material Icons 24px/24px w400 lsnormal (0, 128, 134) center wsnowrap | @500: = | @860: = | @1100: = | @1440: =
+#397 p _c152 «初期費用を大幅に抑えてご提供しているため、12ヶ月間の最» @350: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1100: Noto 16px/25.6px w400 ls0.32px (85, 85, 85) left | @1440: =
+#402 p _c149 «KOMIKOMI» @350: Raleway 30px/30px w800 lsnormal (7, 87, 86) left auto-phrase | @500: = | @860: Raleway 30px/30px w800 lsnormal (7, 87, 86) left | @1100: Raleway 36px/36px w800 lsnormal (7, 87, 86) left | @1440: =
+#403 p _c199 «制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額» @350: Noto 14px/22.4px w400 ls0.28px (7, 87, 86) left auto-phrase | @500: = | @860: Noto 14px/22.4px w400 ls0.28px (7, 87, 86) left | @1100: Noto 16px/25.6px w400 ls0.32px (7, 87, 86) left | @1440: =
+#408 a _c201 «内容» @350: Noto 15px/24px w700 lsnormal (85, 85, 85) left | @500: = | @860: = | @1100: = | @1440: =
+#410 a _c201 «特徴» @350: Noto 15px/24px w700 lsnormal (85, 85, 85) left | @500: = | @860: = | @1100: = | @1440: =
+#412 a _c201 «料金» @350: Noto 15px/24px w700 lsnormal (85, 85, 85) left | @500: = | @860: = | @1100: = | @1440: =
+#414 a _c201 «支援の流れ» @350: Noto 15px/24px w700 lsnormal (85, 85, 85) left | @500: = | @860: = | @1100: = | @1440: =
+#416 a _c201 «FAQ» @350: Noto 15px/24px w700 lsnormal (85, 85, 85) left | @500: = | @860: = | @1100: = | @1440: =
+#420 p _c202 «資料ダウンロード» @350: Noto 15px/24px w700 lsnormal (7, 87, 86) left auto-phrase | @500: = | @860: Noto 15px/24px w700 lsnormal (7, 87, 86) left | @1100: = | @1440: =
+#422 p _c148 «お問い合わせ» @350: Noto 15px/24px w700 lsnormal (255, 255, 255) left auto-phrase | @500: = | @860: Noto 15px/24px w700 lsnormal (255, 255, 255) left | @1100: = | @1440: =
+#424 p _c150 «©︎ 2026 KOMIKOMI» @350: Noto 12px/19.2px w400 ls0.24px (85, 85, 85) left auto-phrase | @500: = | @860: Noto 12px/19.2px w400 ls0.24px (85, 85, 85) left | @1100: Noto 14px/22.4px w400 ls0.28px (85, 85, 85) left | @1440: =
+#431 span _c205 «close» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#436 a _c84 «内容» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#437 span _c98 «navigate_next» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#439 a _c84 «特徴» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#440 span _c98 «navigate_next» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#442 a _c84 «料金» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#443 span _c98 «navigate_next» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#445 a _c84 «支援の流れ» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#446 span _c98 «navigate_next» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#448 a _c84 «FAQ» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#449 span _c98 «navigate_next» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#453 span _c210 «navigate_next» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#454 p _c211 «お問い合わせ» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#458 span _c214 «navigate_next» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#459 p _c215 «資料ダウンロード» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#461 svg  «|||||||||||||||||||» @350: hidden | @500: = | @860: = | @1100: = | @1440: =
+#462 svg  «|||||||||||» @350: sans-serif 16px/16px w400 lsnormal (51, 51, 51) start | @500: = | @860: = | @1100: = | @1440: =

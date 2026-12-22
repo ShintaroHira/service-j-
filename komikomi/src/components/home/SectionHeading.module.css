@@ -1,0 +1,18 @@
+.heading {
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.label {
+  color: var(--color-teal-bright);
+  opacity: 1;
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.title {
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+  margin: 0;
+}

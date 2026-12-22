@@ -1,0 +1,181 @@
+<div .box _c0
+  <header .box _c1 _p0 _p1 _p6 _pb _p18 _p1b
+    <div .box _c4 _p7 _p18
+      <a .box _c48 _p0 _p1 _p8 href='/'
+        <p .text _c5 _pd _ph _pk _p1d
+          » KOMIKOMI
+      <button .box _c2 _p0 _p2 _p9 _p18 data-modal='sd-modal-bc7111c9022163af' onclick='showModal("sd-modal-bc7111c9022163af",this)' type='button'
+        <span .icon _c6 material-symbols-outlined _pa _pe _pi _p1d
+          » clear_all
+      <div .box _c10 _p7 _pm _ps _pz _p16
+        <ul .box _c11 _p7 _ps _pz _p16
+          <li .box _c12 _p9 _po _ps _pz
+            <a .text _c13 theme-5e85f308 _pf _pk _pq _ps _py href='/#support'
+              » 内容
+            <div .box _c14 _pa _p13
+          <li .box _c12 _p9 _po _ps _pz
+            <a .text _c13 theme-5e85f308 _pf _pk _pq _ps _py href='/#feature'
+              » 特徴
+            <div .box _c14 _pa _p13
+          <li .box _c12 _p9 _po _ps _pz
+            <a .text _c13 theme-5e85f308 _pf _pk _pq _ps _py href='/#price'
+              » 料金
+            <div .box _c14 _pa _p13
+          <li .box _c12 _p9 _po _ps _pz
+            <a .text _c13 theme-5e85f308 _pf _pk _pq _ps _py href='/#flow'
+              » 支援の流れ
+            <div .box _c14 _pa _p13
+          <li .box _c12 _p9 _po _ps _pz
+            <a .text _c13 theme-5e85f308 _pf _pk _pq _ps _py href='/#faq'
+              » FAQ
+            <div .box _c14 _pa _p13
+        <div .box _c15 _p6 _pm _ps
+          <a .box _c16 _p3 _p9 _po _pt _p10 _p15 _p19 _p1g _p1h href='/download'
+            <p .text _c49 theme-5e85f308 _pd _pk _pq _py
+              » 資料ダウンロード
+          <a .box _c17 _p3 _p9 _po _pu _p10 _p13 _p19 _p1g _p1h href='/contact'
+            <p .text _c50 theme-5e85f308 _pe _pk _pq _py _p1e
+              » お問い合わせ
+  <main .box _c38 _po _ps _pv
+    <div .box _c18 _p9 _po _p12
+      <div .box _c19 _p8 _po _ps
+        <div .box _c51 _p8 _po _ps
+          <h1 .text _c40 theme-1894e42b _pd _pk _pq _py
+            » 404
+          <p .text _c52 theme-27951d2b _pd _pk _pq _py
+            » not found
+        <p .text _c44 theme-77b8fe55 _pd _py
+          » お探しのページは見当たりませんでした。
+          <br .
+          » この場所に存在したページは、移動、もしくは削除された可能性があります。
+          <br .
+          » お手数ですが、トップページからご覧になりたい情報をお探しください。
+      <a .box _c20 _p3 _p9 _po _p18 _p1b href='/'
+        <p .text _c41 theme-5c860e2c _pg _pk _pq _py _p1e
+          » TOPページへ戻る
+        <div .box _c21 _p4 _p9 _pc _po _ps _p14 _p18
+          <span .icon _c42 material-symbols-rounded _pg _pl _p1e
+            » navigate_next
+  <footer .box _c33 _p9 _pc _pp _ps _pv
+    <div .box _c22 _p9 _p12 _p17 _p1a
+      <div .box _c23 _p7 _pr _pv _p17
+        <a .box _c24 _p8 _ps href='/'
+          <p .text _c53 _pd _ph _pk _pq _py _p1d
+            » KOMIKOMI
+          <p .text _c54 theme-77b8fe55 _pd _pk _pq _py
+            » 日々の業務を、もっと効率的に
+        <div .box _c25 _p6 _pr _ps _p1h
+          <div .box _c26 _p6 _pr _ps
+            <ul .box _c27 _pa
+              <li .box _c47 _p9 _po _ps _pv _p18 _p1c
+                <a .text _c55 theme-5e85f308 _pa _pf _pk _pq _pw href='/#support'
+                  » 内容
+              <li .box _c47 _p9 _po _ps _pv _p18 _p1c
+                <a .text _c55 theme-5e85f308 _pa _pf _pk _pq _pw href='/#feature'
+                  » 特徴
+              <li .box _c47 _p9 _po _ps _pv _p18 _p1c
+                <a .text _c55 theme-5e85f308 _pa _pf _pk _pq _pw href='/#price'
+                  » 料金
+              <li .box _c47 _p9 _po _ps _pv _p18 _p1c
+                <a .text _c55 theme-5e85f308 _pa _pf _pk _pq _pw href='/#flow'
+                  » 支援の流れ
+              <li .box _c47 _p9 _po _ps _pv _p18 _p1c
+                <a .text _c55 theme-5e85f308 _pa _pf _pk _pq _pw href='#faq'
+                  » FAQ
+            <div .box _c28 _p8 _pr _ps _p19
+          <div .box _c29 _p8 _pm _ps _p1a
+            <a .box _c30 _p3 _p9 _po _pt _p11 _p15 href='/download'
+              <p .text _c56 theme-5e85f308 _pd _pk _pq _py _p1f
+                » 資料ダウンロード
+            <a .box _c31 _p3 _p9 _po _pu _p11 _p13 href='/contact'
+              <p .text _c57 theme-5e85f308 _pe _pk _pq _py _p1f
+                » お問い合わせ
+      <div .box _c34 _p8 _po _pw _p12
+        <p .text _c43 _pf _pk _pq _py
+          » ©︎ 2026 TOTONOU
+<dialog ._c58 autofocus='' data-modal-transition-base='{"opacity":0,"transform":"translateY(-100px)"}' id='sd-modal-bc7111c9022163af'
+  <div .modal-backdrop _c3
+  <div .modal-container _c7
+    <header .box _c36 _p7 _pb _pm _ps _pv
+      <header .box _c45 _p7 _pn _p12 _p18
+        <button .box _c46 _p2 _p9 _po _p13 _p18 data-action='modal-close' onclick='hideCurrentModal(this)' type='button'
+          <span .icon _c59 material-symbols-rounded _pe _pi _pl _p1d
+            » close
+    <div .box _c35 _p2 _p9 _pp _p14 _p18 _p1g _p1h
+      <div .box _c60 _p9 _po _ps _pw _p12 _p18 _p1c
+        <ul .box _c8 _p9 _pn _pv
+          <li .box _c32 _p7 _pm _ps _pv
+            <a .text _c37 theme-77b8fe55 _pf _pk _pq href='/#support'
+              » 内容
+            <span .icon _c39 material-symbols-rounded _pf _pl
+              » navigate_next
+          <li .box _c32 _p7 _pm _ps _pv
+            <a .text _c37 theme-77b8fe55 _pf _pk _pq href='/#feature'
+              » 特徴
+            <span .icon _c39 material-symbols-rounded _pf _pl
+              » navigate_next
+          <li .box _c32 _p7 _pm _ps _pv
+            <a .text _c37 theme-77b8fe55 _pf _pk _pq href='/#price'
+              » 料金
+            <span .icon _c39 material-symbols-rounded _pf _pl
+              » navigate_next
+          <li .box _c32 _p7 _pm _ps _pv
+            <a .text _c37 theme-77b8fe55 _pf _pk _pq href='/#flow'
+              » 支援の流れ
+            <span .icon _c39 material-symbols-rounded _pf _pl
+              » navigate_next
+          <li .box _c32 _p7 _pm _ps _pv
+            <a .text _c37 theme-77b8fe55 _pf _pk _pq href='/#faq'
+              » FAQ
+            <span .icon _c39 material-symbols-rounded _pf _pl
+              » navigate_next
+        <div .box _c9 _p9 _po _pw
+          <a .box _c61 _p3 _p9 _po _px _p13 _p1g _p1h href='/contact'
+            <div .box _c62 _p4 _p5 _p8 _pc _po _ps _p14
+              <span .icon _c63 material-symbols-rounded _pg _pj _pl
+                » navigate_next
+            <p .text _c64 theme-5c860e2c _pe _pk _pq _py
+              » お問い合わせ
+              <br .
+          <a .box _c65 _p3 _p9 _po _px _p15 _p1g _p1h href='/download'
+            <div .box _c66 _p4 _p5 _p8 _pc _po _ps _p14
+              <span .icon _c67 material-symbols-rounded _pd _pj _pl
+                » navigate_next
+            <p .text _c68 theme-5c860e2c _pd _pk _pq _py
+              » 資料ダウンロード
+              <br .
+<a .apps-studio-banner href='https://studio.design/?utm_source=/state-carouse&utm_medium=STUDIO%20Banner&utm_campaign=S' target='_blank' aria-label='Created in Studio'
+  <svg .long-banner width='180' height='14' viewbox='0 0 180 14' fill='none' xmlns='http://www.w3.org/2000/svg'
+    <path . d='M175.324 6.72785V10.8937H173.648V3.78398L175.25 3.78398V4.99208H175.333C175.497 4.59401 17'
+    <path . d='M169.243 13.708C168.641 13.708 168.124 13.6262 167.692 13.4627C167.26 13.3022 166.913 13.0'
+    <path . d='M164.241 3.09908C163.99 3.09908 163.775 3.01035 163.595 2.83289C163.416 2.65543 163.327 2.'
+    <path . d='M163.404 10.8871V3.77734L165.08 3.77734V10.8871H163.404Z'
+    <path . d='M162.563 5.82988H160.993C160.95 5.67559 160.875 5.53056 160.767 5.39478C160.662 5.259 160.'
+    <path . d='M160.994 5.65625H162.518V5.83344H160.994V5.65625Z'
+    <path . d='M152.976 11.0326C152.264 11.0326 151.648 10.8845 151.13 10.5882C150.614 10.2889 150.218 9.'
+    <path . d='M144.32 10.8859H141.107V1.40625L144.385 1.40625C145.326 1.40625 146.134 1.59603 146.81 1.9'
+    <path . d='M138.936 10.9922C138.656 10.9922 138.415 10.8935 138.214 10.696C138.014 10.4985 137.915 10'
+    <path . fill-rule='evenodd' clip-rule='evenodd' d='M101.065 2.46885L92.548 10.9855L91.3242 9.76172L99.8408 1.24509L101.065 2.46885Z'
+    <path . d='M133.725 11.0358C133.031 11.0358 132.429 10.8831 131.92 10.5776C131.411 10.2721 131.016 9.'
+    <path . d='M127.873 10.902V3.79297L129.548 3.79297V10.902H127.873Z'
+    <path . d='M122.955 11.0192C122.397 11.0192 121.897 10.8757 121.456 10.5888C121.014 10.3018 120.666 9'
+    <path . d='M117.57 7.91215V3.79297H119.246V10.902H117.621V9.63851H117.547C117.387 10.0365 117.123 10.'
+    <path . d='M112.293 3.79306V5.08898L108.197 5.08237V3.78645L112.293 3.79306ZM109.216 2.08984L110.891 '
+    <path . fill-rule='evenodd' clip-rule='evenodd' d='M106.511 3.78593C106.431 3.49609 106.264 3.26215 106.01 3.08412C105.692 2.85888 105.279 2.'
+    <path . d='M128.714 3.11454C128.462 3.11454 128.247 3.02581 128.068 2.84837C127.888 2.67093 127.8 2.4'
+    <path . fill-rule='evenodd' clip-rule='evenodd' d='M101.064 2.47734L92.5479 10.9932L91.3242 9.76953L99.84 1.2537L101.064 2.47734Z'
+    <path . d='M6.07067 4.07812C6.02758 3.67495 5.846 3.36103 5.52592 3.13636C5.20893 2.91169 4.79652 2.7'
+  <svg .short-banner width='75' height='11' viewbox='0 0 75 11' fill='none' xmlns='http://www.w3.org/2000/svg'
+    <path . fill-rule='evenodd' clip-rule='evenodd' d='M72.5601 3.52827C72.4834 3.24795 72.3236 3.0217 72.0808 2.84951C71.7765 2.63167 71.3806 2.'
+    <path . fill-rule='evenodd' clip-rule='evenodd' d='M67.3444 2.26762L59.1911 10.5038L58.0195 9.32031L66.1728 1.08417L67.3444 2.26762Z'
+    <path . d='M50.3175 6.35328V10.4125H48.7012V3.48474H50.246V4.66192H50.3264C50.4842 4.27404 50.7357 3.'
+    <path . d='M46.1758 10.4141V3.48625H47.7921V10.4141H46.1758ZM46.9884 2.50301C46.7324 2.50301 46.5122 '
+    <path . d='M39.1915 10.5346C38.6528 10.5346 38.1706 10.3948 37.7449 10.1152C37.3192 9.83554 36.9829 9'
+    <path . d='M32.9832 10.5478C32.2956 10.5478 31.7017 10.4035 31.2017 10.1149C30.7046 9.82319 30.3221 9'
+    <path . d='M29.425 3.48791V4.75079H25.4824V3.48791H29.425ZM26.4558 1.82812H28.0721V8.33196C28.0721 8.'
+    <path . d='M21.5059 10.5524C21.0713 10.5524 20.6799 10.4742 20.3316 10.3178C19.9863 10.1585 19.7125 9'
+    <path . d='M15.8718 10.5478C15.1843 10.5478 14.5904 10.4035 14.0903 10.1149C13.5932 9.82319 13.2108 9'
+    <path . d='M8.88672 10.4137V3.48595H10.4539V4.64058H10.5253C10.6504 4.24067 10.8647 3.93246 11.1683 3'
+    <path . d='M8.19591 4.29368H6.52603C6.4784 4.01705 6.39059 3.77199 6.2626 3.5585C6.1346 3.34201 5.975'
+<script .
+  » if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){materialSymbolsLoader();},{once:true})}else{materialSymbolsLoader();}⏎function initModules() {⏎    try{modal();}catch(e){console.error(e);}try{sendAnalytics("brqEE31wq4");}catch(e){console.error(e);}⏎}⏎if (do

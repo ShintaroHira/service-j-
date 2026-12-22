@@ -1,0 +1,92 @@
+/* The two thank-you pages. */
+
+.panel {
+  justify-content: flex-start;
+  width: 1280px;
+  height: auto;
+  padding: 96px 80px 126px;
+  gap: 56px 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* The download page's panel is full width, white and rounded itself. */
+.panelDownload {
+  width: 100%;
+  border-radius: 48px 48px 0 0;
+  background: var(--color-white);
+}
+
+.message {
+  justify-content: flex-start;
+  gap: 32px 0;
+}
+
+.heading {
+  justify-content: flex-start;
+  gap: 24px 0;
+}
+
+.icon {
+  width: 48px;
+}
+
+.title,
+.body {
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+/* What to do next: the brochure, or a consultation. */
+.next {
+  width: 100%;
+  max-width: 640px;
+  padding: 32px 24px;
+  gap: 20px 0;
+  border-radius: 16px;
+  background: var(--color-mint-light);
+}
+
+.nextText {
+  color: var(--color-heading);
+  text-align: center;
+}
+
+.back {
+  min-height: 44px;
+  padding: 10px 4px;
+  color: var(--color-teal);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 1140px) {
+  .panel {
+    padding: 96px 40px 126px;
+  }
+
+  .body {
+    width: 601px;
+  }
+}
+
+@media (max-width: 900px) {
+  .panel {
+    padding: 64px 40px 126px;
+  }
+
+  .messageDownload {
+    justify-content: center;
+  }
+
+  .bodyDownload {
+    width: auto;
+  }
+}
+
+@media (max-width: 540px) {
+  .panel {
+    padding: 96px 20px 126px;
+  }
+}

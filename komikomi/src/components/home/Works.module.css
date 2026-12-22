@@ -1,0 +1,130 @@
+.section {
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.inner {
+  justify-content: flex-start;
+  width: 1280px;
+  padding: 160px 80px 0;
+  gap: 32px 0;
+}
+
+.lead {
+  color: var(--color-text);
+  text-align: center;
+}
+
+.list {
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+  min-width: 0;
+  justify-content: flex-start;
+  overflow: hidden;
+  border: 2px solid var(--color-gray);
+  border-radius: 16px;
+  background: var(--color-white);
+}
+
+.image,
+.imagePlaceholder {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.imagePlaceholder {
+  justify-content: center;
+  padding: 16px;
+  background: repeating-linear-gradient(-45deg, #f4f4f4 0 12px, #ececec 12px 24px);
+}
+
+.imageLabel {
+  font-family: var(--font-ja);
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.body {
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 20px 24px 24px;
+  gap: 10px 0;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-ja);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  color: var(--color-heading);
+}
+
+.meta {
+  font-family: var(--font-ja);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-teal);
+}
+
+.text {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.voice {
+  margin: 4px 0 0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: var(--color-mint-light);
+  font-family: var(--font-ja);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+@media (max-width: 1140px) {
+  .inner {
+    width: 100%;
+    padding: 160px 40px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .inner {
+    padding: 96px 24px 0;
+  }
+
+  .list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    flex: none;
+    width: 100%;
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 540px) {
+  .lead {
+    text-align: left;
+  }
+}

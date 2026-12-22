@@ -1,0 +1,324 @@
+{
+ "hover/": [
+  {
+   "label": "a KOMIKOMI",
+   "changes": []
+  },
+  {
+   "label": "button clear_all",
+   "changes": []
+  },
+  {
+   "label": "a 資料ダウンロードnavigate_next",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "2.scale: none → 1.3"
+   ]
+  },
+  {
+   "label": "a navigate_nextお問い合わせ",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "1.scale: none → 1.3"
+   ]
+  },
+  {
+   "label": "a 資料ダウンロードnavigate_next",
+   "changes": []
+  },
+  {
+   "label": "a ご相談はこちらnavigate_next",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(7, 87, 86, 0.2) 3px 3px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "2.scale: none → 1.3"
+   ]
+  },
+  {
+   "label": "button 月額料金以外に、後から追加費用がかかることはあり",
+   "changes": []
+  },
+  {
+   "label": "button Webの知識がなく、写真や文章も用意できていませ",
+   "changes": []
+  },
+  {
+   "label": "button 公開後の修正や更新は、どのように依頼すればよいで",
+   "changes": []
+  },
+  {
+   "label": "button 最低契約期間や解約時の縛りはありますか？arro",
+   "changes": []
+  },
+  {
+   "label": "a KOMIKOMI制作も、更新も、管理も。ぜんぶ「",
+   "changes": []
+  },
+  {
+   "label": "a 内容",
+   "changes": []
+  },
+  {
+   "label": "a 特徴",
+   "changes": []
+  },
+  {
+   "label": "a 料金",
+   "changes": []
+  },
+  {
+   "label": "a 支援の流れ",
+   "changes": []
+  },
+  {
+   "label": "a FAQ",
+   "changes": []
+  },
+  {
+   "label": "a 資料ダウンロード",
+   "changes": [
+    "0.translate: 0px → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a お問い合わせ",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  }
+ ],
+ "hover/contact": [
+  {
+   "label": "a KOMIKOMI",
+   "changes": []
+  },
+  {
+   "label": "button clear_all",
+   "changes": []
+  },
+  {
+   "label": "label 会社・組織名必須",
+   "changes": []
+  },
+  {
+   "label": "label 名前必須",
+   "changes": []
+  },
+  {
+   "label": "label メールアドレス必須",
+   "changes": []
+  },
+  {
+   "label": "label 電話番号必須",
+   "changes": []
+  },
+  {
+   "label": "label サービスについて",
+   "changes": [
+    "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+   ]
+  },
+  {
+   "label": "label 導入について",
+   "changes": [
+    "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+   ]
+  },
+  {
+   "label": "label お見積もりについて",
+   "changes": [
+    "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+   ]
+  },
+  {
+   "label": "label その他",
+   "changes": [
+    "0.backgroundColor: rgba(0, 0, 0, 0) → rgb(250, 250, 250)"
+   ]
+  },
+  {
+   "label": "button 入力内容を送信する",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+   "changes": []
+  },
+  {
+   "label": "a 内容",
+   "changes": []
+  },
+  {
+   "label": "a 特徴",
+   "changes": []
+  },
+  {
+   "label": "a 料金",
+   "changes": []
+  },
+  {
+   "label": "a 支援の流れ",
+   "changes": []
+  },
+  {
+   "label": "a FAQ",
+   "changes": []
+  },
+  {
+   "label": "a 資料ダウンロード",
+   "changes": [
+    "0.translate: 0px → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a お問い合わせ",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  }
+ ],
+ "hover/download": [
+  {
+   "label": "a KOMIKOMI",
+   "changes": []
+  },
+  {
+   "label": "button clear_all",
+   "changes": []
+  },
+  {
+   "label": "label 会社・組織名必須",
+   "changes": []
+  },
+  {
+   "label": "label 名前必須",
+   "changes": []
+  },
+  {
+   "label": "label メールアドレス必須",
+   "changes": []
+  },
+  {
+   "label": "label 電話番号必須",
+   "changes": []
+  },
+  {
+   "label": "label プライバシーポリシーに同意します",
+   "changes": []
+  },
+  {
+   "label": "a プライバシーポリシー",
+   "changes": []
+  },
+  {
+   "label": "button 入力内容を送信する",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+   "changes": []
+  },
+  {
+   "label": "a 内容",
+   "changes": []
+  },
+  {
+   "label": "a 特徴",
+   "changes": []
+  },
+  {
+   "label": "a 料金",
+   "changes": []
+  },
+  {
+   "label": "a 支援の流れ",
+   "changes": []
+  },
+  {
+   "label": "a FAQ",
+   "changes": []
+  },
+  {
+   "label": "a 資料ダウンロード",
+   "changes": [
+    "0.translate: 0px → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a お問い合わせ",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  }
+ ],
+ "hover/download/thanks": [
+  {
+   "label": "a KOMIKOMI",
+   "changes": []
+  },
+  {
+   "label": "button clear_all",
+   "changes": []
+  },
+  {
+   "label": "a TOPページへ戻るnavigate_next",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.2) 1px 1px 3px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "2.scale: none → 1.3"
+   ]
+  },
+  {
+   "label": "a KOMIKOMI日々の業務を、もっと効率的に",
+   "changes": []
+  },
+  {
+   "label": "a 内容",
+   "changes": []
+  },
+  {
+   "label": "a 特徴",
+   "changes": []
+  },
+  {
+   "label": "a 料金",
+   "changes": []
+  },
+  {
+   "label": "a 支援の流れ",
+   "changes": []
+  },
+  {
+   "label": "a FAQ",
+   "changes": []
+  },
+  {
+   "label": "a 資料ダウンロード",
+   "changes": [
+    "0.translate: 0px → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  },
+  {
+   "label": "a お問い合わせ",
+   "changes": [
+    "0.translate: none → 0px 3px",
+    "0.boxShadow: rgba(0, 0, 0, 0.1) 1px 1px 4px 0px → rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+   ]
+  }
+ ]
+}

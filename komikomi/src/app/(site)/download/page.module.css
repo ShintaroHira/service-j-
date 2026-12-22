@@ -1,0 +1,174 @@
+.panel {
+  justify-content: flex-start;
+  width: 1280px;
+  height: auto;
+  padding: 96px 80px 126px;
+  gap: 64px 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.row {
+  flex-direction: row;
+  align-content: flex-start;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  gap: 64px 56px;
+}
+
+.aside {
+  flex: 2;
+  justify-content: flex-start;
+  width: auto;
+  min-width: 0;
+  gap: 48px 0;
+}
+
+.intro {
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+  word-break: auto-phrase;
+}
+
+/*
+ * The original's document image has no srcset, so its natural width (1672px)
+ * always exceeds the room it gets, and the shrink-to-fit boxes around it end
+ * up as wide as their parent. With a responsive srcset the image would report
+ * a smaller natural width and those boxes would shrink, so the outcome is
+ * written out: .details is always full width, .aside too at <=900px.
+ */
+.details {
+  justify-content: flex-start;
+  width: 100%;
+  gap: 48px 0;
+}
+
+/*
+ * The pinned aspect-ratio (see Img) applies to the box-sizing box. The
+ * original's ratio comes from the image itself and so applies to the content
+ * box, inside the 1px border: content-box sizing, widths minus the border.
+ */
+.document {
+  box-sizing: content-box;
+  width: calc(100% - 2px);
+  border: 1px solid var(--color-text);
+}
+
+.contents {
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  padding: 24px;
+  gap: 16px 0;
+  border-radius: 16px;
+  background: var(--color-mint);
+}
+
+.contentsTitle {
+  color: var(--color-dark);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.contentsList {
+  align-content: flex-start;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: auto;
+  height: auto;
+  gap: 8px 0;
+}
+
+.contentsItem {
+  flex-direction: row;
+  justify-content: center;
+  gap: 0 8px;
+}
+
+.bullet {
+  --symbol-fill: 1;
+  --symbol-size: 16px;
+  --symbol-weight: 400;
+  font-size: 16px;
+  color: var(--color-teal);
+}
+
+.contentsText {
+  color: var(--color-text);
+  text-align: left;
+  justify-content: flex-start;
+}
+
+@media (max-width: 1140px) {
+  .panel {
+    padding: 96px 40px 126px;
+  }
+
+  .document {
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 900px) {
+  .panel {
+    padding: 64px 40px 126px;
+  }
+
+  .row {
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .aside {
+    justify-content: center;
+    width: 100%;
+    gap: 48px 32px;
+  }
+
+  .details {
+    flex-direction: row;
+    justify-content: center;
+    height: auto;
+    gap: 48px 24px;
+  }
+
+  .document {
+    width: calc(50% - 14px);
+  }
+
+  .contents {
+    width: calc(50% - 12px);
+  }
+
+  .contents {
+    padding: 24px 16px;
+  }
+}
+
+@media (max-width: 540px) {
+  .panel {
+    padding: 96px 20px 126px;
+  }
+
+  .aside {
+    gap: 32px 32px;
+  }
+
+  .details {
+    flex-direction: column;
+    gap: 32px 24px;
+  }
+
+  /* Phones: the decorative photo goes, so the form comes sooner. */
+  .document {
+    display: none;
+  }
+
+  .contents {
+    width: 100%;
+  }
+}

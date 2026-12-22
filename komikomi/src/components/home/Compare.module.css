@@ -1,0 +1,230 @@
+.section {
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.inner {
+  justify-content: flex-start;
+  width: 1080px;
+  padding: 160px 80px 0;
+  gap: 32px 0;
+}
+
+.lead {
+  color: var(--color-text);
+  text-align: center;
+}
+
+.tableWrap {
+  width: 100%;
+}
+
+.tableWrap:global(.appear) {
+  opacity: 0;
+  translate: 0 20px;
+  transition-duration: 700ms;
+  transition-timing-function: ease-in-out;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  font-family: var(--font-ja);
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.table th,
+.table td {
+  padding: 14px 12px;
+  vertical-align: middle;
+  text-align: center;
+  word-break: auto-phrase;
+  text-wrap: pretty;
+}
+
+.corner {
+  width: 22%;
+}
+
+.otherHead,
+.oursHead {
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 12px 12px 0 0;
+}
+
+.otherHead {
+  background: var(--color-gray);
+  color: var(--color-heading);
+}
+
+.oursHead {
+  background: var(--color-teal);
+  color: var(--color-white);
+  font-family: var(--font-wordmark);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.rowHead {
+  font-weight: 700;
+  color: var(--color-heading);
+  text-align: left !important;
+  border-bottom: 1px solid var(--color-gray);
+}
+
+.otherCell {
+  border-bottom: 1px solid var(--color-gray);
+}
+
+.oursCell {
+  border-right: 3px solid var(--color-teal);
+  border-bottom: 1px solid var(--color-mint);
+  border-left: 3px solid var(--color-teal);
+  background: var(--color-mint-light);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.table tbody tr:last-child .oursCell {
+  border-bottom: 3px solid var(--color-teal);
+  border-radius: 0 0 12px 12px;
+}
+
+.table tbody tr:last-child .otherCell,
+.table tbody tr:last-child .rowHead {
+  border-bottom: 0;
+}
+
+.notes {
+  align-items: flex-start;
+  width: 100%;
+  gap: 2px 0;
+}
+
+.note {
+  margin: 0;
+  font-family: var(--font-ja);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-align: left;
+}
+
+@media (max-width: 1140px) {
+  .inner {
+    width: 100%;
+    max-width: 1080px;
+    padding: 160px 40px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .inner {
+    padding: 96px 24px 0;
+  }
+
+  .table {
+    font-size: 14px;
+  }
+
+  .table th,
+  .table td {
+    padding: 12px 8px;
+  }
+
+  .oursHead {
+    font-size: 17px;
+  }
+
+  .oursCell {
+    font-size: 14px;
+  }
+}
+
+/* Phones: one card per row of the table, each value labelled with its column. */
+@media (max-width: 540px) {
+  .lead {
+    text-align: left;
+  }
+
+  .table,
+  .table tbody,
+  .table tr,
+  .table th,
+  .table td {
+    display: block;
+    width: 100%;
+  }
+
+  .table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .table tr {
+    overflow: hidden;
+    border: 2px solid var(--color-gray);
+    border-radius: 12px;
+  }
+
+  .rowHead {
+    padding: 10px 16px !important;
+    border-bottom: 0 !important;
+    background: var(--color-gray);
+    text-align: left !important;
+  }
+
+  /* The column name sits above its value. (.table td above is display: block.) */
+  .table .otherCell,
+  .table .oursCell,
+  .table tbody tr:last-child .otherCell,
+  .table tbody tr:last-child .oursCell {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 10px 16px !important;
+    border: 0;
+    border-top: 1px solid var(--color-gray);
+    border-radius: 0;
+    text-align: left !important;
+  }
+
+  .otherCell::before,
+  .oursCell::before {
+    content: attr(data-label);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+    color: var(--color-text);
+  }
+
+  .oursCell {
+    background: var(--color-mint-light);
+    font-size: 15px;
+  }
+
+  .oursCell::before {
+    font-family: var(--font-wordmark);
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--color-dark);
+  }
+}

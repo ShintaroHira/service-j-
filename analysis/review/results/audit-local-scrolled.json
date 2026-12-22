@@ -1,0 +1,281 @@
+{
+ "__hidden": 0,
+ "/@390": {
+  "pageHeight": 10571,
+  "screens": 12.5,
+  "fontSizes": {
+   "12": 1,
+   "13": 1,
+   "14": 46,
+   "15": 9,
+   "16": 14,
+   "17": 1,
+   "20": 19,
+   "21": 2,
+   "30": 2,
+   "32": 3,
+   "56": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "3.51:1 (needs 4.5) 16px bold \"まずはお気軽にご相談ください\"",
+   "2.92:1 (needs 4.5) 16px \"資料ダウンロード\""
+  ],
+  "taps": [
+   "154x30 a \"KOMIKOMI\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 124,
+     "bottom": 175,
+     "inFirstScreen": true
+    },
+    {
+     "t": "KOMIKOMIは、初期費用を抑えたプロ品質のホームページ制",
+     "top": 2058,
+     "bottom": 2192,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作会社に依頼すると数十万円かかる初期費用を大幅に抑え、月額",
+     "top": 5012,
+     "bottom": 5169,
+     "inFirstScreen": false
+    },
+    {
+     "t": "月額9,800円〜の維持管理・更新サポート",
+     "top": 7169,
+     "bottom": 7191,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 8943,
+     "bottom": 9007,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 10042,
+     "bottom": 10087,
+     "inFirstScreen": false
+    }
+   ],
+   "cta": [
+    {
+     "t": "資料ダウンロード navigate_ne",
+     "top": 334,
+     "inFirstScreen": true
+    },
+    {
+     "t": "navigate_next お問い合わせ",
+     "top": 414,
+     "inFirstScreen": true
+    },
+    {
+     "t": "資料ダウンロード navigate_ne",
+     "top": 9065,
+     "inFirstScreen": false
+    },
+    {
+     "t": "ご相談はこちら navigate_nex",
+     "top": 9137,
+     "inFirstScreen": false
+    },
+    {
+     "t": "資料ダウンロード",
+     "top": 10351,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 10423,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "KOMIKOMI"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 8504,
+   "el": "IMG http://localhost:3100/_next/image?url=%2F_next%2Fstatic%2Fme",
+   "size": 92742
+  },
+  "cls": 0,
+  "transferKB": {
+   "document": 24,
+   "script": 164,
+   "stylesheet": 44,
+   "image": 212,
+   "font": 776,
+   "other": 9
+  },
+  "requests": {
+   "document": 1,
+   "script": 9,
+   "stylesheet": 4,
+   "image": 23,
+   "font": 41,
+   "other": 5
+  },
+  "hosts": [
+   "localhost:3100"
+  ]
+ },
+ "/@1440": {
+  "pageHeight": 8137,
+  "screens": 9,
+  "fontSizes": {
+   "13": 1,
+   "14": 1,
+   "15": 14,
+   "16": 47,
+   "18": 12,
+   "20": 6,
+   "22": 15,
+   "24": 1,
+   "28": 3,
+   "33": 2,
+   "36": 3,
+   "64": 1
+  },
+  "small": [],
+  "lowContrast": [
+   "3.54:1 (needs 4.5) 13px \"初期制作費・1ページあたりの目安\"",
+   "3.51:1 (needs 4.5) 18px bold \"まずはお気軽にご相談ください\""
+  ],
+  "taps": [
+   "178x36 a \"KOMIKOMI\"",
+   "30x24 a \"内容\"",
+   "30x24 a \"特徴\"",
+   "30x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "29x24 a \"FAQ\"",
+   "75x24 a \"内容\"",
+   "75x24 a \"特徴\"",
+   "75x24 a \"料金\"",
+   "75x24 a \"支援の流れ\"",
+   "75x24 a \"FAQ\""
+  ],
+  "firstView": {
+   "price": [
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 265,
+     "bottom": 294,
+     "inFirstScreen": true
+    },
+    {
+     "t": "KOMIKOMIは、初期費用を抑えたプロ品質のホームページ制",
+     "top": 1808,
+     "bottom": 1910,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作会社に依頼すると数十万円かかる初期費用を大幅に抑え、月額",
+     "top": 3671,
+     "bottom": 3799,
+     "inFirstScreen": false
+    },
+    {
+     "t": "月額9,800円〜の維持管理・更新サポート",
+     "top": 5346,
+     "bottom": 5372,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 6687,
+     "bottom": 6744,
+     "inFirstScreen": false
+    },
+    {
+     "t": "制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,",
+     "top": 7890,
+     "bottom": 7915,
+     "inFirstScreen": false
+    }
+   ],
+   "cta": [
+    {
+     "t": "資料ダウンロード",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 9,
+     "inFirstScreen": true
+    },
+    {
+     "t": "資料ダウンロード navigate_ne",
+     "top": 507,
+     "inFirstScreen": true
+    },
+    {
+     "t": "navigate_next お問い合わせ",
+     "top": 587,
+     "inFirstScreen": true
+    },
+    {
+     "t": "資料ダウンロード navigate_ne",
+     "top": 6813,
+     "inFirstScreen": false
+    },
+    {
+     "t": "ご相談はこちら navigate_nex",
+     "top": 6813,
+     "inFirstScreen": false
+    },
+    {
+     "t": "資料ダウンロード",
+     "top": 7850,
+     "inFirstScreen": false
+    },
+    {
+     "t": "お問い合わせ",
+     "top": 7922,
+     "inFirstScreen": false
+    }
+   ]
+  },
+  "h1": [
+   "KOMIKOMI"
+  ],
+  "title": "KOMIKOMI｜制作も、更新も、管理も。ぜんぶ「KOMIKOMI」で月額9,800円",
+  "lcp": {
+   "t": 544,
+   "el": "IMG http://localhost:3100/_next/image?url=%2F_next%2Fstatic%2Fme",
+   "size": 1262880
+  },
+  "cls": 0,
+  "transferKB": {
+   "document": 24,
+   "script": 164,
+   "stylesheet": 44,
+   "image": 388,
+   "font": 776,
+   "other": 9
+  },
+  "requests": {
+   "document": 1,
+   "script": 9,
+   "stylesheet": 4,
+   "image": 23,
+   "font": 41,
+   "other": 5
+  },
+  "hosts": [
+   "localhost:3100"
+  ]
+ }
+}
