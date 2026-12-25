@@ -1,19 +1,19 @@
 import Link from "next/link";
 import { InnerPage } from "@/components/inner/InnerPage";
 import { Rich } from "@/components/ui/Rich";
-import { companyHero, companyPage as page } from "@/content/legal";
+import { companyPage as page } from "@/content/legal";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "../legal.module.css";
 
 export const metadata = pageMetadata({
   path: "/company",
-  title: "会社概要",
-  description: "月額制のホームページ制作・更新代行サービス「KOMIKOMI」の運営会社のご紹介です。",
+  title: page.heading,
+  description: `KOMIKOMIの${page.heading}です。月額制のホームページ制作・更新代行サービスの事業内容・対応エリア・料金・お問い合わせ方法をご案内します。`,
 });
 
 export default function CompanyPage() {
   return (
-    <InnerPage hero={companyHero} panelClassName={styles.panel}>
+    <InnerPage title={page.heading} panelClassName={styles.panel}>
       <div className={`box ${styles.content}`}>
         <table className={styles.table}>
           <tbody>

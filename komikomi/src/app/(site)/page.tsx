@@ -12,8 +12,6 @@ import { StickyCta } from "@/components/home/StickyCta";
 import { Support } from "@/components/home/Support";
 import { Works } from "@/components/home/Works";
 import { SiteFooter } from "@/components/layout/SiteFooter";
-import { Img } from "@/components/ui/Img";
-import dotGrid from "@/assets/images/bg-dot-grid.png";
 import { BRAND_READING } from "@/content/facts";
 import { plain } from "@/content/markers";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/content/site";
@@ -48,8 +46,6 @@ const jsonLd = {
 export default function HomePage() {
   return (
     <>
-      {/* Home only: it sits between the header and <main>. */}
-      <Img src={dotGrid} alt="" aria-hidden="true" sizes="100vw" className={`img ${styles.dotGrid}`} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
@@ -57,16 +53,18 @@ export default function HomePage() {
       <main className={`box ${styles.main}`}>
         <Hero />
         <Problem />
-        <Solution />
-        <Support />
-        <Features />
-        <Compare />
-        <Works />
-        <Pricing />
-        <Assurance />
-        <Flow />
-        <CtaBand />
-        <Faq />
+        <div className={styles.ground}>
+          <Solution />
+          <Support />
+          <Features />
+          <Compare />
+          <Works />
+          <Pricing />
+          <Assurance />
+          <Flow />
+          <CtaBand />
+          <Faq />
+        </div>
       </main>
       <SiteFooter />
       <StickyCta />

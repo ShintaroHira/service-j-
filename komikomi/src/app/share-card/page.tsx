@@ -1,13 +1,15 @@
 import Image from "next/image";
+import logoMark from "@/assets/images/logo-mark.png";
 import heroImage from "@/assets/images/hero-slide-man-pc.webp";
+import { Logo } from "@/components/ui/Logo";
 import { hero } from "@/content/home";
-import { SERVICE_CATEGORY, SITE_NAME } from "@/content/site";
+import { SERVICE_CATEGORY } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./share-card.module.css";
 
 /*
- * Source of the share image (public/og-image.png, 1200×630) and the logo mark
- * (public/logo.png, src/app/icon.png, src/app/apple-icon.png).
+ * Source of the share image (public/og-image.png, 1200×630) and the icons
+ * (src/app/icon.png, src/app/apple-icon.png).
  * scripts/build-assets.mjs takes screenshots of #card and #mark.
  */
 
@@ -18,7 +20,7 @@ export default function ShareCardPage() {
     <main className={styles.page}>
       <div id="card" className={styles.card}>
         <div className={styles.copy}>
-          <p className={styles.wordmark}>{SITE_NAME}</p>
+          <Logo className={styles.logo} sizes="1000px" loading="eager" />
           <p className={styles.category}>{SERVICE_CATEGORY}</p>
           <p className={styles.title}>
             {hero.title.map((phrases) => (
@@ -41,7 +43,7 @@ export default function ShareCardPage() {
         </div>
       </div>
       <div id="mark" className={styles.mark}>
-        <span>K</span>
+        <Image src={logoMark} alt="" sizes="512px" loading="eager" />
       </div>
     </main>
   );

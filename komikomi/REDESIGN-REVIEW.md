@@ -21,8 +21,8 @@ from STUDIO's timestamp tag), so everything below applies to both.
 
 The sections after this one describe the site **before** the enhancement.
 README.md → "Content enhancement" describes what was built. Where the
-client's facts were needed, the site shows a 〔要確認：…〕 placeholder or an
-assumption to confirm (README.md → "Content to confirm").
+client's facts were needed, the site shows recommended wording to confirm, or
+leaves the line out (README.md → "Content to confirm").
 
 **Done:**
 - **§1 Offer and price:**
@@ -31,15 +31,21 @@ assumption to confirm (README.md → "Content to confirm").
   - There is a worked example (5 pages), and a monthly-fee block that lists
     what is included and what costs extra.
   - The hero leads with what is included.
-  - The name is explained as 込み込み (an assumption to confirm).
+  - The name is explained as 込み込み (the client's own wording since the
+    SOLUTION mock-up, 2026-12-23).
   - FAQ 4's editor's note is gone.
   - An ASSURANCE block covers minimum term, domain, cancellation, price
-    changes, contract type and monthly scope. Its terms are placeholders
-    until the client gives the real ones.
+    changes, contract type and monthly scope. Since 2026-12-25 it shows
+    recommended terms in place of placeholders (README.md → "ASSURANCE
+    terms"). They are listed for confirmation and must match the real
+    contract.
 - **§2 Trust and proof:**
-  - A 会社概要 page (details are placeholders).
+  - A company page. Until the company name is supplied it is titled
+    サービス概要 and leaves the unknown details out.
   - The TOTONOU footers are gone.
-  - A WORKS section (placeholders; it hides itself when empty).
+  - A WORKS section (it hides itself when empty). Since 2026-12-24 it shows
+    three real sites the client named (README.md → "WORKS section"), with
+    screenshots and links, and only facts read off the sites.
   - The brochure no longer promises 「ご利用事例」.
 - **§3 Template copy:**
   - The TOTONOU texts, the typos and the business-support wording (flow,
@@ -66,22 +72,66 @@ assumption to confirm (README.md → "Content to confirm").
   - Every text listed there now passes WCAG AA.
   - Footer links and the consent label are 44px tall.
   - Flow step names are `h3`.
+  - Text wraps between phrases at every width, not only on phones.
+  - The hero (a slideshow then, a video since 2026-12-23) has a pause button
+    and stays still for visitors who prefer reduced motion.
 - **§8 Measurement:**
   - GA4 is ready (`NEXT_PUBLIC_GA_ID`), with `cta_click` and
     `generate_lead` events.
   - The privacy policy mentions analytics.
+- **Design (2026-12-23):**
+  - The PROBLEM section follows the client's mock-up (README.md → "PROBLEM
+    section").
+  - The SOLUTION section follows the client's mock-up, with the photo they
+    supplied (README.md → "SOLUTION section").
+  - The SUPPORT section follows the client's mock-up (2026-12-24; README.md
+    → "SUPPORT section"). Two card texts take the mock-up's wording, and the
+    brochure PDF was regenerated for them.
+  - The COMPARE section follows the client's mock-up (2026-12-24; README.md
+    → "COMPARE section"): a cream-and-gold table with KOMIKOMI's column as a
+    gold-framed card. Its wording is unchanged.
+  - The FEATURE section follows the client's mock-up (2026-12-24; README.md
+    → "FEATURE section"): three white cards, each with a photo behind a
+    slanted edge. The texts take the mock-up's wording, except where it
+    would change a price or a claim. The brochure PDF was regenerated for
+    them.
+  - The PRICE, ASSURANCE and FLOW sections follow the client's mock-ups
+    (2026-12-25; README.md → "PRICE, ASSURANCE and FLOW").
+  - The hero is the client's video, with sound, in place of the slideshow
+    (README.md → "Hero video").
+  - The header is transparent over the video and turns white below it; the
+    hero is on the header's grid.
+- **Prices (2026-12-23):** shown before tax, 「表示価格は税別です。」 (site and
+  brochure PDF).
 
 **Waiting for the client:**
-- the answers to the questions at the end (they fill the placeholders);
+- the answers to the questions at the end (they fill in or confirm the facts);
 - the delivery target for form submissions (`FORM_WEBHOOK_URL`), and whether
   to send an automatic confirmation e-mail;
 - a phone number, an e-mail address or LINE, if they want more ways to get
   in touch;
 - a faster reply promise than 3 business days, if possible;
-- real cases, customer voices, team photos and device mock-ups of real
-  sites;
+- for WORKS: each customer's agreement to be shown, and their own words
+  about KOMIKOMI, if they will give them (the section has no customer voices
+  yet); more cases, and team photos;
 - a starting price for Standard;
-- the image rights;
+- the image rights, and the rights to the hero video and its music (and to
+  the mock-ups' pictures: the SOLUTION office and the SUPPORT background and
+  card pictures are cut from the mock-ups);
+- whether the brush-stroke mark beside 「KOMIKOMI」 in the COMPARE mock-up is
+  theirs: it is not part of the current logo. It was traced from the
+  mock-up and is easy to remove;
+- the FEATURE mock-up's wording where the site departs from it (README.md →
+  "FEATURE section"):
+  - 「初期費用なし」 (card 1) contradicts the per-page fee, so it waits for
+    the price model;
+  - 「その数分の1のコスト」 (card 3): the site keeps 「数十分の1」 until they
+    say which is right;
+- a larger copy of FEATURE card 2's laptop photo (640px wide now), or the
+  photo in the mock-up, if they own it;
+- the building photographs of the PROBLEM mock-up, if they are to replace the
+  vector drawings, and whether its sub-line 「多くの企業・ご担当者様から、
+  こんなお悩みを伺います」 is true for them;
 - a professional's review of the privacy policy;
 - Search Console, and optionally Microsoft Clarity.
 
@@ -273,6 +323,12 @@ STUDIO (−70%). It has no layout shift, while STUDIO's brochure page shifts
 (CLS 0.117 on phones, above Google's 0.1 "good" threshold). Keep it that way:
 no video hero, no large carousels, and keep `next/image`.
 
+Update (2026-12-23): at the client's request the hero is now a video. It adds
+about 1.2 MB; the home page now transfers about 2.8 MB (phone or desktop,
+including the video). The video starts loading after the page is shown, the
+largest paint is still an image, and nothing shifts (CLS 0). Keep the clip
+short and compressed (README.md → "Hero video").
+
 ## 8. Measurement (P1 for the relaunch)
 
 There are no analytics; the rebuild drops STUDIO's. Before relaunch:
@@ -287,7 +343,8 @@ Without these the redesign's results can't be shown to the client.
 ## Questions for the client
 
 1. Is the build included in the monthly fee, or charged per page? What are
-   the exact prices, and do they include tax?
+   the exact prices, and do they include tax? (Tax answered 2026-12-23:
+   税別.)
 2. What are the minimum term, the cancellation rules and the price-change
    policy?
 3. Whose name is the domain in? What happens to the site and its data

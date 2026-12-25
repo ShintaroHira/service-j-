@@ -1,188 +1,547 @@
+/*
+ * FEATURE section (redesign, December 2026).
+ *
+ * Sizes are the design's px times --m. From 1024px up the cards fill the
+ * page's column (--inner); smaller screens set --m themselves.
+ *
+ * Each card is white, with its photo behind a slanted edge (20° from the
+ * vertical, the same direction on every card) and a thin light blue band along
+ * that edge. The photo layer is skewed and its picture skewed back, so the
+ * edge keeps its angle whatever the card's height; the edge crosses the
+ * card's middle at --edge-x.
+ */
 .section {
-  width: 100%;
-  justify-content: flex-start;
-  gap: 40px 0;
-  background: transparent;
+  /* Palette of this section, taken from the design. */
+  --navy: var(--color-navy);
+  --ink: #021220;
+  --blue: #0b74b5;
+  --accent: #1c93d8;
+  --number: #0b74b5;
+  --grey: #3f3f3f;
+  --body: #353535;
+  --disc: #e3f2fc;
+  --band: rgb(143 208 245 / 0.82);
+  /* One px of the design's cards (1120px wide), in the page's column. */
+  --m: calc(var(--inner) / 1120);
+  /* The cards. */
+  --card-w: calc(1120 * var(--m));
+  --card-h: calc(310 * var(--m));
+  --radius: calc(16 * var(--m));
+  --tan: 0.364; /* tan 20° */
+  --run: calc(var(--card-h) / 2 * var(--tan));
+  --band-w: calc(10 * var(--m));
+  /* The text block: the disc's column, the gap, the text column. */
+  --disc-size: calc(77 * var(--m));
+  --col-gap: calc(23 * var(--m));
+
+  /* Exact (unhinted) glyph widths, so a scaled line keeps its length. */
+  text-rendering: geometricPrecision;
 }
 
 .inner {
-  width: 1280px;
-  padding: 160px 80px 0;
-  gap: 40px 0;
-  justify-content: flex-start;
+  position: relative;
+  box-sizing: border-box;
+  width: var(--inner);
+  margin-inline: auto;
 }
 
-.panel {
-  justify-content: center;
-  width: 100%;
-  padding: 72px 40px;
-  gap: 40px 0;
-  margin: 0;
-  border-radius: 16px;
-  background: var(--color-teal-bright);
+/* ------------------------------------------------------------ ribbons */
+
+/* ------------------------------------------------------------ cards */
+
+.list {
+  display: grid;
+  gap: calc(34 * var(--m));
+  width: var(--card-w);
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: block;
 }
 
 .card {
-  flex-direction: row;
-  justify-content: center;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  box-sizing: border-box;
+  min-height: var(--card-h);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow:
+    0 0 0 1px rgb(33 62 82 / 0.025),
+    0 calc(8 * var(--m)) calc(18 * var(--m)) calc(-5 * var(--m)) rgb(33 62 82 / 0.14),
+    0 calc(1 * var(--m)) calc(16 * var(--m)) rgb(33 62 82 / 0.045);
+}
+
+/* Photo on the right (01, 03); 02 has it on the left. */
+.card {
+  --edge-x: calc(620 * var(--m));
+}
+
+.cardFlip {
+  --edge-x: calc(474 * var(--m));
+}
+
+/*
+ * The photo layer: a box from the slanted edge to beyond the card's side,
+ * skewed about its middle. Its picture is skewed back (.photoBox), so it
+ * stands straight, covering the slanted area.
+ */
+.media {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: var(--edge-x);
+  right: calc(-1 * var(--run) - 4px);
+  overflow: hidden;
+  transform: skewX(-20deg);
+}
+
+.cardFlip .media {
+  left: calc(-1 * var(--run) - 4px);
+  right: calc(100% - var(--edge-x));
+}
+
+/*
+ * The light blue band along the slanted edge, lit along its outer side. (A soft
+ * gradient: a 1px line would break into dots on the slant.)
+ */
+.media::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: var(--band-w);
+  background:
+    linear-gradient(90deg, rgb(255 255 255 / 0.7), rgb(255 255 255 / 0) max(2px, 2.5 * var(--m))),
+    var(--band);
+}
+
+.cardFlip .media::after {
+  left: auto;
+  right: 0;
+  background:
+    linear-gradient(270deg, rgb(255 255 255 / 0.7), rgb(255 255 255 / 0) max(2px, 2.5 * var(--m))),
+    var(--band);
+}
+
+.photoBox {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(-1 * var(--run) - 3px);
+  right: calc(var(--run) - 3px);
+  transform: skewX(20deg);
+}
+
+.cardFlip .photoBox {
+  left: calc(var(--run) - 3px);
+  right: calc(-1 * var(--run) - 3px);
+}
+
+.photo {
+  display: block;
   width: 100%;
-  padding: 16px 20px;
-  gap: 0 56px;
-  border: 5px solid var(--color-teal-bright);
-  border-radius: 16px;
-  background: var(--color-white);
+  height: 100%;
+  object-fit: cover;
 }
 
-.card:global(.appear) {
-  opacity: 0;
-  translate: -50px 0;
-  transition-duration: 700ms;
-  transition-timing-function: ease-in-out;
+/* A faint light blue wash on the white, strongest at the slanted edge. */
+.wash {
+  position: absolute;
+  z-index: -2;
+  top: 0;
+  bottom: 0;
+  right: calc(100% - var(--edge-x));
+  width: calc(300 * var(--m));
+  transform: skewX(-20deg);
+  background: linear-gradient(90deg, rgb(238 247 253 / 0), rgb(238 247 253 / 0.95));
+  mask-image: linear-gradient(180deg, #000, rgb(0 0 0 / 0.45));
 }
 
-.cardReversed:global(.appear) {
-  transition-duration: 500ms;
+.cardFlip .wash {
+  right: auto;
+  left: var(--edge-x);
+  background: linear-gradient(270deg, rgb(238 247 253 / 0), rgb(238 247 253 / 0.75));
+  mask-image: linear-gradient(0deg, #000, rgb(0 0 0 / 0.5));
+}
+
+/* ------------------------------------------------------------ text */
+
+.content {
+  --col-w: calc(408 * var(--m));
+
+  display: grid;
+  grid-template-columns: var(--disc-size) var(--col-w);
+  grid-template-areas:
+    "point point"
+    "disc title"
+    "disc text";
+  column-gap: var(--col-gap);
+  align-content: start;
+  box-sizing: border-box;
+  width: max-content;
+  padding: calc(29 * var(--m)) 0 calc(30 * var(--m)) calc(46 * var(--m));
+}
+
+.cardFlip .content {
+  --col-w: calc(440 * var(--m));
+
+  margin-left: calc(544 * var(--m));
+  padding-left: 0;
+}
+
+/* 「01 | POINT」: the number centred over the disc. */
+.point {
+  grid-area: point;
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+.number {
+  flex: none;
+  width: var(--disc-size);
+  font-family: var(--font-ja-serif);
+  font-size: calc(42 * var(--m));
+  font-weight: 800;
+  line-height: 1;
+  text-align: center;
+  color: var(--number);
+}
+
+.pointRule {
+  flex: none;
+  width: max(1px, 1.75 * var(--m));
+  height: calc(30 * var(--m));
+  margin-left: calc(5 * var(--m));
+  translate: 0 calc(3 * var(--m));
+  background: #87ccf4;
+}
+
+.pointWord {
+  margin-left: calc(21 * var(--m));
+  translate: 0 calc(-3.5 * var(--m));
+  font-family: var(--font-ja);
+  font-size: calc(17 * var(--m));
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.05em;
+  color: #4a4a4a;
+}
+
+.disc {
+  grid-area: disc;
+  align-self: start;
+  display: grid;
+  place-items: center;
+  width: var(--disc-size);
+  height: var(--disc-size);
+  margin-top: calc(27.5 * var(--m));
+  border-radius: 50%;
+  background: var(--disc);
+}
+
+.icon {
+  width: calc(48 * var(--m));
+  height: calc(48 * var(--m));
+  overflow: visible;
+}
+
+.cardTitle {
+  grid-area: title;
+  margin: calc(16 * var(--m)) 0 0;
+  font-family: var(--font-ja);
+  font-size: calc(29 * var(--m));
+  font-weight: 700;
+  line-height: calc(38 * var(--m));
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+.titleLine {
+  display: block;
+  white-space: nowrap;
+}
+
+/*
+ * The body text in the design's lines. They are set so that each line
+ * clears the slanted edge, which comes closer lower down. (Phrase breaking,
+ * as elsewhere on the site, would leave ragged lines and a fifth one.)
+ */
+.textLine {
+  display: block;
+  white-space: nowrap;
 }
 
 .text {
-  flex: 3;
-  align-items: flex-start;
-  justify-content: flex-start;
-  width: auto;
-  min-width: 0;
-  padding: 0 0 0 40px;
-  gap: 16px 0;
+  grid-area: text;
+  margin: calc(15.5 * var(--m)) 0 0;
+  font-family: var(--font-ja);
+  font-size: calc(16 * var(--m));
+  font-weight: 400;
+  line-height: 1.59;
+  letter-spacing: 0;
+  line-break: strict;
+  color: var(--body);
 }
 
-.cardReversed .text {
-  padding: 0 40px 0 0;
+/* ------------------------------------------------------------ smaller screens */
+
+/*
+ * Tablets and phones: one column of cards, each with its photo on top. The
+ * photo's lower edge slants (rising to the right, like the edge on wide
+ * screens) and carries the light blue band. The body text flows.
+ */
+@media (max-width: 1023px) {
+  .section {
+    --radius: 16px;
+    --disc-size: 60px;
+    --col-gap: 16px;
+    --band-w: 7px;
+    /* How much the photo's lower edge drops from right to left. */
+    --slant: 26px;
+  }
+
+  .list {
+    width: min(100%, 720px);
+    gap: 28px;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    box-shadow:
+      0 0 0 1px rgb(33 62 82 / 0.03),
+      0 8px 18px -6px rgb(33 62 82 / 0.14),
+      0 1px 14px rgb(33 62 82 / 0.045);
+  }
+
+  .media,
+  .cardFlip .media {
+    position: relative;
+    inset: auto;
+    z-index: 0;
+    aspect-ratio: 2.1;
+    transform: none;
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--slant)), 0 100%);
+  }
+
+  .photoBox,
+  .cardFlip .photoBox {
+    inset: 0;
+    transform: none;
+  }
+
+  /* The band along the slanted lower edge. */
+  .media::after,
+  .cardFlip .media::after {
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: auto;
+    height: calc(var(--slant) + var(--band-w));
+    background: var(--band);
+    clip-path: polygon(
+      0 calc(100% - var(--band-w)),
+      100% calc(100% - var(--slant) - var(--band-w)),
+      100% calc(100% - var(--slant)),
+      0 100%
+    );
+  }
+
+  .wash {
+    display: none;
+  }
+
+  .content,
+  .cardFlip .content {
+    --col-w: minmax(0, 1fr);
+
+    width: auto;
+    margin: 0;
+    padding: 18px 32px 32px 28px;
+  }
+
+  .number {
+    font-size: 36px;
+  }
+
+  .pointRule {
+    width: 1.5px;
+    height: 26px;
+    margin-left: 6px;
+    translate: 0 2px;
+  }
+
+  .pointWord {
+    margin-left: 16px;
+    translate: 0 -2px;
+    font-size: 14px;
+  }
+
+  .disc {
+    margin-top: 16px;
+  }
+
+  .icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .cardTitle {
+    margin-top: 14px;
+    font-size: 21px;
+    line-height: 1.5;
+  }
+
+  .titleLine {
+    white-space: normal;
+  }
+
+  .text {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .textLine {
+    display: inline;
+    white-space: normal;
+  }
 }
 
-.titleGroup {
-  align-items: flex-start;
-  justify-content: flex-start;
-  gap: 8px 0;
+/* Phones: the icon joins the 「01 | POINT」 row; the title and text take the full width. */
+@media (max-width: 767px) {
+  .section {
+    --disc-size: 50px;
+    --col-gap: 14px;
+    --band-w: 6px;
+    --slant: 18px;
+  }
+
+  .list {
+    margin-top: 32px;
+    gap: 22px;
+  }
+
+  .media,
+  .cardFlip .media {
+    aspect-ratio: 1.7;
+  }
+
+  .content,
+  .cardFlip .content {
+    grid-template-areas:
+      "disc point"
+      "title title"
+      "text text";
+    padding: 16px 22px 26px;
+  }
+
+  .point {
+    align-self: center;
+  }
+
+  .number {
+    width: auto;
+    font-size: 32px;
+  }
+
+  .pointRule {
+    margin-left: 12px;
+  }
+
+  .pointWord {
+    margin-left: 14px;
+  }
+
+  .disc {
+    align-self: center;
+    margin-top: 0;
+  }
+
+  .icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .cardTitle {
+    margin-top: 14px;
+    font-size: 19px;
+  }
+
+  .text {
+    font-size: 14.5px;
+    line-height: 1.8;
+  }
+}
+
+/* Forced colours: no layers of colour; the card keeps an outline. */
+@media (forced-colors: active) {
+  .section {
+    --disc: Canvas;
+  }
+
+  .card {
+    outline: 1px solid CanvasText;
+  }
+
+  .media::after,
+  .wash {
+    display: none;
+  }
+
+  .icon {
+    stroke: CanvasText;
+  }
+
+  .icon circle[fill] {
+    fill: CanvasText;
+  }
+}
+
+/*
+ * Motion (src/app/motion.css): the photo slides in along its slanted edge,
+ * from its own side, and eases back to size; the words come up in order.
+ */
+.media {
+  --d: 100ms;
+  --move: var(--side);
+}
+
+.point,
+.cardTitle,
+.text {
+  --move: 16px;
 }
 
 .point {
-  flex-direction: row;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 16px 4px;
+  --d: 250ms;
 }
 
-.pointDot {
-  color: var(--color-yellow);
-  font-size: 16px;
+.disc {
+  --d: 340ms;
 }
 
-.pointLabel,
-.body {
-  color: var(--color-text);
-  text-align: left;
-  justify-content: flex-start;
+.cardTitle {
+  --d: 380ms;
 }
 
-.title {
-  font-family: var(--font-ja);
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
-  color: var(--color-teal);
-  text-align: left;
-  justify-content: flex-start;
+.text {
+  --d: 500ms;
 }
 
-.image {
-  width: calc(50% - 28px);
-  margin: 0;
-  border-radius: 16px;
-}
-
-/* Faint diagonal stripes across the panel. */
-.stripes {
-  position: absolute;
-  inset: 0 -158px 0 0;
-  z-index: -3;
-  width: 100%;
-  height: 100%;
-  opacity: 0.03;
-}
-
-@media (max-width: 1140px) {
-  .inner {
-    padding: 160px 40px 0;
-  }
-
-  .title {
-    font-size: 20px;
-  }
-}
-
-@media (max-width: 900px) {
-  .section {
-    gap: 32px 0;
-  }
-
-  .inner {
-    padding: 96px 24px 0;
-  }
-
-  .panel {
-    width: 90%;
-    padding: 64px 20px;
-    gap: 56px 0;
-  }
-
-  .card {
-    flex-direction: column;
-    width: 80%;
-    padding: 32px;
-    gap: 32px 40px;
-  }
-
-  .cardReversed {
-    flex-direction: column-reverse;
-  }
-
-  .text,
-  .cardReversed .text {
-    padding: 0;
-  }
-
-  .image {
-    width: 100%;
-  }
-}
-
-@media (max-width: 540px) {
-  .panel {
-    width: 100%;
-    border-radius: 40px;
-  }
-
-  .card {
-    width: 100%;
-    padding: 24px 20px;
-  }
-
-  .title {
-    font-size: 15px;
-    letter-spacing: normal;
-  }
-
-  .cardReversed .title {
-    font-size: 17px;
-  }
-}
-
-@media (max-width: 360px) {
-  .panel {
-    padding: 64px 16px;
-  }
-
-  .cardReversed .title {
-    font-size: 15px;
+/* On phones the photo spans the card, so a sideways move would bare the card beside it. */
+@media (max-width: 767px) {
+  .media {
+    --move: 0px;
   }
 }

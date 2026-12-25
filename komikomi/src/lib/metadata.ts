@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { HOME_TITLE, SERVICE_CATEGORY, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/content/site";
 
-/** The share image (public/og-image.png, 1200×630; regenerate with scripts/build-images.mjs). */
+/** The share image (public/og-image.png, 1200×630; regenerate with scripts/build-assets.mjs). */
 const OG_IMAGE = {
   url: "/og-image.png",
   width: 1200,
@@ -25,7 +25,8 @@ export const rootMetadata: Metadata = {
   openGraph: { ...openGraphBase, title: HOME_TITLE, description: SITE_DESCRIPTION },
   twitter: { card: "summary_large_image" },
   formatDetection: { telephone: false, email: false, address: false },
-  appleWebApp: { title: SITE_NAME },
+  /* The home-screen name only: `capable: false`, so a saved page opens in the browser, with its address bar. */
+  appleWebApp: { title: SITE_NAME, capable: false },
 };
 
 type PageMetadataOptions = {
@@ -42,7 +43,13 @@ type PageMetadataOptions = {
 export function pageMetadata({ path, title, description = SITE_DESCRIPTION, noindex = false }: PageMetadataOptions): Metadata {
   const fullTitle = title ? `${title}｜${SITE_NAME}` : HOME_TITLE;
   if (noindex) {
-    return { title: { absolute: fullTitle }, description, robots: { index: false, follow: true } };
+    return {
+      title: { absolute: fullTitle },
+      description,
+      robots: { index: false, follow: true },
+      // Its own share tags, so that a shared link does not preview as the home page.
+      openGraph: { ...openGraphBase, title: fullTitle, description },
+    };
   }
   return {
     title: { absolute: fullTitle },

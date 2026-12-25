@@ -1,7 +1,7 @@
 import { Img } from "@/components/ui/Img";
 import { DownloadForm } from "@/components/forms/DownloadForm";
 import { InnerPage } from "@/components/inner/InnerPage";
-import { downloadHero, downloadPage } from "@/content/pages";
+import { downloadPage } from "@/content/pages";
 import { Lines } from "@/components/ui/Lines";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./page.module.css";
@@ -17,7 +17,7 @@ export default function DownloadPage() {
   const { document } = downloadPage;
 
   return (
-    <InnerPage hero={downloadHero} panelClassName={styles.panel}>
+    <InnerPage title={downloadPage.title} panelClassName={styles.panel}>
       <div className={`box ${styles.row}`}>
         <div className={`box ${styles.aside}`}>
           <p className={`text t-body ${styles.intro}`}>
@@ -35,9 +35,10 @@ export default function DownloadPage() {
               <ul className={`box ${styles.contentsList}`}>
                 {downloadPage.contents.map((item) => (
                   <li key={item} className={`box ${styles.contentsItem}`}>
-                    <span className={`icon material-symbols-rounded ${styles.bullet}`} aria-hidden="true">
-                      brightness_1
-                    </span>
+                    <svg className={styles.bullet} viewBox="0 0 22 22" aria-hidden="true" focusable="false">
+                      <circle cx="11" cy="11" r="11" />
+                      <path d="M6.6 11.4L9.8 14.4L15.4 8.2" />
+                    </svg>
                     <p className={`text t-body ${styles.contentsText}`}>{item}</p>
                   </li>
                 ))}

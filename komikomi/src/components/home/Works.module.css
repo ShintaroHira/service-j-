@@ -1,130 +1,376 @@
+/*
+ * WORKS: the customers' sites, one card each. The picture is a tinted panel
+ * with the site's first view on a computer and, in front of it, on a phone.
+ * Each card is one link to the live site (the link's ::after covers it).
+ *
+ * ≥1024px three cards in a row; 768–1023px one card per row, picture on the
+ * left; ≤767px one card per row, picture on top.
+ */
 .section {
-  justify-content: flex-start;
-  width: 100%;
+  --radius: 16px;
+  --shadow: 0 0 0 1px rgb(6 62 93 / 0.06), 0 12px 28px -14px rgb(6 62 93 / 0.24);
+  --shadow-hover: 0 0 0 1px rgb(6 62 93 / 0.08), 0 18px 34px -14px rgb(6 62 93 / 0.3);
+  --muted: #6b6b6b;
 }
 
 .inner {
-  justify-content: flex-start;
-  width: 1280px;
-  padding: 160px 80px 0;
-  gap: 32px 0;
-}
-
-.lead {
-  color: var(--color-text);
-  text-align: center;
+  width: var(--inner);
+  margin-inline: auto;
 }
 
 .list {
-  flex-direction: row;
-  align-items: stretch;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  box-sizing: border-box;
   width: 100%;
-  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .card {
-  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
   min-width: 0;
-  justify-content: flex-start;
-  overflow: hidden;
-  border: 2px solid var(--color-gray);
-  border-radius: 16px;
+  border-radius: var(--radius);
   background: var(--color-white);
+  box-shadow: var(--shadow);
+  transition-property: translate, box-shadow;
+  transition-duration: 300ms;
+  transition-timing-function: var(--ease-standard);
 }
 
-.image,
-.imagePlaceholder {
+.card:hover {
+  translate: 0 -4px;
+  box-shadow: var(--shadow-hover);
+}
+
+.card:has(.link:focus-visible) {
+  outline: 2px solid var(--color-sky);
+  outline-offset: 3px;
+}
+
+/* ---- Picture ------------------------------------------------------------ */
+
+.visual {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-radius: var(--radius) var(--radius) 0 0;
+  background: var(--tint);
+}
+
+/* Holds the composition at one ratio, however tall the panel is. */
+.stage {
+  position: relative;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 11;
 }
 
-.image {
-  object-fit: cover;
+/* The computer, then the phone in front of its lower right corner. */
+.desktop,
+.phone {
+  position: absolute;
+  height: auto;
 }
 
-.imagePlaceholder {
-  justify-content: center;
-  padding: 16px;
-  background: repeating-linear-gradient(-45deg, #f4f4f4 0 12px, #ececec 12px 24px);
+.desktop {
+  top: 9%;
+  left: 7%;
+  width: 80%;
+  border-radius: 5px;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.06), 0 14px 26px -12px rgb(0 0 0 / 0.32);
 }
 
-.imageLabel {
-  font-family: var(--font-ja);
-  font-size: 14px;
-  line-height: 1.6;
-  text-align: center;
+.phone {
+  right: 6%;
+  bottom: 7%;
+  width: 22%;
+  /* The frame is outside the screenshot, so the picture keeps its ratio. */
+  box-sizing: content-box;
+  border: 3px solid #1f272c;
+  border-radius: 12px;
+  background: #1f272c;
+  box-shadow: 0 14px 24px -10px rgb(0 0 0 / 0.38);
 }
+
+/* ---- Text --------------------------------------------------------------- */
 
 .body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   align-items: flex-start;
-  justify-content: flex-start;
-  width: 100%;
-  padding: 20px 24px 24px;
-  gap: 10px 0;
+  padding: 22px 26px 20px;
+  font-family: var(--font-ja);
+  container-type: inline-size;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.industry {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--color-sky-mist);
+  box-shadow: inset 0 0 0 1px rgb(28 147 216 / 0.22);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-blue);
+}
+
+.area {
+  letter-spacing: 0.04em;
+  color: var(--muted);
 }
 
 .title {
-  margin: 0;
-  font-family: var(--font-ja);
-  font-size: 17px;
+  margin: 14px 0 0;
+  font-size: 18px;
   font-weight: 700;
+  line-height: 1.5;
   letter-spacing: 0.02em;
-  line-height: 1.6;
   color: var(--color-heading);
 }
 
-.meta {
-  font-family: var(--font-ja);
+.client {
+  margin: 4px 0 0;
   font-size: 13px;
   line-height: 1.6;
-  color: var(--color-teal);
+  letter-spacing: 0.04em;
+  color: var(--muted);
 }
 
 .text {
-  font-family: var(--font-ja);
-  font-size: 15px;
-  line-height: 1.7;
+  margin: 14px 0 0;
+  font-size: 14.5px;
+  line-height: 1.85;
+  letter-spacing: 0.03em;
   color: var(--color-text);
 }
 
 .voice {
-  margin: 4px 0 0;
+  margin: 16px 0 0;
   padding: 12px 16px;
   border-radius: 8px;
-  background: var(--color-mint-light);
-  font-family: var(--font-ja);
+  background: var(--color-sky-mist);
   font-size: 14px;
   line-height: 1.7;
   color: var(--color-text);
 }
 
-@media (max-width: 1140px) {
-  .inner {
-    width: 100%;
-    padding: 160px 40px 0;
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-line);
+}
+
+/* Where the page count and the link would not fit on one line (any card in
+   the row as narrow as the others), they stand one above the other. */
+@container (max-width: 289px) {
+  .foot {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 
-@media (max-width: 900px) {
-  .inner {
-    padding: 96px 24px 0;
-  }
+.scope {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--color-heading);
+}
+
+.scopeLabel {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  color: var(--color-blue);
+  text-decoration: none;
+  outline: none;
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+}
+
+.card:hover .link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.linkIcon {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---- Smaller screens ---------------------------------------------------- */
+
+@media (max-width: 1140px) {
 
   .list {
-    flex-direction: column;
-    align-items: center;
+    gap: 20px;
+  }
+
+  .body {
+    padding: 20px 22px 18px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .list {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 760px;
+    margin-inline: auto;
+    gap: 24px;
   }
 
   .card {
+    flex-direction: row;
+  }
+
+  /* The panel fills the card's height; the stage is centred in it. */
+  .visual {
     flex: none;
-    width: 100%;
-    max-width: 560px;
+    width: 44%;
+    border-radius: var(--radius) 0 0 var(--radius);
+  }
+
+  .body {
+    padding: 22px 26px 20px;
   }
 }
 
-@media (max-width: 540px) {
-  .lead {
-    text-align: left;
+@media (max-width: 767px) {
+  .list {
+    max-width: 520px;
+    gap: 20px;
+  }
+
+  .card {
+    flex-direction: column;
+  }
+
+  .visual {
+    width: auto;
+    border-radius: var(--radius) var(--radius) 0 0;
+  }
+
+  .body {
+    padding: 18px 20px 18px;
+  }
+
+  .title {
+    font-size: 17px;
+  }
+
+  .text {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .card:hover {
+    translate: none;
+    transition-property: box-shadow;
+  }
+}
+
+@media (forced-colors: active) {
+  .card {
+    outline: 1px solid CanvasText;
+  }
+
+  .card:has(.link:focus-visible) {
+    outline: 3px solid Highlight;
+  }
+
+  .industry {
+    box-shadow: none;
+    outline: 1px solid CanvasText;
+  }
+
+  .phone {
+    border-color: CanvasText;
+  }
+}
+
+/*
+ * Motion (src/app/motion.css): the cards come up one after another; in each,
+ * the computer rises into its panel and the phone steps in front of it.
+ */
+.card {
+  --step: 130ms;
+}
+
+.desktop {
+  --d: 200ms;
+  --move: 34px;
+}
+
+.phone {
+  --d: 420ms;
+  --move: 48px;
+}
+
+.desktop,
+.phone {
+  transition: translate 0.6s var(--ease-out);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:hover .desktop {
+    translate: 0 -3px;
+  }
+
+  .card:hover .phone {
+    translate: 0 -8px;
   }
 }

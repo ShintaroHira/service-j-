@@ -1,5 +1,5 @@
 /* Site-wide copy and settings. */
-import { BRAND_READING, PRICES } from "./facts";
+import { BRAND_READING, COMPANY_PAGE_TITLE, PRICES } from "./facts";
 import { ASSUMED, plain } from "./markers";
 
 export const SITE_URL = "https://komikomi-service.com";
@@ -17,20 +17,14 @@ export const HOME_TITLE = plain(`月額制ホームページ制作・更新代�
 
 export const SITE_DESCRIPTION = `初期制作費は1ページ${PRICES.perPage}〜、公開後の更新・管理は月額${PRICES.monthly}〜。ホームページの制作から、文章・写真の更新、サーバー・ドメインの管理までまるごとお任せいただけます。専門知識やWeb担当者は不要です。`;
 
-/** Section links shared by the header, the menu and the footer. */
+/** Section links of the header and the menu. */
 export const SECTION_LINKS = [
   { label: "サービス内容", href: "/#support" },
-  /** Left out of the header bar on narrower screens (still in the menu and footer). */
+  /** Left out of the header bar on narrower screens (still in the menu). */
   { label: "特徴", href: "/#feature", optionalInHeader: true },
   { label: "料金", href: "/#price" },
   { label: "ご利用の流れ", href: "/#flow" },
   { label: "よくある質問", href: "/#faq" },
-] as const;
-
-/** Second column of footer links. */
-export const COMPANY_LINKS = [
-  { label: "会社概要", href: "/company" },
-  { label: "プライバシーポリシー", href: "/privacy" },
 ] as const;
 
 /** Labels of the two calls to action, everywhere on the site. */
@@ -40,5 +34,34 @@ export const CTA = {
   contact: plain(`${ASSUMED("無料で")}相談する`),
   contactShort: "お問い合わせ",
 } as const;
+
+/** The footer's links, in groups. */
+export const FOOTER_LINKS = [
+  {
+    title: "サービス",
+    links: [
+      { label: "サービス内容", href: "/#support" },
+      { label: "特徴", href: "/#feature" },
+      { label: "ほかの方法との比較", href: "/#compare" },
+      { label: "制作実績", href: "/#works" },
+    ],
+  },
+  {
+    title: "ご検討中の方へ",
+    links: [
+      { label: "料金プラン", href: "/#price" },
+      { label: "ご契約について", href: "/#assurance" },
+      { label: "ご利用の流れ", href: "/#flow" },
+      { label: "よくある質問", href: "/#faq" },
+    ],
+  },
+  {
+    title: "ご案内",
+    links: [
+      { label: COMPANY_PAGE_TITLE, href: "/company" },
+      { label: "プライバシーポリシー", href: "/privacy" },
+    ],
+  },
+] as const;
 
 export const COPYRIGHT = `© ${SITE_NAME}`;

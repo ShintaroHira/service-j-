@@ -1,98 +1,61 @@
 .hero {
-  z-index: -2;
-  justify-content: flex-start;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  box-sizing: border-box;
   width: 100%;
-  height: 350px;
-  margin: 74px 0 0;
-  padding: 64px 0 0;
-  transform-origin: bottom center;
+  /* Clear of the fixed header; the sheet below stands over the lower part. */
+  padding: clamp(104px, 11vw, 152px) var(--gutter) clamp(128px, 13vw, 184px);
 }
 
-.content {
+.ribbons {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  width: clamp(320px, 52vw, 860px);
+  height: auto;
+}
+
+.trail ol {
+  display: flex;
   justify-content: center;
-  width: 1280px;
-  padding: 0 80px;
+  margin: 0 0 18px;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-ja);
+  font-size: 13px;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  color: #3b4d5f;
 }
 
-.label {
-  z-index: 1;
-  font-family: var(--font-ja);
-  font-size: 64px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  line-height: 1.4;
-  color: var(--color-white);
-  text-align: left;
-  justify-content: flex-start;
+.trail li + li::before {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin: 0 12px 2px;
+  border: solid #7cb4d8;
+  border-width: 1.5px 1.5px 0 0;
+  rotate: 45deg;
+}
+
+.trail a {
+  color: var(--color-blue-deep);
+}
+
+.trail a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.trail a:focus-visible {
+  border-radius: 3px;
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
 }
 
 .title {
-  z-index: 1;
-  color: var(--color-white);
-  text-align: left;
-  justify-content: flex-start;
-}
-
-.background {
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: -1;
-  width: 100%;
-  height: 350px;
-  filter: grayscale(71%) sepia(10%) brightness(75%);
-  mix-blend-mode: normal;
-  transform-origin: bottom center;
-}
-
-.backgroundImage {
-  z-index: -2;
-  object-fit: cover;
-  object-position: 50% 50%;
-  border-radius: inherit;
-  /* The original paints this photo as a CSS background: it is not selected
-     with the text, cannot be dragged and has no image context menu. */
-  pointer-events: none;
-  user-select: none;
-}
-
-@media (max-width: 1140px) {
-  .background {
-    transform-origin: top center;
-  }
-}
-
-@media (max-width: 900px) {
-  .hero {
-    height: 184px;
-    margin: 55px 0 0;
-  }
-
-  .content {
-    padding: 0 40px;
-  }
-
-  .label {
-    font-size: 48px;
-  }
-
-  .background {
-    height: 320px;
-  }
-}
-
-@media (max-width: 540px) {
-  .content {
-    padding: 0 20px;
-  }
-}
-
-@media (max-width: 360px) {
-  .content {
-    padding: 0 16px;
-  }
-
-  .label {
-    font-size: 44px;
-  }
+  margin-bottom: 0;
 }

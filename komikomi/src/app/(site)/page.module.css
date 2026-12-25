@@ -4,13 +4,13 @@
   height: auto;
 }
 
-/* Faint dot grid fixed behind the page (home only). */
-.dotGrid {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 0;
-  display: flex;
+/* The pale blue ground from SOLUTION to the FAQ; the white sheets stand on it. */
+.ground {
   width: 100%;
-  opacity: 0.25;
+  padding-bottom: clamp(56px, 7vw, 100px);
+  background:
+    radial-gradient(50% 900px at 0% 12%, rgb(180 224 250 / 0.5), rgb(180 224 250 / 0)),
+    radial-gradient(50% 1000px at 100% 36%, rgb(180 224 250 / 0.55), rgb(180 224 250 / 0)),
+    radial-gradient(50% 1000px at 0% 66%, rgb(180 224 250 / 0.5), rgb(180 224 250 / 0)),
+    linear-gradient(180deg, #f3f9fe 0%, #e6f3fc 20%, #ecf6fd 60%, #e6f3fc 92%, #fff 100%);
 }

@@ -1,10 +1,10 @@
 import Link from "next/link";
-import { Img } from "@/components/ui/Img";
-import { ActionButton } from "@/components/inner/ActionButton";
 import { DownloadGate } from "@/components/inner/DownloadGate";
 import { InnerPage } from "@/components/inner/InnerPage";
+import { SuccessMark } from "@/components/inner/SuccessMark";
+import { Button } from "@/components/ui/Button";
 import { Lines } from "@/components/ui/Lines";
-import { contactHero, contactThanksPage as page, downloadThanksPage } from "@/content/pages";
+import { contactPage, contactThanksPage as page, downloadThanksPage } from "@/content/pages";
 import { BROCHURE_PDF_PATH } from "@/lib/form-schema";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "../../thanks.module.css";
@@ -13,10 +13,10 @@ export const metadata = pageMetadata({ path: "/contact/thanks", title: "お問�
 
 export default function ContactThanksPage() {
   return (
-    <InnerPage hero={contactHero} panelClassName={styles.panel}>
+    <InnerPage title={contactPage.title} panelClassName={styles.panel}>
       <div className={`box ${styles.message}`}>
         <div className={`box ${styles.heading}`}>
-          <Img src={page.image} alt="" sizes="48px" className={`img ${styles.icon}`} />
+          <SuccessMark />
           <h2 className={`text t-heading ${styles.title}`}>{page.heading}</h2>
         </div>
         <p className={`text t-body ${styles.body}`}>
@@ -28,17 +28,17 @@ export default function ContactThanksPage() {
         {/* Visitors who just sent the form get the PDF without filling in another one. */}
         <DownloadGate
           granted={
-            <ActionButton
+            <Button
               href={BROCHURE_PDF_PATH}
               download
               label={downloadThanksPage.downloadLabel}
-              tone="yellow"
-              icon="file_download"
+             
+              icon="download"
               cta="contact-thanks-pdf"
             />
           }
           denied={
-            <ActionButton href={page.next.href} label={page.next.label} tone="yellow" icon="navigate_next" cta="contact-thanks-download" />
+            <Button href={page.next.href} label={page.next.label} cta="contact-thanks-download" />
           }
         />
       </div>

@@ -3,8 +3,29 @@ import type { ReactNode } from "react";
 import heroImage from "@/assets/images/hero-slide-man-pc.webp";
 import { Rich } from "@/components/ui/Rich";
 import { COMPANY, REPLY_TIME } from "@/content/facts";
-import { assurance, compare, faq, features, flow, hero, pricing, problem, solution, support } from "@/content/home";
+import {
+  assurance,
+  assuranceHeading,
+  compare,
+  compareHeading,
+  faq,
+  features,
+  featuresHeading,
+  flow,
+  flowHeading,
+  hero,
+  pricing,
+  problem,
+  problemHeading,
+  problemText,
+  solution,
+  solutionClosingLines,
+  support,
+  supportHeading,
+} from "@/content/home";
 import { companyPage } from "@/content/legal";
+import { plain } from "@/content/markers";
+import { Logo } from "@/components/ui/Logo";
 import { SERVICE_CATEGORY, SITE_NAME, SITE_URL } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./brochure.module.css";
@@ -56,7 +77,7 @@ export default function BrochurePage() {
       <section className={`${styles.sheet} ${styles.cover}`}>
         <div className={styles.coverTop}>
           <p className={styles.coverLabel}>SERVICE GUIDE</p>
-          <p className={styles.coverWordmark}>{SITE_NAME}</p>
+          <Logo className={styles.coverLogo} sizes="1200px" loading="eager" />
           <p className={styles.coverCategory}>{SERVICE_CATEGORY}</p>
         </div>
         <h1 className={styles.coverTitle}>
@@ -89,24 +110,20 @@ export default function BrochurePage() {
 
       {/* 2. About */}
       <Sheet page={2} label="ABOUT" title="KOMIKOMIについて">
-        <SubTitle>{problem.heading}</SubTitle>
+        <SubTitle>{problemHeading}</SubTitle>
         <ul className={styles.problems}>
-          {[...problem.left, ...problem.right].map((text) => (
-            <li key={text}>{text}</li>
+          {problem.items.map((item) => (
+            <li key={item.icon}>{problemText(item)}</li>
           ))}
         </ul>
         <div className={styles.solution}>
           <p className={styles.solutionTitle}>
-            そのお悩み、<strong>{solution.headingBrand}</strong>にお任せください
+            そのお悩み、<strong>{solution.heading.brand}</strong>にお任せください
           </p>
           <p className={styles.text}>{solution.body}</p>
-          <p className={styles.solutionClosing}>
-            {solution.closing.map((line) => (
-              <Rich key={line} text={line} />
-            ))}
-          </p>
+          <p className={styles.solutionClosing}>{solutionClosingLines.join("")}</p>
         </div>
-        <SubTitle>{support.heading}</SubTitle>
+        <SubTitle>{supportHeading}</SubTitle>
         <ul className={styles.supportGrid}>
           {support.items.map((item) => (
             <li key={item.number}>
@@ -124,27 +141,27 @@ export default function BrochurePage() {
       </Sheet>
 
       {/* 3. Features and comparison */}
-      <Sheet page={3} label="FEATURE" title={features.heading}>
+      <Sheet page={3} label="FEATURE" title={featuresHeading}>
         <ul className={styles.features}>
           {features.items.map((item) => (
-            <li key={item.point}>
+            <li key={item.number}>
               <Image src={item.image} alt="" className={styles.featureImage} sizes="200px" loading="eager" />
               <div>
-                <p className={styles.featurePoint}>{item.point}</p>
+                <p className={styles.featurePoint}>POINT {item.number}</p>
                 <p className={styles.featureTitle}>{item.title.join("")}</p>
                 <p className={styles.small}>{item.body}</p>
               </div>
             </li>
           ))}
         </ul>
-        <SubTitle>{compare.heading}</SubTitle>
+        <SubTitle>{compareHeading}</SubTitle>
         <table className={styles.compare}>
           <thead>
             <tr>
               <td />
               {compare.columns.map((column, index) => (
-                <th key={column} scope="col" className={index === compare.columns.length - 1 ? styles.ours : ""}>
-                  {column}
+                <th key={column.name} scope="col" className={index === compare.columns.length - 1 ? styles.ours : ""}>
+                  {column.name}
                 </th>
               ))}
             </tr>
@@ -154,7 +171,7 @@ export default function BrochurePage() {
               <tr key={row.label}>
                 <th scope="row">{row.label}</th>
                 {row.values.map((value, index) => (
-                  <td key={compare.columns[index]} className={index === compare.columns.length - 1 ? styles.ours : ""}>
+                  <td key={compare.columns[index].name} className={index === compare.columns.length - 1 ? styles.ours : ""}>
                     {value}
                   </td>
                 ))}
@@ -186,7 +203,7 @@ export default function BrochurePage() {
                 {plan.priceNote && <p className={styles.planPriceNote}>{plan.priceNote}</p>}
                 <ul className={styles.checks}>
                   {plan.items.map((item) => (
-                    <li key={item.text}>
+                    <li key={plain(item.text)}>
                       <Rich text={item.text} />
                     </li>
                   ))}
@@ -205,13 +222,13 @@ export default function BrochurePage() {
               <p className={styles.monthlyLabel}>{pricing.monthly.includedTitle}</p>
               <ul className={styles.checks}>
                 {pricing.monthly.included.map((text) => (
-                  <li key={text}>
+                  <li key={plain(text)}>
                     <Rich text={text} />
                   </li>
                 ))}
               </ul>
               <p className={styles.small}>
-                <Rich text={pricing.monthly.scope} />
+                <Rich text={`${pricing.monthly.scopeTitle}：${pricing.monthly.scope}`} />
               </p>
             </div>
             <div>
@@ -225,7 +242,7 @@ export default function BrochurePage() {
           </div>
         </div>
         <div className={styles.example}>
-          <p className={styles.exampleTitle}>{pricing.example.title}</p>
+          <p className={styles.exampleTitle}>{pricing.example.title.join("")}</p>
           <div className={styles.exampleRow}>
             <div>
               <p className={styles.exampleLabel}>{pricing.example.initialLabel}</p>
@@ -250,7 +267,7 @@ export default function BrochurePage() {
 
       {/* 5. Terms and flow */}
       <Sheet page={5} label="FLOW" title="ご契約について・ご利用の流れ">
-        <SubTitle>{assurance.heading}</SubTitle>
+        <SubTitle>{assuranceHeading}</SubTitle>
         <ul className={styles.terms}>
           {assurance.items.map((item) => (
             <li key={item.title}>
@@ -261,18 +278,18 @@ export default function BrochurePage() {
             </li>
           ))}
         </ul>
-        <SubTitle>{flow.heading}</SubTitle>
+        <SubTitle>{flowHeading}</SubTitle>
         <ol className={styles.flow}>
           {flow.steps.map((step) => (
-            <li key={step.step}>
+            <li key={step.number}>
               <div className={styles.flowBadge}>
-                <span>{step.step}</span>
+                <span>{`STEP${step.number}`}</span>
                 <Image src={step.icon} alt="" width={34} height={34} loading="eager" />
               </div>
               <div>
                 <p className={styles.flowTitle}>{step.title}</p>
                 <p className={styles.small}>
-                  <Rich text={step.body} />
+                  <Rich text={step.lines.join("")} />
                 </p>
               </div>
             </li>
@@ -281,7 +298,7 @@ export default function BrochurePage() {
       </Sheet>
 
       {/* 6. FAQ */}
-      <Sheet page={6} label="FAQ" title="よくあるご質問">
+      <Sheet page={6} label="FAQ" title={faq.heading}>
         <dl className={styles.faq}>
           {faq.items.map((item) => (
             <div key={item.question}>
@@ -295,7 +312,7 @@ export default function BrochurePage() {
       </Sheet>
 
       {/* 7. Contact and company */}
-      <Sheet page={7} label="CONTACT" title="お問い合わせ・会社概要">
+      <Sheet page={7} label="CONTACT" title={`お問い合わせ・${companyPage.heading}`}>
         <div className={styles.contact}>
           <p className={styles.contactTitle}>ホームページのこと、まずはお気軽にご相談ください</p>
           <p className={styles.text}>
@@ -320,10 +337,8 @@ export default function BrochurePage() {
             </tr>
           </tbody>
         </table>
-        <p className={styles.closingBrand}>{SITE_NAME}</p>
-        <p className={styles.small}>
-          <Rich text={`運営：${COMPANY.name}`} />
-        </p>
+        <Logo className={styles.closingLogo} sizes="1000px" loading="eager" />
+        {COMPANY.name && <p className={styles.small}>{`運営：${COMPANY.name}`}</p>}
       </Sheet>
     </main>
   );

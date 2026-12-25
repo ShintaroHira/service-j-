@@ -3,20 +3,16 @@
  *
  * The privacy policy is a standard template for a small Japanese business
  * under the Act on the Protection of Personal Information (個人情報保護法).
- * It must be completed with the operator's details and should be checked by
- * a professional before going live.
+ * It should be checked by a professional before going live (README.md →
+ * Before going live). Lines whose fact is still unknown are left out.
  */
-import heroContact from "@/assets/images/page-hero-contact.webp";
-import heroDownload from "@/assets/images/page-hero-download.webp";
-import { BRAND_READING, COMPANY } from "./facts";
-import { TBD } from "./markers";
+import { BRAND_READING, COMPANY, COMPANY_PAGE_TITLE, PRICES, REPLY_TIME, TAX_STATUS } from "./facts";
+import { ASSUMED, TBD } from "./markers";
 import { SITE_NAME } from "./site";
 
-export const companyHero = { label: "COMPANY", title: "会社概要", image: heroContact };
-export const privacyHero = { label: "PRIVACY", title: "プライバシーポリシー", image: heroDownload };
-
 export const companyPage = {
-  heading: "会社概要",
+  heading: COMPANY_PAGE_TITLE,
+  /** Rows whose fact is not supplied yet are left out. */
   rows: [
     { label: "会社名", value: COMPANY.name },
     { label: "サービス名", value: `${SITE_NAME}（${BRAND_READING}）` },
@@ -24,13 +20,16 @@ export const companyPage = {
     { label: "所在地", value: COMPANY.address },
     { label: "設立", value: COMPANY.founded },
     { label: "事業内容", value: COMPANY.business },
-  ],
+    { label: "対応エリア", value: COMPANY.area },
+    { label: "初期制作費", value: `1ページ${PRICES.perPage}〜（${TAX_STATUS}）` },
+    { label: "月額料金", value: `${PRICES.monthly}〜（${TAX_STATUS}）` },
+  ].filter((row) => row.value !== ""),
   contact: {
     label: "お問い合わせ",
     before: "",
     link: "お問い合わせフォーム",
     href: "/contact",
-    after: "より承ります。",
+    after: `より承ります。${REPLY_TIME}に、担当者よりご連絡いたします。`,
   },
 };
 
@@ -41,17 +40,26 @@ export type PolicySection = {
   links?: readonly { label: string; href: string }[];
 };
 
-const OPERATOR = COMPANY.name;
+/** The policy's effective date: the day the site goes live (e.g. "2027年1月15日"). */
+const POLICY_DATE = TBD("プライバシーポリシーの制定日（公開日）");
+
+const SERVICE = `ホームページ制作・更新代行サービス「${SITE_NAME}」（以下「本サービス」といいます）`;
+
+/*
+ * The Act (Art. 32) lets the operator's name, address and representative, and
+ * its safety measures, be given on request instead of being published.
+ */
+const ON_REQUEST = COMPANY.name && COMPANY.address && COMPANY.representative
+  ? "安全管理措置の具体的な内容"
+  : "当社の名称・住所・代表者の氏名、および安全管理措置の具体的な内容";
 
 export const privacyPage = {
-  /** Set to "" once a professional has checked the policy (the note then disappears). */
-  reviewNote: TBD("公開前に、内容を専門家（弁護士など）にご確認いただくことをおすすめします"),
-  intro: `${OPERATOR}（以下「当社」といいます）は、ホームページ制作・更新代行サービス「${SITE_NAME}」（以下「本サービス」といいます）の提供にあたり、お客様の個人情報を適切に取り扱うため、以下のとおりプライバシーポリシーを定めます。`,
+  intro: `${COMPANY.name ? `${COMPANY.name}（以下「当社」といいます）は、${SERVICE}` : `${SERVICE}の運営者（以下「当社」といいます）は、本サービス`}の提供にあたり、お客様の個人情報を適切に取り扱うため、以下のとおりプライバシーポリシーを定めます。`,
   sections: [
     {
       heading: "1. 個人情報の取得",
       paragraphs: [
-        "当社は、お問い合わせフォーム・資料請求フォームへのご入力、メール・お電話・お打ち合わせなどを通じて、会社名・屋号、お名前、メールアドレス、電話番号、お問い合わせ内容などの個人情報を、適法かつ公正な手段により取得します。",
+        "当社は、お問い合わせフォーム・資料ダウンロードフォームへのご入力、メール・お電話・お打ち合わせなどを通じて、会社名・屋号、お名前、メールアドレス、電話番号、お問い合わせ内容などの個人情報を、適法かつ公正な手段により取得します。",
       ],
     },
     {
@@ -81,8 +89,14 @@ export const privacyPage = {
     {
       heading: "5. 安全管理措置",
       paragraphs: [
-        "当社は、個人情報の漏えい、滅失または毀損を防ぐため、必要かつ適切な安全管理措置を講じます。",
-        TBD("講じている安全管理措置の内容（例：取扱規程の整備、アクセス権限の管理、従業者への教育など。外国の事業者のサービスに個人情報を保存する場合は、その国の個人情報保護制度の把握＝外的環境の把握も記載）"),
+        "当社は、個人情報の漏えい、滅失または毀損を防ぐため、必要かつ適切な安全管理措置として、次の取り組みを行います。",
+      ],
+      list: [
+        ASSUMED("個人情報の取り扱い方法と責任者を定めます。"),
+        ASSUMED("個人情報を取り扱う担当者を必要な範囲に限り、適切な取り扱いを周知します。"),
+        ASSUMED("個人情報を保存する機器やサービスには、パスワードなどによるアクセス制限を設けます。"),
+        ASSUMED("当サイトのフォームで送信される内容は、SSL/TLSにより暗号化します。"),
+        ASSUMED("利用する必要がなくなった個人情報は、速やかに消去または廃棄します。"),
       ],
     },
     {
@@ -99,11 +113,13 @@ export const privacyPage = {
       heading: "7. 保有個人データの開示等のご請求",
       paragraphs: [
         "ご本人から、保有個人データの利用目的の通知、開示、訂正・追加・削除、利用停止・消去、第三者への提供の停止のご請求があった場合は、ご本人であることを確認のうえ、法令に従って遅滞なく対応します。ご請求の方法は、下記の窓口までお問い合わせください。",
+        `${ON_REQUEST}については、ご本人のお求めに応じて、遅滞なくお答えします。`,
       ],
     },
     {
       heading: "8. お問い合わせ窓口",
-      paragraphs: ["個人情報の取り扱いに関するお問い合わせ・ご相談は、以下の窓口までご連絡ください。", COMPANY.privacyContact],
+      paragraphs: ["個人情報の取り扱いに関するお問い合わせ・ご相談は、以下の窓口までご連絡ください。"],
+      links: [{ label: "お問い合わせフォーム", href: "/contact" }],
     },
     {
       heading: "9. プライバシーポリシーの変更",
@@ -113,9 +129,9 @@ export const privacyPage = {
     },
   ] satisfies PolicySection[],
   footer: [
-    `制定日：${TBD("制定日")}`,
-    OPERATOR,
-    `所在地：${COMPANY.address}`,
-    `代表者：${COMPANY.representative}`,
-  ],
+    POLICY_DATE && `制定日：${POLICY_DATE}`,
+    COMPANY.name || SITE_NAME,
+    COMPANY.address && `所在地：${COMPANY.address}`,
+    COMPANY.representative && `代表者：${COMPANY.representative}`,
+  ].filter((line) => line !== ""),
 };

@@ -1,6 +1,8 @@
+import Link from "next/link";
 import { InnerPage } from "@/components/inner/InnerPage";
 import { Rich } from "@/components/ui/Rich";
-import { privacyHero, privacyPage as page } from "@/content/legal";
+import { privacyPage as page } from "@/content/legal";
+import { plain } from "@/content/markers";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "../legal.module.css";
 
@@ -12,13 +14,8 @@ export const metadata = pageMetadata({
 
 export default function PrivacyPage() {
   return (
-    <InnerPage hero={privacyHero} panelClassName={styles.panel}>
+    <InnerPage title="プライバシーポリシー" panelClassName={styles.panel}>
       <div className={`box ${styles.content}`}>
-        {page.reviewNote && (
-          <p className={styles.reviewNote}>
-            <Rich text={page.reviewNote} />
-          </p>
-        )}
         <p className={styles.paragraph}>
           <Rich text={page.intro} />
         </p>
@@ -33,7 +30,9 @@ export default function PrivacyPage() {
             {section.list && (
               <ol className={styles.list}>
                 {section.list.map((item) => (
-                  <li key={item}>{item}</li>
+                  <li key={plain(item)}>
+                    <Rich text={item} />
+                  </li>
                 ))}
               </ol>
             )}
@@ -41,9 +40,15 @@ export default function PrivacyPage() {
               <ul className={styles.links}>
                 {section.links.map((link) => (
                   <li key={link.href}>
-                    <a href={link.href} target="_blank" rel="noopener noreferrer" className={styles.link}>
-                      {link.label}
-                    </a>
+                    {link.href.startsWith("/") ? (
+                      <Link href={link.href} className={styles.link}>
+                        {link.label}
+                      </Link>
+                    ) : (
+                      <a href={link.href} target="_blank" rel="noopener noreferrer" className={styles.link}>
+                        {link.label}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>

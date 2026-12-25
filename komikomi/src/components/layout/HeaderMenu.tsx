@@ -1,21 +1,35 @@
 "use client";
 
-import Link from "next/link";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type CSSProperties } from "react";
+import { Button } from "@/components/ui/Button";
+import { Logo } from "@/components/ui/Logo";
 import { CTA, SECTION_LINKS } from "@/content/site";
 import { closeModal, openModal, setupModal } from "@/lib/modal";
 import styles from "./HeaderMenu.module.css";
 
-/** Where the panel slides in from, as on the original. */
-const TRANSITION = JSON.stringify({ opacity: 0, transform: "translateY(-100px)" });
+/** Where the panel slides in from. */
+const TRANSITION = JSON.stringify({ opacity: 0, transform: "translateY(-14px)" });
 
-/** Hamburger button (900px and below) and the menu dialog it opens. */
+/** Menu button (900px and below) and the menu dialog it opens. */
 export function HeaderMenu() {
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
-    if (!dialogRef.current) return;
-    return setupModal(dialogRef.current);
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    const release = setupModal(dialog);
+
+    // A window made wider (or a tablet turned) gets the bar's own links back.
+    const wide = window.matchMedia("(min-width: 901px)");
+    const closeWhenWide = () => {
+      if (wide.matches && dialog.open) closeModal(dialog);
+    };
+    wide.addEventListener("change", closeWhenWide);
+
+    return () => {
+      wide.removeEventListener("change", closeWhenWide);
+      release?.();
+    };
   }, []);
 
   const open = () => {
@@ -28,71 +42,35 @@ export function HeaderMenu() {
 
   return (
     <>
-      <button
-        type="button"
-        className={`box ${styles.trigger}`}
-        aria-label="メニューを開く"
-        aria-haspopup="dialog"
-        onClick={open}
-      >
-        <span className={`icon material-symbols-outlined ${styles.triggerIcon}`} aria-hidden="true">
-          clear_all
-        </span>
+      <button type="button" className={styles.trigger} aria-label="メニューを開く" aria-haspopup="dialog" onClick={open}>
+        <span className={styles.lines} aria-hidden="true" />
       </button>
       <dialog ref={dialogRef} className={styles.dialog} data-modal-transition={TRANSITION} aria-label="メニュー">
         <div className={`modal-backdrop ${styles.backdrop}`} />
         <div className={`modal-container ${styles.container}`}>
-          <header className={`box ${styles.closeRow}`}>
-            <header className={`box ${styles.closeInner}`}>
-              <button type="button" className={`box ${styles.close}`} aria-label="メニューを閉じる" onClick={close}>
-                <span className={`icon material-symbols-rounded ${styles.closeIcon}`} aria-hidden="true">
-                  close
-                </span>
+          <div className={styles.panel}>
+            {/* div, not header: the menu sits inside the site's <header>, which may not contain another. */}
+            <div className={styles.top}>
+              <Logo className={styles.logo} sizes="154px" alt="" />
+              <button type="button" className={styles.close} aria-label="メニューを閉じる" onClick={close}>
+                <span className={styles.lines} aria-hidden="true" />
               </button>
-            </header>
-          </header>
-          <div className={`box ${styles.panel}`}>
-            <div className={`box ${styles.panelInner}`}>
-              <ul className={`box ${styles.list}`}>
-                {SECTION_LINKS.map((link) => (
-                  <li key={link.href} className={`box ${styles.item}`}>
-                    <a href={link.href} className={`text t-body ${styles.link}`}>
-                      {link.label}
-                    </a>
-                    <span className={`icon material-symbols-rounded ${styles.itemIcon}`} aria-hidden="true">
-                      navigate_next
-                    </span>
-                  </li>
-                ))}
-              </ul>
-              <div className={`box ${styles.actions}`}>
-                <Link href="/contact" className={`box ${styles.action} ${styles.contact}`} data-cta="menu-contact">
-                  <div className={`box ${styles.arrow}`}>
-                    <span
-                      className={`icon material-symbols-rounded ${styles.arrowIcon} ${styles.contactArrowIcon}`}
-                      aria-hidden="true"
-                    >
-                      navigate_next
-                    </span>
-                  </div>
-                  <p className={`text t-button ${styles.actionLabel} ${styles.contactLabel}`}>
-                    {CTA.contactShort}
-                  </p>
-                </Link>
-                <Link href="/download" className={`box ${styles.action} ${styles.download}`} data-cta="menu-download">
-                  <div className={`box ${styles.arrow}`}>
-                    <span
-                      className={`icon material-symbols-rounded ${styles.arrowIcon} ${styles.downloadArrowIcon}`}
-                      aria-hidden="true"
-                    >
-                      navigate_next
-                    </span>
-                  </div>
-                  <p className={`text t-button ${styles.actionLabel} ${styles.downloadLabel}`}>
-                    {CTA.downloadShort}
-                  </p>
-                </Link>
-              </div>
+            </div>
+            <ul className={styles.list}>
+              {SECTION_LINKS.map((link, index) => (
+                <li key={link.href} className={styles.item} style={{ "--i": index } as CSSProperties}>
+                  <a href={link.href} className={styles.link}>
+                    {link.label}
+                    <svg className={styles.chevron} viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                      <path d="M7.5 4.5L13 10L7.5 15.5" />
+                    </svg>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <div className={`${styles.item} ${styles.actions}`} style={{ "--i": SECTION_LINKS.length } as CSSProperties}>
+              <Button href="/contact" label={CTA.contactShort} cta="menu-contact" />
+              <Button href="/download" label={CTA.downloadShort} tone="line" cta="menu-download" />
             </div>
           </div>
         </div>

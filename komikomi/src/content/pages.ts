@@ -1,15 +1,8 @@
 /* Copy of the inner pages (contact, download, thank-you pages, 404). */
-import heroContact from "@/assets/images/page-hero-contact.webp";
-import heroDownload from "@/assets/images/page-hero-download.webp";
 import downloadDocument from "@/assets/images/download-document.webp";
-import thanksContact from "@/assets/images/thanks-contact.webp";
-import thanksDownload from "@/assets/images/thanks-download.webp";
 import { FIELD } from "@/lib/form-schema";
 import { REPLY_TIME } from "./facts";
 import { CTA } from "./site";
-
-export const contactHero = { label: "CONTACT", title: "お問い合わせ", image: heroContact };
-export const downloadHero = { label: "DOWNLOAD", title: "資料ダウンロード", image: heroDownload };
 
 export const BACK_LABEL = "TOPページへ戻る";
 
@@ -39,6 +32,7 @@ export const privacyNote = {
 };
 
 export const contactPage = {
+  title: "お問い合わせ",
   intro: [
     "サービスにご興味をお持ちいただき、ありがとうございます。",
     "ホームページの制作や料金のことなど、どんなことでもお気軽にご相談ください。",
@@ -70,13 +64,21 @@ export const contactPage = {
 };
 
 export const downloadPage = {
+  title: "資料ダウンロード",
   intro: [
     "サービス内容・料金・ご利用の流れをまとめた資料を、無料でダウンロードいただけます。",
     "社内でのご検討にもお役立てください。",
   ],
   document: { image: downloadDocument, alt: "サービス資料のイメージ" },
   contentsTitle: "この資料でわかること",
-  contents: ["KOMIKOMIについて", "サポート内容", "料金プランと費用の目安", "ご利用の流れ", "よくあるご質問"],
+  /** Mirrors the brochure's page titles (src/app/brochure/page.tsx). */
+  contents: [
+    "KOMIKOMIについて・サポート内容",
+    "サービスの特徴・ほかの方法との比較",
+    "料金プランと費用の目安",
+    "ご契約について・ご利用の流れ",
+    "よくある質問",
+  ],
   formName: "資料ダウンロードフォーム",
   consent: {
     name: FIELD.consent,
@@ -89,7 +91,6 @@ export const downloadPage = {
 };
 
 export const contactThanksPage = {
-  image: thanksContact,
   heading: "お問い合わせありがとうございます",
   body: [
     "お問い合わせいただき、ありがとうございます。",
@@ -105,14 +106,13 @@ export const contactThanksPage = {
 };
 
 export const downloadThanksPage = {
-  image: thanksDownload,
   heading: "資料のご請求ありがとうございます",
   body: "下のボタンから、サービス資料（PDF）をダウンロードいただけます。",
   downloadLabel: "資料をダウンロード（PDF）",
   /** Shown when the page is opened without filling in the form. */
   missing: {
-    body: "資料のダウンロードには、資料請求フォームへのご入力が必要です。",
-    label: "資料請求フォームへ",
+    body: "資料のダウンロードには、資料ダウンロードフォームへのご入力が必要です。",
+    label: "資料ダウンロードフォームへ",
     href: "/download",
   },
   next: {
@@ -125,7 +125,7 @@ export const downloadThanksPage = {
 
 export const notFoundPage = {
   code: "404",
-  subtitle: "not found",
+  subtitle: "ページが見つかりません",
   body: [
     "お探しのページは見当たりませんでした。",
     "この場所に存在したページは、移動、もしくは削除された可能性があります。",

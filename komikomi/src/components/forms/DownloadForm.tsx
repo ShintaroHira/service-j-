@@ -1,9 +1,11 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import { SubmitButton } from "@/components/ui/Button";
 import { downloadPage, personFields } from "@/content/pages";
 import { grantBrochureAccess, submitForm } from "@/lib/forms";
-import { Honeypot, SubmitButton, TextField } from "./FormField";
+import { Honeypot, TextField } from "./FormField";
+import styles from "./Form.module.css";
 import downloadStyles from "./DownloadForm.module.css";
 
 export function DownloadForm() {
@@ -45,7 +47,7 @@ export function DownloadForm() {
         </span>
       </label>
       <Honeypot />
-      <SubmitButton>{downloadPage.submitLabel}</SubmitButton>
+      <SubmitButton className={styles.submit}>{downloadPage.submitLabel}</SubmitButton>
     </form>
   );
 }

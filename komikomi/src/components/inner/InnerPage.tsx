@@ -1,26 +1,25 @@
 import type { ReactNode } from "react";
-import type { StaticImageData } from "next/image";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { PageHero } from "./PageHero";
 import styles from "./InnerPage.module.css";
 
-/** Layout of the inner pages: photo banner, then a white rounded panel. */
+/** Layout of the inner pages: the title on the pale ground, then a white sheet, as on the home page. */
 export function InnerPage({
-  hero,
+  title,
   panelClassName,
   children,
 }: {
-  hero: { label: string; title: string; image: StaticImageData };
+  title: string;
   panelClassName: string;
   children: ReactNode;
 }) {
   return (
     <>
-      <main className={`box ${styles.main}`}>
-        <PageHero {...hero} />
-        <section className={`box ${styles.panel}`}>
+      <main className={styles.main}>
+        <PageHero title={title} />
+        <div className={`${styles.sheet} m-rise`}>
           <div className={`box ${panelClassName}`}>{children}</div>
-        </section>
+        </div>
       </main>
       <SiteFooter />
     </>

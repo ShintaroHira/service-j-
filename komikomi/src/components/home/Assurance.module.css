@@ -1,114 +1,389 @@
+/*
+ * ASSURANCE section (redesign, December 2026).
+ *
+ * Every size is the design's px times --m. From 1200px up the cards fill the
+ * page's column (--inner). Below that --m is fixed, so the text keeps a readable size, and the layout
+ * changes instead.
+ */
 .section {
-  justify-content: flex-start;
-  width: 100%;
+  /* Palette of this section, taken from the design. */
+  --ink: var(--color-navy);
+  --text: #182127;
+  --blue: #0b74b5;
+  --icon: #0b74b5;
+  /* One px of the design's cards (1300px wide), in the page's column. */
+  --m: calc(var(--inner) / 1300);
+
+  text-rendering: geometricPrecision;
 }
 
 .inner {
-  justify-content: flex-start;
-  width: 1280px;
-  padding: 120px 80px 0;
-  gap: 32px 0;
+  position: relative;
+  box-sizing: border-box;
+  width: var(--inner);
+  margin-inline: auto;
+  font-family: var(--font-ja);
+  color: var(--text);
 }
 
-.lead {
-  color: var(--color-text);
-  text-align: center;
+.inner p,
+.inner h3 {
+  margin: 0;
 }
 
-.list {
+/* ------------------------------------------------------------ backdrop */
+
+/* ------------------------------------------------------------ cards */
+
+.cards {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: stretch;
-  width: 100%;
-  gap: 20px;
-}
-
-.list:global(.appear) {
-  opacity: 0;
-  translate: 0 20px;
-  transition-duration: 700ms;
-  transition-timing-function: ease-in-out;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(20 * var(--m)) calc(23 * var(--m));
+  margin: calc(34.5 * var(--m)) 0 0;
+  padding: 0;
+  list-style: none;
 }
 
 .card {
-  align-items: flex-start;
-  justify-content: flex-start;
-  width: 100%;
-  padding: 20px 24px 24px;
-  gap: 10px 0;
-  border-radius: 16px;
-  background: var(--color-mint-light);
-  border: 2px solid var(--color-mint);
+  /* Where the card's parts stand: the tile, the rule and the text. */
+  --top: calc(26 * var(--m));
+  --tile-x: calc(39 * var(--m));
+  --rule-x: calc(141 * var(--m));
+  --text-x: calc(166 * var(--m));
+
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  min-height: calc(184 * var(--m));
+  padding: var(--top) calc(20 * var(--m)) calc(18 * var(--m)) var(--text-x);
+  border-radius: calc(18 * var(--m));
+  background: linear-gradient(180deg, #fff, #fdfeff);
+  box-shadow:
+    0 0 0 1px rgb(7 85 126 / 0.04),
+    0 calc(8 * var(--m)) calc(18 * var(--m)) calc(-3 * var(--m)) rgb(7 85 126 / 0.14);
 }
 
-.title {
-  flex-direction: row;
-  align-items: center;
-  margin: 0;
-  gap: 0 8px;
+.card:nth-child(even) {
+  --tile-x: calc(41 * var(--m));
+  --rule-x: calc(148 * var(--m));
+  --text-x: calc(175 * var(--m));
 }
 
-.icon {
-  --symbol-size: 18px;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--color-teal);
-  color: var(--color-white);
+.card:nth-child(n + 3) {
+  --top: calc(21 * var(--m));
+
+  min-height: calc(193.5 * var(--m));
 }
 
-.titleText {
+.card::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--top) + calc(7 * var(--m)));
+  left: var(--rule-x);
+  width: max(1px, calc(1.5 * var(--m)));
+  height: calc(118 * var(--m));
+  background: #d1e2ef;
+}
+
+.wave {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: 0;
+  width: calc(132 * var(--m));
+  height: calc(74 * var(--m));
+  border-bottom-right-radius: calc(18 * var(--m));
+}
+
+.tile {
+  position: absolute;
+  top: calc(var(--top) + calc(3.5 * var(--m)));
+  left: var(--tile-x);
+  display: grid;
+  place-items: center;
+  width: calc(79.5 * var(--m));
+  height: calc(79.5 * var(--m));
+  border-radius: calc(22 * var(--m));
+  background: linear-gradient(160deg, #eff7fe, #e0f0fe);
+  color: var(--icon);
+}
+
+.tile svg {
+  width: calc(42 * var(--m));
+  height: calc(42 * var(--m));
+}
+
+.name {
   font-family: var(--font-ja);
-  font-size: 17px;
+  font-size: calc(18.7 * var(--m));
   font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
-  color: var(--color-dark);
-  text-align: left;
-  justify-content: flex-start;
+  line-height: calc(24 * var(--m));
+  letter-spacing: 0;
+  color: var(--blue);
+}
+
+.point {
+  margin-top: calc(6 * var(--m)) !important;
+  font-size: calc(28.6 * var(--m));
+  font-weight: 700;
+  line-height: calc(38 * var(--m));
+  letter-spacing: 0;
+  color: var(--ink);
 }
 
 .body {
-  font-family: var(--font-ja);
-  font-size: 15px;
-  letter-spacing: 0.02em;
-  line-height: 1.7;
-  color: var(--color-text);
-  text-align: left;
+  max-width: calc(var(--measure) * var(--m));
+  margin-top: calc(9 * var(--m)) !important;
+  font-size: calc(17.2 * var(--m));
+  line-height: calc(27.4 * var(--m));
+  letter-spacing: 0.028em;
 }
 
-@media (max-width: 1140px) {
+.card:nth-child(even) .body {
+  letter-spacing: 0.008em;
+}
+
+/* Three lines of details. */
+.card:nth-child(3) .body {
+  margin-top: calc(4.5 * var(--m)) !important;
+  line-height: calc(26.2 * var(--m));
+  letter-spacing: 0.036em;
+}
+
+.card:nth-child(5) .body {
+  letter-spacing: 0.06em;
+}
+
+.card:nth-child(6) .body {
+  margin-top: calc(7.5 * var(--m)) !important;
+  font-size: calc(16.3 * var(--m));
+  letter-spacing: 0;
+  line-height: calc(25 * var(--m));
+}
+
+/* ------------------------------------------------------------ FAQ link */
+
+.more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(13 * var(--m));
+  padding-left: calc(12 * var(--m));
+  margin-top: calc(40 * var(--m)) !important;
+  font-size: calc(18.1 * var(--m));
+  line-height: calc(30 * var(--m));
+}
+
+.info {
+  flex: none;
+  width: calc(26 * var(--m));
+  height: calc(26 * var(--m));
+  fill: none;
+  stroke: #42515d;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+}
+
+.moreLink {
+  display: inline-block;
+  margin: 0 calc(13 * var(--m)) 0 calc(4 * var(--m));
+  border-bottom: max(1px, calc(1.5 * var(--m))) solid currentColor;
+  font-size: calc(19.4 * var(--m));
+  font-weight: 700;
+  line-height: calc(29 * var(--m));
+  text-decoration: none;
+  white-space: nowrap;
+  color: #0a68a3;
+}
+
+.moreLink svg {
+  width: calc(9 * var(--m));
+  height: calc(14.5 * var(--m));
+  margin-left: calc(9 * var(--m));
+  vertical-align: -0.08em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.moreLink:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .moreLink:hover {
+    color: #0b5c94;
+  }
+}
+
+/* ------------------------------------------------------------ smaller screens */
+
+@media (max-width: 1199px) {
+  .section {
+    --m: 0.86px;
+  }
+
   .inner {
-    width: 100%;
-    padding: 120px 40px 0;
-  }
-}
-
-@media (max-width: 900px) {
-  .inner {
-    padding: 80px 24px 0;
+    max-width: 1044px;
   }
 
-  .list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-  }
-}
-
-@media (max-width: 540px) {
-  .lead {
-    text-align: left;
+  .card,
+  .card:nth-child(even) {
+    --tile-x: 22px;
+    --rule-x: 100px;
+    --text-x: 118px;
   }
 
-  .list {
-    grid-template-columns: minmax(0, 1fr);
+  .tile {
+    width: 62px;
+    height: 62px;
+    border-radius: 18px;
   }
 
-  .card {
-    padding: 16px 20px 20px;
+  .tile svg {
+    width: 34px;
+    height: 34px;
+  }
+
+  .point {
+    font-size: 22px;
+    line-height: 1.4;
   }
 
   .body {
+    max-width: none;
+  }
+
+  .card:nth-child(n) .body {
+    margin-top: 8px !important;
+    font-size: 15px;
+    line-height: 1.7;
+    letter-spacing: 0.01em;
+  }
+
+  .card::before {
+    bottom: calc(var(--top) + 6px);
+    height: auto;
+  }
+}
+
+@media (max-width: 859px) {
+  .inner {
+    max-width: 600px;
+  }
+
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .card:nth-child(n) {
+    --top: 22px;
+
+    min-height: 0;
+    padding-bottom: 24px;
+  }
+}
+
+@media (max-width: 599px) {
+
+  /* The icon beside the question and answer; the details take the full width. */
+  .card:nth-child(n) {
+    --tile-x: 18px;
+    --text-x: 90px;
+
+    padding-right: 18px;
+  }
+
+  .card::before {
+    content: none;
+  }
+
+  .tile {
+    top: 22px;
+    width: 58px;
+    height: 58px;
+  }
+
+  .point {
+    margin-top: 2px !important;
+    font-size: min(21px, (100cqi - 148px) / 12.2);
+  }
+
+  .card:nth-child(n) .body {
+    margin: 12px 0 0 -72px !important;
+  }
+
+  .more {
+    padding-left: 0;
+    align-items: flex-start;
+    font-size: 15px;
+  }
+
+  .moreLink {
+    font-size: 16px;
+  }
+}
+
+/* The smallest phones: a smaller icon, so that the answer stays larger than the text. */
+@media (max-width: 374px) {
+  .card:nth-child(n) {
+    --tile-x: 16px;
+    --text-x: 72px;
+
+    padding-right: 14px;
+  }
+
+  .tile {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+  }
+
+  .tile svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .name {
     font-size: 14px;
   }
+
+  .point {
+    font-size: min(19px, (100cqi - 128px) / 12);
+  }
+
+  .card:nth-child(n) .body {
+    margin-left: -56px !important;
+  }
+}
+
+/* Forced colours: plain text colours, and outlines in place of the fills. */
+@media (forced-colors: active) {
+
+  .wave {
+    display: none;
+  }
+
+  .card,
+  .tile {
+    outline: 1px solid CanvasText;
+  }
+
+  .info {
+    stroke: CanvasText;
+  }
+}
+
+/* Motion (src/app/motion.css): the cards come up in pairs, and each icon draws itself. */
+.card {
+  --step: 130ms;
+}
+
+.tile {
+  --d: 300ms;
 }

@@ -1,6 +1,5 @@
-import type { ReactNode } from "react";
 import { privacyNote, type TextFieldSpec } from "@/content/pages";
-import { HONEYPOT_FIELD } from "@/lib/form-schema";
+import { EMAIL_PATTERN, HONEYPOT_FIELD } from "@/lib/form-schema";
 import styles from "./Form.module.css";
 
 /** Field label with its 必須 (required) or 任意 (optional) badge. */
@@ -29,6 +28,9 @@ export function TextField({ spec }: { spec: TextFieldSpec }) {
         autoComplete={spec.autoComplete}
         inputMode={spec.inputMode}
         required={spec.required}
+        // The browser accepts "name@example"; ask for the same shape as the server does.
+        pattern={spec.type === "email" ? EMAIL_PATTERN.source : undefined}
+        title={spec.type === "email" ? `例：${spec.placeholder}` : undefined}
       />
     </label>
   );
@@ -57,13 +59,5 @@ export function PrivacyNote() {
       </a>
       {privacyNote.after}
     </p>
-  );
-}
-
-export function SubmitButton({ children }: { children: ReactNode }) {
-  return (
-    <button type="submit" className={`box ${styles.submit}`}>
-      <span className={`text t-subheading ${styles.submitLabel}`}>{children}</span>
-    </button>
   );
 }

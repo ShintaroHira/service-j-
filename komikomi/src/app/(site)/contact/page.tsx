@@ -2,7 +2,7 @@ import { ContactForm } from "@/components/forms/ContactForm";
 import { InnerPage } from "@/components/inner/InnerPage";
 import { Lines } from "@/components/ui/Lines";
 import { REPLY_TIME } from "@/content/facts";
-import { contactHero, contactPage } from "@/content/pages";
+import { contactPage } from "@/content/pages";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./page.module.css";
 
@@ -14,7 +14,7 @@ export const metadata = pageMetadata({
 
 export default function ContactPage() {
   return (
-    <InnerPage hero={contactHero} panelClassName={styles.panel}>
+    <InnerPage title={contactPage.title} panelClassName={styles.panel}>
       <p className={`text t-body ${styles.intro}`}>
         <Lines lines={contactPage.intro} />
       </p>

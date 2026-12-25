@@ -1,454 +1,1226 @@
+/*
+ * PRICE section (redesign, December 2026).
+ *
+ * Every size is the design's px times --m. From 1100px up the plans fill the
+ * page's column (--inner). Below that --m is fixed, so the text keeps a readable size and the layout
+ * changes instead: narrower cards, then one column.
+ */
 .section {
-  justify-content: flex-start;
-  width: 100%;
-  gap: 40px 0;
-  background: transparent;
+  /* Palette of this section, taken from the design. */
+  --navy: var(--color-navy);
+  --ink: #051a28;
+  --blue: #0b74b5;
+  --blue-deep: #0b5c94;
+  --disc: #d8edfd;
+  --plate: #dff0fd;
+  --line: #cce3f5;
+  /* One px of the design's plans (1124px wide), in the page's column. */
+  --m: calc(var(--inner) / 1124);
+
+  text-rendering: geometricPrecision;
 }
 
 .inner {
-  justify-content: flex-start;
-  width: 1280px;
-  padding: 160px 80px 0;
-  gap: 40px 0;
+  position: relative;
+  box-sizing: border-box;
+  width: var(--inner);
+  margin-inline: auto;
+  font-family: var(--font-ja);
+  color: var(--ink);
 }
 
-.intro {
-  max-width: 800px;
+.inner p,
+.inner h3 {
   margin: 0;
-  color: var(--color-text);
-  text-align: center;
 }
 
-.introLine {
+.line {
   display: block;
 }
 
-.list {
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-content: stretch;
-  align-items: stretch;
-  width: 100%;
-  gap: 0 16px;
+/* ------------------------------------------------------------ backdrop */
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: radial-gradient(60% 34% at 50% 14%, #fff, rgb(255 255 255 / 0)), linear-gradient(180deg, #f2f8fd, #f6fafe 60%, #f1f8fe);
 }
 
-.card {
-  flex: 1;
-  align-content: stretch;
-  align-items: stretch;
-  justify-content: flex-start;
-  width: auto;
-  min-width: auto;
-  gap: 0 56px;
-  border-radius: 16px;
-  background: var(--color-white);
+.backdrop svg {
+  position: absolute;
+  overflow: visible;
 }
 
-.head {
-  justify-content: center;
-  width: 100%;
-  padding: 16px 24px;
-  gap: 0 56px;
-  border-radius: 16px 16px 0 0;
-  background: var(--color-teal);
+.ribbonLeft {
+  top: calc(60px - calc(100 * var(--m)));
+  left: 0;
+  width: calc(330 * var(--m));
+  height: calc(270 * var(--m));
 }
 
-.name,
-.audience {
-  color: var(--color-white);
-  text-align: left;
-  justify-content: flex-start;
+.ribbonRight {
+  top: calc(60px + calc(148 * var(--m)));
+  right: 0;
+  width: calc(330 * var(--m));
+  height: calc(190 * var(--m));
+  mask-image: linear-gradient(90deg, transparent, #000 60%);
 }
 
-.bodyWrap {
-  flex: 1;
-  align-content: stretch;
-  align-items: stretch;
-  justify-content: flex-start;
-  width: 100%;
-  gap: 0 56px;
+.ribbonBottom {
+  right: 0;
+  bottom: 0;
+  width: calc(130 * var(--m));
+  height: calc(150 * var(--m));
 }
 
-.body {
-  flex: 1;
-  justify-content: flex-start;
-  width: 100%;
-  padding: 8px 8px 28px;
-  gap: 0 56px;
-  border: 2px solid var(--color-gray);
-  border-top: 0;
-  border-radius: 0 0 16px 16px;
+/* ------------------------------------------------------------ plans */
+
+.plans {
+  display: grid;
+  grid-template-columns: 354fr 384fr 353fr;
+  column-gap: calc(16.5 * var(--m));
+  /* Room for the badge above the middle plan. */
+  margin: 0;
+  padding-top: calc(28 * var(--m)) !important;
+  padding: 0;
+  list-style: none;
 }
 
-.priceBox {
-  justify-content: center;
-  width: 100%;
-  padding: 16px 0;
-  gap: 4px 0;
-  border-bottom: 1px solid var(--color-gray);
+.plan {
+  --inset: calc(34 * var(--m));
+
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: calc(412 * var(--m));
+  border-radius: calc(18 * var(--m));
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  box-shadow:
+    0 0 0 1px rgb(7 109 161 / 0.04),
+    0 calc(8 * var(--m)) calc(20 * var(--m)) calc(-4 * var(--m)) rgb(7 109 161 / 0.17);
 }
 
-.price {
+.cardWave {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: 0;
+  width: calc(178 * var(--m));
+  height: calc(78 * var(--m));
+  border-bottom-right-radius: calc(18 * var(--m));
+}
+
+.planHead {
+  position: relative;
+  padding: calc(23 * var(--m)) calc(24 * var(--m)) calc(18 * var(--m)) var(--inset);
+}
+
+/* The first card's waves are lower. */
+.cardWaveLow {
+  width: calc(142 * var(--m));
+  height: calc(58 * var(--m));
+}
+
+/* The hairline under the head. */
+.planHead::after {
+  content: "";
+  position: absolute;
+  right: calc(26 * var(--m));
+  bottom: 0;
+  left: var(--inset);
+  height: max(1px, calc(1.5 * var(--m)));
+  background: var(--line);
+}
+
+.planName {
   font-family: var(--font-ja);
-  font-size: 28px;
+  font-size: calc(35.5 * var(--m));
   font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
-  color: var(--color-text);
-  text-align: left;
-  justify-content: flex-start;
+  line-height: calc(40 * var(--m));
+  letter-spacing: -0.012em;
+  color: var(--navy);
+}
+
+.plan:not(:first-child) .planName {
+  letter-spacing: -0.045em;
+}
+
+.planAudience {
+  margin-top: calc(6 * var(--m)) !important;
+  font-size: calc(14.9 * var(--m));
+  font-weight: 500;
+  line-height: calc(22 * var(--m));
+}
+
+.planIcon {
+  position: absolute;
+  top: calc(22 * var(--m));
+  right: calc(24 * var(--m));
+  display: grid;
+  place-items: center;
+  width: calc(58 * var(--m));
+  height: calc(58 * var(--m));
+  border-radius: 50%;
+  background: #e2f2fd;
+  color: var(--blue);
+}
+
+.planIcon svg {
+  width: calc(36 * var(--m));
+  height: calc(36 * var(--m));
+}
+
+.planBody {
+  flex: 1;
+  padding: calc(19 * var(--m)) calc(24 * var(--m)) calc(30 * var(--m)) var(--inset);
 }
 
 .priceNote {
-  font-family: var(--font-ja);
-  font-size: 14px;
-  font-weight: 400;
-  letter-spacing: normal;
-  line-height: 1.6;
-  color: var(--color-text);
-  text-align: left;
-  justify-content: flex-start;
+  margin-left: calc(3 * var(--m)) !important;
+  font-size: calc(13.9 * var(--m));
+  line-height: calc(20 * var(--m));
 }
 
-.items {
-  align-content: flex-start;
-  align-items: flex-start;
-  justify-content: center;
-  width: auto;
-  padding: 16px 0 0;
-  gap: 8px 0;
+.price {
+  line-height: calc(48 * var(--m));
+  white-space: nowrap;
 }
 
-.item {
-  flex-direction: row;
-  align-items: flex-start;
-  justify-content: flex-start;
+.amountFigure {
+  margin-left: calc(4 * var(--m));
+  font-size: calc(43 * var(--m));
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  background: linear-gradient(105deg, #1683c9, #0b5c94 80%);
+  background-clip: text;
+  color: transparent;
+}
+
+.amountAfter {
+  margin-left: calc(3 * var(--m));
+  font-size: calc(22.5 * var(--m));
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  color: var(--navy);
+}
+
+.amountBefore {
+  font-size: calc(20 * var(--m));
+  font-weight: 700;
+  color: var(--navy);
+}
+
+/* 「個別お見積もり」「要相談」 on a pale plate. */
+.amountPlate {
+  display: block;
+  margin: calc(3 * var(--m)) calc(6 * var(--m)) 0 0;
+  padding: 0 calc(31 * var(--m));
+  border-radius: calc(14 * var(--m));
+  background: linear-gradient(90deg, #d7edfc, var(--plate));
+  font-size: calc(32 * var(--m));
+  line-height: calc(69 * var(--m));
+}
+
+.amountWords {
+  font-weight: 800;
+  background: linear-gradient(100deg, #1683c9, #0b5c94 85%);
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---- Ticks ---- */
+
+.checks {
+  display: grid;
+  gap: calc(9.4 * var(--m));
+  margin: calc(11 * var(--m)) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.check {
+  --size: calc(24 * var(--m));
+  --lh: calc(21.5 * var(--m));
+
+  display: grid;
+  grid-template-columns: var(--size) minmax(0, 1fr);
+  column-gap: calc(13 * var(--m));
+  font-size: calc(15.1 * var(--m));
+  font-weight: 500;
+  line-height: var(--lh);
+}
+
+.checkMark {
+  width: var(--size);
+  height: var(--size);
+  margin-top: calc((var(--lh) - var(--size)) / 2);
+}
+
+.checkDisc {
+  fill: var(--disc);
+}
+
+.checkTick {
+  stroke: #0b74b5;
+}
+
+.checkText {
+  line-height: inherit;
+}
+
+.checkKey {
+  --lh: calc(24 * var(--m));
+
+  margin-top: calc(-2 * var(--m));
+  font-size: calc(17.3 * var(--m));
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.checkKey .checkDisc {
+  fill: var(--color-sky);
+}
+
+.checkKey .checkTick {
+  stroke: #fff;
+}
+
+/* The two cards with a plate: larger, airier items. */
+.plan:not(:first-child) .checks {
+  gap: calc(13 * var(--m));
+  margin-top: calc(19 * var(--m));
+}
+
+.plan:not(:first-child) .check {
+  --lh: calc(24.3 * var(--m));
+
+  font-size: calc(16.9 * var(--m));
+}
+
+.plan:not(:first-child) .checkKey {
+  margin-top: calc(1.5 * var(--m));
+  font-size: calc(18.7 * var(--m));
+}
+
+/* ---- The recommended plan: a blue head, a white panel in a blue frame ---- */
+
+.planBest {
+  --inset: calc(40 * var(--m));
+
+  margin: calc(-6 * var(--m)) 0 calc(2 * var(--m));
+  background:
+    linear-gradient(115deg, #cbe9fc, #a6dbf9 38%, #7cc8f3 82%) top / 100% calc(150 * var(--m)) no-repeat,
+    linear-gradient(180deg, #7cc8f3, #6cbff0);
+  box-shadow: 0 calc(10 * var(--m)) calc(24 * var(--m)) calc(-3 * var(--m)) rgb(28 147 216 / 0.34);
+}
+
+.headWave {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
   width: 100%;
-  gap: 0 4px;
+  height: calc(146 * var(--m));
+  border-radius: calc(18 * var(--m)) calc(18 * var(--m)) 0 0;
 }
 
-.itemIcon {
-  --symbol-size: 18px;
-  --symbol-weight: 400;
-  width: 18px;
-  height: 25.6px;
-  font-size: 18px;
-  color: var(--color-teal);
+.planBest .planHead {
+  padding: calc(31 * var(--m)) calc(24 * var(--m)) calc(23.5 * var(--m));
+  padding-left: var(--inset);
 }
 
-.itemIconCheck {
-  color: var(--color-check);
+.planBest .planHead::after {
+  content: none;
 }
 
-.itemText {
-  flex: 1;
-  min-width: 0;
-  color: var(--color-text);
-  text-align: left;
+.planBest .planName,
+.planBest .planAudience {
+  color: var(--navy);
 }
 
-/* ---- The monthly fee ---- */
+.planBest .planIcon {
+  top: calc(28 * var(--m));
+  right: calc(29 * var(--m));
+  background: rgb(255 255 255 / 0.55);
+  color: var(--blue);
+}
+
+.badge {
+  position: absolute;
+  top: calc(-29 * var(--m));
+  left: 50%;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(8 * var(--m));
+  box-sizing: border-box;
+  width: calc(173 * var(--m));
+  height: calc(43 * var(--m));
+  border: max(1px, calc(1.2 * var(--m))) solid rgb(255 255 255 / 0.75);
+  border-radius: calc(22 * var(--m));
+  background: linear-gradient(110deg, #dff2fd, #b4e0fa 55%, #87ccf4);
+  box-shadow: 0 calc(5 * var(--m)) calc(12 * var(--m)) rgb(20 90 140 / 0.28);
+  font-size: calc(18 * var(--m));
+  font-weight: 700;
+  line-height: 1;
+  color: var(--navy);
+}
+
+.crown {
+  width: calc(25 * var(--m));
+  height: calc(21 * var(--m));
+}
+
+.planBest .planBody {
+  margin: 0 max(1.5px, calc(2 * var(--m))) max(1.5px, calc(2 * var(--m)));
+  padding: calc(18 * var(--m)) calc(31 * var(--m)) calc(30 * var(--m)) calc(var(--inset) - calc(2 * var(--m)));
+  border-radius: calc(20 * var(--m)) calc(20 * var(--m)) calc(16.5 * var(--m)) calc(16.5 * var(--m));
+  background: linear-gradient(180deg, #fff 60%, #f5faff);
+  box-shadow: inset 0 0 calc(16 * var(--m)) rgb(29 139 199 / 0.07);
+}
+
+.planBest .amountPlate {
+  margin: 0;
+  padding-inline: calc(26 * var(--m));
+  border-radius: calc(12 * var(--m));
+  font-size: calc(28.7 * var(--m));
+  line-height: calc(64 * var(--m));
+}
+
+.planBest .checks {
+  margin: calc(16.5 * var(--m)) 0 0 calc(3 * var(--m));
+}
+
+/* ------------------------------------------------------------ monthly fee */
 
 .monthly {
-  width: 100%;
+  position: relative;
+  isolation: isolate;
   overflow: hidden;
-  border: 2px solid var(--color-teal);
-  border-radius: 16px;
-  background: var(--color-white);
+  display: grid;
+  grid-template-columns: calc(497 * var(--m)) minmax(0, 1fr);
+  min-height: calc(218 * var(--m));
+  margin-top: calc(31 * var(--m));
+  border-radius: calc(20 * var(--m));
+  background: #fff;
+  box-shadow:
+    0 0 0 1px rgb(7 109 161 / 0.03),
+    0 calc(8 * var(--m)) calc(20 * var(--m)) calc(-4 * var(--m)) rgb(7 109 161 / 0.15);
 }
 
-.monthlyHead {
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
+/* The blue field, behind the slanted photograph. */
+.monthly::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: 0 auto 0 0;
+  width: calc(320 * var(--m));
+  clip-path: polygon(0 0, 100% 0, 79.7% 100%, 0 100%);
+  background: linear-gradient(150deg, #cbe9fc, #a6dbf9 55%, #7cc8f3);
+}
+
+.monthlyPhoto {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: calc(249 * var(--m));
+  width: calc(215 * var(--m));
+  clip-path: polygon(30.2% 0, 100% 0, 69.8% 100%, 0 100%);
+}
+
+.photo {
+  display: block;
   width: 100%;
-  padding: 16px 32px;
-  gap: 8px 24px;
-  background: var(--color-teal);
+  height: 100%;
+  object-fit: cover;
+}
+
+.monthlyLead {
+  padding: calc(23.5 * var(--m)) 0 calc(16 * var(--m)) calc(47 * var(--m));
+  color: var(--navy);
+}
+
+.monthlyKicker {
+  font-size: calc(13 * var(--m));
+  font-weight: 500;
+  line-height: calc(14 * var(--m));
+  letter-spacing: 0.2em;
+}
+
+.monthlyKicker::after {
+  content: "";
+  display: block;
+  width: calc(50 * var(--m));
+  height: max(1px, calc(1.5 * var(--m)));
+  margin-top: calc(12 * var(--m));
+  background: rgb(11 42 74 / 0.55);
 }
 
 .monthlyTitle {
-  margin: 0;
+  margin-top: calc(14 * var(--m)) !important;
   font-family: var(--font-ja);
-  font-size: 22px;
+  font-size: calc(28.3 * var(--m));
   font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
-  color: var(--color-white);
-  text-align: left;
-  justify-content: flex-start;
+  line-height: calc(33 * var(--m));
+  letter-spacing: 0.04em;
+  font-feature-settings: "palt";
+  color: var(--navy);
 }
 
 .monthlyPrice {
-  font-family: var(--font-ja);
-  font-size: 32px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.4;
-  color: var(--color-white);
+  margin-top: calc(4.5 * var(--m)) !important;
+  line-height: calc(46 * var(--m));
+  white-space: nowrap;
+}
+
+.monthlyPrice .amountBefore {
+  position: relative;
+  top: calc(-2 * var(--m));
+  font-size: calc(18.5 * var(--m));
+  color: var(--navy);
+}
+
+.monthlyPrice .amountFigure {
+  margin-left: calc(8 * var(--m));
+  font-size: calc(43 * var(--m));
+  letter-spacing: 0;
+  background: none;
+  color: var(--navy);
+}
+
+.monthlyPrice .amountAfter {
+  margin-left: calc(3 * var(--m));
+  font-size: calc(18 * var(--m));
+  letter-spacing: -0.12em;
+  color: var(--navy);
 }
 
 .monthlyBody {
-  flex-direction: row;
-  align-items: stretch;
-  width: 100%;
-  padding: 24px 32px 28px;
-  gap: 24px 48px;
-}
-
-.monthlyColumn {
-  flex: 3;
-  min-width: 0;
-  align-items: flex-start;
-  justify-content: flex-start;
-  gap: 12px 0;
-}
-
-.extraColumn {
-  flex: 2;
-  padding: 0 0 0 40px;
-  border-left: 1px solid var(--color-gray);
+  padding: calc(11 * var(--m)) calc(23 * var(--m)) calc(18 * var(--m)) 0;
 }
 
 .monthlyLabel {
-  font-family: var(--font-ja);
-  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: calc(19 * var(--m));
+  font-size: calc(20.9 * var(--m));
   font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
-  color: var(--color-dark);
-  text-align: left;
-  justify-content: flex-start;
+  line-height: calc(28 * var(--m));
+  letter-spacing: 0.05em;
+  color: #001120;
 }
 
-.extraIcon {
-  --symbol-fill: 1;
-  --symbol-size: 8px;
-  width: 18px;
-  height: 25.6px;
-  font-size: 8px;
-  color: var(--color-text);
+.monthlyLabel::before {
+  content: "";
+  flex: none;
+  width: calc(7.5 * var(--m));
+  height: calc(23 * var(--m));
+  border-radius: calc(3 * var(--m));
+  translate: 0 calc(1 * var(--m));
+  background: linear-gradient(180deg, #7cc8f3, #1c93d8);
+}
+
+.monthlyChecks {
+  display: grid;
+  grid-template-columns: calc(318 * var(--m)) minmax(0, 1fr);
+  row-gap: calc(7.7 * var(--m));
+  margin: calc(13 * var(--m)) 0 0 calc(9 * var(--m));
+  padding: 0;
+  list-style: none;
+}
+
+.monthlyChecks .check {
+  --size: calc(23 * var(--m));
+  --lh: calc(22 * var(--m));
+
+  font-size: calc(15.3 * var(--m));
 }
 
 .scope {
-  font-family: var(--font-ja);
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--color-text);
-  text-align: left;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--m));
+  margin: calc(15 * var(--m)) 0 0 calc(-32 * var(--m));
+  padding-top: calc(15 * var(--m));
 }
 
-/* ---- Worked example ---- */
+.scope::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: calc(6 * var(--m));
+  left: calc(32 * var(--m));
+  height: max(1px, calc(1.5 * var(--m)));
+  background: var(--line);
+}
+
+.scopeTitle {
+  flex: none;
+  padding: 0 calc(16.5 * var(--m));
+  border-radius: calc(15 * var(--m));
+  background: #d8edfc;
+  font-size: calc(15.3 * var(--m));
+  font-weight: 700;
+  line-height: calc(30 * var(--m));
+  color: #0b5c94;
+}
+
+.scopeText {
+  font-size: calc(13.65 * var(--m));
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------ example */
 
 .example {
-  width: 100%;
-  padding: 24px 32px;
-  gap: 16px 0;
-  border-radius: 16px;
-  background: var(--color-mint-light);
+  display: grid;
+  grid-template-columns: calc(307 * var(--m)) calc(317 * var(--m)) calc(90 * var(--m)) calc(333 * var(--m));
+  align-items: center;
+  box-sizing: border-box;
+  min-height: calc(118 * var(--m));
+  margin-top: calc(27 * var(--m));
+  padding: calc(12 * var(--m)) calc(30 * var(--m)) calc(11 * var(--m)) calc(47 * var(--m));
+  border-radius: calc(18 * var(--m));
+  background: linear-gradient(90deg, #e7f3fc, #ebf5fd);
 }
 
 .exampleTitle {
-  font-family: var(--font-ja);
-  font-size: 18px;
+  position: relative;
+  top: calc(-1.5 * var(--m));
+  font-size: calc(20.5 * var(--m));
   font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
-  color: var(--color-heading);
+  line-height: calc(27.5 * var(--m));
+  color: #001120;
 }
 
-.exampleRow {
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  gap: 12px 24px;
+.exampleTitle::after {
+  content: "";
+  position: absolute;
+  top: calc(50% + calc(1.5 * var(--m)));
+  right: calc(19 * var(--m));
+  height: calc(75 * var(--m));
+  width: max(1px, calc(1.5 * var(--m)));
+  translate: 0 -50%;
+  background: #a3cdeb;
 }
 
 .exampleItem {
-  min-width: 240px;
-  padding: 16px 24px;
-  gap: 2px 0;
-  border-radius: 12px;
-  background: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  border-radius: calc(13 * var(--m));
+  background: #fff;
+  box-shadow: 0 calc(2 * var(--m)) calc(8 * var(--m)) rgb(7 109 161 / 0.05);
 }
 
 .exampleLabel {
-  font-family: var(--font-ja);
-  font-size: 14px;
+  font-size: calc(15.2 * var(--m));
   font-weight: 700;
-  line-height: 1.6;
-  color: var(--color-teal);
+  line-height: calc(20 * var(--m));
+  color: #0b74b5;
 }
 
 .exampleValue {
-  font-family: var(--font-ja);
-  font-size: 28px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.4;
-  color: var(--color-dark);
+  height: calc(39 * var(--m));
+  line-height: calc(38 * var(--m));
+  white-space: nowrap;
+}
+
+.exampleValue .amountFigure {
+  margin-left: 0;
+  font-size: calc(37 * var(--m));
+  letter-spacing: -0.045em;
+  background-image: linear-gradient(105deg, #1683c9, #0b5c94 85%);
+}
+
+.exampleValue .amountAfter {
+  margin-left: calc(3 * var(--m));
+  font-size: calc(18.5 * var(--m));
+}
+
+.exampleMonthly {
+  margin: calc(6 * var(--m)) 0 calc(10 * var(--m)) !important;
+}
+
+.exampleMonthly .amountBefore {
+  margin-right: calc(14 * var(--m));
+  font-size: calc(21 * var(--m));
+}
+
+.exampleMonthly .amountAfter {
+  margin-left: calc(6 * var(--m));
+  font-size: calc(21.5 * var(--m));
 }
 
 .exampleDetail {
-  font-family: var(--font-ja);
-  font-size: 13px;
-  line-height: 1.6;
-  color: var(--color-text);
+  margin-top: calc(1 * var(--m)) !important;
+  font-size: calc(14 * var(--m));
+  line-height: calc(18 * var(--m));
 }
 
 .examplePlus {
-  font-family: var(--font-ja);
-  font-size: 28px;
-  font-weight: 700;
-  color: var(--color-teal);
+  position: relative;
+  justify-self: center;
+  width: calc(40 * var(--m));
+  height: calc(40 * var(--m));
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a6dbf9, #6cbff0);
 }
 
+.examplePlus::before,
+.examplePlus::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: calc(17 * var(--m));
+  height: calc(2.6 * var(--m));
+  margin: auto;
+  border-radius: calc(2 * var(--m));
+  background: var(--navy);
+}
+
+.examplePlus::after {
+  rotate: 90deg;
+}
+
+/* ------------------------------------------------------------ notes, actions */
+
 .notes {
-  align-items: flex-start;
-  width: 100%;
-  gap: 2px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 calc(16 * var(--m));
+  margin: calc(25 * var(--m)) 0 0;
+  padding: 0;
+  list-style: none;
 }
 
 .note {
-  margin: 0;
-  font-family: var(--font-ja);
-  font-size: 13px;
-  line-height: 1.6;
-  color: var(--color-text);
-  text-align: left;
+  font-size: calc(14.1 * var(--m));
+  line-height: calc(20 * var(--m));
+  color: #1c262d;
 }
 
-@media (max-width: 1140px) {
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: calc(28 * var(--m));
+  margin-top: calc(51 * var(--m));
+}
+
+.button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  /* The words stand a little left of the centre, clear of the arrow. */
+  padding-right: calc(7 * var(--m));
+  width: calc(425 * var(--m));
+  height: calc(65 * var(--m));
+  border-radius: calc(33 * var(--m));
+  font-size: calc(21.4 * var(--m));
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition:
+    translate 0.3s var(--ease-standard),
+    box-shadow 0.3s var(--ease-standard);
+}
+
+.buttonSolid {
+  background: linear-gradient(165deg, #b4e0fa, #87ccf4 50%, #5cb7ec);
+  box-shadow: 0 calc(7 * var(--m)) calc(16 * var(--m)) calc(-3 * var(--m)) rgb(7 103 152 / 0.32);
+  color: var(--navy);
+}
+
+.buttonLine {
+  border: max(1.5px, calc(2 * var(--m))) solid transparent;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(120deg, #87ccf4, #2a9fe0) border-box;
+  box-shadow: 0 calc(7 * var(--m)) calc(16 * var(--m)) calc(-5 * var(--m)) rgb(7 103 152 / 0.2);
+  letter-spacing: -0.02em;
+  padding-right: calc(17 * var(--m));
+  color: var(--blue);
+}
+
+.buttonLine .arrow {
+  right: calc(28 * var(--m));
+}
+
+.buttonText {
+  background: linear-gradient(100deg, #1683c9, #0b5c94);
+  background-clip: text;
+  color: transparent;
+}
+
+.arrow {
+  position: absolute;
+  top: 0;
+  right: calc(32 * var(--m));
+  bottom: 0;
+  width: calc(20 * var(--m));
+  height: calc(18 * var(--m));
+  margin-block: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.buttonLine .arrow {
+  stroke: #2a9fe0;
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .button:hover {
+    translate: 0 -2px;
+    box-shadow: 0 calc(11 * var(--m)) calc(22 * var(--m)) calc(-4 * var(--m)) rgb(7 103 152 / 0.38);
+  }
+}
+
+/* ------------------------------------------------------------ smaller screens */
+
+@media (max-width: 1099px) {
+  .section {
+    --m: 1px;
+  }
+
   .inner {
-    padding: 160px 40px 0;
-  }
-}
-
-@media (max-width: 900px) {
-  .inner {
-    padding: 96px 24px 0;
+    max-width: 944px;
   }
 
-  .list {
-    gap: 0 8px;
+  .plans {
+    column-gap: 14px;
   }
 
-  .card {
-    gap: 0 40px;
+  .plan {
+    --inset: 22px;
   }
 
-  .head {
-    padding: 16px 8px;
-    gap: 0 40px;
+  .planHead,
+  .planBest .planHead {
+    padding-right: 18px;
   }
 
-  .bodyWrap {
-    gap: 0 40px;
+  .planHead::after {
+    right: 18px;
   }
 
-  .body {
-    padding: 8px 8px 24px;
-    gap: 0 40px;
+  .planName {
+    font-size: 29px;
   }
 
-  .priceBox {
-    gap: 32px 0;
+  .planIcon,
+  .planBest .planIcon {
+    right: 16px;
+    width: 46px;
+    height: 46px;
   }
 
-  .price {
-    font-size: 32px;
+  .planIcon svg {
+    width: 28px;
+    height: 28px;
   }
 
-  .priceNote {
-    justify-content: center;
-    text-align: center;
-    font-size: 14px;
-    color: var(--color-text);
+  .planAudience {
+    font-size: 13.5px;
   }
 
-  .items {
-    width: 100%;
-    gap: 8px 40px;
+  .planBody,
+  .planBest .planBody {
+    padding-right: 16px;
   }
 
-  .item {
-    gap: 0 4px;
-  }
-}
-
-@media (max-width: 900px) {
-  .monthlyHead {
-    padding: 14px 20px;
-  }
-
-  .monthlyTitle {
-    font-size: 18px;
-  }
-
-  .monthlyPrice {
+  .plan .amountPlate {
+    margin-right: 0;
+    padding-inline: 18px;
     font-size: 26px;
   }
 
-  .monthlyBody {
-    flex-direction: column;
-    padding: 20px 20px 24px;
+  .plan:not(:first-child) .check {
+    font-size: 15.5px;
   }
 
-  .extraColumn {
-    padding: 20px 0 0;
-    border-top: 1px solid var(--color-gray);
-    border-left: 0;
-  }
-
-  .example {
-    padding: 20px;
-  }
-}
-
-@media (max-width: 540px) {
-  .section {
-    gap: 56px 0;
-  }
-
-  .intro {
-    text-align: left;
-  }
-
-  .monthlyHead {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .exampleTitle {
+  .plan:not(:first-child) .checkKey {
     font-size: 16px;
   }
 
-  .exampleRow {
-    flex-direction: column;
+  .check {
+    column-gap: 10px;
+  }
+
+  /* The monthly fee: the blue field and the photograph on top, the list below. */
+  .monthly {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .monthly::before {
+    width: 64%;
+    height: 218px;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 65px) 100%, 0 100%);
+  }
+
+  .monthlyPhoto {
+    right: 0;
+    bottom: auto;
+    left: calc(64% - 66px);
+    width: auto;
+    height: 218px;
+    clip-path: polygon(65px 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .monthlyLead {
+    box-sizing: border-box;
+    height: 218px;
+    padding-left: 32px;
+  }
+
+  .monthlyBody {
+    padding: 26px 32px 28px;
+  }
+
+  .scope {
+    margin-left: 0;
+  }
+
+  .scope::before {
+    right: 0;
+    left: 0;
+  }
+
+  .scopeText {
+    font-size: 14px;
+    white-space: normal;
+  }
+
+  .monthlyChecks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+    margin-left: 0;
+  }
+
+  .example {
+    grid-template-columns: minmax(0, 1fr) 72px minmax(0, 1fr);
+    row-gap: 18px;
+    padding: 24px;
+  }
+
+  .exampleTitle {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+
+  .exampleTitle::after {
+    content: none;
+  }
+
+  .exampleTitle .line {
+    display: inline;
   }
 
   .exampleItem {
-    width: 100%;
-    min-width: 0;
+    padding: 14px 8px;
   }
 
-  .exampleValue {
-    font-size: 24px;
+  .exampleMonthly {
+    margin: 1px 0 0 !important;
   }
 
-  .list {
+  .button {
+    flex: 0 1 425px;
+  }
+}
+
+/* One plan per row. */
+@media (max-width: 859px) {
+  .inner {
+    max-width: 600px;
+  }
+
+  .plans {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 22px;
+    margin-top: 40px;
+  }
+
+  .plan {
+    --inset: 28px;
+
+    min-height: 0;
+  }
+
+  /* Room for the badge, which stands above the card. */
+  .planBest {
+    margin: 26px 0 0;
+  }
+
+  .planName {
+    font-size: 32px;
+  }
+
+  .planIcon,
+  .planBest .planIcon {
+    right: 20px;
+    width: 54px;
+    height: 54px;
+  }
+
+  .planIcon svg {
+    width: 33px;
+    height: 33px;
+  }
+
+  .planBody,
+  .planBest .planBody {
+    padding-right: 24px;
+  }
+
+  .notes {
+    justify-content: flex-start;
+    row-gap: 4px;
+  }
+
+  .actions {
     flex-direction: column;
-    gap: 32px 8px;
+    align-items: center;
+    gap: 16px;
+    margin-top: 32px;
   }
 
-  .card {
+  .button {
     flex: none;
-    width: 100%;
-    min-width: 0;
+    width: min(100%, 425px);
+    height: 62px;
+  }
+}
+
+@media (max-width: 620px) {
+
+  .plan {
+    --inset: 22px;
   }
 
-  .items {
-    width: auto;
+  .planAudience {
+    padding-right: 52px;
+  }
+
+  .plan:not(:first-child) .check {
+    font-size: 15.5px;
+  }
+
+  .monthlyLead {
+    padding-left: 22px;
+  }
+
+  .monthly::before {
+    width: 84%;
+  }
+
+  .monthlyPhoto {
+    left: calc(84% - 66px);
+  }
+
+  .monthlyBody {
+    padding: 22px 22px 24px;
+  }
+
+  .monthlyLabel {
+    gap: 12px;
+    font-size: min(19px, (100cqi - 104px) / 13.7);
+  }
+
+  .monthlyChecks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .scope {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .example {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 12px;
+    padding: 20px;
+  }
+
+  .exampleTitle {
+    font-size: min(19px, (100cqi - 84px) / 17);
+  }
+
+  .examplePlus {
+    width: 34px;
+    height: 34px;
+  }
+
+  .button {
+    font-size: 18px;
+  }
+
+  .arrow {
+    right: 22px;
+  }
+}
+
+@media (max-width: 379px) {
+  .monthlyPrice .amountFigure {
+    font-size: 38px;
+  }
+
+  .monthlyLead {
+    padding-left: 18px;
+  }
+
+  .monthly::before {
+    width: 94%;
+  }
+
+  .monthlyPhoto {
+    left: calc(94% - 66px);
+  }
+
+  .button {
+    padding-right: 30px;
+    font-size: 16px;
+  }
+
+  .arrow,
+  .buttonLine .arrow {
+    right: 18px;
+    width: 18px;
+  }
+}
+
+/* The title is close to the ribbons here: fainter, so it stays clear. */
+@media (max-width: 767px) {
+  .ribbonLeft,
+  .ribbonRight {
+    opacity: 0.45;
+  }
+}
+
+/* Forced colours: plain text colours, and outlines in place of the fills. */
+@media (forced-colors: active) {
+  .amountWords,
+  .amountFigure,
+  .buttonText {
+    background: none;
+    color: inherit;
+  }
+
+  .backdrop,
+  .cardWave,
+  .headWave {
+    display: none;
+  }
+
+  .plan,
+  .monthly,
+  .example,
+  .exampleItem,
+  .amountPlate {
+    outline: 1px solid CanvasText;
+  }
+
+  /* Above the backing that the system draws behind the large figure. */
+  .exampleLabel {
+    position: relative;
+    z-index: 1;
+  }
+
+  .checkTick {
+    stroke: CanvasText;
+  }
+
+  .examplePlus::before,
+  .examplePlus::after {
+    background: CanvasText;
+  }
+
+  .button {
+    border: 2px solid LinkText;
+  }
+}
+
+/*
+ * Motion (src/app/motion.css): the outer plans come up first and the
+ * recommended one last, with a single gleam across its badge; then the
+ * monthly fee, and the sum of the example: one part, the plus, the other.
+ */
+.plan {
+  --step: 160ms;
+}
+
+.monthlyChecks .check {
+  --d: 350ms;
+  --step: 60ms;
+  --move: 12px;
+}
+
+.exampleItem {
+  --d: 250ms;
+}
+
+.examplePlus {
+  --d: 550ms;
+}
+
+.examplePlus ~ .exampleItem {
+  --d: 450ms;
+}
+
+.arrow {
+  transition: translate 0.45s var(--ease-out);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .button:hover .arrow {
+    translate: 5px 0;
+  }
+}
+
+@keyframes gleam {
+  from {
+    background-position: 160% 0;
+  }
+
+  to {
+    background-position: -80% 0;
+  }
+}
+
+@media screen and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .badge::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1; /* behind the crown and the words */
+    border-radius: inherit;
+    background: linear-gradient(105deg, transparent 40%, rgb(255 255 255 / 0.85) 50%, transparent 60%) -80% 0 / 220% 100% no-repeat;
+    animation: gleam 1.3s ease-in-out 1.2s backwards;
+    pointer-events: none;
+  }
+
+  .plan:global(.appear) .badge::after {
+    animation: none;
   }
 }

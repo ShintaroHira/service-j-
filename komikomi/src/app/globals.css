@@ -23,29 +23,46 @@
 :root {
   --color-text: #555555;
   --color-heading: rgb(51, 51, 51);
-  --color-dark: #075756;
-  --color-teal: #008086;
-  --color-teal-bright: #00989e;
-  --color-teal-tint: #01989f34;
-  --color-teal-tint-strong: #01989f66;
-  --color-check: #068388;
-  --color-yellow: #fdee31;
-  --color-mint: #bcedd8;
-  --color-mint-light: #f0fff8;
-  --color-gray: #e1e1e1;
-  --color-muted: #888888;
-  --color-placeholder: #cccccc;
-  --color-link: #0139f2;
+
+  /*
+   * The site's light blue palette. Light blue surfaces carry navy text (at
+   * least 7 : 1); white text is not readable on them.
+   */
+  --color-navy: #0b2a4a; /* headings, text on light blue */
+  --color-blue: #0b74b5; /* links, icons and small accents on white (5 : 1) */
+  --color-blue-deep: #09629a; /* small blue text on light blue */
+  --color-sky: #1c93d8; /* large accents and lines on white (3.4 : 1) */
+  --color-sky-fill: #6cbff0; /* main buttons and badges */
+  --color-sky-soft: #b4e0fa; /* second buttons, bands, borders */
+  --color-sky-pale: #dff1fd;
+  --footer-end: #d3ebfb; /* the footer's lower end */
+  --color-sky-mist: #f0f8fe; /* panels and table heads */
+  --color-sky-tint: #1c93d834;
+  --color-sky-tint-strong: #1c93d866;
+  --color-line: #cfe4f2;
+
+  /* The main visual (the hero and the header over it) keeps its own colours. */
+  --hero-dark: #075756;
+  --hero-mint: #bcedd8;
+
   --color-white: #ffffff;
 
-  --shadow-button: 1px 1px 3px 0 rgba(0, 0, 0, 0.2);
-  --shadow-button-nav: 1px 1px 4px 0 rgba(0, 0, 0, 0.2);
-  --shadow-button-footer: 1px 1px 4px 0 rgba(0, 0, 0, 0.1);
-  --shadow-text: 1px 1px 0 rgba(0, 0, 0, 0.2);
+  /*
+   * The home page's layout (src/components/ui/SectionFrame.module.css). One
+   * centred column for every section: --inner is resolved where it is used,
+   * from the width of the section (its query container).
+   */
+  --wrap: 1160px;
+  --gutter: clamp(20px, 4.4vw, 64px);
+  --inner: min(var(--wrap), 100cqi - 2 * var(--gutter));
+  --section-pad: clamp(60px, 8.5vw, 120px);
+  --sheet-inset: clamp(8px, 2.6vw, 40px);
+  --sheet-corner: clamp(36px, 6vw, 88px);
 
   --ease-standard: cubic-bezier(0.4, 0.4, 0, 1);
 
   --font-ja: var(--font-noto-sans-jp), sans-serif;
+  --font-ja-serif: var(--font-noto-serif-jp), serif;
   --font-wordmark: var(--font-raleway), sans-serif;
   --font-label: var(--font-josefin-sans), sans-serif;
 }
@@ -353,94 +370,25 @@
     }
   }
 
-  /* ---- Icons ------------------------------------------------------------ */
-
-  .material-symbols-outlined,
-  .material-symbols-rounded {
-    font-weight: normal;
-    font-style: normal;
-    font-size: 24px;
-    line-height: 1;
-    letter-spacing: normal;
-    text-transform: none;
-    white-space: nowrap;
-    overflow-wrap: normal;
-    direction: ltr;
-    font-feature-settings: "liga";
-    -webkit-font-smoothing: antialiased;
-    font-variation-settings:
-      "FILL" var(--symbol-fill, 0),
-      "wght" var(--symbol-weight, 400);
-  }
-
-  .material-symbols-outlined {
-    font-family: var(--font-symbols-outlined);
-  }
-
-  .material-symbols-rounded {
-    font-family: var(--font-symbols-rounded);
-  }
-
-  .icon.material-symbols-outlined,
-  .icon.material-symbols-rounded {
-    font-size: var(--symbol-size, 24px);
-  }
-
-  .material-icons {
-    display: flex;
-    font-family: var(--font-material-icons);
-    font-size: 24px;
-    font-style: normal;
-    font-weight: 400;
-    letter-spacing: normal;
-    line-height: 1;
-    text-transform: none;
-    white-space: nowrap;
-    overflow-wrap: normal;
-    direction: ltr;
-    text-rendering: optimizeLegibility;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  .fa-solid {
-    -moz-osx-font-smoothing: grayscale;
-    -webkit-font-smoothing: antialiased;
-    font-style: normal;
-    font-variant: normal;
-    line-height: 1;
-    text-rendering: auto;
-    font-family: var(--font-fa-solid);
-    font-weight: 900;
-  }
-
-  .fa-circle::before {
-    content: "\f111";
-  }
-
-  .fa-question::before {
-    content: "\3f";
-  }
-
-  /* Disclosure (FAQ): no height animation when the user prefers less motion. */
-  @media (prefers-reduced-motion: reduce) {
-    .toggle,
-    .toggle * {
-      transition-duration: 0.01ms !important;
-      transition-delay: 0s !important;
-    }
-  }
-
-  /* Japanese line breaking on phones: wrap at phrase boundaries. */
-  @media (max-width: 540px) {
-    p,
-    h1,
-    h2,
-    h3,
-    h4,
-    li {
-      word-break: auto-phrase !important;
-      text-wrap: pretty;
-    }
+  /*
+   * Japanese line breaking: wrap at phrase boundaries, and avoid a last line
+   * of one or two characters. The original applied this on phones only; it is
+   * now used at every width (and in the brochure), so that short copy in
+   * narrow cards wraps between phrases, not inside a word (「レスポ／ンシブ」).
+   */
+  p,
+  h1,
+  h2,
+  h3,
+  h4,
+  li,
+  dt,
+  dd,
+  th,
+  td,
+  blockquote {
+    word-break: auto-phrase !important;
+    text-wrap: pretty;
   }
 }
 
@@ -482,44 +430,6 @@
     line-height: 1.6;
   }
 
-  .t-button {
-    font-family: var(--font-ja);
-    font-size: 18px;
-    font-weight: 600;
-    line-height: 1.4;
-  }
-
-  .t-nav {
-    font-family: var(--font-ja);
-    font-size: 15px;
-    font-weight: 700;
-    letter-spacing: normal;
-    line-height: 1.6;
-  }
-
-  .t-number {
-    font-family: var(--font-ja);
-    font-size: 20px;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    line-height: 1.4;
-  }
-
-  .t-section-label {
-    font-family: var(--font-label);
-    font-size: 80px;
-    font-weight: 700;
-    line-height: 1;
-  }
-
-  .t-error-code {
-    font-family: var(--font-ja);
-    font-size: 72px;
-    font-weight: 800;
-    letter-spacing: 0.02em;
-    line-height: 1;
-  }
-
   @media (max-width: 1140px) {
     .t-heading {
       font-size: 20px;
@@ -532,33 +442,26 @@
       font-size: 14px;
     }
 
-    .t-subheading,
-    .t-button {
+    .t-subheading {
       font-size: 16px;
-    }
-
-    .t-section-label {
-      font-size: 72px;
-    }
-  }
-
-  @media (max-width: 540px) {
-    .t-section-label {
-      font-size: 40px;
-    }
-
-    .t-error-code {
-      font-size: 64px;
     }
   }
 }
 
-/*
- * Scroll-in ("appear") animation. Elements render in their `.appear` start
- * state (defined per component) and transition to their resting state when
- * they enter the viewport — see src/lib/appear.ts.
- * Without JavaScript they are shown immediately (see the root layout).
- */
+/* The logo (components/ui/Logo.tsx): its height is set where it is used. */
+.site-logo {
+  display: block;
+  flex: none;
+  width: auto;
+  max-width: none;
+}
+
+/* On a dark high-contrast background the blue would be hard to see: white. */
+@media (forced-colors: active) and (prefers-color-scheme: dark) {
+  .site-logo {
+    filter: brightness(0) invert(1);
+  }
+}
 
 /* Text for screen readers only. */
 .sr-only {
@@ -571,29 +474,4 @@
   clip-path: inset(50%) !important;
   white-space: nowrap !important;
   border: 0 !important;
-}
-
-/*
- * A fact the client still has to supply (see src/content/markers.ts). Kept
- * deliberately loud so that nothing goes live unfilled; `npm run
- * check:content` lists them all.
- */
-mark.tbd {
-  display: inline;
-  padding: 0.1em 0.35em;
-  margin: 0 0.1em;
-  border: 1px dashed #c45f00;
-  border-radius: 4px;
-  background: #ffe7c7;
-  color: #6b3300;
-  font-weight: 700;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-
-@media print {
-  mark.tbd {
-    print-color-adjust: exact;
-    -webkit-print-color-adjust: exact;
-  }
 }

@@ -1,157 +1,162 @@
+/*
+ * A floating bar: 64px tall, 10px from the top (6px and 52px on phones), so
+ * its lower edge is at 74px (58px). Its content stands on the hero's grid:
+ * 1200px wide at most, 40px from the sides (20px up to 1140px).
+ */
 .header {
   position: fixed;
-  top: 0;
+  top: 10px;
   right: 0;
-  bottom: auto;
   left: 0;
   z-index: 2;
-  flex-direction: row;
-  justify-content: center;
-  width: 100%;
-  height: auto;
-  border: 1px solid var(--color-gray);
-  background: var(--color-white);
+  /* Clicks beside the bar reach the page. */
+  pointer-events: none;
 }
 
-.inner {
-  flex-direction: row;
-  justify-content: space-between;
-  width: 1280px;
-  height: 72px;
-  padding: 0 40px;
+.bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  box-sizing: border-box;
+  width: min(1248px, 100% - 32px);
+  height: 64px;
+  margin-inline: auto;
+  padding: 0 24px;
+  border-radius: 999px;
+  pointer-events: auto;
+}
+
+/* The glass, on its own layer: it fades in and out over the video. */
+.bar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: rgb(255 255 255 / 0.86);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.9),
+    0 0 0 1px rgb(20 90 140 / 0.07),
+    0 14px 34px -16px rgb(20 90 140 / 0.36);
+  -webkit-backdrop-filter: blur(16px) saturate(1.5);
+  backdrop-filter: blur(16px) saturate(1.5);
+  transition: opacity 0.5s var(--ease-out);
 }
 
 .logo {
-  justify-content: center;
+  display: block;
+  flex: none;
+  margin-right: auto;
+  border-radius: 8px;
 }
 
-.wordmark {
-  font-family: var(--font-wordmark);
-  font-size: 36px;
-  font-weight: 800;
-  letter-spacing: normal;
-  line-height: 1;
-  color: var(--color-dark);
-  text-align: left;
-  justify-content: flex-start;
-}
-
-.nav {
-  flex-direction: row;
-  justify-content: space-between;
-  height: 100%;
-  gap: 0 32px;
+.logoImage {
+  height: 50px;
+  transition: filter 0.5s var(--ease-out);
 }
 
 .navList {
-  flex-direction: row;
-  height: 100%;
-  gap: 0 32px;
-}
-
-.navItem {
-  justify-content: center;
-  height: 100%;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .navLink {
-  color: var(--color-text);
-  text-align: left;
-  justify-content: flex-start;
+  position: relative;
+  display: block;
+  padding: 12px 0;
+  font-family: var(--font-ja);
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  color: var(--color-navy);
+  transition: color 0.4s var(--ease-out);
 }
 
-.navBar {
-  width: 100%;
-  height: 3px;
-  border-radius: 80px;
-  background: var(--color-teal);
+/* The line grows from the left and leaves to the right. */
+.navLink::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 7px;
+  left: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #3ba7e6, #a8dcfa);
   scale: 0 1;
+  transform-origin: right;
+  transition: scale 0.5s var(--ease-out);
 }
 
-.navItem:hover {
-  opacity: 1;
+.navLink[aria-current] {
+  color: var(--color-blue);
 }
 
-.navItem:hover .navLink {
-  color: var(--color-teal);
-  translate: 0 3px;
-}
-
-.navItem:hover .navBar {
+.navLink[aria-current]::after {
   scale: 1 1;
+  transform-origin: left;
+}
+
+@media (hover: hover) {
+  .navLink:hover {
+    color: var(--color-blue);
+  }
+
+  .navLink:hover::after {
+    scale: 1 1;
+    transform-origin: left;
+  }
+}
+
+.logo:focus-visible,
+.navLink:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
 }
 
 .buttons {
-  flex-direction: row;
-  justify-content: space-between;
-  gap: 0 16px;
-}
-
-.button {
-  justify-content: center;
-  width: auto;
-  min-width: 0;
-  height: 56px;
-  border-radius: 16px;
-  box-shadow: var(--shadow-button-nav);
-}
-
-.button:hover {
-  box-shadow: 0 0 0 0 transparent;
-  translate: 0 3px;
-}
-
-.download {
-  padding: 14px 22px;
-  background: var(--color-yellow);
-}
-
-.contact {
-  padding: 14px 24px;
-  background: var(--color-teal);
-}
-
-.downloadLabel,
-.contactLabel {
-  text-align: left;
-  justify-content: flex-start;
-}
-
-.downloadLabel {
-  color: var(--color-dark);
-}
-
-.contactLabel {
-  color: var(--color-white);
+  display: flex;
+  gap: 10px;
 }
 
 @media (max-width: 1140px) {
-  .inner {
-    padding: 0 20px;
-  }
-
-  .nav {
-    gap: 0 16px;
+  .bar {
+    gap: 20px;
+    width: calc(100% - 16px);
+    padding: 0 12px;
   }
 
   .navList {
-    gap: 0 24px;
+    gap: 20px;
   }
 
-  .download,
-  .contact {
-    padding: 14px 16px;
+  .buttons {
+    gap: 8px;
+  }
+
+  .buttons a {
+    padding-inline: 16px;
   }
 }
 
 /* The longer link labels no longer fit with the buttons: one link goes. */
-@media (max-width: 1023px) {
-  .wordmark {
-    font-size: 32px;
+@media (max-width: 1060px) {
+  .logoImage {
+    height: 42px;
   }
 
   .navList {
-    gap: 0 20px;
+    gap: 16px;
+  }
+
+  .navLink {
+    font-size: 14px;
+    letter-spacing: 0.02em;
   }
 
   .optional {
@@ -161,19 +166,131 @@
 
 @media (max-width: 900px) {
   .header {
-    height: 56px;
+    top: 6px;
   }
 
-  .inner {
-    height: 55px;
-    padding: 0 0 0 20px;
+  .bar {
+    width: calc(100% - 12px);
+    height: 52px;
+    padding: 0 4px 0 14px;
   }
 
-  .wordmark {
-    font-size: 30px;
-  }
-
-  .nav {
+  .nav,
+  .buttons {
     display: none;
+  }
+}
+
+/*
+ * ---- Over the home page's video ----
+ * While the hero is behind the header (HeaderOverHero.tsx marks it with
+ * data-header-overlay), the glass is gone and a shade from the top of the
+ * window keeps the white logo and links readable over the film's bright
+ * ceiling. Once the next section is behind the header, the glass returns.
+ */
+.header::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: 0;
+  left: 0;
+  z-index: -2;
+  height: 160px;
+  background: linear-gradient(
+    to bottom,
+    rgb(14 19 22 / 0.62) 0%,
+    rgb(14 19 22 / 0.4) 40%,
+    rgb(14 19 22 / 0.14) 72%,
+    rgb(14 19 22 / 0) 100%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s var(--ease-out);
+}
+
+:global(html:has([data-header-overlay])) .header::before {
+  opacity: 1;
+}
+
+:global(html:has([data-header-overlay])) .bar::before {
+  opacity: 0;
+}
+
+/* The logo in white: its dark blue would sink into the film. */
+:global(html:has([data-header-overlay])) .logoImage {
+  filter: brightness(0) invert(1);
+}
+
+:global(html:has([data-header-overlay])) .navLink {
+  color: var(--color-white);
+}
+
+:global(html:has([data-header-overlay])) .navLink::after {
+  background: var(--hero-mint);
+}
+
+/* The buttons take the hero's own pair: white, and glass. */
+:global(html:has([data-header-overlay])) .download {
+  background: var(--color-white);
+  box-shadow: 0 10px 24px -12px rgb(0 0 0 / 0.55);
+  color: var(--hero-dark);
+}
+
+:global(html:has([data-header-overlay])) .contact {
+  background: rgb(14 19 22 / 0.3);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.72);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: var(--color-white);
+}
+
+:global(html:has([data-header-overlay])) .contact:hover {
+  background: rgb(14 19 22 / 0.5);
+  box-shadow: inset 0 0 0 1px var(--color-white);
+}
+
+@media (max-width: 900px) {
+  .header::before {
+    top: -6px;
+    height: 112px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar::before,
+  .header::before,
+  .logoImage,
+  .navLink,
+  .navLink::after {
+    transition: none;
+  }
+}
+
+@media print {
+  .header {
+    display: none;
+  }
+}
+
+/* High contrast: the system colours, on a solid bar. */
+@media (forced-colors: active) {
+  .bar {
+    border: 1px solid CanvasText;
+    background: Canvas;
+  }
+
+  .bar::before,
+  .header::before {
+    display: none;
+  }
+
+  .navLink::after {
+    background: Highlight;
+  }
+}
+
+@media (forced-colors: active) and (prefers-color-scheme: light) {
+  :global(html:has([data-header-overlay])) .logoImage {
+    filter: none;
   }
 }

@@ -1,141 +1,352 @@
+/*
+ * SUPPORT section (redesign, December 2026).
+ *
+ * Sizes are the design's px times --c, the card's scale. From 1280px up the
+ * three cards fill the page's column (--inner); smaller screens set --c.
+ *
+ * Pictures (scripts/build-support-art.mjs): each card's picture, which fades
+ * out towards the card's text.
+ */
 .section {
-  width: 100%;
-  justify-content: flex-start;
+  /* Palette of this section, taken from the design. */
+  --navy: var(--color-navy);
+  --ink: #1f2a32;
+  --blue: #0b74b5;
+  /* One px of the design's three cards (1484px wide), in the page's column. */
+  --c: calc(var(--inner) / 1484);
+
+  /*
+   * Exact (unhinted) glyph widths: Chrome on Linux otherwise rounds each
+   * character to whole pixels, so a scaled line could outgrow its place.
+   */
+  text-rendering: geometricPrecision;
+}
+
+/* The ribbons, in the sheet's two square corners. */
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.backdrop svg {
+  position: absolute;
+  width: clamp(240px, 44cqi, 700px);
+  height: auto;
+}
+
+.ribbonsTop {
+  top: -1px;
+  right: -1px;
+}
+
+.ribbonsBottom {
+  bottom: -1px;
+  left: -1px;
+  rotate: 180deg;
 }
 
 .inner {
-  width: 1100px;
-  padding: 160px 80px 0;
-  gap: 40px 0;
-  justify-content: flex-start;
-  background: transparent;
+  box-sizing: border-box;
+  width: var(--inner);
+  margin-inline: auto;
 }
+
+/* -------------------------------------------------------------- cards */
 
 .list {
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-content: stretch;
-  align-items: stretch;
+  display: grid;
+  grid-template-columns: repeat(3, calc(476 * var(--c)));
+  gap: calc(28 * var(--c));
   justify-content: center;
-  gap: 32px 32px;
-}
-
-.list:global(.appear) {
-  opacity: 0;
-  translate: -50px 0;
-  transition-duration: 700ms;
-  transition-timing-function: ease-in-out;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .card {
-  justify-content: flex-start;
-  width: 270px;
-  padding: 0 24px 24px;
-  gap: 16px 56px;
-  margin: 0;
-  border-radius: 16px;
-  background: var(--color-mint);
+  position: relative;
+  box-sizing: border-box;
+  min-height: calc(314 * var(--c));
+  padding: 0 calc(12 * var(--c)) calc(28 * var(--c)) calc(42 * var(--c));
+  border: calc(5 * var(--c)) solid #fff;
+  border-radius: calc(22 * var(--c));
+  background: #fdfdfe;
+  /* The outer shadow matches the design's (measured as in scripts/build-support-art.mjs). */
+  box-shadow:
+    0 0 0 1px rgb(150 195 235 / 0.35),
+    0 calc(12.4 * var(--c)) calc(27.9 * var(--c)) calc(-7.2 * var(--c)) rgb(38 144 206 / 0.25),
+    inset 0 0 calc(22 * var(--c)) rgb(181 214 238 / 0.3);
 }
 
-.top {
-  justify-content: flex-start;
-  width: 100%;
-  margin: 0;
-  gap: 0 56px;
+/* The picture, clipped to the inside of the white rim. */
+.media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: calc(17 * var(--c));
+  pointer-events: none;
 }
 
-.numberRow {
-  flex-direction: row;
-  align-items: flex-start;
-  justify-content: flex-start;
-  width: 100%;
-  gap: 0 56px;
+.art {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: auto;
+  height: 100%;
 }
 
-.numberTag {
-  justify-content: flex-start;
-  width: 56px;
-  padding: 8px;
-  border-radius: 0 0 8px 8px;
-  background: var(--color-teal);
+/* The number, on a blue corner over the rim. */
+.tab {
+  position: absolute;
+  top: calc(-5 * var(--c));
+  left: calc(-5 * var(--c));
+  width: calc(104 * var(--c));
+  height: calc(87 * var(--c));
+  border-top-left-radius: calc(22 * var(--c));
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+  background: linear-gradient(180deg, #a6dbf9 0%, #87ccf4 45%, #6cbff0 100%);
 }
 
 .number {
-  color: var(--color-white);
-  text-align: left;
-  justify-content: flex-start;
+  position: absolute;
+  top: calc(11.5 * var(--c));
+  left: calc(21 * var(--c));
+  font-family: var(--font-ja);
+  font-size: calc(28 * var(--c));
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: var(--navy);
 }
 
 .iconCircle {
-  justify-content: center;
-  width: 117px;
-  height: 117px;
-  border-radius: 800px;
-  background: var(--color-white);
+  position: absolute;
+  top: calc(48 * var(--c));
+  left: calc(34 * var(--c));
+  display: grid;
+  place-items: center;
+  width: calc(70 * var(--c));
+  height: calc(70 * var(--c));
+  border-radius: 50%;
+  background: linear-gradient(150deg, #f3f9fe 0%, #e3f0fb 55%, #d2e7f8 100%);
+  box-shadow:
+    0 calc(4 * var(--c)) calc(10 * var(--c)) rgb(43 145 205 / 0.16),
+    inset 0 calc(1 * var(--c)) calc(2 * var(--c)) rgb(255 255 255 / 0.9);
 }
 
 .icon {
-  width: 64px;
+  width: calc(48 * var(--c));
+  height: calc(48 * var(--c));
 }
 
-.body {
-  justify-content: flex-start;
-  width: 100%;
-  gap: 8px 56px;
+/* The title, centred beside the icon, with its light blue rule. */
+.cardHead {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: calc(140 * var(--c));
+  margin-left: calc(80 * var(--c));
 }
 
-.title,
-.description {
-  color: var(--color-text);
-  text-align: left;
-  justify-content: flex-start;
+.cardTitle {
+  position: relative;
+  margin: 0;
+  font-family: var(--font-ja);
+  font-size: calc(26.5 * var(--c));
+  font-weight: 900;
+  line-height: calc(34.5 * var(--c));
+  white-space: nowrap;
+  word-break: keep-all;
+  color: var(--navy);
 }
 
-@media (max-width: 1140px) {
-  .inner {
-    padding: 160px 40px 0;
+.cardTitleLine {
+  display: block;
+}
+
+/* 「・」 at half width, as designed. */
+.halfWidth {
+  font-feature-settings: "halt";
+}
+
+.cardTitle::after {
+  content: "";
+  position: absolute;
+  top: calc(100% + 12 * var(--c));
+  left: 0;
+  width: calc(51 * var(--c));
+  height: calc(4.5 * var(--c));
+  border-radius: calc(2.25 * var(--c));
+  background: linear-gradient(90deg, #87ccf4, #4fb0ea);
+}
+
+.cardBody {
+  position: relative;
+  margin: calc(-1.5 * var(--c)) 0 0;
+  font-family: var(--font-ja);
+  font-size: calc(18.5 * var(--c));
+  font-weight: 550;
+  line-height: calc(27.5 * var(--c));
+  letter-spacing: 0.06em;
+  text-spacing-trim: trim-start;
+  color: var(--ink);
+}
+
+.bodyLine {
+  display: block;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------- smaller screens */
+
+/*
+ * Below 1280px (where the design's card text would fall under 15px) the
+ * cards stand in two columns, then one.
+ */
+@media (max-width: 1279px) {
+  .list {
+    margin-top: 36px;
   }
 }
 
-@media (max-width: 900px) {
-  .inner {
-    padding: 96px 24px 0;
+/* Two columns of the design's card, scaled to fit. */
+@media (min-width: 860px) and (max-width: 1279px) {
+  .section {
+    --c: min(1px, var(--inner) / 980);
   }
 
   .list {
-    gap: 24px 24px;
-  }
-
-  .card {
-    width: 265px;
-    min-height: 300px;
-    gap: 16px 40px;
-  }
-
-  .numberRow {
-    flex-direction: column;
-    gap: 32px 40px;
+    grid-template-columns: repeat(2, calc(476 * var(--c)));
   }
 }
 
-@media (max-width: 540px) {
+/* One column of the design's card (at its own size, wider when there is room). */
+@media (max-width: 859px) {
+  .section {
+    --c: 1px;
+  }
+
   .list {
-    width: 400px;
+    grid-template-columns: min(100%, 600px);
+    gap: 24px;
+  }
+}
+
+/*
+ * Phones: a card of its own. The title sits beside the icon (breaking after
+ * 「・」 only if it must), the text runs on, and the picture stands in a band
+ * at the bottom of the card.
+ */
+@media (max-width: 539px) {
+  .list {
+    grid-template-columns: 100%;
+    margin-top: 28px;
+    gap: 20px;
   }
 
   .card {
-    width: 100%;
-    height: auto;
-    padding: 0 24px 32px;
+    min-height: 0;
+    padding: 0 18px 170px 20px;
+    border-width: 4px;
+    border-radius: 18px;
+  }
+
+  .media {
+    border-radius: 14px;
+    mask-image: linear-gradient(180deg, transparent calc(100% - 178px), #000 calc(100% - 128px));
+  }
+
+  .art {
+    top: auto;
+    bottom: 0;
+    height: 280px;
+  }
+
+  .tab {
+    top: -4px;
+    left: -4px;
+    width: 80px;
+    height: 67px;
+    border-top-left-radius: 18px;
+  }
+
+  .number {
+    top: 8px;
+    left: 15px;
+    font-size: 21px;
   }
 
   .iconCircle {
-    width: 87px;
-    height: 87px;
+    top: 44px;
+    left: 20px;
+    width: 56px;
+    height: 56px;
   }
 
   .icon {
-    width: 51px;
-    height: 51px;
+    width: 38px;
+    height: 38px;
+  }
+
+  .cardHead {
+    min-height: 72px;
+    margin: 36px 0 0 74px;
+  }
+
+  .cardTitle {
+    font-size: clamp(16px, 4.9cqi, 19px);
+    line-height: 1.4;
+    white-space: normal;
+  }
+
+  .cardTitle::after {
+    top: calc(100% + 8px);
+    width: 40px;
+    height: 3.5px;
+    border-radius: 2px;
+  }
+
+  .cardBody {
+    margin-top: 26px;
+    font-size: 15px;
+    line-height: 1.85;
+    letter-spacing: 0.04em;
+  }
+
+  .bodyLine {
+    display: inline;
+    white-space: normal;
+  }
+}
+
+/*
+ * Motion (src/app/motion.css): the cards come up along each row; then the
+ * icon, the rule under the title and the picture, inside the card.
+ */
+.card {
+  --step: 120ms;
+}
+
+.iconCircle {
+  --d: 250ms;
+}
+
+.art {
+  --d: 300ms;
+  --move: 18px;
+}
+
+@media screen and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .cardTitle::after {
+    transform-origin: left;
+    animation: var(--anim-line-x);
+    animation-delay: calc(450ms + var(--i) * 120ms);
+  }
+
+  .card:global(.appear) .cardTitle::after {
+    scale: 0 1;
+    animation: none;
   }
 }

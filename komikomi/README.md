@@ -10,9 +10,9 @@ enhancement"). The faithful rebuild is kept unchanged in
 `../analysis/faithful-rebuild`, with its own README. That README covers how
 the original was measured, reproduced and verified.
 
-**Before publishing, the client must supply and confirm some facts.** Until
-then the site shows them as orange 〔要確認：…〕 placeholders (see "Content to
-confirm").
+**Before publishing, the client must supply and confirm some facts.** The
+site shows no placeholders: recommended wording reads as normal text, and
+lines whose fact is unknown are left out (see "Content to confirm").
 
 ## Pages
 
@@ -23,7 +23,7 @@ confirm").
 | `/contact/thanks` | Contact form sent; offers the brochure PDF (noindex) |
 | `/download` | Brochure request form |
 | `/download/thanks` | Brochure request sent; PDF download (noindex) |
-| `/company` | 会社概要 (new) |
+| `/company` | サービス概要; becomes 会社概要 once the company name is filled in (new) |
 | `/privacy` | プライバシーポリシー (new; the forms link to it) |
 | `/brochure` | Source page of the brochure PDF: seven A4 sheets (noindex) |
 | `/share-card` | Source page of the share image and the icons (noindex) |
@@ -84,17 +84,33 @@ The client must confirm this model (see Content to confirm).
 **New sections on the home page:**
 - COMPARE: KOMIKOMI against a production company and an in-house web person,
   built from the original's own claims.
-- WORKS: case studies and customer voices. These are placeholders until the
-  client supplies real, approved cases. With no cases the section disappears.
+- WORKS: the sites KOMIKOMI built. Placeholders at first; since 2026-12-24
+  three real sites (see [WORKS section](#works-section-2026-12-24)). With no
+  cases the section disappears.
 - ASSURANCE: the contract terms buyers of monthly-fee websites ask about
   first: minimum term, domain ownership, what happens on cancellation, price
   changes, contract type, monthly scope.
 - A closing call-to-action band with both actions.
 
 **Sections reworked:**
+- PROBLEM was redesigned (2026-12-23) from the client's mock-up: see
+  [PROBLEM section](#problem-section-2026-12-23).
+- SOLUTION was redesigned (2026-12-23) from the client's mock-up: see
+  [SOLUTION section](#solution-section-2026-12-23).
+- SUPPORT was redesigned (2026-12-24) from the client's mock-up: see
+  [SUPPORT section](#support-section-2026-12-24).
+- COMPARE was redesigned (2026-12-24) from the client's mock-up: see
+  [COMPARE section](#compare-section-2026-12-24).
+- FEATURE was redesigned (2026-12-24) from the client's mock-up: see
+  [FEATURE section](#feature-section-2026-12-24).
+- PRICE, ASSURANCE and FLOW were redesigned (2026-12-25) from the client's
+  mock-ups: see [PRICE, ASSURANCE and FLOW](#price-assurance-and-flow-2026-12-25).
+- ASSURANCE's placeholders became recommended contract terms: see
+  [ASSURANCE terms](#assurance-terms-2026-12-25).
 - FLOW now has six steps, from enquiry to after-launch support.
 - FAQ grew from 4 to 11 questions.
-- Support icons were remapped; a security icon was added in the same style.
+- The brochure's support icons were remapped; a security icon was added in
+  the same style. (On the site, SUPPORT now has the mock-up's line icons.)
 
 **Calls to action everywhere.** The header buttons and the closing band stay.
 On phones and tablets (≤900px), a bar with both buttons stays at the bottom of
@@ -140,10 +156,547 @@ still needs the operator's details and a professional's review.
 
 **Typography and layout:**
 - Japanese line breaking is strict: no line starts with ー or a small kana.
-- Key copy wraps only between phrases.
+- Text wraps only between phrases, and the browser avoids a last line of one
+  or two characters. This applies at every width and in the brochure (the
+  original did it on phones only).
+- Between 541 and 900px the three plan cards are narrow, so their prices
+  shrink to fit (「個別お見積もり」 used to wrap).
 - On narrow screens the header drops 「特徴」 (still in the menu and footer),
   so the two buttons always fit.
 - Paragraph margins were reset where rich text is used.
+
+**Accessibility:**
+- The hero slideshow has a pause / play button, and it does not rotate for
+  visitors who prefer reduced motion (WCAG 2.2.2). (The slideshow was
+  replaced by a video on 2026-12-23; see "Hero video".)
+- Icon glyphs are hidden from screen readers, so button names read cleanly.
+
+## PROBLEM section (2026-12-23)
+
+Rebuilt to match the client's mock-up (1920 × 819): a gold 「PROBLEM」 label,
+a serif 「よくある**お悩み**」 (Noto Serif JP 800, 「お悩み」 in gold) and a
+sub-line, four frosted cards with gold line icons, and the photo of three
+people standing on the section's lower edge, on a pale sky with glass
+buildings in the lower corners. The section has its own navy and gold palette
+(as in the mock-up); the sections after it are light blue (see
+[Colours](#colours-2026-12-25)).
+
+- **Scaling.** From 1200px up, every size is the mock-up's px times `--u`
+  (one mock-up px at a 1920px-wide section), so the composition matches the
+  mock-up at 1920px and scales down with the window. Below 1200px the cards
+  form a 2 × 2 grid (one column at 800px and below) with the photo underneath.
+- **Card copy.** The line breaks and the gold phrases are part of the content
+  (`problem.items` in `src/content/home.ts`). The longest line is checked to
+  fit its card at every width from 1200px (`text-rendering:
+  geometricPrecision` keeps Chrome on Linux from rounding glyph widths up).
+- **Assets.** `problem-team.webp` is the supplied photo (its people were made
+  fully opaque; they were stored at 99%). `problem-city-left.svg` and
+  `problem-city-right.svg` are drawn by `node scripts/build-problem-city.mjs`.
+  To use photographs instead, replace them with images of the same size; they
+  are anchored to the lower corners.
+- The old illustration and the grey divider below the section were removed.
+
+## SOLUTION section (2026-12-23)
+
+Rebuilt to match the client's mock-up (1920 × 819): on a light panel, a navy
+「SOLUTION」 label with a gold rule, the heading 「そのお悩み、／KOMIKOMIに
+**お任せください！**」 (oblique heavy gothic, 「KOMIKOMI」 in Noto Serif JP 900,
+the promise in gold), the body in the mock-up's five lines, and a cream card
+with a monitor-and-sync icon: 「更新も、管理も、月額料金に「込み込み」。／だから、
+**KOMIKOMI**。」. Across a gold diagonal, the supplied photo of a man on the
+phone at his laptop sits in a dark, out-of-focus office; his laptop crosses
+the line, and leaves blur in front of him. Same navy and gold palette as
+PROBLEM.
+
+- **Scaling.** As in PROBLEM: from 1200px up every size is the mock-up's px
+  times `--u`, so the composition matches the mock-up at 1920px and scales
+  down with the window (above 1920px it stays centred; the office runs on to
+  the right edge). The body keeps the mock-up's line breaks
+  (`solution.bodyLines`; `solution.body` is the same text in one string, for
+  the brochure).
+- **Below 1200px** the copy comes first, the body as one paragraph, and the
+  picture side of the composition (gold line included) stands under it,
+  scaled to the width; above 880px it stops growing and shows a little more
+  of the light panel. On phones the heading takes three lines.
+- **Assets** (`node scripts/build-solution-scene.mjs <mock-up.png>
+  <photo.png>`, from the two images the client supplied):
+  `solution-man.webp` is the photo (his body made fully opaque; it was stored
+  at 99%). `solution-office.webp` and `solution-leaves.webp` are cut from the
+  mock-up: it shows a similar man in the same place, so he is painted out of
+  the office (filled from the colours around him and softened, as the room
+  is out of focus) and the supplied photo stands in front instead. The
+  window light on the light panel is drawn in CSS.
+- The closing lines now come from the client's mock-up, so they are no longer
+  marked as assumptions. The old photo (`solution-woman-phone.jpg`) was
+  removed.
+
+## SUPPORT section (2026-12-24)
+
+Rebuilt to match the client's mock-up (1568 × 1003): on pale blue ribbons, a
+「SUPPORT」 label between two rules, the serif heading 「サポート**内容**」
+(Noto Serif JP 900, 「内容」 in gold) and a lead line, then six white cards in
+a 3 × 2 grid. Each card has a blue corner tab with its number, a line icon in
+a pale circle, the title with a short yellow rule, the text, and a picture on
+its right that fades out towards the text.
+
+- **Scaling.** From 1280px up every size is the mock-up's px times `--m` (one
+  mock-up px at a 1568px-wide section), so the section matches the mock-up at
+  1568px and scales with the window. Above 1920px it stops growing and stays
+  centred; the ribbons' sides fade into the section's colour. Below 1280px
+  (where the card text would fall under 15px) the cards stand in two columns
+  from 860px, then in one. Phones (≤539px) have their own card layout: the
+  title beside the icon, the text running on, the picture in a band at the
+  bottom.
+- **Copy.** Titles and text keep the mock-up's line breaks
+  (`support.items[].title` and `bodyLines` in `src/content/home.ts`; `body`
+  is the same text in one string, for the brochure). Two wordings were taken
+  from the mock-up: card 3 「ページの更新作業を」 (was 「ページへの」) and card 6
+  「疑問や改善も、いつでも」 (comma added). The mock-up's stray 」 in card 6 was
+  not copied. The brochure PDF was regenerated for these two changes.
+- **Icons** are drawn in SVG in `Support.tsx`, after the mock-up's line
+  icons. The brochure keeps its flat icons (`support-01..06.webp`,
+  `support-security.png`).
+- **Assets** (`node scripts/build-support-art.mjs <mock-up.png>`):
+  `support-bg.webp` (the ribbons; no longer used) and `support-art-01..06.webp` (the card
+  pictures) are cut from the mock-up. The heading, the cards and the card
+  text are painted out (filled from the colours around them). The mock-up's
+  card shadow was fitted on the plain background (about `0 12.4px 27.9px
+  -7.2px rgb(7 140 230 / 0.27)`) and taken out of the background, so the
+  ribbons run on to the cards. The page draws a matching shadow in CSS.
+
+## COMPARE section (2026-12-24)
+
+Rebuilt to match the client's mock-up (1536 × 1024). From the top:
+
+- a 「COMPARE」 label between two gold rules;
+- the serif heading 「ほかの方法との**比較**」 (Noto Serif JP 700; 「比較」 is
+  in gold and one size larger, as in the mock-up);
+- the lead in the mock-up's two lines;
+- the table. The criteria stand on a cream card at the left, each with a
+  gold line icon. The two alternatives are white cells under cream headers
+  with icons. KOMIKOMI's column is a cream card with a gold frame and a gold
+  header, 12.5px taller than the other headers; each of its values has a
+  gold tick.
+
+Details:
+
+- **Scaling.** From 1024px up, every size is the mock-up's px times `--m`
+  (one mock-up px at a 1536px-wide section), so the section matches the
+  mock-up at 1536px and scales with the window. Above 1920px it stops
+  growing and stays centred. From 768 to 1023px the same table has fixed
+  sizes: the icons stand above the column names and the criteria, and the
+  values may wrap. Up to 767px each criterion is a card, with each value
+  labelled by its column and KOMIKOMI's value in a small gold-framed panel.
+  The cards are at most 640px wide.
+- **Table.** It stays a real `<table>`, with column and row headers, at
+  every width. KOMIKOMI's card is drawn by decorative layers: its cream
+  under the table, and its frame and shadow over it. The layers find the
+  last column through `--w0`…`--w3`, the columns' widths.
+- **Rows.** All rows are 81 mock-up px tall. In the mock-up they vary from
+  76.5 to 91px.
+- **Copy.** The words are unchanged. `compare.rows[].lines` holds the
+  mock-up's line breaks, and `values` the same text on one line, for the
+  brochure. The heading is `{ lead, accent }`; the brochure uses
+  `compareHeading`. Two departures from the mock-up:
+  - it sets 「不要」 larger than the other values; here all values are one
+    size;
+  - its first note reads 「お見積り」; the site keeps its 「お見積もり」.
+- **KOMIKOMI's column** is headed by the client's logo on an almost white
+  ground (see "Logo"); the mock-up's own mark was removed.
+- **Icons** are drawn in SVG in `Compare.tsx`, after the mock-up's.
+- **Fonts.**
+  - Noto Serif JP 600 (the label) and 700 (the heading) were added. Google
+    serves one variable file for all its weights, so the other serif
+    headings are unchanged.
+
+## FEATURE section (2026-12-24)
+
+Rebuilt to match the client's mock-up (1199 × 1312). From the top:
+
+- faint teal ribbons behind the top left of the section;
+- a 「FEATURE」 label between two teal rules;
+- the serif heading 「サービスの**特徴**」 (Noto Serif JP 800, 「特徴」 in teal);
+- the lead 「KOMIKOMIの主な特長をご紹介します」;
+- three white cards. Each has its number in serif, a short rule and
+  「POINT」; a line icon in a pale teal circle; the title in two lines; the
+  text; and a photo cut by a slanted edge, with a pale teal band along the
+  cut. The second card is mirrored, with its photo on the left.
+
+Details:
+
+- **Scaling.** From 1024px up, every size is the mock-up's px times `--m`
+  (one mock-up px at a 1199px-wide section), so the section matches the
+  mock-up at 1199px and scales with the window. Above 1920px it stops
+  growing and stays centred. From 768 to 1023px each card is one column:
+  the photo on top with a slanted lower edge, then the text beside the icon.
+  Up to 767px the icon stands beside the number, and the title and the text
+  take the card's full width. The cards are at most 720px wide.
+- **Slanted edge.** The photo's frame is skewed by 20° and the photo inside
+  it is skewed back, so it stands straight. The edge keeps its angle at any
+  card height, and the teal band along it is part of the frame.
+- **Lines.** From 1024px up, titles and texts break where the mock-up breaks
+  them (`features.items[].title` and `.lines`). Below 1024px they flow.
+  `body` is the same text in one string, for the brochure.
+- **Copy.** Card 2 is the mock-up's wording. Cards 1 and 3 follow it, except:
+  - Card 1: the mock-up's 「初期費用なし」 contradicts the per-page fee, so the
+    site keeps 「初期制作費は1ページ15,000円〜」 (see
+    [The price model](#the-price-model-decide-first)).
+  - Card 3: the mock-up's 「その数分の1のコスト」 would change the claim, so
+    the site keeps 「数十分の1」.
+  - The mock-up narrows its punctuation. The site keeps full-width
+    punctuation, so a few words were cut for the lines to fit:
+    - card 1: 「公開後の更新・保守も…定額制です。」 became
+      「更新・保守は…定額制。」;
+    - card 3: 「一切不要で、」 became 「一切不要。」.
+  - As in the mock-up, card 3's title now reads 「置くより」 (it was
+    「雇うより」). Card 1's text now ends 「無駄なコストを抑え、…」 and card 2's
+    text is new.
+- **Cards** are all 310 mock-up px tall. In the mock-up they are 321, 307
+  and 300px.
+- **Photos.** The site's own photos:
+  - Cards 1 and 3 can't zoom out as far as the mock-up does, because the
+    photos are already as wide as their frames.
+  - Card 2's photo in the mock-up is a different shot. The site keeps its
+    laptop photo. It is only 640 × 427px, so it is enlarged about 1.33× on
+    a 1920px screen. A larger copy would be sharper.
+- **Icons** are drawn in SVG in `Features.tsx`, traced from the mock-up's.
+- **Fonts.** Noto Serif JP 800 was already loaded for PROBLEM, so no font
+  was added.
+- **Removed:** the old striped background (`feature-stripes.png`) and the
+  `point` field (「POINT 01」…). The brochure now builds it from the number.
+
+## WORKS section (2026-12-24)
+
+Three sites KOMIKOMI built, named by the client:
+
+| Card | Site | Customer |
+| --- | --- | --- |
+| 1 | 円満相続にいがた (https://enmansozoku-niigata.jp/) | 株式会社地産地消 |
+| 2 | 岡崎謙二｜医師専門の独立系FP相談 (https://14fpc.com/) | 株式会社FPコンサルティング |
+| 3 | 美容室 Caro・Lucia・Lily (https://caro-group.jp/) | 株式会社Caro |
+
+Each card has a picture (the site's first view on a computer, with a phone
+in front of it, on a pale tint of the site's main colour), the industry and
+area, the site's and the customer's names, two or three sentences on the
+site, its page count, and 「サイトを見る」. The link covers the whole card and
+opens the site in a new tab.
+
+- **Content** (`works` in `src/content/home.ts`). Everything on the cards was
+  read off the live sites on 2026-12-24:
+  - the names come from each site's title, footer or company profile;
+  - the text says only what the site offers (for example the three ways to
+    book a free consultation on card 1). It says nothing about why the
+    customer came to KOMIKOMI, what KOMIKOMI did besides building the site,
+    or any results: none of that is on the sites;
+  - the page count is the pages in the site's menu, without the privacy
+    policy, terms and the blog or column: 8＋ブログ, 6＋コラム, 1.
+- **No customer voices.** The quotes on the sites are about the customers'
+  own services, not about KOMIKOMI, so none were used. `voice` is ready for
+  the customers' own words about KOMIKOMI. With them, the heading can become
+  「制作実績・お客様の声」 again.
+- **Screenshots** (`src/assets/images/works/`) come from
+  `scripts/build-works-shots.mjs`. It loads each site, waits for its first
+  view to settle, and saves it at 1440 × 900 and on a 390 × 844 phone.
+  Nothing is clicked; the FP site's cookie banner is hidden with CSS, not
+  accepted. Run it again when a site changes:
+
+  ```bash
+  PLAYWRIGHT_PATH=/path/to/node_modules/playwright \
+    node scripts/build-works-shots.mjs          # or: … enman fpc caro
+  ```
+- **Layout.** From 1024px up, three cards in a row. Their titles line up, and
+  the page count and the link stack in every card when the cards are
+  narrow. From 768 to 1023px, one card per row with the picture on the left.
+  Up to 767px, one card per row with the picture on top, at most 520px wide.
+  The section keeps the site's original heading style, as PRICE below it
+  does.
+
+## PRICE, ASSURANCE and FLOW (2026-12-25)
+
+Built from the client's three mock-ups (PRICE 1218 × 1292, ASSURANCE and FLOW
+1536 × 1024). All text is live and every icon, wave and ribbon is SVG or CSS;
+only the two photographs are pictures.
+
+**Scaling.** Sizes are the mock-up's px times `--m`, which follows the
+section's width up to 1920px. Below 1100px (ASSURANCE: 1200px) `--m` is fixed,
+so the text stays readable, and the layout changes:
+
+| Section | Tablet | Phone |
+| --- | --- | --- |
+| PRICE | three narrow cards from 860px, then one per row; the monthly panel's photo and price on top of its list | one column |
+| ASSURANCE | two columns from 860px, then one | details under the icon, full width |
+| FLOW | heading above the steps, the photo mirrored at its right | text under each step's title |
+
+**Wording from the mock-ups.** 「料金プラン」; the 「おすすめ」 badge on Standard
+(`recommended` in `pricing.plans`); 「MONTHLY SUPPORT」; バックアップ as its own
+item; FLOW's lead. 「別途お見積もり」 is no longer on the page (the notes say the
+same) but stays in the brochure.
+
+**Differences from the mock-ups.**
+- The section backgrounds fade in and out, and there is more space above the
+  headings, so that the sections join without hard edges.
+- FLOW's photograph runs 38px further down, so its arrow shape is complete.
+- The ASSURANCE mock-up reads 「データー式」 (a long-vowel mark); the site keeps
+  「データ一式」.
+- `MEASURE` in `Assurance.tsx` sets where each card's details wrap on wide
+  screens. Adjust it if a term's wording changes.
+
+**Photographs.** The laptop and the building are cut from the mock-ups by
+`scripts/build-price-flow-art.mjs <price.png> <flow.png>`, so they are small
+(215 and 373px wide in the design) and a little soft on large screens. Replace
+them with the originals if the client has them.
+
+## ASSURANCE terms (2026-12-25)
+
+The owner asked for the placeholders to go: they made the site look
+unfinished. Each one now holds a recommended term. These are the terms
+buyers of monthly-fee websites check first, set on the buyer-friendly side
+of common practice. **They are written as `ASSUMED`**: on the page they are
+ordinary text, but `check:content` still lists them. They must match the
+real contract (or terms of service) before the site goes live.
+
+| Term | Recommended wording (`TERMS` in `src/content/facts.ts`) | Why |
+| --- | --- | --- |
+| Minimum term | 12ヶ月; afterwards, cancellable month by month | The original's own template example; the second part was already on the site |
+| Domain | Registered in the customer's name; theirs to keep after cancelling | Buyers are told to check exactly this |
+| After cancelling | Hosting ends; all text and image data is handed over free of charge | Answers 「解約したらサイトが消える？」 |
+| Price changes | Never without notice; at least 3 months ahead | Answers the fear of price rises during the contract |
+| Contract type | Directly with the company, with no lease or credit company in between | Lease contracts for websites are a known source of disputes |
+| Monthly scope | Simple text and image updates, up to 5 a month, at no extra charge | Gives 「修正のたびに費用はかからない」 a clear limit |
+
+The same wording reaches every place that uses these terms: the FAQ (four
+answers), the price section's 「更新の目安」 and the brochure.
+Each card also shows the answer in a few words (`assurance.items[].point` in
+`src/content/home.ts`, also `ASSUMED`). Change it together with the term.
+
+The remaining placeholders followed the same day: see "No placeholders left".
+
+## Colours (2026-12-25)
+
+The whole site is light blue, except the main visual (the hero, with the
+header over it) and PROBLEM below it, which keep their own colours. This
+replaces the gold, teal, royal blue, yellow and mint that the notes on single
+sections and the older check results in this file still mention.
+
+- **Tokens** (`src/app/globals.css`):
+
+| Token | Colour | For |
+| --- | --- | --- |
+| `--color-navy` | `#0b2a4a` | headings, text on light blue |
+| `--color-blue` | `#0b74b5` | logo, links, small accents and icons |
+| `--color-sky` | `#1c93d8` | large accents, lines |
+| `--color-sky-fill` | `#6cbff0` | main buttons, badges |
+| `--color-sky-soft` | `#b4e0fa` | second buttons, the closing band |
+| `--color-sky-pale` | `#dff1fd` | the footer |
+| `--color-sky-mist` | `#f0f8fe` | panels, table heads |
+
+- **Rule:** light blue surfaces carry navy text; white is not readable there.
+- **Main visual:** `--hero-dark`, `--hero-teal` and `--hero-mint` are its own,
+  so a change of the site's palette does not reach it.
+- **Pictures:** the flat icons, the closing band's waves and the edge of the
+  PRICE laptop were recoloured; photographs keep their colours, except the
+  sub-pages' banners, which have a blue cast (a CSS filter). The WORKS
+  screenshots show the clients' own sites and are untouched.
+- The PDF, share image, logo and icons were regenerated.
+
+## Layout and section titles (2026-12-25)
+
+The home page's layout follows the client's second reference page. Where the
+section chapters above describe a full-width layout, a section label
+(「SUPPORT」 …), a serif or two-colour heading, or a background picture, this
+chapter replaces them.
+
+- **Column.** Every section's content is `--inner` wide: at most 1160px,
+  centred, with at least `--gutter` (20–64px) at the sides. The tokens are in
+  `globals.css`. Each section's scale is `--inner` divided by its design width.
+- **Frames** (`components/ui/SectionFrame.module.css`). Sections alternate
+  between the pale blue ground (`.open`) and an inset white sheet with two
+  large opposite corners (`.sheet`; `.flip` rounds the other two). PROBLEM
+  keeps its own full-width background; the closing band is an inset card.
+- **Titles** (`components/ui/SectionTitle.tsx`). One component for all
+  sections: a bold title over a brush stroke that is drawn in on entrance,
+  then a centred lead. `look="hand"` sets the FAQ's handwriting. A section can
+  override `--title-color`, `--title-brush`, `--title-brush-end` and
+  `--title-lead`, as PROBLEM (gold) and the closing band do.
+- **Removed.** The English labels, `SectionHeading`, the dot grid, the closing
+  band's waves and `support-bg.webp` (SUPPORT draws its own ribbons).
+- **FLOW.** The photograph shows from 1200px up only.
+
+## Logo (2026-12-25)
+
+The client's logo replaces the typed 「KOMIKOMI」 in the header, the footer,
+the COMPARE table, the brochure and the share image. Text inside sentences
+stays text.
+
+- `scripts/build-logo.mjs <logo.png>` makes `src/assets/images/logo.png`,
+  `logo-mark.png` (the initial K, for the favicon and touch icon) and
+  `public/logo.png` (structured data) from the client's 2172 × 724 PNG. It
+  removes faint specks around the letters; shapes and colours are unchanged.
+  For a new logo, run it, then regenerate the icons, share image and PDF.
+- `components/ui/Logo.tsx` shows it; `className` sets the height.
+- Over the hero video the logo is white (a CSS filter), because its dark blue
+  can't be read there. It turns blue with the white header.
+- `HeaderOverHero.tsx`: a long jump down on a phone used to leave the header
+  in its white-on-transparent state. Its observer now catches such jumps.
+
+## FAQ section (2026-12-25)
+
+Rebuilt after the FAQ of a page the client chose: its sizes, colours and
+animation timings, with KOMIKOMI's own questions and answers. The code, the
+brush stroke and the layout were written for this project.
+
+- **Look:** a white sheet with two large opposite corners on a pale teal
+  ground; the handwritten title over a brush stroke; the questions in four
+  groups, each under a teal label.
+- **Content:** `faq` in `src/content/home.ts`. Each question names its
+  `group`; `FAQ_GROUPS` sets the groups' order. The brochure uses the same
+  questions in the order of `items`.
+- **Opening:** native `<details>`, so it works without JavaScript. The answer
+  shows at once while the plus turns into a minus (0.2s), as on the reference.
+- **Scroll animations** (`src/lib/faq-motion.ts`, started by `FaqMotion.tsx`):
+  - questions glide in from the left and the right in turn (1.2s, 120ms
+    apart), and the labels fade up;
+  - green ？ and ！ marks pop up beside the questions at random places, at
+    most four on screen (three on phones); scrolling back up fades them.
+  - With reduced motion neither runs.
+- **Font:** Yusei Magic (SIL OFL 1.1), from Google Fonts, with only the glyphs
+  「よくある質問？！」 (2 KB). If the heading changes, make a new subset:
+  `https://fonts.googleapis.com/css2?family=Yusei+Magic&text=<characters>`.
+- **Colours:** light blue instead of the reference's teal (see
+  [Colours](#colours-2026-12-25)).
+- **Removed:** `FaqItem.tsx`, `toggle.ts` and the two icon fonts that only the
+  old FAQ used.
+
+## Hero video (2026-12-23)
+
+The client's 10-second clip (two people talking in an office, with music)
+fills the hero, looped, in place of the photo slideshow, from the top of the
+window: the header is transparent over it. The buttons, prices and points
+were restyled to sit on it. Code: `src/components/home/Hero.tsx`,
+`HeroVideo.tsx` and `HeaderOverHero.tsx`, with their CSS Modules, and the
+header's CSS (`src/components/layout/SiteHeader.module.css`).
+
+**When it plays.**
+- It plays while the hero fills at least half of the window (its bottom edge
+  is below the middle of the window). Once the next sections take over, it
+  pauses, and its sound fades out with it. Scrolling back resumes it.
+- It pauses at once while the tab is in the background.
+- When the visitor opens another page, Next keeps the home page in memory,
+  hidden. The video is paused there and resumes on return, if the hero is
+  on screen.
+- The pause button stops it until the visitor presses play (WCAG 2.2.2).
+  Media keys and the phone's media notification follow the same rules.
+- Visitors who prefer reduced motion see the first frame and a play button;
+  it does not start by itself.
+
+**Sound.**
+- Browsers don't allow sound before the visitor has clicked, tapped or
+  pressed a key on the page. So the video starts muted, and the visitor's
+  first click, tap or key press anywhere turns the sound on (it fades in over
+  0.8 s). Where the browser already allows sound (for example Firefox with
+  autoplay allowed), it starts with sound.
+- The SOUND button, next to the pause button, turns the sound off and back
+  on. The choice is kept for the visit (`sessionStorage`,
+  `komikomi:hero-sound`), so a visitor who turned it off is not surprised
+  again on the next page view.
+- iPhone and iPad ignore volume changes from scripts, so there the sound
+  starts and stops without the fade.
+
+**Files.**
+- `public/videos/hero.webm`: AV1 + Opus, 1.24 MB. Browsers that can play AV1
+  take this one (Chrome and Firefox; Safari only on recent Apple devices).
+- `public/videos/hero.mp4`: H.264 + AAC, 1.84 MB, for every other browser.
+- `src/assets/images/hero-video-poster.webp`: the first frame, shown until
+  the video plays and for reduced motion.
+- The source file was 3.16 MB. Both encodes look the same as the source
+  (SSIM 0.99). The first and last frames match, so the picture loops without
+  a jump. The source's sound starts mid-waveform, which clicks at every
+  loop; the encodes fade the sound in and out over 10 ms at the ends.
+
+**Replacing the video.** Run `scripts/encode-hero-video.sh path/to/new.mp4`
+(needs ffmpeg with libsvtav1, libx264, libopus and libwebp), then build.
+Then check the layout: it was fitted to this clip, with the faces in the
+upper half and the text below them. The crop is set by `--focus` in
+`HeroVideo.module.css` (desktop: bottom centre; tablet: 56% across; phone:
+77% across, on the woman). On screens wider than 16:9 the desktop crop
+moves down to keep the heads below the header; that formula uses where the
+heads start in this clip (row 150 of 720), so update it with a new clip.
+
+**Layout.**
+- Desktop and landscape tablets: the video fills the whole first screen,
+  behind the header. The copy and the two buttons sit at the lower left, the
+  price card at the lower right, and the video controls under the card. A
+  dark gradient rises from the bottom behind the text. Type and spacing step
+  down at 1439px (and on short windows up to 1679px) and at 1140px.
+- The hero uses the header's grid (a 1280px box with 40px sides, 20px from
+  1140px down; the footer uses it too): the logo sits above the headline,
+  and the header's two buttons end above the price card's right edge.
+- Phones and portrait tablets (windows up to 1023px wide, or no wider than
+  6:5): the video is a window at the top, behind the header, that fades into
+  the dark background; the copy, buttons and price card follow below it.
+  The controls sit just below the header, between the two people (top left
+  on phones; below 375px the speaker icon alone shows ON/OFF).
+- The buttons are two `Button` tones: `light` (white, for the
+  brochure) and `glass` (frosted outline, for the consultation).
+
+**Header over the video.**
+- While the hero is behind the header, the header is transparent: white
+  logo and links (with a mint underline on hover), a white 「資料ダウンロード」
+  and a frosted 「お問い合わせ」 (the same pair as the hero's buttons). A soft
+  shade runs down from the top of the window, so the white text stays
+  readable over the bright ceiling of the film.
+- Once the hero has scrolled up past the header (the next section is behind
+  it), the header fades back to its usual white bar with the brand colours.
+  Scrolling back up makes it transparent again. On phones the menu button
+  follows the same rule.
+- How: `HeaderOverHero.tsx` puts a 1px marker one header height above the
+  hero's bottom edge and sets `data-header-overlay` on it while it is below
+  the top of the window. The header's CSS reads
+  `html:has([data-header-overlay])`. The attribute is in the server HTML, so
+  the first paint already has the transparent header, and it is removed
+  when the visitor leaves the home page (Next keeps the page hidden in the
+  DOM), so other pages always get the white header.
+- With Windows' high-contrast mode the header stays a solid bar.
+
+**Known limits.**
+- Tested only in Google Chrome on Linux. Check Safari (iPhone, Mac) and
+  Firefox before launch: that it plays muted on load, that the first tap
+  turns the sound on, and that Safari plays the MP4.
+- The video adds about 1.2 MB to the home page. It starts loading after the
+  page is shown, so it does not delay the first paint.
+
+The three-slide carousel (`HeroCarousel`) and two of its photos were removed.
+`hero-slide-man-pc.webp` stays: the brochure and the share image use it.
+
+## No placeholders left (2026-12-25)
+
+The owner asked for every remaining placeholder label to go.
+
+**Recommended wording, as `ASSUMED`.** On the site it is normal text;
+`check:content` still lists it. It must match what the business really does.
+
+| Fact | Wording | Shown in |
+| --- | --- | --- |
+| Update turnaround | 3営業日以内 | FAQ, brochure |
+| Time to launch | 5ページ程度で約2ヶ月 | Flow step 5, FAQ, brochure |
+| Meetings | Phone, e-mail or online; no visit needed; nationwide | FAQ, brochure, `/company` (対応エリア) |
+| Payment | Bank transfer on invoice; build fee at the contract, monthly fee after launch | FAQ, brochure |
+| Safety measures | Five basic measures for personal data | Privacy policy, section 5 |
+
+**Left out until supplied (`TBD`).** The company name, representative,
+address, founding date and the policy's date cannot be recommended, only
+known. `TBD()` now returns an empty string and the pages skip the line. Fill
+them in `COMPANY` (`src/content/facts.ts`) and `POLICY_DATE`
+(`src/content/legal.ts`), and they appear by themselves. Without the name:
+- `/company`, its footer link and the brochure's last page say サービス概要,
+  and list the service, area, prices and contact;
+- the privacy policy speaks of the service's operator (運営者), and says that
+  the name, address and representative are given on request without delay.
+  Someone must be ready to answer such requests.
+
+The policy's contact point is the contact form. The note asking for a
+professional's review was for the client, so it moved off the page to
+"Before going live".
 
 ## Content to confirm
 
@@ -152,8 +705,9 @@ still needs the operator's details and a professional's review.
 The original contradicted itself. The copy now uses an initial production
 fee of 1ページ15,000円〜 plus 月額9,800円〜 for updates and management. If the
 build is in fact included in the monthly fee, the hero, price section,
-comparison, FAQ 1, the brochure and `src/content/facts.ts` must change
-together.
+comparison, FEATURE card 1, FAQ 1, the brochure and `src/content/facts.ts`
+must change together. (The FEATURE mock-up says 「初期費用なし」; the site
+does not, for this reason.)
 
 ### Markers
 
@@ -162,7 +716,7 @@ Facts only the client can give are written with two helpers from
 
 | In the source | On the site | Meaning |
 | --- | --- | --- |
-| `TBD("…")` | orange box 〔要確認：…〕 | Unknown: the client must supply it |
+| `TBD("…")` | nothing: its line is left out | Unknown: the client must supply it. Not for use inside a sentence |
 | `ASSUMED("…")` | normal text | A reasonable assumption: the client must confirm it |
 
 Most of them are in `src/content/facts.ts`, so one change updates the home
@@ -173,32 +727,32 @@ string.
 - **Slots** complete a sentence (`最低契約期間は${…}です。`).
 - **Sentences** are whole sentences ending in 「。」.
 
-`npm run check:content` lists what remains. On 2026-12-22 it listed 24 to
-supply and 10 to confirm.
+`npm run check:content` lists what remains. On 2026-12-25 it listed 5 to
+supply and 30 to confirm.
 
-**To supply (要確認, 24):**
-- Price: 税込 or 税別 (1).
-- Contract terms (10): minimum term; how fast updates are made; time from
-  order to launch; how many updates the monthly fee covers; domain ownership
-  and transfer; the site and data after cancellation; price-change rule;
-  contract type (direct, not a lease or credit contract); payment method and
-  timing; how meetings are held and the area covered.
-- Company (5): name, representative, address, founding date, contact point
-  for personal-data requests.
-- Works (5 fields, shown on three cards): industry and area, pages and launch
-  date, background and what was done, the customer's own words (with their
-  permission), a screenshot. With no real cases, set `works.items` to `[]`
-  in `src/content/home.ts`; the section is then hidden.
-- Privacy policy (3): a professional's review (then set `reviewNote` in
-  `src/content/legal.ts` to `""`); the safety measures in place, including
-  外的環境の把握 if personal data is stored with a foreign service (e.g. the
-  form webhook); the date the policy takes effect.
+Settled so far: prices are shown before tax, 「表示価格は税別です。」
+(`TAX_STATUS` in `src/content/facts.ts`, 2026-12-23). The name's meaning,
+「更新も、管理も、月額料金に「込み込み」。だから、KOMIKOMI。」, is the client's own
+wording in the SOLUTION mock-up (2026-12-23).
 
-**To confirm (仮, 10):**
+**To supply (要確認, 5):**
+- Company (4): name, representative, address, founding date.
+- Privacy policy (1): the date it takes effect (the day the site goes live).
+
+**To confirm (仮, 30):**
+- Added with "No placeholders left" (10): update turnaround, time to launch,
+  meetings, payment, the area covered, and the five safety measures.
+- Recommended contract terms (11; 2026-12-25, see ASSURANCE terms):
+  - six terms: minimum term 12ヶ月; the domain in the customer's name; data
+    handed over free on cancelling; 3 months' notice of price changes; a
+    direct contract; up to 5 simple updates a month;
+  - the five short answers on the ASSURANCE cards. The sixth, 「12ヶ月」, is
+    the term itself.
 - The reading コミコミ (home page title, company page).
+- PROBLEM: 「多くの企業・ご担当者様から、こんなお悩みを伺います」 (from the mock-up;
+  it says many companies have told them so).
 - 「期間満了後は、1ヶ月単位でいつでもご解約いただけます。」 The original's template text
   said this.
-- The name means 「込み込み」: the two lines under the solution section.
 - Enterprise: 「月60時間までの更新・運用作業」. The original said only 「月60時間まで」.
 - The monthly fee includes お知らせ・ブログ記事の投稿代行 and Web運用・改善のチャット相談.
   The original listed both as services, but did not say whether the fee
@@ -208,11 +762,11 @@ supply and 10 to confirm.
 - 「無料で」相談する: consultations are free.
 
 **Provisional assets:**
-- The icon is a "K" in the wordmark's typeface on the brand's dark teal. It
-  is used for the favicon, the Apple touch icon and `logo.png`. Replace it
-  with the client's logo if they have one.
-- The PDF and the share image contain the current copy, placeholders
-  included. Regenerate them after the facts are filled in.
+- The PDF and the share image contain the current copy. Regenerate them
+  after the facts are filled in.
+- The glass buildings in the PROBLEM section's lower corners are vector
+  drawings: the mock-up's building photographs were not supplied. A
+  photograph can replace them (see PROBLEM section).
 
 ## Regenerating the brochure, share image and icons
 
@@ -232,7 +786,6 @@ npm run build
 `--only pages` writes:
 - `public/documents/komikomi-service-guide.pdf` (A4, 7 pages, about 1.4 MB);
 - `public/og-image.png` (1200×630);
-- `public/logo.png` (512px);
 - `src/app/icon.png` (192px, transparent corners);
 - `src/app/apple-icon.png` (180px, full square: iOS rounds it).
 
@@ -245,14 +798,17 @@ on a machine that has that font.
 ## Before going live
 
 1. Settle the price model and resolve every marker:
-   `npm run check:content -- --strict` exits 0.
+   `npm run check:content -- --strict` exits 0. In particular, the contract
+   terms on the site (ASSURANCE, FAQ) are recommendations: make the real
+   contract say the same, or change the site.
 2. Regenerate the PDF, the share image and the icons, then build (see above).
 3. Set `FORM_WEBHOOK_URL`, and send a test from both forms. The rate limit is
    kept in memory (per server instance), so it slows spam down but does not
    guarantee a limit. Add a captcha (for example Cloudflare Turnstile) if spam
    gets through.
-4. Have the privacy policy checked. It must name the operator, and it must
-   cover any foreign service that receives form data.
+4. Fill in the company details, and have the privacy policy checked by a
+   professional. It must cover any foreign service that receives form data
+   (外的環境の把握), and its safety measures must be the ones in place.
 5. Optional: set `NEXT_PUBLIC_GA_ID`, and mark `generate_lead` as a key event
    in GA4.
 6. Confirm the image rights:
@@ -266,7 +822,45 @@ on a machine that has that font.
      (`EXawebkyOD`, `XKOk8pAPq4`), which suggests a template. Check that the
      client may use them off STUDIO.
    - `og-image.png` and the brochure reuse the hero photo.
+   - The redesign's pictures came with the client's mock-ups: the PROBLEM
+     and SOLUTION photos; the PRICE laptop and the FLOW building; the SOLUTION office and leaves and the SUPPORT
+     background and card pictures, which are cut from the mock-ups
+     themselves. Confirm where they come from and that the site may use
+     them. The FEATURE
+     redesign uses the site's existing photos; its mock-up's photo for card
+     2 is not on the site.
+   - The hero video, including its music: confirm the client may use both
+     on the website (the music's licence in particular).
+   - WORKS: each of the three customers agrees to be shown, with their
+     names, their site's screenshots and a link. The screenshots show their
+     photos and copy.
 7. Check that `SITE_URL` in `src/content/site.ts` is the production address.
+
+## Motion, buttons, header, footer and sub-pages (2026-12-25)
+
+**Motion** (`src/app/motion.css`). One easing and a few quiet moves (`m-rise`,
+`m-side`, `m-soft`, `m-fade`, `m-pop`, `m-settle`, `m-wipe`, `m-draw`). They
+wait inside an `<Appear>` block until it scrolls into view, then play once.
+`--i`, `--step`, `--d` and `--move` set order and distance; note that they
+inherit. Each section's choices are in the "Motion" block at the end of its
+CSS Module. Without JavaScript, with "reduce motion" set and on paper the
+finished page shows at once. The FAQ keeps its own effect (`faq-motion.ts`).
+
+**Buttons.** `components/ui/Button.tsx` is the one button: tones `solid`,
+`line`, and for the hero `light` and `glass`; `SubmitButton` for forms. PRICE keeps the
+buttons of its mock-up.
+
+**Header** (`components/layout/SiteHeader`). A floating bar: clear over the
+hero, frosted white elsewhere. `HeaderNav.tsx` underlines the link of the
+section on screen. Up to 900px a card menu opens instead of the links; it
+closes by itself when the window gets wider.
+
+**Footer** (`components/layout/SiteFooter`). Logo and tagline, both buttons,
+three groups of links (`FOOTER_LINKS` in `content/site.ts`), back to top.
+
+**Sub-pages** (`components/inner`). `InnerPage` puts a breadcrumb and the home
+page's brush-stroke title on the pale ground, and the content on a white
+sheet. The 404 page uses it too. The photo banners were removed.
 
 ## Structure
 
@@ -274,8 +868,16 @@ on a machine that has that font.
 scripts/
   check-content.mjs     lists 要確認 / 仮 markers (npm run check:content)
   build-assets.mjs      PDF, share image, icons (see above)
+  build-logo.mjs        the logo, its K for the icons, logo.png, from the client's file
+  build-problem-city.mjs  the PROBLEM section's building drawings (SVG)
+  build-solution-scene.mjs  the SOLUTION section's photo, office and leaves (WebP)
+  build-support-art.mjs  the SUPPORT section's background and card pictures (WebP)
+  build-price-flow-art.mjs  the PRICE and FLOW photographs, cut from the mock-ups (WebP)
+  build-works-shots.mjs  the WORKS section's screenshots of the customers' sites (WebP)
+  encode-hero-video.sh  the hero video (WebM, MP4) and its poster from a source file
 src/
   app/
+    globals.css, motion.css  tokens, base and text styles; animations
     layout.tsx          <html>, fonts, the original's #hash jump script, analytics
     (site)/             pages with the header and footer: home, contact,
                         download, both thanks pages, company, privacy
@@ -284,11 +886,12 @@ src/
     api/forms/[form]/   form endpoint
     not-found.tsx, sitemap.ts, robots.txt, icon.png, apple-icon.png
   components/
-    layout/             header, menu dialog, footer, SiteChrome (header + main + footer)
-    home/               the home sections, StickyCta, InlineCta
-    inner/              page hero, inner-page frame, action buttons, DownloadGate
+    layout/             header, its links and menu, footer, SiteChrome (header + main + footer)
+    home/               the home sections, StickyCta
+    inner/              title block, inner-page frame, SuccessMark, DownloadGate
     forms/              contact and download forms, fields
-    ui/                 CtaButton, Rich (renders markers), Img, Appear, Lines
+    ui/                 Button, SectionTitle, Logo, Appear, Ribbons, Img, Lines,
+                        Rich (renders markers)
     analytics/          GA4 loader and CTA click events
   content/
     facts.ts            prices, terms, company: the single source of facts
@@ -302,9 +905,10 @@ src/
     forms.ts            submission, error messages, brochure access
     analytics.ts        GA_ID, track()
     metadata.ts         root metadata, pageMetadata()
-    appear.ts, toggle.ts, modal.ts   scroll-in, FAQ, menu (ported from STUDIO)
+    appear.ts, modal.ts scroll-in, menu (ported from STUDIO)
+    faq-motion.ts       the FAQ's scroll animations
   assets/images/        images
-  fonts/                icon font subsets (see Icons)
+  fonts/                the FAQ's handwriting, a subset (see Icons)
 ```
 
 The STUDIO-derived base is unchanged:
@@ -329,8 +933,12 @@ TYPE]` entries) to `/api/forms/{contact|download}`. The route handler:
   submission;
 - otherwise removes the honeypot field;
 - checks required fields and the e-mail address (400);
-- limits each address to 5 submissions per form in 10 minutes (429, with
-  `Retry-After: 600`);
+- limits each client IP address (from `X-Forwarded-For` or `X-Real-IP`) to
+  5 submissions per form in 10 minutes (429, with `Retry-After: 600`). A
+  submission that could not be delivered does not count. At most 5,000
+  addresses are remembered (the least recently used are forgotten first).
+  A client can forge these headers unless the host overwrites them, so the
+  limit slows spam down but does not guarantee it;
 - forwards `{ form, formName, data, submittedAt }` to `FORM_WEBHOOK_URL`, with
   a 10-second timeout (502 if that fails).
 
@@ -344,6 +952,9 @@ Field names are the Japanese labels in `src/lib/form-schema.ts`. A receiving
 service sees them as they are.
 
 In the browser:
+- Before sending, values are trimmed (spaces alone do not fill in a required
+  field), and the e-mail address must have the same shape the server checks
+  (`name@example.com`; the browser alone would accept `name@example`).
 - On success, the form sends the GA event `generate_lead`, grants brochure
   access and opens the thanks page.
 - On failure, it shows one of three messages (429, invalid input, network or
@@ -369,19 +980,9 @@ The privacy policy already mentions Google Analytics and cookies.
 
 ## Icons
 
-The icon fonts in `src/fonts/` are subsets with only the glyphs the site uses:
-
-| File | Glyphs |
-| --- | --- |
-| `material-symbols-outlined.woff2` | clear_all, file_download, check |
-| `material-symbols-rounded.woff2` | close, navigate_next, done, brightness_1 |
-| `material-icons-subset.woff2` | arrow_drop_up |
-| `fa-solid-subset.woff2` | question, circle (plus the font's other ASCII glyphs) |
-
-Any other glyph name shows as plain text: a new icon needs a new subset
-(`../analysis/tools/fonts.mjs`). The faithful rebuild's README explains how
-the subsets were made. Licences: Material Symbols and Material Icons are
-Apache 2.0; the Font Awesome Free font files are SIL OFL 1.1.
+Every icon is an inline SVG; the original's icon fonts are gone. The one file
+in `src/fonts/`, `yusei-magic-subset.woff2`, is the FAQ's handwriting: see
+[FAQ section](#faq-section-2026-12-25).
 
 ## Verification (2026-12-22)
 
@@ -391,10 +992,16 @@ On a production build (`next start`), in headless Chromium:
   is prerendered.
 - **Layout:**
   - Screenshots of every page at 1440 and 390px. The home page was also
-    checked at 1024, 768 and 360px.
+    checked at 1024, 768, 600 and 360px.
   - No horizontal overflow, and no console errors.
   - The header fits at every width from 901 to 1280px.
-  - The hero's buttons fit on one line where they sit side by side.
+  - Line breaks were measured on every page at 1440, 1280, 1024, 768, 600,
+    390 and 360px: text wraps between phrases, and no short text ends on a
+    lone character. (Chrome's phrase splitting still divides a few compounds
+    at their natural joint, e.g. 「お問い／合わせ」.)
+  - Button labels stay on one line at every width from 360 to 1440px
+    (checked every 10px). Below 360px a few wrap onto two lines, between
+    phrases.
 - **Forms, end to end:**
   - Empty and unconsented submissions are blocked.
   - Valid submissions reach the thanks pages.
@@ -402,9 +1009,15 @@ On a production build (`next start`), in headless Chromium:
   - A new session gets the form link instead of the PDF.
   - Simulated 429, 400 and network failures show the right message and keep
     the input.
+  - A name of spaces only and an address such as `name@example` are stopped
+    in the browser, before anything is sent.
+  - Opening a thanks page first, then sending the form, still unlocks the
+    PDF.
 - **Endpoint, with curl:** unknown form 404, invalid JSON 400, missing field
   400, invalid e-mail 400, honeypot 200 and dropped, body over 256 KB 413, the
-  sixth submission in 10 minutes 429 with `Retry-After: 600`.
+  sixth submission in 10 minutes 429 with `Retry-After: 600`. With a failing
+  webhook, seven attempts all answer 502 (failures do not count). 5,200
+  submissions from forged addresses did not slow the handler down.
 - **Head and files:**
   - Titles, descriptions and canonical URLs are per page.
   - noindex is on the thanks pages, `/brochure`, `/share-card` and the 404.
@@ -421,4 +1034,274 @@ On a production build (`next start`), in headless Chromium:
   - The remaining small tap targets are radios and a checkbox inside
     44px-tall labels, links inside sentences, the logo (30px tall) and the
     desktop links (at least 24px tall).
+- **Accessibility:** the slideshow (since replaced by the video) pauses and
+  resumes with its button (also by keyboard) and stays still with reduced
+  motion; FAQ answers open and
+  close once per Enter or Space; no duplicate ids, broken ARIA references,
+  skipped heading levels or unnamed controls.
 - **PDF:** 7 A4 pages, about 1.4 MB, text selectable and searchable.
+
+**PROBLEM section (2026-12-23),** on a production build in headless
+Chromium:
+
+- At 1920px the section was laid over the mock-up: it is 820px tall against
+  819, and the label, title, cards, icons and photo sit in the same places.
+  The photo's scale and position were fitted to the mock-up (0.508 ×, top at
+  293px).
+- Every card line stays on one line: every 20px from 1200 to 1920px, at
+  1366, 1536 and 2560px, and at 22 widths from 340 to 1199px (2 × 2 grid and
+  one column). At 320px one line wraps, between phrases.
+- No horizontal overflow at 17 widths from 320 to 2560px; no console errors
+  or failed requests; the serif font and the photo load (750px wide, 64 KB on
+  a 1920px desktop; 1200px wide, 128 KB on a 3× phone).
+- Contrast: card text 16.2 : 1, gold card phrases and label 5.6 : 1, sub-line
+  7.7 : 1, title 15.1 : 1 (navy) and at least 3.2 : 1 (gold, large text).
+- With reduced motion the cards and photo appear without moving. The DOM
+  audit is clean on all pages, and the brochure's text is unchanged.
+
+**Hero video (2026-12-23),** on a production build in Google Chrome (Playwright's
+Chromium can't play H.264), with Chrome's real autoplay rules:
+
+- **Behaviour:** 32 checks pass. It plays muted on load; the first click or
+  tap turns the sound on; it pauses when the hero is above the middle of the
+  window and resumes with sound when scrolled back; the pause and SOUND
+  buttons work (also by keyboard) and their choices hold while scrolling and
+  after a reload; it pauses at once in a background tab; it is paused while
+  the page is hidden after navigating away, stays paused on return below the
+  hero and plays when scrolled up; reduced motion shows the first frame until
+  play is pressed; no console errors or warnings.
+- **Files:** Chrome downloads only the WebM and the poster. With the WebM
+  blocked, the MP4 plays with sound. Both files answer range requests (206).
+- **Header:** 17 checks pass on desktop and phone. It is transparent at the
+  top, still transparent while the hero's last pixels are behind it, white
+  once the next section is, transparent again back at the top; white on
+  another page after leaving the home page, transparent again on returning;
+  white after a reload part-way down; white on an inner page loaded
+  directly and after a section link from the transparent header; the phone
+  menu opens over it; no console messages.
+- **Layout:** 37 window sizes from 320 × 568 to 3440 × 1440 were checked for
+  the copy, card, video controls, header logo, links or buttons over a face,
+  and for any gap in the video's frame: all clear, with both faces fully in
+  view (only the woman on phones, by design). Screenshots were reviewed at
+  18 sizes.
+- **Contrast:** every hero and header text was measured at 12 sizes over 5
+  frames of the video, against the brightest 1% of the pixels behind it: at
+  least 4.8 : 1 for normal text (the header links on a 1366 × 657 window)
+  and 3.1 : 1 for large text (the logo), without counting text shadows.
+- **Speed:** CLS 0. The largest paint is the poster (phone) or the dot-grid
+  background (desktop), both loaded eagerly. The home page now transfers
+  2.8 MB, of which the video is 1.2 MB.
+- The poster matches the video's first frame (mean difference 2 of 255), so
+  nothing jumps when the video fades in.
+- `tsc`, lint and the build pass; the dev server shows no React warnings; the
+  DOM audit is clean on all pages; `check:content` lists 23 + 11 markers.
+- The brochure PDF was regenerated for 「税別」: still 7 A4 pages, and its text
+  differs only in the two tax lines. The share image and icons came out
+  pixel-identical, so they were left as they were.
+
+**SOLUTION section (2026-12-23),** on a production build in Google Chrome:
+
+- At 1920px the section was laid over the mock-up and the ink of every text
+  measured: label, title, body lines, card text and icon sit within 1–4px of
+  the mock-up (the body lines within 9px in length). It is 819px tall, as is
+  the mock-up.
+- At 12 widths from 1200 to 3200px: the section keeps the mock-up's
+  proportions, no line of the heading or body reaches the gold line or the
+  laptop, the card stays clear of both (13–21px), the card text stays inside
+  the card, and nothing overflows. At 14 widths from 320 to 1199px (stacked):
+  the heading, body and card fit the column and nothing overflows.
+- Contrast, against the darkest pixel behind each text (with the copy hidden):
+  navy text at least 17 : 1, body 17 : 1, gold heading and card name at least
+  3.2 : 1 (large text; the window light fades out before the heading's second
+  line for this).
+- Pictures: about 100 KB on a 1920px desktop (photo 70 KB, office 12 KB,
+  leaves 18 KB), 140 KB on a 2× laptop. They load lazily. Rebuilding them
+  from the supplied images gives identical files.
+- With reduced motion the copy and photo appear without moving; in forced
+  colours the gold text falls back to the text colour.
+- The header (17) and hero (32) checks still pass, the DOM audit is clean on
+  all pages, `tsc`, lint and the build pass, the dev server and production
+  show no console warnings from the section, and `check:content` lists
+  23 + 9 markers.
+- The brochure's text is unchanged (its solution text matches the current
+  PDF), so the PDF was not regenerated.
+
+**SUPPORT section (2026-12-24),** on a production build in Google Chrome:
+
+- At 1568px, laid over the mock-up:
+  - The label, its rules, the heading and the lead line sit within 2px of the mock-up.
+  - The card numbers and the first line of card text are within 1px.
+  - The cards stand on the mock-up's grid (rows at 263 and 605px). The
+    mock-up's two rows differ in height by 21px, so both use 476 × 314.
+  - The section is 1003px tall, as is the mock-up.
+- Outside the cards and the heading, the background differs from the
+  mock-up by 0.5–0.8 grey levels on average (95% of pixels within 2.2).
+- The card shadow is within about 1 point of the mock-up's darkening at every
+  distance, below and beside the cards.
+- At 28 widths from 320 to 2560px:
+  - nothing overflows;
+  - every text stays inside its card, clear of the icon and the number tab.
+- Contrast:
+  - card text 14 : 1, titles 15.6 : 1, lead line 6.5 : 1;
+  - the gold 「内容」 3.36 : 1 (3.17 : 1 at its lightest; large text needs 3 : 1);
+  - the white numbers on the blue tab 3.3–4.1 : 1 (large bold text).
+- Picture files: background 11 KB, card pictures 3.5–7 KB each.
+- With reduced motion the cards appear without moving. In forced colours,
+  「内容」 takes the system's text colour.
+- Other checks:
+  - The header (17) and hero (32) checks still pass, and the DOM audit is
+    clean on all pages.
+  - `tsc`, lint and the build pass, with no console warnings.
+  - `check:content` lists 23 + 9 markers.
+- The brochure PDF was regenerated: still 7 A4 pages, and its text differs
+  only in the two wordings above.
+
+**COMPARE section (2026-12-24),** on a production build in Google Chrome:
+
+- At 1536px, laid over the mock-up:
+  - The label and its rules are within 1px. The heading is within 1px
+    vertically and 3px horizontally.
+  - The lead's lines differ in width by 9px and 11px, because the mock-up's
+    glyph widths vary; vertically they are within 1px.
+  - The column headers' icons and names are within 2px, except the second
+    column. Its name is 12px wider (the mock-up condenses 「Web」), so it
+    starts 5px further left.
+  - The mark and 「KOMIKOMI」 are within 1px; the wordmark is exact.
+  - The first row's icon, criterion, cells and tick are within 4px.
+  - The notes are within 1px vertically.
+  - The table spans 41–1495px (mock-up 42–1496), with a 91.5px header and
+    81px rows; KOMIKOMI's card is 515px tall.
+- Colours, sampled at the same points as in the mock-up:
+  - the gold header within about 10 levels inside the frame;
+  - the cream within 9;
+  - the card's shadow within about 5 at every distance, below and beside it.
+- At 27 widths from 320 to 2560px:
+  - nothing overflows;
+  - every text stays inside its cell;
+  - from 1024px up, single-line texts stay on one line and the rows are
+    even;
+  - KOMIKOMI's frame lines up with its column, also 250ms after a resize.
+- Contrast:
+  - criteria, cells and the lead are at least 16.5 : 1;
+  - KOMIKOMI's values 5.2 : 1 at their darkest cream;
+  - the gold 「比較」 3.08 : 1 (large text needs 3 : 1);
+  - the label 6.4 : 1;
+  - on phones, the column labels 5.3 : 1 and 「KOMIKOMI」 4.6 : 1.
+- With reduced motion the table appears without moving. In forced colours,
+  the accent, the frame, the mark and the row lines take the system's text
+  colour, and the gold header is dropped.
+- Other checks:
+  - The header (17) and hero (32) checks still pass, and the DOM audit is
+    clean on all pages.
+  - `tsc`, lint and the build pass, with no console warnings.
+  - `check:content` lists 23 + 9 markers.
+- The brochure's text is unchanged. A fresh render of it is pixel-identical
+  to the current PDF on all 7 pages, so the PDF was not regenerated.
+
+**FEATURE section (2026-12-24),** on a production build in Google Chrome:
+
+- At 1199px, laid over the mock-up:
+  - The label, heading and lead are within 2px.
+  - Card 1's number, rule, 「POINT」, icon and title are within 2px. Its text
+    starts within 1px; its lines end where the copy differs (see above).
+  - Cards 2 and 3 are offset only by the mock-up's uneven card heights.
+- Colours, sampled at the same points as in the mock-up:
+  - the white fading over the photos within about 2 levels;
+  - the cards' shadow within about 3 at every distance;
+  - the ribbons within about 2 on average.
+- At 27 widths from 320 to 2560px:
+  - nothing overflows;
+  - from 1024px up, every title and text line stays on one line;
+  - the photos fill their frames, with no gap along the slanted edge;
+  - the cards are 310px tall at 1199px and stop at 497px from 1920px up;
+  - the text keeps clear of the slanted edge. The closest is card 3 at
+    1024px, 13.4px, in proportion to the mock-up's 14.6px at 1199px.
+- Contrast:
+  - title 18.9 : 1, text 12.3 : 1 (11.3 : 1 where the photo fades in);
+  - heading 16.8 : 1, lead 10.5 : 1, 「POINT」 8.9 : 1, label 4.6 : 1;
+  - the numbers 5.1 : 1; the teal 「特徴」 4.5 : 1 (large text);
+  - the icons at least 4.2 : 1 on their circles.
+- With reduced motion the cards appear without moving. In forced colours,
+  the ribbons, the teal band and the fade are dropped, each card has an
+  outline, and the icons, numbers and 「特徴」 take the system's text colour.
+- Other checks:
+  - The header (17) and hero (32) checks still pass, and the DOM audit is
+    clean on all pages.
+  - `tsc`, lint and the build pass, with no console warnings.
+  - `check:content` lists 23 + 9 markers.
+- The brochure PDF was regenerated: still 7 A4 pages. Only page 3's text
+  differs, in the three features' wording.
+
+**WORKS section (2026-12-24),** on a production build in Google Chrome:
+
+- Every fact on the cards was checked against the live sites: names, areas,
+  services, the ways to get in touch, and the page counts (from each site's
+  menu and sitemap).
+- At 32 widths from 320 to 2560px:
+  - nothing overflows, and every text stays inside its card;
+  - both screenshots stay inside their panel and keep their ratio;
+  - the cards in a row have the same height, their titles line up, and
+    their footers are the same height;
+  - the link covers the picture and the text of every card.
+- Contrast: titles 12.6 : 1, text 7.5 : 1, the industry tags 4.6 : 1, the
+  link 4.7 : 1, the grey details 5.3 : 1.
+- Keyboard: one Tab stop per card. The ring is drawn around the whole card.
+  The link is announced as 「サイトを見る（<site>、新しいタブで開きます）」.
+- With reduced motion the cards don't lift on hover. In forced colours each
+  card, the tags and the phone frame take the system's text colour.
+- Screenshots: 50–121 KB each (WebP). The page loads versions sized to the
+  screen: for the computer shots 384px on a 1× screen, 640px on a 2× screen
+  and 828px on a 3× phone; for the phone shots 96–128px on 1× and 256px on
+  2× and 3×.
+- Other checks:
+  - The header (17) and hero (32) checks still pass, and the DOM audit is
+    clean on all pages.
+  - `tsc`, lint and the build pass, with no console warnings.
+  - `check:content` lists 18 + 9 markers (the five WORKS markers are gone).
+- The brochure has no WORKS page, so the PDF is unchanged.
+
+**No placeholders left (2026-12-25),** on a production build in headless
+Chromium:
+
+- No 〔要確認〕 or 〔仮〕 text on any of the 10 pages (the 404 included), nor in
+  their page source.
+- No horizontal overflow at 12 widths from 320 to 1920px on the eight site
+  pages.
+- The policy's contact link opens the contact form. No console errors.
+- On phones the `/company` table's cells used to run past the table to the
+  screen's edge; `box-sizing` fixes it.
+- The brochure PDF was regenerated: still 7 A4 pages; pages 5–7 changed.
+
+**PRICE, ASSURANCE and FLOW (2026-12-25),** on a production build in headless
+Chromium:
+
+- Compared side by side with the mock-ups at their own widths: text and boxes
+  are within a few px. A second pass the same day corrected the remaining
+  offsets, text widths and wave shapes.
+- At 34 widths from 320 to 2560px: no overflow, no text outside its card, no
+  overlapping text or icons, and the monthly price clears the slanted photo.
+- Both buttons and the FAQ link work and show a focus ring; forced colours keep
+  outlines; no console errors; `tsc`, lint and the build pass.
+- The brochure PDF was regenerated: still 7 pages; only バックアップ moved to its
+  own line on page 4.
+
+**FAQ section (2026-12-25),** on a production build in headless Chromium:
+
+- Its computed styles were compared with the reference's at 1440, 900 and
+  390px: only the sizes that depend on the wording differ.
+- At 25 widths from 320 to 2560px with every answer open: no overflow, and no
+  question runs into its plus.
+- Glide, marks, fading on the way up, keyboard, focus ring, no JavaScript,
+  reduced motion (also switched on mid-visit) and forced colours all work.
+- No console errors; `tsc`, lint and the build pass. The PDF is unchanged.
+
+**Light blue palette (2026-12-25),** against a build of the version before it:
+
+- 14,646 elements on 10 pages at 5 widths (390 to 1920px): same position,
+  size, type, spacing and effects; only colours differ.
+- The hero and PROBLEM are pixel-identical at 1440, 820 and 390px.
+- No colour outside the blue range is left in the CSS or the inline SVGs of
+  the other sections.
+- Text is at least 4.5 : 1 (large text 3 : 1), except the white titles over
+  the sub-pages' banner photographs.
+- The PDF still has 7 pages and the same text. `tsc`, lint and the build pass.

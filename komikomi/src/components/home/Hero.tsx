@@ -1,20 +1,31 @@
+import type { CSSProperties } from "react";
 import { hero } from "@/content/home";
 import { CTA } from "@/content/site";
-import { CtaButton } from "@/components/ui/CtaButton";
+import { Button } from "@/components/ui/Button";
 import { Rich } from "@/components/ui/Rich";
-import { HeroCarousel } from "./HeroCarousel";
+import { HeaderOverHero } from "./HeaderOverHero";
+import { HeroVideo } from "./HeroVideo";
 import styles from "./Hero.module.css";
 
+/*
+ * The main visual: the client's video fills the hero behind the copy, from
+ * the top of the window (the header is transparent over it). Wide screens:
+ * the message and the calls to action at the bottom left, the prices on a
+ * glass card at the bottom right, the faces clear above them. Narrow screens:
+ * the video is a window at the top that fades into the copy.
+ */
 export function Hero() {
   return (
-    <div id="top" className={`box ${styles.hero}`}>
-      <div className={`box ${styles.inner}`}>
-        <div className={`box ${styles.row}`}>
-          <div className={`box ${styles.copy}`}>
-            <p className={`text ${styles.eyebrow}`}>{hero.eyebrow}</p>
+    <div id="top" className={styles.hero}>
+      <HeaderOverHero className={styles.headerMarker} />
+      <div className={styles.stage}>
+        <HeroVideo sources={hero.video.sources} poster={hero.video.poster} />
+        <div className={styles.inner}>
+          <div className={styles.copy}>
+            <p className={`${styles.eyebrow} m-rise`}>{hero.eyebrow}</p>
             <h1 className={styles.title}>
-              {hero.title.map((phrases) => (
-                <span key={phrases.join("")} className={styles.titleLine}>
+              {hero.title.map((phrases, index) => (
+                <span key={phrases.join("")} className={`${styles.titleLine} m-soft`} style={{ "--i": index } as CSSProperties}>
                   {phrases.map((phrase) => (
                     <span key={phrase} className={styles.phrase}>
                       {phrase}
@@ -23,41 +34,38 @@ export function Hero() {
                 </span>
               ))}
             </h1>
-            <p className={styles.lead}>{hero.lead}</p>
-            <ul className={`box ${styles.points}`}>
-              {hero.points.map((point) => (
-                <li key={point} className={`box ${styles.point}`}>
-                  <span className={`icon material-symbols-rounded ${styles.pointIcon}`} aria-hidden="true">
-                    done
-                  </span>
-                  <span className={`text ${styles.pointText}`}>{point}</span>
-                </li>
-              ))}
-            </ul>
-            <dl className={`box ${styles.prices}`}>
+            <p className={`${styles.lead} m-rise`}>{hero.lead}</p>
+            <div className={`${styles.actions} m-rise`}>
+              <Button href="/download" label={CTA.download} tone="light" cta="hero-download" />
+              <Button href="/contact" label={CTA.contact} tone="glass" cta="hero-contact" />
+            </div>
+          </div>
+          <div className={`${styles.offer} m-rise`}>
+            <dl className={styles.prices}>
               {hero.prices.map((price) => (
-                <div key={price.label} className={`box ${styles.price}`}>
-                  <dt className={`text ${styles.priceLabel}`}>{price.label}</dt>
-                  <dd className={`text ${styles.priceValue}`}>{price.value}</dd>
+                <div key={price.label} className={styles.price}>
+                  <dt className={styles.priceLabel}>{price.label}</dt>
+                  <dd className={styles.priceValue}>{price.value}</dd>
                 </div>
               ))}
             </dl>
-            <div className={`box ${styles.actions}`}>
-              <CtaButton href="/download" label={CTA.download} tone="yellow" cta="hero-download" />
-              <CtaButton href="/contact" label={CTA.contact} tone="teal" cta="hero-contact" />
-            </div>
-            <div className={`box ${styles.notes}`}>
+            <ul className={styles.points}>
+              {hero.points.map((point) => (
+                <li key={point} className={styles.point}>
+                  <svg className={styles.pointIcon} viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                    <path d="M5.6 10.4L8.7 13.4L14.4 7.1" />
+                  </svg>
+                  {point}
+                </li>
+              ))}
+            </ul>
+            <div className={styles.notes}>
               {hero.notes.map((note) => (
                 <p key={note} className={styles.note}>
                   <Rich text={note} />
                 </p>
               ))}
             </div>
-          </div>
-          <div className={`box ${styles.visual}`}>
-            <HeroCarousel slides={hero.slides} />
-            <div className={`box ${styles.tiltBack}`} />
-            <div className={`box ${styles.tiltFront}`} />
           </div>
         </div>
       </div>

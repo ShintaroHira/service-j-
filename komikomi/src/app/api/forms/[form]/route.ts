@@ -24,21 +24,43 @@ const RATE_LIMIT = 5;
 const RATE_WINDOW_MS = 10 * 60 * 1000;
 const recent = new Map<string, number[]>();
 
+/** Addresses remembered at most; beyond this the least recently used are forgotten. */
+const MAX_TRACKED = 5000;
+
 /** True when this address has already sent RATE_LIMIT submissions in the window. */
 function isRateLimited(key: string, now: number) {
   const times = (recent.get(key) ?? []).filter((time) => now - time < RATE_WINDOW_MS);
   const limited = times.length >= RATE_LIMIT;
   if (!limited) times.push(now);
+  // Re-insert, so that the map is ordered from least to most recently used.
+  recent.delete(key);
   recent.set(key, times);
-  // Keep the map small: forget addresses with no recent submissions.
-  if (recent.size > 5000) {
+  if (recent.size > MAX_TRACKED) {
+    // Forget addresses with no recent submissions …
     for (const [address, list] of recent) {
       if (list.every((time) => now - time >= RATE_WINDOW_MS)) recent.delete(address);
+    }
+    // … and if that is not enough (e.g. forged addresses), the least recently used.
+    for (const address of recent.keys()) {
+      if (recent.size <= MAX_TRACKED * 0.9) break;
+      recent.delete(address);
     }
   }
   return limited;
 }
 
+/** Gives back the slot of a submission that could not be delivered. */
+function releaseSlot(key: string, time: number) {
+  const times = recent.get(key);
+  const index = times?.lastIndexOf(time) ?? -1;
+  if (times && index !== -1) times.splice(index, 1);
+}
+
+/*
+ * The client's address as reported by the host or proxy. A client can forge
+ * these headers unless the host overwrites them, so the limit slows spam down
+ * but cannot guarantee it (see README.md → Before going live).
+ */
 function clientAddress(request: Request) {
   const forwarded = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim();
   return forwarded || request.headers.get("x-real-ip") || "unknown";
@@ -136,7 +158,8 @@ export async function POST(request: Request, ctx: RouteContext<"/api/forms/[form
   if (problem) return Response.json({ error: problem }, { status: 400 });
 
   const now = Date.now();
-  if (isRateLimited(`${form}:${clientAddress(request)}`, now)) {
+  const rateKey = `${form}:${clientAddress(request)}`;
+  if (isRateLimited(rateKey, now)) {
     return Response.json({ error: "Too many submissions" }, { status: 429, headers: { "Retry-After": "600" } });
   }
 
@@ -158,6 +181,8 @@ export async function POST(request: Request, ctx: RouteContext<"/api/forms/[form
     if (!response.ok) throw new Error(`Webhook responded ${response.status}`);
   } catch (error) {
     console.error("[forms] delivery failed:", error);
+    // Not delivered: the visitor's retries must not run into the limit.
+    releaseSlot(rateKey, now);
     return Response.json({ error: "Delivery failed" }, { status: 502 });
   }
 

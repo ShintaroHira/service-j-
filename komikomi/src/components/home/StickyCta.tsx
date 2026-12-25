@@ -1,7 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
+import { Button } from "@/components/ui/Button";
 import { CTA } from "@/content/site";
 import styles from "./StickyCta.module.css";
 
@@ -30,12 +30,8 @@ export function StickyCta() {
   return (
     <>
       <div className={`box ${styles.bar} ${visible ? styles.visible : ""}`} inert={!visible} aria-hidden={!visible}>
-        <Link href="/download" className={`box ${styles.button} ${styles.download}`} data-cta="sticky-download">
-          <span className={`text ${styles.label}`}>{CTA.downloadShort}</span>
-        </Link>
-        <Link href="/contact" className={`box ${styles.button} ${styles.contact}`} data-cta="sticky-contact">
-          <span className={`text ${styles.label}`}>{CTA.contact}</span>
-        </Link>
+        <Button href="/download" label={CTA.downloadShort} tone="line" size="sm" icon="none" className={styles.button} cta="sticky-download" />
+        <Button href="/contact" label={CTA.contact} size="sm" icon="none" className={styles.button} cta="sticky-contact" />
       </div>
       {/* Room at the end of the page, so the bar never covers the footer. */}
       <div className={styles.spacer} aria-hidden="true" />

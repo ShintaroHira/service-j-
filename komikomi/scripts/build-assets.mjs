@@ -5,9 +5,10 @@
  *
  *   public/documents/komikomi-service-guide.pdf   ← /brochure (A4)
  *   public/og-image.png                           ← /share-card #card (1200×630)
- *   public/logo.png, src/app/icon.png,
- *   src/app/apple-icon.png                        ← /share-card #mark
+ *   src/app/icon.png, src/app/apple-icon.png      ← /share-card #mark
  *   src/assets/images/support-security.png        ← the shield icon below (no server needed)
+ *
+ * The logo itself comes from scripts/build-logo.mjs.
  *
  * Usage (with the site running, e.g. `npx next start -p 3100`):
  *   node scripts/build-assets.mjs [--base http://localhost:3100] [--only icon|pages]
@@ -40,10 +41,10 @@ try {
   process.exit(1);
 }
 
-/* Support icon 05 (security): a shield with a tick, in the other icons' flat teal style. */
+/* Support icon 05 (security): a shield with a tick, in the other icons' flat blue style. */
 const SHIELD_SVG = `
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-  <path fill="#01999f" d="M128 14 222 50v70c0 62-39 106-94 124C73 226 34 182 34 120V50Z"/>
+  <path fill="#1c93d8" d="M128 14 222 50v70c0 62-39 106-94 124C73 226 34 182 34 120V50Z"/>
   <path fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" d="M82 128l32 32 62-64"/>
 </svg>`;
 
@@ -79,11 +80,7 @@ try {
       }
       if (fullSquare) document.getElementById("mark").style.borderRadius = "0";
     };
-    await page.evaluate(prepareMark, false);
-    await page.locator("#mark").screenshot({ path: join(root, "public/logo.png"), omitBackground: true });
-    console.log("wrote public/logo.png");
-
-    // Smaller marks: the same element, scaled down by the browser.
+    // The element, scaled down by the browser.
     for (const [size, file, fullSquare] of [
       [192, "src/app/icon.png", false],
       [180, "src/app/apple-icon.png", true],

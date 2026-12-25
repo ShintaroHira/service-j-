@@ -1,231 +1,231 @@
+/* One large corner, like the page's sheets; the page above ends in white. */
 .footer {
-  z-index: 1;
-  justify-content: flex-start;
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
   width: 100%;
-  border-radius: 48px 48px 0 0;
-  background: var(--color-gray);
+  overflow: clip;
+  border-radius: var(--sheet-corner) 0 0 0;
+  background: linear-gradient(180deg, #eef8fe 0%, var(--footer-end) 100%);
+  font-family: var(--font-ja);
+  color: var(--color-navy);
+}
+
+.ribbons {
+  position: absolute;
+  z-index: -1;
+  top: -1px;
+  right: -1px;
+  width: clamp(280px, 46vw, 760px);
+  height: auto;
+  opacity: 0.8;
 }
 
 .inner {
-  justify-content: flex-start;
-  width: 1280px;
-  height: auto;
-  padding: 56px 40px 32px;
-  gap: 0;
-  background: transparent;
+  box-sizing: border-box;
+  width: min(var(--wrap), 100% - 2 * var(--gutter));
+  margin-inline: auto;
+  padding: clamp(60px, 7vw, 100px) 0 28px;
 }
 
-.top {
-  flex-direction: row;
-  align-content: flex-start;
-  align-items: flex-start;
-  justify-content: space-between;
-  width: 100%;
-  padding: 0 0 32px;
-  gap: 0;
+.main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 56px clamp(40px, 6vw, 96px);
 }
 
-/* Shrinks (the tagline wraps) when the row gets narrow. */
+/* ---- Brand ---- */
+
 .logo {
-  flex: 0 1 auto;
-  min-width: 0;
-  align-content: flex-start;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 4px 16px;
-  padding: 0 40px 0 0;
+  display: inline-block;
+  border-radius: 8px;
 }
 
-.wordmark {
-  font-family: var(--font-wordmark);
-  font-size: 36px;
-  font-weight: 800;
-  letter-spacing: normal;
-  line-height: 1;
-  color: var(--color-dark);
-  text-align: left;
-  justify-content: flex-start;
+.logoImage {
+  height: 72px;
 }
 
 .tagline {
-  color: var(--color-dark);
-  text-align: left;
-  justify-content: flex-start;
+  display: grid;
+  margin: 20px 0 0;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 2;
+  letter-spacing: 0.05em;
   word-break: auto-phrase;
 }
 
-.navArea {
-  flex-direction: row;
-  align-content: flex-start;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 40px;
-}
-
-.navRow {
-  flex-direction: row;
-  align-content: flex-start;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 64px;
-}
-
-.links {
-  align-content: flex-start;
-  align-items: flex-start;
-  justify-content: flex-start;
-  width: auto;
-  gap: 0;
-}
-
-.linkItem {
-  justify-content: center;
-  width: 100%;
-}
-
-/* 24px of text in a 44px tap target. */
-.link {
-  width: 100%;
-  min-height: 44px;
-  padding: 10px 0;
-  color: var(--color-text);
-  text-align: left;
-  justify-content: flex-start;
-}
-
-.link:hover {
-  color: var(--color-teal);
-}
-
 .buttons {
-  justify-content: space-between;
-  gap: 16px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
 }
 
 .button {
-  justify-content: center;
-  width: 180px;
-  height: 56px;
-  border-radius: 16px;
-  box-shadow: var(--shadow-button-footer);
+  min-width: 210px;
 }
 
-.button:hover {
-  box-shadow: 0 0 0 0 transparent;
-  translate: 0 3px;
+/* ---- Links ---- */
+
+.nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(156px, auto));
+  gap: 40px clamp(32px, 4.4vw, 64px);
 }
 
-.download {
-  padding: 14px 22px;
-  translate: 0 0;
-  background: var(--color-yellow);
+.groupTitle {
+  margin: 0 0 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgb(28 147 216 / 0.28);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  color: var(--color-blue-deep);
 }
 
-.contact {
-  padding: 14px 24px;
-  background: var(--color-teal);
+.links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.downloadLabel,
-.contactLabel {
-  text-align: left;
-  justify-content: flex-start;
+.link {
+  display: inline-block;
+  padding: 7px 0;
+  /* The line under the words, drawn on hover. */
+  background: linear-gradient(currentColor, currentColor) 0 calc(100% - 7px) / 0 1px no-repeat;
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  color: var(--color-navy);
+  transition:
+    background-size 0.5s var(--ease-out),
+    color 0.4s var(--ease-out);
 }
 
-.downloadLabel {
-  color: var(--color-dark);
+@media (hover: hover) {
+  .link:hover {
+    background-size: 100% 1px;
+    color: var(--color-blue);
+  }
 }
 
-.contactLabel {
-  color: var(--color-white);
-}
+/* ---- Last line ---- */
 
 .bottom {
-  justify-content: center;
-  width: 100%;
-  padding: 16px 0 0;
-  border-top: 1px solid var(--color-text);
-  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: clamp(44px, 5vw, 68px);
+  padding-top: 20px;
+  border-top: 1px solid rgb(28 147 216 / 0.24);
 }
 
 .copyright {
-  font-family: var(--font-ja);
-  font-size: 14px;
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
-  color: var(--color-text);
-  text-align: left;
-  justify-content: flex-start;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
 }
 
-@media (max-width: 1140px) {
-  .linkItem {
-    width: auto;
+.toTop {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+  color: var(--color-navy);
+}
+
+.toTopIcon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-white);
+  box-shadow: 0 8px 18px -10px rgb(20 90 140 / 0.5);
+  color: var(--color-blue);
+  transition: translate 0.45s var(--ease-out);
+}
+
+.toTopIcon svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (hover: hover) {
+  .toTop:hover .toTopIcon {
+    translate: 0 -4px;
   }
 }
 
-@media (max-width: 900px) {
-  .inner {
-    padding: 56px 24px 24px;
+.logo:focus-visible,
+.link:focus-visible,
+.toTop:focus-visible {
+  border-radius: 6px;
+  outline: 2px solid var(--color-blue);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1100px) {
+  .main {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .top {
-    flex-direction: column;
-    gap: 48px;
+  .nav {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .logoImage {
+    height: 60px;
   }
 
-  .logo {
-    padding: 0;
+  .tagline {
+    font-size: 14.5px;
   }
 
-  .wordmark {
-    font-size: 30px;
+  .nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
   }
 
-  .navArea {
+  .link {
+    padding: 9px 0;
+    background-position: 0 calc(100% - 9px);
+    font-size: 14px;
+    word-break: auto-phrase;
+  }
+}
+
+@media (max-width: 480px) {
+  .button {
     width: 100%;
-    gap: 32px;
-  }
-
-  .navRow {
-    gap: 40px;
-  }
-
-  .linkItem {
-    width: 100%;
-  }
-
-  .copyright {
-    font-size: 12px;
   }
 }
 
-@media (max-width: 540px) {
-  .footer {
-    border-radius: 40px 40px 0 0;
-  }
-
-  .navArea {
-    flex-direction: column;
-    width: 100%;
-  }
-
-  .download {
-    padding: 14px 8px;
-  }
-
-  .contact {
-    padding: 14px 16px;
+@media (prefers-reduced-motion: reduce) {
+  .link,
+  .toTopIcon {
+    transition: none;
   }
 }
 
-@media (max-width: 360px) {
-  .navArea {
-    padding: 0;
-  }
-
-  .navRow {
-    gap: 24px;
+@media (forced-colors: active) {
+  .toTopIcon {
+    border: 1px solid CanvasText;
   }
 }

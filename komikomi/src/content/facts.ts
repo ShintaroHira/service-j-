@@ -3,13 +3,15 @@
  * brochure (/brochure → PDF) and the metadata stay consistent.
  *
  *  - Plain strings are facts published on the original site.
- *  - TBD(…) are facts only the client can supply: they show as highlighted
- *    placeholders until replaced with the real wording.
+ *  - TBD(…) are facts only the client can supply: they are empty, and the
+ *    pages leave their lines out until the real wording is filled in.
  *  - ASSUMED(…) are reasonable assumptions: shown as normal text, but listed
  *    by `npm run check:content` so that the client confirms them.
  *
  * Never replace a TBD with an invented value (prices, terms, company details,
- * customer cases): ask the client.
+ * customer cases): ask the client. The exception is TERMS: at the owner's
+ * request (2026-12-25) they are recommended terms, written as ASSUMED, so they
+ * read as normal text but stay listed until the contract confirms them.
  */
 import { ASSUMED, TBD } from "./markers";
 
@@ -40,8 +42,8 @@ export const PRICES = {
   exampleInitial: yen(PER_PAGE_FROM * EXAMPLE_PAGES),
 } as const;
 
-/** Completes 「表示価格は…です。」 */
-export const TAX_STATUS = TBD("税込／税別");
+/** Completes 「表示価格は…です。」 Prices are before tax (confirmed 2026-12-23). */
+export const TAX_STATUS = "税別";
 
 export const PRICE_TAX_NOTE = `表示価格は${TAX_STATUS}です。`;
 
@@ -59,34 +61,45 @@ export const BRAND_READING = ASSUMED("コミコミ");
 /*
  * Slots complete a sentence (「最低契約期間は…です。」); sentences are whole
  * sentences: replace them with wording that ends in 「。」.
+ *
+ * All of them are recommended terms (2026-12-25; see the header): what buyers
+ * of monthly-fee websites check first, in line with common practice or on its
+ * buyer-friendly side. The ASSURANCE cards also show six of them in a few
+ * words (`assurance.items[].point` in home.ts): change both together.
  */
 export const TERMS = {
-  /** Slot: 「最低契約期間は…です。」 The original's template example was 12ヶ月. */
-  minimumTerm: TBD("期間（例：12ヶ月）"),
+  /** Slot: 「最低契約期間は…です。」「…の最低契約期間」 The original's template example. */
+  minimumTerm: ASSUMED("12ヶ月"),
   /** Sentence. The original states this, inside template text. */
   afterTerm: ASSUMED("期間満了後は、1ヶ月単位でいつでもご解約いただけます。"),
   /** Slot: 「反映までの目安は…です。」 */
-  updateTurnaround: TBD("日数（例：◯営業日以内）"),
+  updateTurnaround: ASSUMED("3営業日以内"),
   /** Slot: 「お申し込みから公開までの目安は…です。」 */
-  leadTime: TBD("期間（例：5ページで約1ヶ月）"),
+  leadTime: ASSUMED("5ページ程度で約2ヶ月"),
+  /** Sentence. Also answers the FAQ 「月に何回まで」 and completes 「更新の目安：」 on the price section. */
+  updateScope: ASSUMED("テキストや画像の差し替えなど、簡単な更新は月5回まで、追加料金なしで承ります。"),
+  /** Sentence. The FAQ puts it after afterCancel. */
+  domain: ASSUMED("ドメインはお客様の名義で取得しますので、ご解約後もそのままお使いいただけます。"),
   /** Sentence. */
-  updateScope: TBD("月額料金内で対応できる更新の回数・作業量の目安"),
+  afterCancel: ASSUMED("ご解約後は、当社のサーバーでの公開を終了します。文章や画像など、ホームページのデータ一式は無償でお渡しします。"),
   /** Sentence. */
-  domain: TBD("ドメインの名義（お客様名義で取得するか）と、解約時のお引き渡しの可否"),
+  priceChange: ASSUMED("ご契約中の料金が、予告なく変わることはありません。改定する場合は、3ヶ月前までにお知らせします。"),
   /** Sentence. */
-  afterCancel: TBD("解約後のホームページ・データの扱い（お引き渡しの可否・費用・形式）"),
+  contractType: ASSUMED("リース会社や信販会社を通さない、当社との直接のご契約です。"),
   /** Sentence. */
-  priceChange: TBD("料金を改定する場合のルール（例：◯ヶ月前までにご連絡）"),
+  payment: ASSUMED("請求書をお送りしますので、銀行振込でお支払いください。初期制作費はご契約時に、月額料金はホームページの公開後、毎月のお支払いとなります。"),
   /** Sentence. */
-  contractType: TBD("リース契約・信販契約ではなく、当社との直接のご契約であるか"),
-  /** Sentence. */
-  payment: TBD("お支払い方法（請求書払い・口座振替・クレジットカードなど）とお支払いのタイミング"),
-  /** Sentence. */
-  meetings: TBD("打ち合わせの方法（オンライン・電話・対面など）と対応エリア"),
+  meetings: ASSUMED("お電話やメール、オンライン会議など、ご都合のよい方法で行います。ご来社いただく必要はなく、全国どこからでもご依頼いただけます。"),
 } as const;
 
 /* ---- Operator ---- */
 
+/*
+ * name, representative, address and founded are the client's to supply. While
+ * one is empty, every page and the brochure leave its line out. Without the
+ * name, /company is titled サービス概要 instead of 会社概要, and the privacy
+ * policy says that the operator's details are given on request.
+ */
 export const COMPANY = {
   name: TBD("会社名"),
   representative: TBD("代表者名"),
@@ -94,6 +107,9 @@ export const COMPANY = {
   founded: TBD("設立年月"),
   /** From the original site's description of the service. */
   business: "ホームページの制作・更新代行・保守管理",
-  /** Address shown in the privacy policy for requests about personal data. */
-  privacyContact: TBD("個人情報のお問い合わせ窓口（部署名・メールアドレスなど）"),
+  /** Matches TERMS.meetings. */
+  area: ASSUMED("全国"),
 } as const;
+
+/** Title of /company: what the page can show. */
+export const COMPANY_PAGE_TITLE = COMPANY.name ? "会社概要" : "サービス概要";

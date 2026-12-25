@@ -115,6 +115,16 @@ export async function submitForm({
   event.preventDefault();
   const form = event.currentTarget;
   if (sending.has(form)) return;
+
+  // Spaces alone do not fill in a required field (the server trims values too).
+  for (const field of form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>(
+    "input[type=text], input[type=email], input[type=tel], textarea",
+  )) {
+    const trimmed = field.value.trim();
+    if (trimmed !== field.value) field.value = trimmed;
+  }
+  if (!form.reportValidity()) return;
+
   sending.add(form);
 
   const native = event.nativeEvent;

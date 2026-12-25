@@ -12,7 +12,7 @@
   gap: 24px;
   min-height: 100vh;
   padding: 24px 0;
-  background: #e9ecec;
+  background: #e8f0f6;
   /* An installed Noto Sans CJK JP (the same design) embeds as one font, which
      keeps the PDF small; the web font is the fallback. */
   font-family: "Noto Sans CJK JP", var(--font-ja);
@@ -72,7 +72,7 @@
 .sheetHead {
   margin: 0 0 18px;
   padding: 0 0 12px;
-  border-bottom: 2px solid var(--color-mint);
+  border-bottom: 2px solid var(--color-sky-soft);
 }
 
 .sheetLabel {
@@ -80,7 +80,7 @@
   font-size: 30px;
   font-weight: 700;
   line-height: 1;
-  color: var(--color-teal-bright);
+  color: var(--color-sky);
 }
 
 .sheetTitle {
@@ -88,7 +88,7 @@
   font-size: 22px;
   font-weight: 700;
   line-height: 1.4;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .sheetBody {
@@ -104,7 +104,7 @@
   justify-content: space-between;
   height: 40px;
   padding: 10px 0 0;
-  border-top: 1px solid var(--color-gray);
+  border-top: 1px solid var(--color-line);
   font-size: 10px;
   color: var(--color-text);
 }
@@ -117,7 +117,7 @@
   font-size: 16px;
   font-weight: 700;
   line-height: 1.5;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .subTitle::before {
@@ -125,7 +125,7 @@
   width: 6px;
   height: 18px;
   border-radius: 3px;
-  background: var(--color-teal);
+  background: var(--color-sky);
 }
 
 .text {
@@ -150,7 +150,7 @@
 .cover {
   padding: 56px 56px 40px;
   background:
-    radial-gradient(circle at 1px 1px, rgba(0, 128, 134, 0.18) 1px, transparent 0) 0 0 / 18px 18px,
+    radial-gradient(circle at 1px 1px, rgba(28, 147, 216, 0.18) 1px, transparent 0) 0 0 / 18px 18px,
     var(--color-white);
 }
 
@@ -165,26 +165,23 @@
   font-size: 18px;
   font-weight: 700;
   letter-spacing: 0.12em;
-  color: var(--color-teal-bright);
+  color: var(--color-blue);
 }
 
-.coverWordmark {
-  font-family: var(--font-wordmark);
-  font-size: 64px;
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: 0;
-  color: var(--color-dark);
+.coverLogo {
+  align-self: flex-start;
+  height: 92px;
+  margin: 8px 0 14px;
 }
 
 .coverCategory {
   align-self: flex-start;
   padding: 4px 14px;
   border-radius: 999px;
-  background: var(--color-mint);
+  background: var(--color-sky-soft);
   font-size: 14px;
   font-weight: 700;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .coverTitle {
@@ -195,7 +192,7 @@
   font-weight: 700;
   letter-spacing: 0.04em;
   line-height: 1.5;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .coverVisual {
@@ -213,12 +210,12 @@
 }
 
 .coverTiltBack {
-  background: var(--color-teal-tint);
+  background: var(--color-sky-tint);
   rotate: 8deg;
 }
 
 .coverTiltFront {
-  background: var(--color-teal-tint-strong);
+  background: var(--color-sky-tint-strong);
   rotate: 4deg;
 }
 
@@ -239,7 +236,7 @@
 
 .coverPrices > div {
   padding: 12px 18px;
-  border: 2px solid var(--color-mint);
+  border: 2px solid var(--color-sky-soft);
   border-radius: 12px;
   background: var(--color-white);
 }
@@ -247,14 +244,14 @@
 .coverPrices dt {
   font-size: 13px;
   font-weight: 700;
-  color: var(--color-teal);
+  color: var(--color-blue);
 }
 
 .coverPrices dd {
   font-size: 24px;
   font-weight: 700;
   line-height: 1.4;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .coverNote {
@@ -271,7 +268,7 @@
   font-size: 14px;
   font-weight: 800;
   letter-spacing: 0.04em;
-  color: var(--color-dark);
+  color: var(--color-navy);
   text-align: right;
 }
 
@@ -298,7 +295,7 @@
   gap: 8px;
   padding: 14px 18px;
   border-radius: 12px;
-  background: var(--color-mint-light);
+  background: var(--color-sky-mist);
 }
 
 .solutionTitle {
@@ -311,13 +308,13 @@
 .solutionTitle strong {
   font-family: var(--font-wordmark);
   font-weight: 800;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .solutionClosing {
   font-size: 13.5px;
   font-weight: 700;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .supportGrid {
@@ -332,7 +329,7 @@
   gap: 4px;
   padding: 0 12px 12px;
   border-radius: 12px;
-  background: var(--color-mint);
+  background: var(--color-sky-soft);
 }
 
 .supportHead {
@@ -344,11 +341,11 @@
 .supportNumber {
   padding: 4px 8px;
   border-radius: 0 0 6px 6px;
-  background: var(--color-teal);
+  background: var(--color-sky-fill);
   font-size: 13px;
   font-weight: 700;
   line-height: 1.3;
-  color: var(--color-white);
+  color: var(--color-navy);
 }
 
 .supportIcon {
@@ -383,7 +380,7 @@
   gap: 16px;
   align-items: center;
   padding: 12px;
-  border: 3px solid var(--color-teal-bright);
+  border: 3px solid var(--color-sky-fill);
   border-radius: 14px;
 }
 
@@ -397,14 +394,14 @@
 .featurePoint {
   font-size: 12px;
   font-weight: 700;
-  color: var(--color-teal);
+  color: var(--color-blue);
 }
 
 .featureTitle {
   font-size: 15px;
   font-weight: 700;
   line-height: 1.5;
-  color: var(--color-teal);
+  color: var(--color-blue);
 }
 
 .compare {
@@ -419,7 +416,7 @@
 .compare th,
 .compare td {
   padding: 7px 8px;
-  border-bottom: 1px solid var(--color-gray);
+  border-bottom: 1px solid var(--color-line);
   text-align: center;
   vertical-align: middle;
 }
@@ -427,17 +424,17 @@
 .compare thead th {
   border-bottom: 0;
   border-radius: 8px 8px 0 0;
-  background: var(--color-gray);
+  background: var(--color-line);
   font-weight: 700;
   color: var(--color-heading);
 }
 
 .compare thead th.ours {
-  background: var(--color-teal);
+  background: var(--color-sky-fill);
   font-family: var(--font-wordmark);
   font-size: 14px;
   font-weight: 800;
-  color: var(--color-white);
+  color: var(--color-navy);
 }
 
 .compare tbody th {
@@ -448,9 +445,9 @@
 }
 
 .compare tbody td.ours {
-  background: var(--color-mint-light);
+  background: var(--color-sky-mist);
   font-weight: 700;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 /* ---- Prices ---- */
@@ -465,14 +462,14 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border: 2px solid var(--color-gray);
+  border: 2px solid var(--color-line);
   border-radius: 12px;
 }
 
 .planHead {
   padding: 8px 12px;
-  background: var(--color-teal);
-  color: var(--color-white);
+  background: var(--color-sky-fill);
+  color: var(--color-navy);
 }
 
 .planName {
@@ -528,8 +525,8 @@
   left: 2px;
   width: 8px;
   height: 4px;
-  border-bottom: 2px solid var(--color-teal);
-  border-left: 2px solid var(--color-teal);
+  border-bottom: 2px solid var(--color-sky);
+  border-left: 2px solid var(--color-sky);
   rotate: -45deg;
 }
 
@@ -546,7 +543,7 @@
 
 .monthly {
   overflow: hidden;
-  border: 2px solid var(--color-teal);
+  border: 2px solid var(--color-sky-fill);
   border-radius: 12px;
 }
 
@@ -555,10 +552,10 @@
   align-items: center;
   justify-content: space-between;
   padding: 8px 16px;
-  background: var(--color-teal);
+  background: var(--color-sky-fill);
   font-size: 15px;
   font-weight: 700;
-  color: var(--color-white);
+  color: var(--color-navy);
 }
 
 .monthlyPrice {
@@ -575,13 +572,13 @@
 .monthlyLabel {
   font-size: 12.5px;
   font-weight: 700;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .example {
   padding: 12px 16px;
   border-radius: 12px;
-  background: var(--color-mint-light);
+  background: var(--color-sky-mist);
 }
 
 .exampleTitle {
@@ -610,20 +607,20 @@
 .exampleLabel {
   font-size: 11.5px;
   font-weight: 700;
-  color: var(--color-teal);
+  color: var(--color-blue);
 }
 
 .exampleValue {
   font-size: 20px;
   font-weight: 700;
   line-height: 1.4;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .examplePlus {
   font-size: 22px;
   font-weight: 700;
-  color: var(--color-teal);
+  color: var(--color-blue);
 }
 
 /* ---- Terms and flow ---- */
@@ -636,15 +633,15 @@
 
 .terms li {
   padding: 8px 12px;
-  border: 2px solid var(--color-mint);
+  border: 2px solid var(--color-sky-soft);
   border-radius: 10px;
-  background: var(--color-mint-light);
+  background: var(--color-sky-mist);
 }
 
 .termTitle {
   font-size: 12.5px;
   font-weight: 700;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .flow {
@@ -666,12 +663,12 @@
   align-items: center;
   gap: 2px;
   padding: 6px 0;
-  border: 2px solid var(--color-teal-bright);
+  border: 2px solid var(--color-sky);
   border-radius: 10px;
-  background: var(--color-mint-light);
+  background: var(--color-sky-mist);
   font-size: 10.5px;
   font-weight: 700;
-  color: var(--color-teal);
+  color: var(--color-blue);
 }
 
 .flowTitle {
@@ -704,7 +701,7 @@
   left: 0;
   font-family: var(--font-label);
   font-size: 15px;
-  color: var(--color-teal);
+  color: var(--color-blue);
 }
 
 .faq dd {
@@ -722,8 +719,8 @@
   left: 0;
   font-family: var(--font-label);
   font-size: 15px;
-  color: var(--color-yellow);
-  -webkit-text-stroke: 0.6px var(--color-dark);
+  color: var(--color-sky-fill);
+  -webkit-text-stroke: 0.6px var(--color-navy);
 }
 
 /* ---- Contact and company ---- */
@@ -735,8 +732,8 @@
   gap: 10px;
   padding: 24px;
   border-radius: 14px;
-  background: var(--color-teal-bright);
-  color: var(--color-white);
+  background: var(--color-sky-soft);
+  color: var(--color-navy);
   text-align: center;
 }
 
@@ -747,24 +744,24 @@
 }
 
 .contact .text {
-  color: var(--color-white);
+  color: var(--color-navy);
 }
 
 .contactUrl {
   padding: 8px 24px;
   border-radius: 999px;
-  background: var(--color-yellow);
+  background: var(--color-sky-fill);
   font-family: var(--font-wordmark);
   font-size: 16px;
   font-weight: 800;
   letter-spacing: 0.02em;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
 .company {
   width: 100%;
   border-collapse: collapse;
-  border-top: 2px solid var(--color-teal);
+  border-top: 2px solid var(--color-sky);
   font-size: 12.5px;
   line-height: 1.7;
 }
@@ -772,29 +769,24 @@
 .company th,
 .company td {
   padding: 9px 14px;
-  border-bottom: 1px solid var(--color-gray);
+  border-bottom: 1px solid var(--color-line);
   text-align: left;
   vertical-align: top;
 }
 
 .company th {
   width: 26%;
-  background: var(--color-mint-light);
+  background: var(--color-sky-mist);
   font-weight: 700;
-  color: var(--color-dark);
+  color: var(--color-navy);
 }
 
-.closingBrand {
-  margin: auto 0 0;
-  font-family: var(--font-wordmark);
-  font-size: 36px;
-  font-weight: 800;
-  line-height: 1.2;
-  color: var(--color-dark);
-  text-align: center;
+.closingLogo {
+  height: 64px;
+  margin: auto auto 0;
 }
 
-.closingBrand + .small {
+.closingLogo + .small {
   margin: 0 0 16px;
   text-align: center;
 }

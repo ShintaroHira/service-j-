@@ -2,7 +2,7 @@
 /*
  * Lists every fact the client still has to confirm (see src/content/markers.ts):
  *
- *   要確認  TBD("…") or 〔要確認：…〕   unknown — shown highlighted on the site
+ *   要確認  TBD("…") or 〔要確認：…〕   unknown — its line is left off the site
  *   仮      ASSUMED("…") or 〔仮：…〕   an assumption — shown as normal text
  *
  * Usage: npm run check:content            list them (exit 0)

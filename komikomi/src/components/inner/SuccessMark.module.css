@@ -1,0 +1,25 @@
+.disc {
+  --d: 350ms;
+
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: linear-gradient(165deg, #dff2fd, #a6dbf9);
+  box-shadow:
+    0 0 0 10px var(--color-sky-mist),
+    0 18px 30px -14px rgb(7 103 152 / 0.45);
+}
+
+.disc svg {
+  --d: 700ms;
+
+  width: 44px;
+  height: 44px;
+  fill: none;
+  stroke: var(--color-blue);
+  stroke-width: 3.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

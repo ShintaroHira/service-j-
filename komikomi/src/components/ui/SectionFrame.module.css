@@ -1,0 +1,33 @@
+/*
+ * The home page's layout. Below PROBLEM the sections alternate between two
+ * frames: `open` stands on the page's pale blue ground; `sheet` is a white
+ * sheet, set in from the window's sides, with two very large opposite corners
+ * (`flip`: the other two). The content of both stands in one centred column,
+ * var(--inner) wide (src/app/globals.css).
+ */
+.open,
+.sheet {
+  position: relative;
+  box-sizing: border-box;
+  container-type: inline-size;
+  padding-block: var(--section-pad);
+}
+
+.sheet {
+  isolation: isolate;
+  overflow: clip;
+  margin-inline: var(--sheet-inset);
+  border-radius: var(--sheet-corner) 0;
+  background: #fff;
+  box-shadow: 0 28px 76px -34px rgb(20 90 140 / 0.28);
+}
+
+.flip {
+  border-radius: 0 var(--sheet-corner);
+}
+
+@media (forced-colors: active) {
+  .sheet {
+    border: 1px solid CanvasText;
+  }
+}

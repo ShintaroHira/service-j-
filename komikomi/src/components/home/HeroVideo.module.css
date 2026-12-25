@@ -1,0 +1,255 @@
+/*
+ * The video layer of the hero (Hero.module.css sets --hero-ink, --hero-window
+ * and lays out the copy on top).
+ */
+
+/* Fills the hero's stage behind the copy. */
+.area {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/*
+ * Where the video is drawn, from the top of the window (behind the
+ * transparent header). Wide screens: the whole stage, cropped from the
+ * ceiling down so the faces sit as high as possible above the copy. Narrow
+ * screens: a window at the top (see Hero.module.css) that fades into the
+ * background colour below it.
+ */
+.media {
+  /*
+   * Cropped from the ceiling down (anchored at the bottom). On screens much
+   * wider than the film (16:9) that would put the heads under the header, so
+   * there the film moves down just enough to keep the tops of the heads 16px
+   * below it. The film fills the width there; the heads start 150 of its 720
+   * rows down, so bottom-anchored they sit at H − (720 − 150) / 1280 × W =
+   * H − 44.53vw, with H the stage's height (Hero.module.css).
+   */
+  --focus: 50%
+    calc(100% + max(0px, var(--header) + 16px + 44.53vw - max(calc(600px + var(--header)), 100svh)));
+  position: absolute;
+  inset: 0 0 auto;
+  height: 100%;
+}
+
+.poster,
+.video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--focus);
+}
+
+/* The video covers its first frame (the poster) once it plays. */
+.video {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.video.shown {
+  opacity: 1;
+}
+
+/*
+ * Shade for the white copy: the lower part of the picture goes dark, the
+ * faces at the top stay as filmed. A faint veil over everything keeps the
+ * bright windows and papers from glaring next to the text.
+ */
+.media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      to top,
+      rgb(var(--hero-ink) / 0.88) 0%,
+      rgb(var(--hero-ink) / 0.76) 18%,
+      rgb(var(--hero-ink) / 0.5) 36%,
+      rgb(var(--hero-ink) / 0.18) 54%,
+      rgb(var(--hero-ink) / 0) 68%
+    ),
+    radial-gradient(120% 80% at 0% 100%, rgb(var(--hero-ink) / 0.35), rgb(var(--hero-ink) / 0) 60%),
+    rgb(var(--hero-ink) / 0.08);
+}
+
+/* Same condition as the window layout in Hero.module.css. */
+@media (max-width: 1023px), (max-aspect-ratio: 6/5) {
+  .media {
+    --focus: 56% 50%;
+    height: calc(var(--header) + var(--hero-window));
+  }
+
+  /* The window dissolves into the background colour below it. */
+  .media::after {
+    background:
+      linear-gradient(
+        to top,
+        rgb(var(--hero-ink)) 0%,
+        rgb(var(--hero-ink) / 0.9) 14%,
+        rgb(var(--hero-ink) / 0.6) 30%,
+        rgb(var(--hero-ink) / 0.2) 48%,
+        rgb(var(--hero-ink) / 0) 62%
+      ),
+      rgb(var(--hero-ink) / 0.06);
+  }
+}
+
+/* Phones: the window is taller than wide, so it frames the woman, who faces the viewer. */
+@media (max-width: 540px) {
+  .media {
+    --focus: 77% 50%;
+  }
+}
+
+/* ---- Pause and sound ---- */
+
+/* Below the price card, lined up with its right edge. */
+.controls {
+  position: absolute;
+  right: var(--hero-gutter, 24px);
+  bottom: 20px;
+  z-index: 2;
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.4s ease,
+    visibility 0.4s;
+}
+
+/* Shown once they work (after hydration). */
+.controls.ready {
+  opacity: 1;
+  visibility: visible;
+}
+
+.control {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgb(255 255 255 / 0.4);
+  border-radius: 999px;
+  background: rgb(var(--hero-ink) / 0.45);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--color-white);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.control:hover {
+  border-color: rgb(255 255 255 / 0.75);
+  background: rgb(var(--hero-ink) / 0.6);
+}
+
+.control:focus-visible {
+  outline: 2px solid var(--color-white);
+  outline-offset: 3px;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.sound {
+  padding: 0 16px 0 14px;
+}
+
+.soundIcon {
+  width: 20px;
+  height: 16px;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.speaker {
+  fill: currentColor;
+  stroke-width: 1.2;
+}
+
+.soundLabel,
+.soundState {
+  font-family: var(--font-ja);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.12em;
+}
+
+/* Fixed width, so ON and OFF don't resize the button. */
+.soundState {
+  min-width: 2.6em;
+  margin-inline-start: -2px;
+  font-weight: 500;
+  text-align: left;
+  opacity: 0.85;
+}
+
+/* Laptops and landscape tablets: the copy sits lower (Hero.module.css). */
+@media (max-width: 1439px), (max-width: 1679px) and (max-height: 859px) {
+  .controls {
+    bottom: 14px;
+  }
+}
+
+/* Window layout: below the header, in the gap between the two people. */
+@media (max-width: 1023px), (max-aspect-ratio: 6/5) {
+  .controls {
+    top: calc(var(--header) + 12px);
+    right: auto;
+    bottom: auto;
+    left: 56%;
+    translate: -50% 0;
+  }
+}
+
+/* Phones frame the woman on the right: top left, over the office behind her. */
+@media (max-width: 540px) {
+  .controls {
+    left: 12px;
+    translate: none;
+  }
+}
+
+/* The narrowest phones: the speaker icon alone shows the state, so the button stays clear of her face. */
+@media (max-width: 374px) {
+  .soundState {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .control {
+    border-color: ButtonText;
+    background: ButtonFace;
+    color: ButtonText;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video,
+  .controls {
+    transition: none;
+  }
+}

@@ -1,158 +1,587 @@
+/*
+ * COMPARE section (redesign, December 2026).
+ *
+ * Sizes are the design's px times --m. From 1200px up the table fills the
+ * page's column (--inner); smaller screens set --m themselves.
+ *
+ * The table: the criteria on a pale blue card (left), the alternatives in white
+ * cells, and KOMIKOMI's column as a blue-framed card that stands 12.5 design
+ * px above the other headers and 6 below the table. The card is three
+ * layers: its pale ground (.oursBack, under the table), its header with the logo (a layer
+ * of the header cell) and its frame and shadow (.oursFrame, over the table).
+ * The layers find the column through --w0…--w3, the columns' widths.
+ */
 .section {
-  justify-content: flex-start;
-  width: 100%;
+  /* Palette of this section, taken from the design. */
+  --ink: #0d1012;
+  --navy: var(--color-navy);
+  --ours-text: #0a69a5;
+  --line: #c8ddee;
+  --edge: #a9cfea;
+  --edge-bottom: #a0c7e4;
+  --ours-line: #c1e4fd;
+  /* One px of the design's table (1454px wide), in the page's column. */
+  --m: calc(var(--inner) / 1454);
+  /* The table's geometry. */
+  --w0: calc(337 * var(--m));
+  --w1: calc(365 * var(--m));
+  --w2: calc(322 * var(--m));
+  --w3: calc(430 * var(--m));
+  --head-h: calc(91.5 * var(--m));
+  --row-h: calc(81 * var(--m));
+  --lift: calc(12.5 * var(--m));
+  --drop: calc(7.5 * var(--m));
+  --hair: max(1px, 1.5 * var(--m));
+  --rule: max(1px, 2 * var(--m));
+  --frame: max(2px, 2.75 * var(--m));
+  --r-card: calc(22 * var(--m));
+  --r-side: calc(16 * var(--m));
+
+  /*
+   * Exact (unhinted) glyph widths: Chrome on Linux otherwise rounds each
+   * character to whole pixels, so a scaled line could outgrow its place.
+   */
+  text-rendering: geometricPrecision;
 }
 
 .inner {
-  justify-content: flex-start;
-  width: 1080px;
-  padding: 160px 80px 0;
-  gap: 32px 0;
+  box-sizing: border-box;
+  width: var(--inner);
+  margin-inline: auto;
 }
 
-.lead {
-  color: var(--color-text);
-  text-align: center;
-}
+/* ------------------------------------------------------------ table */
 
 .tableWrap {
-  width: 100%;
-}
-
-.tableWrap:global(.appear) {
-  opacity: 0;
-  translate: 0 20px;
-  transition-duration: 700ms;
-  transition-timing-function: ease-in-out;
+  position: relative;
+  isolation: isolate;
+  width: calc(var(--w0) + var(--w1) + var(--w2) + var(--w3));
+  margin: 0 auto;
 }
 
 .table {
+  position: relative;
+  z-index: 1;
   width: 100%;
+  table-layout: fixed;
   border-collapse: separate;
   border-spacing: 0;
-  table-layout: fixed;
   font-family: var(--font-ja);
-  font-size: 15px;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
-  color: var(--color-text);
+  color: var(--ink);
+}
+
+.colCriteria {
+  width: var(--w0);
+}
+
+.colOther {
+  width: var(--w1);
+}
+
+.colOther2 {
+  width: var(--w2);
+}
+
+.colOurs {
+  width: var(--w3);
 }
 
 .table th,
 .table td {
-  padding: 14px 12px;
+  padding: 0;
   vertical-align: middle;
-  text-align: center;
-  word-break: auto-phrase;
-  text-wrap: pretty;
+  font-weight: inherit;
+}
+
+.table thead tr {
+  height: var(--head-h);
+}
+
+.table tbody tr {
+  height: var(--row-h);
 }
 
 .corner {
-  width: 22%;
+  border: 0;
 }
 
-.otherHead,
-.oursHead {
-  font-size: 15px;
-  font-weight: 700;
-  border-radius: 12px 12px 0 0;
-}
-
+/* The two alternatives' headers: pale blue, with a blue line icon. */
 .otherHead {
-  background: var(--color-gray);
-  color: var(--color-heading);
+  position: relative;
+  padding: 0 calc(8 * var(--m)) !important;
+  border-top: var(--hair) solid var(--edge);
+  border-bottom: var(--hair) solid var(--line);
+  background: linear-gradient(180deg, #ecf6ff 0%, #e9f5fe 50%, #e5f2fc 100%);
+  box-shadow: inset 0 1px rgb(255 255 255 / 0.7);
 }
 
+.otherHead:nth-child(2) {
+  border-left: var(--hair) solid var(--edge);
+  border-top-left-radius: var(--r-side);
+}
+
+.otherHead:nth-child(3) {
+  border-left: var(--hair) solid var(--line);
+}
+
+.colHeadInner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(7 * var(--m));
+}
+
+.colIcon {
+  flex: none;
+  height: auto;
+  filter: drop-shadow(0 0 calc(1 * var(--m)) #fff);
+}
+
+.otherHead:nth-child(2) .colIcon {
+  width: calc(56 * var(--m));
+}
+
+.otherHead:nth-child(3) .colIcon {
+  width: calc(52 * var(--m));
+}
+
+.colName {
+  font-size: calc(22 * var(--m));
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  font-feature-settings: "palt";
+  white-space: nowrap;
+}
+
+/* KOMIKOMI's header: the blue top of its card. */
 .oursHead {
-  background: var(--color-teal);
-  color: var(--color-white);
-  font-family: var(--font-wordmark);
-  font-size: 20px;
-  font-weight: 800;
-  letter-spacing: 0.02em;
+  position: relative;
+  padding: 0 0 calc(18 * var(--m)) !important;
+  color: var(--navy);
 }
 
+.oursHead::before,
+.oursHead::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+}
+
+.oursHead::before {
+  top: calc(-1 * var(--lift));
+  bottom: 0;
+  border-radius: var(--r-card) var(--r-card) 0 0;
+  /* Almost white behind the logo, so that its light blue strokes stay clear. */
+  background: linear-gradient(180deg, #fff 0%, #f6fbff 55%, #d5ecfc 100%);
+}
+
+/* Where the header meets the pale blue: deeper at the sides, bright in the middle. */
+.oursHead::after {
+  bottom: 0;
+  height: var(--hair);
+  background: linear-gradient(90deg, #55b1e8 0%, #87ccf4 22%, #cbe9fc 50%, #87ccf4 78%, #55b1e8 100%);
+}
+
+.brand {
+  height: calc(74 * var(--m));
+  margin-inline: auto;
+}
+
+/* The criteria: a pale blue card down the left side. */
 .rowHead {
-  font-weight: 700;
-  color: var(--color-heading);
-  text-align: left !important;
-  border-bottom: 1px solid var(--color-gray);
+  padding: 0 calc(6 * var(--m)) 0 calc(40 * var(--m)) !important;
+  border-left: var(--rule) solid var(--edge);
+  background:
+    linear-gradient(90deg, rgb(62 125 167 / 0) 72%, rgb(62 125 167 / 0.025) 100%),
+    linear-gradient(180deg, #ebf6ff 0%, #e4f1fb 100%) 0 var(--row-pos, 0%) / 100% 500%;
+  box-shadow: inset 1px 0 rgb(255 255 255 / 0.6);
+  text-align: left;
 }
 
-.otherCell {
-  border-bottom: 1px solid var(--color-gray);
+.table tbody tr:nth-child(2) .rowHead {
+  --row-pos: 25%;
 }
 
-.oursCell {
-  border-right: 3px solid var(--color-teal);
-  border-bottom: 1px solid var(--color-mint);
-  border-left: 3px solid var(--color-teal);
-  background: var(--color-mint-light);
-  font-size: 16px;
-  font-weight: 700;
-  color: var(--color-dark);
+.table tbody tr:nth-child(3) .rowHead {
+  --row-pos: 50%;
 }
 
-.table tbody tr:last-child .oursCell {
-  border-bottom: 3px solid var(--color-teal);
-  border-radius: 0 0 12px 12px;
+.table tbody tr:nth-child(4) .rowHead {
+  --row-pos: 75%;
 }
 
-.table tbody tr:last-child .otherCell,
+.table tbody tr:nth-child(5) .rowHead {
+  --row-pos: 100%;
+}
+
+.table tbody tr:first-child .rowHead {
+  border-top: var(--rule) solid var(--edge);
+  border-top-left-radius: var(--r-side);
+  box-shadow:
+    inset 1px 1px rgb(255 255 255 / 0.6);
+}
+
 .table tbody tr:last-child .rowHead {
-  border-bottom: 0;
+  border-bottom: var(--rule) solid var(--edge-bottom);
+  border-bottom-left-radius: var(--r-side);
 }
+
+.rowHeadInner {
+  display: flex;
+  align-items: center;
+  gap: calc(19.5 * var(--m));
+}
+
+.rowIcon {
+  flex: none;
+  width: calc(56 * var(--m));
+  height: calc(48 * var(--m));
+  filter: drop-shadow(0 0 calc(1 * var(--m)) #fff);
+}
+
+.rowLabel {
+  font-size: calc(25 * var(--m));
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0;
+  font-feature-settings: "palt";
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.rowLabelLong {
+  font-size: calc(20 * var(--m));
+  letter-spacing: -0.035em;
+}
+
+.phrase {
+  display: inline-block;
+}
+
+/* The alternatives' values: white cells, centred. */
+.otherCell {
+  padding: 0 calc(10 * var(--m)) !important;
+  background: #fff;
+  font-size: calc(23.5 * var(--m));
+  font-weight: 500;
+  line-height: calc(32 * var(--m));
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.otherCell:nth-child(2) {
+  border-left: var(--hair) solid var(--edge);
+}
+
+.otherCell:nth-child(3) {
+  border-left: var(--hair) solid var(--line);
+}
+
+.cellText {
+  display: block;
+}
+
+.cellLine {
+  display: block;
+  white-space: nowrap;
+}
+
+.table tbody tr + tr .rowHead,
+.table tbody tr + tr .otherCell {
+  border-top: var(--hair) solid var(--line);
+}
+
+.table tbody tr:last-child .otherCell {
+  border-bottom: var(--rule) solid var(--edge-bottom);
+}
+
+/* KOMIKOMI's values: a blue disc with a tick, then the value in bold blue. */
+.oursCell {
+  padding: 0 calc(12 * var(--m)) 0 calc(44 * var(--m)) !important;
+}
+
+.table tbody tr + tr .oursCell {
+  border-top: var(--hair) solid var(--ours-line);
+}
+
+/* A fine light line under the blue header. */
+.table tbody tr:first-child .oursCell {
+  box-shadow: inset 0 1px rgb(255 255 255 / 0.85);
+}
+
+.oursInner {
+  display: flex;
+  align-items: center;
+  gap: calc(29.5 * var(--m));
+}
+
+.check {
+  flex: none;
+  width: calc(38 * var(--m));
+  height: calc(38 * var(--m));
+  filter: drop-shadow(0 calc(1 * var(--m)) calc(1.5 * var(--m)) rgb(28 147 216 / 0.25));
+}
+
+.value {
+  font-size: calc(33.5 * var(--m));
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0;
+  font-feature-settings: "palt";
+  white-space: nowrap;
+  color: var(--ours-text);
+}
+
+/* ※ (see the first note), raised to the top of the value. */
+.noteMark {
+  margin-left: 0.06em;
+  font-size: 0.56em;
+  font-weight: 700;
+  vertical-align: 0.62em;
+}
+
+/* KOMIKOMI's card: its pale ground (under the table) and its frame and shadow (over it). */
+.oursBack,
+.oursFrame {
+  position: absolute;
+  top: calc(-1 * var(--lift));
+  bottom: calc(-1 * var(--drop));
+  right: 0;
+  width: var(--w3);
+  border-radius: var(--r-card);
+  pointer-events: none;
+}
+
+.oursBack {
+  z-index: 0;
+  background:
+    radial-gradient(56% 82% at 100% 100%, rgb(215 238 255 / 1) 0%, rgb(215 238 255 / 0) 100%),
+    linear-gradient(90deg, #eef7ff 0%, #f6fbff 20%, #f7fcff 50%, #f6fbff 100%);
+}
+
+.oursFrame {
+  z-index: 2;
+  box-shadow:
+    0 calc(9 * var(--m)) calc(14 * var(--m)) calc(-5 * var(--m)) rgb(44 91 123 / 0.2),
+    0 calc(3 * var(--m)) calc(3 * var(--m)) calc(-1 * var(--m)) rgb(44 91 123 / 0.12),
+    calc(-5 * var(--m)) calc(4 * var(--m)) calc(24 * var(--m)) rgb(44 91 123 / 0.07);
+}
+
+/* The blue frame, lighter at the top, and a fine light line inside it. */
+.oursFrame::before,
+.oursFrame::after {
+  content: "";
+  position: absolute;
+  border-radius: inherit;
+}
+
+.oursFrame::before {
+  inset: 0;
+  padding: var(--frame);
+  background: linear-gradient(180deg, #b4e0fa 0%, #9ad5f7 5%, #87ccf4 35%, #6cbff0 75%, #4fb0ea 96%, #45a8e4 100%);
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+}
+
+.oursFrame::after {
+  inset: var(--frame);
+  border-radius: calc(var(--r-card) - var(--frame));
+  box-shadow: inset 0 0 0 1px rgb(237 247 255 / 0.75);
+}
+
+/* The table's shadow along its bottom edge, under KOMIKOMI's card (which has its own). */
+.tableWrap::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: calc(14 * var(--m));
+  right: calc(var(--w3) - var(--r-card));
+  bottom: 0;
+  height: calc(40 * var(--m));
+  border-radius: 0 0 0 var(--r-side);
+  box-shadow: 0 calc(6 * var(--m)) calc(14 * var(--m)) calc(-2 * var(--m)) rgb(57 95 121 / 0.17);
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------ notes */
 
 .notes {
-  align-items: flex-start;
-  width: 100%;
-  gap: 2px 0;
+  width: calc(var(--w0) + var(--w1) + var(--w2) + var(--w3));
+  margin: calc(41 * var(--m)) auto 0;
+  padding-left: calc(6 * var(--m));
+  box-sizing: border-box;
 }
 
 .note {
   margin: 0;
   font-family: var(--font-ja);
-  font-size: 13px;
-  line-height: 1.6;
-  color: var(--color-text);
+  font-size: max(13px, 18.5 * var(--m));
+  font-weight: 400;
+  line-height: 1.68;
+  letter-spacing: 0.035em;
+  color: #161616;
   text-align: left;
 }
 
-@media (max-width: 1140px) {
-  .inner {
+/* ------------------------------------------------------------ tablets */
+
+/*
+ * 768–1199px: the same table at fixed, readable sizes. The column names and
+ * the criteria stand under their icons, and the values may wrap.
+ */
+@media (max-width: 1199px) {
+  .section {
+    --w0: 24%;
+    --w1: 25%;
+    --w2: 22.5%;
+    --w3: 28.5%;
+    --head-h: 112px;
+    --row-h: 84px;
+    --lift: 10px;
+    --drop: 6px;
+    --hair: 1px;
+    --rule: 1.5px;
+    --frame: 2px;
+    --r-card: 16px;
+    --r-side: 12px;
+  }
+
+  .tableWrap {
     width: 100%;
-    max-width: 1080px;
-    padding: 160px 40px 0;
-  }
-}
-
-@media (max-width: 900px) {
-  .inner {
-    padding: 96px 24px 0;
   }
 
-  .table {
+  .otherHead {
+    padding: 14px 8px !important;
+  }
+
+  .colHeadInner {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .otherHead:nth-child(2) .colIcon {
+    width: 36px;
+  }
+
+  .otherHead:nth-child(3) .colIcon {
+    width: 34px;
+  }
+
+  .colName {
     font-size: 14px;
-  }
-
-  .table th,
-  .table td {
-    padding: 12px 8px;
+    line-height: 1.45;
+    white-space: normal;
+    word-break: auto-phrase;
+    text-wrap: balance;
   }
 
   .oursHead {
-    font-size: 17px;
+    padding: 0 8px 8px !important;
+  }
+
+  .brand {
+    height: 48px;
+  }
+
+  .rowHead {
+    padding: 12px 8px !important;
+    text-align: center;
+  }
+
+  .rowHeadInner {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .rowIcon {
+    width: 32px;
+    height: 28px;
+  }
+
+  .rowLabel,
+  .rowLabelLong {
+    font-size: 14.5px;
+    line-height: 1.45;
+    letter-spacing: 0;
+    white-space: normal;
+  }
+
+  .otherCell {
+    padding: 12px 10px !important;
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+
+  .cellLine {
+    display: inline;
+    white-space: normal;
+    word-break: auto-phrase;
   }
 
   .oursCell {
-    font-size: 14px;
+    padding: 12px 10px 12px 14px !important;
+  }
+
+  .oursInner {
+    gap: 10px;
+  }
+
+  .check {
+    width: 24px;
+    height: 24px;
+  }
+
+  .value {
+    font-size: 17px;
+    line-height: 1.4;
+    white-space: normal;
+    word-break: auto-phrase;
+  }
+
+  .tableWrap::after {
+    left: 10px;
+    height: 30px;
+    box-shadow: 0 4px 10px -2px rgb(57 95 121 / 0.14);
+  }
+
+  .oursFrame {
+    box-shadow:
+      0 6px 10px -4px rgb(44 91 123 / 0.2),
+      0 2px 2px -1px rgb(44 91 123 / 0.12),
+      -3px 3px 16px rgb(44 91 123 / 0.07);
+  }
+
+  .notes {
+    width: 100%;
+    margin-top: 32px;
+    padding-left: 0;
+  }
+
+  .note {
+    font-size: 13px;
+    line-height: 1.7;
+    letter-spacing: 0.02em;
   }
 }
 
-/* Phones: one card per row of the table, each value labelled with its column. */
-@media (max-width: 540px) {
-  .lead {
-    text-align: left;
+/* ------------------------------------------------------------ phones */
+
+/* Up to 767px: one card per criterion; each value is labelled with its column. */
+@media (max-width: 767px) {
+  .tableWrap,
+  .notes {
+    max-width: 640px;
+  }
+
+  .oursBack,
+  .oursFrame,
+  .tableWrap::after {
+    display: none;
   }
 
   .table,
@@ -162,6 +591,11 @@
   .table td {
     display: block;
     width: 100%;
+    height: auto;
+  }
+
+  .table colgroup {
+    display: none;
   }
 
   .table thead {
@@ -175,56 +609,147 @@
   .table tbody {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 14px;
   }
 
-  .table tr {
+  .table tbody tr {
+    height: auto;
     overflow: hidden;
-    border: 2px solid var(--color-gray);
-    border-radius: 12px;
+    border: 1.5px solid var(--edge);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 4px 12px -4px rgb(57 95 121 / 0.16);
   }
 
-  .rowHead {
+  .table tbody tr .rowHead,
+  .table tbody tr:first-child .rowHead,
+  .table tbody tr:last-child .rowHead {
     padding: 10px 16px !important;
-    border-bottom: 0 !important;
-    background: var(--color-gray);
-    text-align: left !important;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    background: linear-gradient(180deg, #ebf6ff 0%, #e4f1fb 100%);
+    box-shadow: inset 0 1px rgb(255 255 255 / 0.6);
+    text-align: left;
   }
 
-  /* The column name sits above its value. (.table td above is display: block.) */
-  .table .otherCell,
-  .table .oursCell,
-  .table tbody tr:last-child .otherCell,
-  .table tbody tr:last-child .oursCell {
+  .rowHeadInner {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .rowIcon {
+    width: 30px;
+    height: 26px;
+  }
+
+  .rowLabel,
+  .rowLabelLong {
+    font-size: 16px;
+  }
+
+  /* The column's name sits above its value. */
+  .table tbody tr .otherCell,
+  .table tbody tr + tr .otherCell,
+  .table tbody tr:last-child .otherCell {
     display: flex;
     flex-direction: column;
     gap: 2px;
     padding: 10px 16px !important;
     border: 0;
-    border-top: 1px solid var(--color-gray);
-    border-radius: 0;
-    text-align: left !important;
+    border-bottom: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: left;
   }
 
-  .otherCell::before,
-  .oursCell::before {
+  .otherCell::before {
     content: attr(data-label);
     font-size: 12px;
     font-weight: 700;
-    letter-spacing: 0.02em;
     line-height: 1.6;
-    color: var(--color-text);
+    letter-spacing: 0.02em;
+    color: #0b74b5;
   }
 
-  .oursCell {
-    background: var(--color-mint-light);
-    font-size: 15px;
+  /* KOMIKOMI's value: a small blue-framed panel at the foot of the card. */
+  .table tbody tr .oursCell,
+  .table tbody tr + tr .oursCell,
+  .table tbody tr:first-child .oursCell {
+    width: auto;
+    margin: 12px;
+    padding: 10px 14px 12px !important;
+    border: 2px solid #6cbff0;
+    border-radius: 12px;
+    background:
+      radial-gradient(70% 120% at 100% 100%, rgb(215 238 255 / 1) 0%, rgb(215 238 255 / 0) 100%),
+      linear-gradient(90deg, #eef7ff 0%, #f6fbff 30%, #f7fcff 100%);
+    box-shadow: inset 0 0 0 1px rgb(237 247 255 / 0.75);
   }
 
   .oursCell::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 4px;
     font-family: var(--font-wordmark);
     font-size: 13px;
     font-weight: 800;
-    color: var(--color-dark);
+    line-height: 1.4;
+    letter-spacing: 0.04em;
+    color: #0b74b5;
   }
+
+  .check {
+    width: 22px;
+    height: 22px;
+  }
+
+  .value {
+    font-size: 18px;
+  }
+
+  .notes {
+    margin-top: 24px;
+  }
+}
+
+/* Forced colours: the layers' colours are dropped; show the table's lines instead. */
+@media (forced-colors: active) {
+  .oursFrame::before {
+    background: CanvasText;
+  }
+
+  .oursHead::before,
+  .oursHead::after,
+  .tableWrap::after {
+    display: none;
+  }
+
+  .table tbody .oursCell {
+    border-top: 1px solid CanvasText;
+  }
+}
+
+/*
+ * Motion (src/app/motion.css): the table comes up, KOMIKOMI's frame lights
+ * up around its column, and the ticks and values follow row by row.
+ */
+.oursFrame {
+  --d: 450ms;
+}
+
+.check {
+  --d: 550ms;
+  --step: 110ms;
+}
+
+.value {
+  --d: 600ms;
+  --step: 110ms;
+  --move: 10px;
+}
+
+/* An inline box does not move. */
+.value {
+  display: inline-block;
 }

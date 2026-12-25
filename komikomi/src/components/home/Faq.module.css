@@ -1,175 +1,248 @@
+/*
+ * FAQ section (redesign, December 2026), after the client's reference page.
+ * The animations are started by FaqMotion.tsx (src/lib/faq-motion.ts).
+ */
 .section {
-  justify-content: flex-start;
-  width: 100%;
-  gap: 40px 0;
-  background: transparent;
+  --sky: #1c93d8;
+  --sky-pale: #e3f2fc;
+  --ink: var(--color-navy);
+  --glide: clamp(32px, 6vw, 80px);
+}
+
+/* The sheet also clips the questions while they glide in. */
+.sheet {
+  font-family: var(--font-ja);
+  font-size: 17px;
+  font-feature-settings: "palt";
+  line-height: 2;
+  letter-spacing: 0.015em;
+  color: var(--ink);
 }
 
 .inner {
-  justify-content: flex-start;
-  width: 1080px;
-  padding: 160px 80px 128px;
-  gap: 40px 0;
+  width: var(--inner);
+  margin-inline: auto;
 }
 
-.list {
-  width: 100%;
-  gap: 24px 0;
+/* ------------------------------------------------------------ questions */
+
+.group {
+  margin-bottom: clamp(32px, 4vw, 44px);
 }
 
-.list:global(.appear) {
-  opacity: 0;
-  translate: 0 20px;
-  transition-duration: 700ms;
-  transition-timing-function: ease-in-out;
+.group:last-child {
+  margin-bottom: 0;
+}
+
+.groupTitle {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0 24px;
+  padding: 6.08px 16.8px;
+  border-radius: 999px;
+  background: var(--color-sky-fill);
+  font-size: 12.8px;
+  font-weight: 700;
+  line-height: 2;
+  letter-spacing: 0.12em;
+  color: var(--ink);
 }
 
 .item {
-  justify-content: flex-start;
-  width: 100%;
-  gap: 24px 0;
+  margin-bottom: 10.4px;
+  border: 1px solid rgb(28 147 216 / 0.16);
+  border-radius: clamp(12px, 1.8vw, 17.6px);
+  background: #fff;
+  box-shadow: 0 8px 20px -18px rgb(0 0 0 / 0.4);
 }
 
-.toggle {
-  align-content: flex-start;
-  align-items: flex-start;
-  justify-content: flex-start;
-  width: 100%;
-  border-radius: 0;
-  background: var(--color-white);
-}
-
-.trigger {
-  flex-direction: row;
-  justify-content: space-between;
-  width: 100%;
-  padding: 16px 12px;
-  margin: 0;
-  gap: 0;
-  border-radius: 4px;
-  background: var(--color-mint);
-}
-
-.questionRow {
-  flex: 1;
-  flex-direction: row;
-  justify-content: flex-start;
-  width: auto;
-  min-width: 0;
-  gap: 16px;
-}
-
-.badge {
-  justify-content: center;
-  width: 48px;
-  height: 48px;
-  border-radius: 120px;
-  background: var(--color-yellow);
-}
-
-.badgeIcon {
-  font-size: 24px;
-  color: var(--color-teal);
+.item[open] {
+  border-color: rgb(28 147 216 / 0.4);
 }
 
 .question {
-  min-width: 0;
-  color: var(--color-text);
-  text-align: left;
-  justify-content: flex-start;
+  --disc: var(--sky-pale);
+
+  position: relative;
+  display: block;
+  padding: 16.8px 54.4px 16.8px 18.4px;
+  /* The disc behind the +/−. Its centre is the middle of the two strokes. */
+  background: radial-gradient(circle 17.6px at calc(100% - 25.4px) 50%, var(--disc) 99%, rgb(255 255 255 / 0) 100%);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.75;
+  word-break: auto-phrase;
+  list-style: none;
+  color: #000;
+  cursor: pointer;
+  transition: color 0.16s ease;
 }
 
-.arrow {
-  margin: 0;
-  font-size: 24px;
-  color: var(--color-teal);
+.question::-webkit-details-marker {
+  display: none;
 }
 
-.content {
-  justify-content: flex-start;
-  width: 100%;
-  margin: -2px 0 0;
-  overflow: hidden;
-  background: transparent;
-  opacity: 1;
+.question:hover {
+  color: var(--color-blue);
 }
 
-/* Closed, or animating shut: collapse the answer and point the arrow down. */
-.toggle:not([data-open]) .arrow,
-.toggle[data-toggle-closing] .arrow {
-  transform: rotate(180deg);
+.question:focus-visible {
+  border-radius: 4px;
+  outline: 3px solid #000;
+  outline-offset: 2px;
 }
 
-.toggle:not([data-open]) .content,
-.toggle[data-toggle-closing] .content {
-  flex: none;
-  height: 0;
+/* A plus that turns into a minus. */
+.question::before,
+.question::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  background: var(--sky);
+  transform: translateY(-50%);
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
 }
 
-.answerBox {
-  align-content: flex-start;
-  align-items: flex-start;
-  justify-content: center;
-  width: 100%;
-  padding: 24px 32px;
-  border: 2px solid var(--color-gray);
-  border-top: 0;
-  border-radius: 0 0 20px 20px;
-  background: transparent;
-  opacity: 1;
+.question::before {
+  right: 18.4px;
+  width: 14px;
+  height: 2px;
+}
+
+.question::after {
+  right: 24.4px;
+  width: 2px;
+  height: 14px;
+}
+
+.item[open] .question {
+  --disc: var(--sky);
+}
+
+.item[open] .question::before {
+  background: #fff;
+}
+
+.item[open] .question::after {
+  opacity: 0;
+  transform: translateY(-50%) rotate(90deg);
 }
 
 .answer {
-  width: 100%;
+  padding: 0 18.4px 21.6px;
+  font-size: 15px;
+}
+
+.answer p {
   margin: 0;
-  color: var(--color-text);
-  text-align: left;
 }
 
-@media (max-width: 1140px) {
-  .inner {
-    padding: 96px 40px 128px;
+/* ------------------------------------------------------------ animations */
+
+/* Questions glide in from alternate sides; the labels fade up in place. */
+.sheet[data-faq-armed] .item {
+  opacity: 0;
+  translate: calc(-1 * var(--glide)) 0;
+  transition:
+    opacity 0.95s cubic-bezier(0.25, 0.8, 0.3, 1),
+    translate 1.2s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.24s ease,
+    box-shadow 0.24s ease;
+}
+
+.sheet[data-faq-armed] .item[data-faq-from="right"] {
+  translate: var(--glide) 0;
+}
+
+.sheet[data-faq-armed] .groupTitle {
+  opacity: 0;
+  translate: 0 9.6px;
+  transition:
+    opacity 0.8s cubic-bezier(0.25, 0.8, 0.3, 1),
+    translate 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sheet[data-faq-armed] .item[data-faq-in],
+.sheet[data-faq-armed] .groupTitle[data-faq-in] {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* A ？ or ！ beside a question. It stands inside the question's row, so it
+   moves with it when an answer above opens. */
+.mark {
+  position: absolute;
+  z-index: 1;
+  width: 1em;
+  font-family: var(--font-yusei-magic), var(--font-ja);
+  font-size: var(--size, 32px);
+  font-weight: 400;
+  font-synthesis: none;
+  line-height: 1;
+  text-align: center;
+  color: var(--shade, #1c93d8);
+  /* The font draws the marks thin: a stroke in the same colour adds weight. */
+  -webkit-text-stroke: 0.04em currentColor;
+  paint-order: stroke fill;
+  rotate: var(--tilt, 0deg);
+  opacity: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media print {
+  .sheet[data-faq-armed] .item,
+  .sheet[data-faq-armed] .groupTitle {
+    opacity: 1;
+    translate: none;
+  }
+
+  .mark {
+    display: none;
   }
 }
 
-@media (max-width: 900px) {
-  .inner {
-    padding: 96px 24px 128px;
-  }
+/* ------------------------------------------------------------ screens */
 
-  .list,
-  .item {
-    gap: 16px 0;
-  }
-
-  .trigger {
-    border-radius: 8px;
-  }
-
-  .badge {
-    width: 32px;
-    height: 32px;
-  }
-
-  .badgeIcon {
-    font-size: 18px;
-  }
-
-  .content {
-    margin: -5px 0 0;
-  }
-
-  .answerBox {
-    padding: 20px 16px;
-  }
-}
-
-@media (max-width: 540px) {
-  .trigger {
-    gap: 8px;
-  }
-
+@media (max-width: 599px) {
   .question {
-    flex: 1;
+    padding-right: 49.6px;
+  }
+}
+
+/* Forced colours: the disc is not drawn, so the strokes take the text colour. */
+@media (forced-colors: active) {
+  .question::before,
+  .question::after,
+  .item[open] .question::before {
+    background: CanvasText;
+  }
+
+  .groupTitle {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* An answer opens and closes smoothly (browsers without ::details-content just open it). */
+@media (prefers-reduced-motion: no-preference) {
+  .item {
+    interpolate-size: allow-keywords;
+  }
+
+  .item::details-content {
+    height: 0;
+    overflow: clip;
+    opacity: 0;
+    transition:
+      height 0.45s var(--ease-out),
+      opacity 0.45s var(--ease-out),
+      content-visibility 0.45s allow-discrete;
+  }
+
+  .item[open]::details-content {
+    height: auto;
+    opacity: 1;
   }
 }

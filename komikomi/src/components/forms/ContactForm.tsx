@@ -2,9 +2,10 @@
 
 import { useId } from "react";
 import { useRouter } from "next/navigation";
+import { SubmitButton } from "@/components/ui/Button";
 import { contactPage, personFields } from "@/content/pages";
 import { grantBrochureAccess, submitForm } from "@/lib/forms";
-import { FieldHead, Honeypot, PrivacyNote, SubmitButton, TextField } from "./FormField";
+import { FieldHead, Honeypot, PrivacyNote, TextField } from "./FormField";
 import styles from "./Form.module.css";
 import contactStyles from "./ContactForm.module.css";
 
@@ -56,7 +57,7 @@ export function ContactForm() {
       <Honeypot />
       <div className={`box ${styles.submitArea}`}>
         <PrivacyNote />
-        <SubmitButton>{contactPage.submitLabel}</SubmitButton>
+        <SubmitButton className={styles.submit}>{contactPage.submitLabel}</SubmitButton>
       </div>
     </form>
   );

@@ -1,0 +1,168 @@
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  box-sizing: border-box;
+  max-width: 100%;
+  border: 0;
+  border-radius: 999px;
+  font-family: var(--font-ja);
+  font-weight: 700;
+  font-feature-settings: "palt";
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    translate 0.45s var(--ease-out),
+    box-shadow 0.45s var(--ease-out),
+    background-color 0.45s var(--ease-out);
+}
+
+.sm {
+  min-height: 44px;
+  padding: 8px 20px;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+.md {
+  min-height: 60px;
+  padding: 12px 32px;
+  font-size: 17px;
+}
+
+.icon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: translate 0.45s var(--ease-out);
+}
+
+/* ---- Tones ---- */
+
+.solid {
+  background: linear-gradient(165deg, #b9e3fb, #8dcff5 50%, #62baed);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.6),
+    0 10px 22px -10px rgb(7 103 152 / 0.5);
+  color: var(--color-navy);
+}
+
+.line {
+  background: var(--color-white);
+  box-shadow:
+    inset 0 0 0 1.5px #7cc8f3,
+    0 10px 22px -14px rgb(7 103 152 / 0.4);
+  color: var(--color-blue);
+}
+
+.light {
+  background: var(--color-white);
+  box-shadow: 0 12px 28px -14px rgb(0 0 0 / 0.6);
+  color: var(--hero-dark);
+}
+
+/* Dark-tinted glass: it can sit over the bright parts of the film. */
+.glass {
+  background: rgb(14 19 22 / 0.3);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.7);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: var(--color-white);
+}
+
+/* ---- States ---- */
+
+@media (hover: hover) {
+  .button:hover {
+    translate: 0 -2px;
+  }
+
+  .button:hover .arrow {
+    translate: 5px 0;
+  }
+
+  .button:hover .download {
+    translate: 0 2px;
+  }
+
+  .solid:hover {
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.6),
+      0 16px 28px -10px rgb(7 103 152 / 0.55);
+  }
+
+  .line:hover {
+    background: var(--color-sky-mist);
+    box-shadow:
+      inset 0 0 0 1.5px #4fb0ea,
+      0 16px 28px -14px rgb(7 103 152 / 0.45);
+  }
+
+  .glass:hover {
+    background: rgb(14 19 22 / 0.5);
+    box-shadow: inset 0 0 0 1px var(--color-white);
+  }
+}
+
+.button:active {
+  translate: 0 0;
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--color-blue);
+  outline-offset: 3px;
+}
+
+.light:focus-visible,
+.glass:focus-visible {
+  outline-color: var(--color-white);
+}
+
+.button:disabled {
+  cursor: progress;
+  opacity: 0.65;
+}
+
+@media (max-width: 540px) {
+  .md {
+    min-height: 56px;
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 374px) {
+  .md {
+    gap: 10px;
+    padding-inline: 16px;
+    letter-spacing: 0.03em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .icon {
+    transition: none;
+  }
+
+  .button:hover,
+  .button:hover .icon {
+    translate: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .button {
+    outline: 1px solid ButtonBorder;
+  }
+}

@@ -1,184 +1,449 @@
-.section {
-  width: 100%;
-  justify-content: flex-start;
-  gap: 56px 0;
-  background: transparent;
+/*
+ * SOLUTION section (redesign, December 2026).
+ *
+ * The shared title stands above a rounded panel as wide as the page's column.
+ * Desktop (1200px and up): the panel holds the 1920 × 819 design; sizes are
+ * the design's px times --u (one design px at a 1920px-wide panel). The picture side is drawn in the design's coordinates: --s is its
+ * scale and --ox the position of the design's x = 0. Below 1200px the copy
+ * comes first and the picture side of the design stands under it.
+ *
+ * Pictures (scripts/build-solution-scene.mjs): the office behind the blue
+ * line, the supplied photo in front of it, and leaves in front of him.
+ */
+.panel {
+  /* Palette of this section, taken from the design. */
+  --navy: var(--color-navy);
+  --ink: #14191c;
+  --u: min(1px, 100cqi / 1920);
+  /* Scale of the picture side (see above). */
+  --s: var(--u);
+  --ox: calc((100cqi - 1920 * var(--u)) / 2);
+
+  position: relative;
+  width: var(--inner);
+  margin-inline: auto;
+  overflow: clip;
+  border-radius: 0 var(--sheet-corner);
+  box-shadow: 0 28px 76px -34px rgb(20 90 140 / 0.34);
+  container-type: inline-size;
+  isolation: isolate;
+  /*
+   * Exact (unhinted) glyph widths: Chrome on Linux otherwise rounds each
+   * character to whole pixels, so a scaled line could outgrow its place.
+   */
+  text-rendering: geometricPrecision;
+  background: #fbfcfd;
 }
 
-.row {
-  flex-direction: row;
+/* ---------------------------------------------------------------- copy */
+
+.inner {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  display: flex;
   align-items: center;
-  justify-content: space-between;
-  width: 1280px;
-  padding: 120px 80px 0;
-  gap: 40px 40px;
-}
-
-.row:hover {
-  transition-duration: 700ms;
-}
-
-.row:global(.appear) {
-  opacity: 0;
-  translate: 0 20px;
-  transition-duration: 1000ms;
-  transition-timing-function: ease-in-out;
+  min-height: calc(819 * var(--u));
+  padding-left: calc(96 * var(--u));
+  pointer-events: none;
 }
 
 .copy {
-  flex: 1;
-  align-items: flex-start;
-  justify-content: flex-start;
-  width: auto;
-  min-width: 0;
-  gap: 32px 0;
-}
-
-.headingWrap {
-  justify-content: flex-start;
-  gap: 0;
-}
-
-.heading {
-  z-index: 1;
-  font-family: var(--font-ja);
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.4;
-  color: var(--color-text);
-  text-align: left;
-}
-
-.heading > p {
-  font-size: 33px;
-  margin: 0;
-}
-
-.heading strong {
-  color: var(--color-dark);
-  font-family: var(--font-wordmark);
-  font-weight: 800;
-  letter-spacing: 0.02em;
-}
-
-/* Yellow marker stroke under the heading. */
-.highlight {
-  position: absolute;
-  bottom: 4px;
-  left: 0;
-  right: auto;
-  top: auto;
-  z-index: 0;
-  justify-content: flex-start;
-  width: 100%;
-  height: 16px;
-  gap: 40px 0;
-  opacity: 0.64;
-  background: var(--color-yellow);
+  width: calc(940 * var(--u));
+  pointer-events: auto;
 }
 
 .body {
-  color: var(--color-text);
-  text-align: left;
-  justify-content: flex-start;
-}
-
-/* The name explained: 込み込み (everything included). */
-.closing {
-  padding: 12px 20px;
-  border-left: 4px solid var(--color-teal);
-  border-radius: 0 8px 8px 0;
-  background: var(--color-mint-light);
+  margin: 0;
   font-family: var(--font-ja);
-  font-size: 18px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
-  color: var(--color-dark);
-  text-align: left;
+  font-size: calc(27 * var(--u));
+  font-weight: 600;
+  line-height: calc(48 * var(--u));
+  letter-spacing: 0.04em;
+  color: var(--ink);
 }
 
-/* One sentence per line; a long one still wraps on narrow screens. */
+/* Half-width 「・」, as in the design. */
+.halfWidth {
+  font-feature-settings: "halt";
+}
+
+/* The design's line breaks. */
+.bodyLine {
+  display: block;
+  white-space: nowrap;
+}
+
+/* 更新も、管理も、月額料金に「込み込み」。／だから、KOMIKOMI。 */
+.card {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  width: calc(782 * var(--u));
+  height: calc(134 * var(--u));
+  margin: calc(37 * var(--u)) 0 0 calc(-8 * var(--u));
+  padding: 0 0 0 calc(44 * var(--u));
+  border: 1px solid rgb(255 255 255 / 0.9);
+  border-radius: calc(24 * var(--u));
+  background: radial-gradient(120% 140% at 42% 40%, #fdfeff 0%, #f3f9fe 55%, #e3f2fc 100%);
+  box-shadow:
+    0 calc(14 * var(--u)) calc(40 * var(--u)) rgb(25 102 147 / 0.1),
+    0 calc(2 * var(--u)) calc(8 * var(--u)) rgb(25 102 147 / 0.06);
+}
+
+.icon {
+  flex: none;
+  width: calc(92 * var(--u));
+  height: calc(76 * var(--u));
+}
+
+.iconNavy {
+  color: #002034;
+}
+
+.iconSync {
+  color: #1c93d8;
+}
+
+.divider {
+  flex: none;
+  width: max(1px, calc(2 * var(--u)));
+  height: calc(71 * var(--u));
+  margin: 0 calc(29 * var(--u)) 0 calc(28 * var(--u));
+  background: var(--navy);
+}
+
+.closing {
+  margin: 0;
+  translate: 0 calc(-3 * var(--u));
+  font-family: var(--font-ja);
+  font-size: calc(31 * var(--u));
+  font-weight: 700;
+  line-height: calc(50 * var(--u));
+  letter-spacing: 0.02em;
+  font-feature-settings: "palt";
+  color: var(--navy);
+  white-space: nowrap;
+}
+
 .closingLine {
   display: block;
 }
 
-.image {
-  width: calc(50% - 20px);
-  border-radius: 16px;
-  box-shadow: 20px 20px 0 0 var(--color-teal-tint);
+/* The heading's light blue (large text: 3 : 1 is enough). */
+.closingBrand {
+  display: inline-block;
+  margin: 0 calc(2 * var(--u)) 0 calc(2 * var(--u));
+  font-size: calc(39.5 * var(--u));
+  line-height: 1;
+  letter-spacing: 0.03em;
+  transform: skewX(-10deg);
+  transform-origin: 0 100%;
+  background: linear-gradient(180deg, #1f98dc 0%, #1c93d8 55%, #1587cb 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
-@media (max-width: 1140px) {
-  .row {
-    padding: 120px 40px 0;
-    gap: 40px 24px;
-  }
-
-  .copy {
-    gap: 24px 0;
-  }
-
-  .heading > p {
-    font-size: 28px;
-  }
-
-  .image {
-    width: calc(50% - 12px);
+@media (forced-colors: active) {
+  .closingBrand {
+    background: none;
+    color: inherit;
   }
 }
 
-@media (max-width: 900px) {
-  .section {
-    gap: 32px 0;
+/* -------------------------------------------------------------- picture */
+
+.scene {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  /* The light panel's pale lower-left corner. */
+  background: radial-gradient(
+    circle at calc(var(--ox) + 587 * var(--u)) calc(-680 * var(--u)),
+    rgb(233 237 243 / 0) calc(1506 * var(--u)),
+    rgb(233 237 243) calc(1512 * var(--u))
+  );
+}
+
+/*
+ * Window light behind the light panel, as in the design: a blurred window
+ * with a dark frame and a distant building, fading out downwards.
+ */
+.scene::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: calc(var(--ox) + 540 * var(--s));
+  width: calc(680 * var(--s));
+  height: calc(320 * var(--s));
+  background:
+    radial-gradient(
+      calc(70 * var(--s)) calc(100 * var(--s)) at calc(505 * var(--s)) calc(150 * var(--s)),
+      rgb(186 208 230 / 0.95),
+      rgb(196 214 233 / 0.6) 55%,
+      rgb(200 218 236 / 0)
+    ),
+    linear-gradient(
+      90deg,
+      rgb(250 252 253) calc(20 * var(--s)),
+      rgb(239 245 249) calc(60 * var(--s)),
+      rgb(237 242 248) calc(120 * var(--s)),
+      rgb(229 235 241) calc(180 * var(--s)),
+      rgb(223 228 235) calc(220 * var(--s)),
+      rgb(228 235 243) calc(260 * var(--s)),
+      rgb(228 236 244) calc(300 * var(--s)),
+      rgb(197 214 229) calc(340 * var(--s)),
+      rgb(152 173 193) calc(380 * var(--s)),
+      rgb(111 128 147) calc(420 * var(--s)),
+      rgb(128 143 161) calc(442 * var(--s)),
+      rgb(238 245 250) calc(462 * var(--s)),
+      rgb(243 247 250) calc(500 * var(--s)),
+      rgb(247 249 253) calc(580 * var(--s)),
+      rgb(249 251 253) calc(640 * var(--s))
+    );
+  /* Faint by the heading's second line, so its blue keeps 3 : 1. */
+  mask-image: linear-gradient(
+    180deg,
+    #000 0,
+    rgb(0 0 0 / 0.85) calc(100 * var(--s)),
+    rgb(0 0 0 / 0.55) calc(170 * var(--s)),
+    rgb(0 0 0 / 0.25) calc(212 * var(--s)),
+    rgb(0 0 0 / 0.08) calc(240 * var(--s)),
+    rgb(0 0 0 / 0.03) calc(280 * var(--s)),
+    transparent 100%
+  );
+}
+
+/* The dark office, right of the blue line. */
+.office {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: calc(var(--ox) + 800 * var(--s));
+  background: #2b3034;
+  clip-path: polygon(
+    calc(402.5 * var(--s)) 0,
+    100% 0,
+    100% 100%,
+    calc(21.31 * var(--s)) 100%,
+    calc(21.31 * var(--s)) calc(819 * var(--s)),
+    calc(27.4 * var(--s)) calc(815 * var(--s)),
+    calc(34.53 * var(--s)) calc(810 * var(--s)),
+    calc(41.05 * var(--s)) calc(805 * var(--s)),
+    calc(47 * var(--s)) calc(800 * var(--s)),
+    calc(52.37 * var(--s)) calc(795 * var(--s)),
+    calc(57.15 * var(--s)) calc(790 * var(--s)),
+    calc(61.35 * var(--s)) calc(785 * var(--s)),
+    calc(64.95 * var(--s)) calc(780 * var(--s)),
+    calc(67.99 * var(--s)) calc(775 * var(--s)),
+    calc(70.44 * var(--s)) calc(770 * var(--s))
+  );
+}
+
+.officeImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(1360 * var(--s));
+  max-width: none;
+  height: calc(819 * var(--s));
+}
+
+.line {
+  position: absolute;
+  top: 0;
+  left: var(--ox);
+  width: calc(1920 * var(--s));
+  height: calc(819 * var(--s));
+  overflow: hidden;
+}
+
+.line path {
+  fill: none;
+  stroke-width: 2.6;
+}
+
+/* The supplied photo, in front of the line (his laptop crosses it). */
+.man {
+  position: absolute;
+  top: calc(38 * var(--s));
+  left: calc(var(--ox) + 847 * var(--s));
+  width: calc(1090.56 * var(--s));
+}
+
+/* Its lower edge melts into the desk, its right edge (the chair) into the room. */
+.manImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  mask-image: linear-gradient(90deg, #000 96.6%, transparent), linear-gradient(180deg, #000 97%, transparent);
+  mask-composite: intersect;
+}
+
+/* Out-of-focus leaves in front of him. */
+.leaves {
+  position: absolute;
+  top: calc(460 * var(--s));
+  left: calc(var(--ox) + 1660 * var(--s));
+  width: calc(260 * var(--s));
+  height: auto;
+}
+
+/* --------------------------------------- tablet and phone: stacked layout */
+
+@media (max-width: 1199px) {
+  .panel {
+    /*
+     * The picture shows the design from its
+     * right edge: x 820–1920 on screens up to 880px, more of the light panel
+     * on wider ones (it stops growing at 0.8 × the design).
+     */
+    --s: min(100cqi / 1100, 0.8px);
+    --ox: calc(100cqi - 1920 * var(--s));
   }
 
-  .row {
-    flex-direction: column;
-    width: 100%;
-    padding: 96px 24px 0;
-    gap: 46px 0;
+  .inner {
+    display: block;
+    max-width: 760px;
+    min-height: 0;
+    margin-inline: auto;
+    padding: 48px 40px 0;
   }
 
   .copy {
-    align-items: center;
-    gap: 32px 0;
+    width: auto;
   }
 
-  .heading {
-    text-align: center;
+  .body {
+    max-width: 42em;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.9;
+    letter-spacing: 0.04em;
   }
 
-  .heading > p {
-    font-size: 32px;
+  .bodyLine {
+    display: inline;
+    white-space: normal;
   }
 
-  .highlight {
-    gap: 32px 0;
+  .card {
+    width: auto;
+    max-width: 640px;
+    height: auto;
+    margin: 28px 0 0;
+    padding: 20px 24px;
+    border-radius: 16px;
+    box-shadow:
+      0 10px 30px rgb(25 102 147 / 0.1),
+      0 2px 6px rgb(25 102 147 / 0.06);
   }
 
-  .image {
-    width: 70%;
+  .icon {
+    width: 60px;
+    height: 50px;
+  }
+
+  .divider {
+    width: 1px;
+    height: 52px;
+    margin: 0 20px;
+  }
+
+  .closing {
+    translate: none;
+    font-size: 18px;
+    line-height: 1.65;
+    white-space: normal;
+  }
+
+  .closingLine {
+    text-wrap: balance;
+  }
+
+  .closingBrand {
+    margin: 0 2px;
+    font-size: 23px;
+  }
+
+  /* The picture side of the design, under the copy. */
+  .scene {
+    position: relative;
+    inset: auto;
+    height: calc(819 * var(--s));
+    margin-top: 40px;
+    background: none;
+  }
+
+  .scene::before {
+    display: none;
   }
 }
 
 @media (max-width: 540px) {
-  .heading > p {
-    font-size: 21px;
+  .inner {
+    padding: 32px 22px 0;
+  }
+
+  .body {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .card {
+    margin-top: 24px;
+    padding: 16px 16px 16px 14px;
+    border-radius: 14px;
+  }
+
+  .icon {
+    width: 44px;
+    height: 36px;
+  }
+
+  .divider {
+    height: 44px;
+    margin: 0 14px;
   }
 
   .closing {
-    font-size: 16px;
+    font-size: 15px;
   }
 
-  .image {
-    width: 400px;
-    box-shadow: 10px 10px 0 0 var(--color-teal-tint);
+  /* Large text (3 : 1 contrast) needs 18.66px in bold. */
+  .closingBrand {
+    font-size: 20px;
+  }
+
+  .scene {
+    margin-top: 32px;
   }
 }
 
-@media (max-width: 360px) {
-  .heading > p {
-    font-size: 20px;
-  }
+/*
+ * Motion (src/app/motion.css): the panel comes up; the picture moves in as
+ * one piece (the office has a gap where he sits) while the blue edge is
+ * drawn down it; the copy follows.
+ */
+.bodyLine {
+  --d: 350ms;
+  --step: 80ms;
+  --move: 14px;
+}
+
+.card {
+  --d: 850ms;
+  --move: 18px;
+}
+
+.line {
+  --d: 250ms;
+}
+
+.scene {
+  --d: 120ms;
+  --move: 34px;
 }

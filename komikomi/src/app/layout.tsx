@@ -5,11 +5,9 @@ import { GA_ID } from "@/lib/analytics";
 import { rootMetadata } from "@/lib/metadata";
 import { fontVariables } from "./fonts";
 import "./globals.css";
+import "./motion.css";
 
 export const metadata: Metadata = rootMetadata;
-
-/* Without JavaScript, show the scroll-in elements in their resting state. */
-const NO_SCRIPT_STYLE = "<style>.appear{opacity:1!important;translate:none!important}</style>";
 
 /*
  * When a page is opened with a #hash (e.g. /#feature from another page), jump
@@ -25,7 +23,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="ja" data-scroll-behavior="smooth" className={fontVariables} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: HASH_JUMP_SCRIPT }} />
-        <noscript dangerouslySetInnerHTML={{ __html: NO_SCRIPT_STYLE }} />
       </head>
       <body>
         {children}
