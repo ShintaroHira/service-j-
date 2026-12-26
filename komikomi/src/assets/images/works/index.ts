@@ -94,7 +94,6 @@ import botanistPc from "./botanist-pc.webp";
 import botanistSp from "./botanist-sp.webp";
 import shiroitoPc from "./shiroito-pc.webp";
 import shiroitoSp from "./shiroito-sp.webp";
-import finetuningPc from "./finetuning-pc.webp";
 import fujiiryokiPc from "./fujiiryoki-pc.webp";
 import fujiiryokiSp from "./fujiiryoki-sp.webp";
 import seijoPc from "./seijo-pc.webp";
@@ -289,7 +288,6 @@ export const shots: Partial<Record<string, { desktop: StaticImageData; phone?: S
   tsm: { desktop: tsmPc, phone: tsmSp },
   botanist: { desktop: botanistPc, phone: botanistSp },
   shiroito: { desktop: shiroitoPc, phone: shiroitoSp },
-  finetuning: { desktop: finetuningPc },
   fujiiryoki: { desktop: fujiiryokiPc, phone: fujiiryokiSp },
   seijo: { desktop: seijoPc, phone: seijoSp },
   calore: { desktop: calorePc, phone: caloreSp },

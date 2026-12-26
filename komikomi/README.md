@@ -367,7 +367,7 @@ Details:
 
 ## WORKS section (2026-12-26)
 
-121 sites, named by the client as KOMIKOMI's own work (three on 2026-12-24, the
+120 sites, named by the client as KOMIKOMI's own work (three on 2026-12-24, the
 others on 2026-12-26). **Before going live, the client has to confirm that the
 customers agree** to their names and screenshots being shown. Some screenshots
 show actors or models, whose agreement is a matter of its own.
@@ -392,6 +392,7 @@ tab.
   - other makers' own sites: NASA, Lusion, 14islands, monopo, homunculus,
     kirifuda, crack, Forest Dali, and the web production companies IHJ,
     ハジメルWEB, ウェブナラ, チェンジ, TANOMATO and SEO-FREE;
+  - fine-tuning.com: removed at the client's request on 2026-12-27;
   - crossoffice, aderans, suguro and biophilia are in `works.json` but refuse
     automated screenshots. Each one appears as soon as it has a picture.
 - **No customer voices.** `voice` is ready for the customers' own words about
