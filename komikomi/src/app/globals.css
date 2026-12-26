@@ -56,7 +56,7 @@
   --inner: min(var(--wrap), 100cqi - 2 * var(--gutter));
   --section-pad: clamp(60px, 8.5vw, 120px);
   --corner: clamp(36px, 6vw, 88px); /* SOLUTION's panel */
-  --footer-tone: #b4dcf8; /* the footer's closing bar, the end of the page */
+  --footer-tone: #6cbff0; /* the footer's lower edge, the end of the page */
 
   --ease-standard: cubic-bezier(0.4, 0.4, 0, 1);
 

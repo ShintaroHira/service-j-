@@ -457,23 +457,31 @@ client has it.
 
 ## FLOW section (2026-12-26)
 
-Redesigned because the client found the row of white cards too ordinary
-(`components/home/Flow.tsx`). No cards and no photograph: the six steps ride on
-a stream that crosses the whole window.
+A flight of six stairs with an object on each, standing on a white sheet that
+holds the text (`components/home/Flow.tsx`, `Flow.module.css`). The client
+turned down three designs (white cards, icons on a thin stream, a picture per
+step on two bands). The stairs came close, but their names stood at six
+heights and the text was long. This version is made to be understood at a
+glance:
 
-- **Two legs.** Steps 01–03 are 「ご契約まで」, 04–06 「ご契約後」 (`flow.legs` in
-  `content/home.ts`; three steps each). The numbers run on, `start` on the
-  second list.
-- **Stream.** `<Stream>` draws two crossing ribbons and the line, with the
-  colours of the page's waves (`#scenery-wave`, `#scenery-veil` in
-  `Scenery.tsx`). `HEIGHTS` holds each disc's centre on the line, in px. After
-  changing the line's curve, adjust it: at every width the line should run
-  within 9px of the discs' centres.
-- **Widths.** From 760px three columns; below, the steps stand along a vertical
-  line, the disc at the left.
-- **Text.** The words are the same as before. `hold()` keeps 「約2ヶ月」 and
-  「月額9,800円」 in one piece. A soft light behind each text fades the dots of the
-  page's map.
+- **One line of names.** Each step has a short name and three short lines
+  (`name` and `brief` in `flow.steps`, `content/home.ts`), all at the same
+  height. The brochure keeps the longer `title` and `lines`. Change both
+  together. `brief` of step 4 contains the `ASSUMED` statement of its `lines`.
+- **What to expect.** Three arrows sum up the way (`flow.phases`): reply within
+  3営業日, launch about 2ヶ月 after the order, 月額9,800円〜 afterwards. The values
+  come from `content/facts.ts` (`REPLY_DAYS`, `LEAD_TIME`, `PRICES`).
+- **The pictures** are rendered by `scripts/build-flow-scene.mjs`, a small ray
+  marcher that needs only Node and sharp. Shapes, colours and light are in that
+  file. `flow-stairs.webp` is the whole flight, `flow-object-01…06.webp` each
+  object on a slab. A full render takes several minutes; add a low sample count
+  and a folder for a quick look: `node scripts/build-flow-scene.mjs objects 8 /tmp/look`.
+- **The stairs' edges are the text's columns.** One step is a sixth of the
+  picture (`STAIRS.width`), one column a sixth of the sheet.
+- **Layouts.** From 1200px: the title in the space over the lower stairs, one
+  column under each stair. 700–1199px: the stairs, then two rows of three
+  steps. Below 700px: each step beside its own object, each arrow on top of
+  its steps (by `order`; the document order stays steps, then arrows).
 
 ## ASSURANCE terms (2026-12-25)
 
@@ -517,7 +525,7 @@ sections and the older check results in this file still mention.
 | `--color-sky-fill` | `#6cbff0` | main buttons, badges |
 | `--color-sky-soft` | `#b4e0fa` | second buttons, the closing band |
 | `--color-sky-pale` | `#dff1fd` | the forms' 「任意」 tags |
-| `--footer-tone` | `#b4dcf8` | the footer's closing bar |
+| `--footer-tone` | `#6cbff0` | the footer's lower edge |
 | `--color-sky-mist` | `#f0f8fe` | panels, table heads |
 
 - **Rule:** light blue surfaces carry navy text; white is not readable there.
@@ -584,8 +592,8 @@ The code is in `components/ui/Scenery.tsx` and `Scenery.module.css`:
   lower edge melt into the page's white.
 - **`Scene look="…"`** goes around one section and draws its shapes from the
   list `LOOKS`: `blob`, `wave`, `beam` (streak of light) and `spark` (star).
-  FLOW and the closing call to action have no `Scene`: they draw their own
-  stream and band.
+  FLOW and the closing call to action have no `Scene`: they have their own
+  stairs and band.
 
 | Value | Meaning |
 | --- | --- |
@@ -616,8 +624,8 @@ Rules to keep when changing it:
 - Reduced motion has no meteors; print and forced colours show a plain page.
 
 No containers: the white sheets of SUPPORT, COMPARE, PRICE, FLOW and the inner
-pages are gone since the first version. The FAQ is one white panel;
-the PRICE example, the company table and the panels of the inner pages are
+pages are gone since the first version. The FAQ is one white panel, and FLOW's stairs
+stand on a white sheet; the PRICE example, the company table and the panels of the inner pages are
 translucent white.
 
 PROBLEM's building drawings (`scripts/build-problem-city.mjs`) fade out by a
@@ -801,7 +809,7 @@ The owner asked for every remaining placeholder label to go.
 | Fact | Wording | Shown in |
 | --- | --- | --- |
 | Update turnaround | 3営業日以内 | FAQ, brochure |
-| Time to launch | 5ページ程度で約2ヶ月 | Flow step 5, FAQ, brochure |
+| Time to launch | 5ページ程度で約2ヶ月 (`LEAD_TIME`) | Flow, FAQ, brochure |
 | Meetings | Phone, e-mail or online; no visit needed; nationwide | FAQ, brochure, `/company` (対応エリア) |
 | Payment | Bank transfer on invoice; build fee at the contract, monthly fee after launch | FAQ, brochure |
 | Safety measures | Five basic measures for personal data | Privacy policy, section 5 |
@@ -850,8 +858,8 @@ string.
 - **Slots** complete a sentence (`最低契約期間は${…}です。`).
 - **Sentences** are whole sentences ending in 「。」.
 
-`npm run check:content` lists what remains. On 2026-12-25 it listed 5 to
-supply and 30 to confirm.
+`npm run check:content` lists what remains. On 2026-12-26 it listed 5 to
+supply and 31 to confirm (the time to launch now counts as two: size and time).
 
 Settled so far: prices are shown before tax, 「表示価格は税別です。」
 (`TAX_STATUS` in `src/content/facts.ts`, 2026-12-23). The name's meaning,
@@ -862,7 +870,7 @@ wording in the SOLUTION mock-up (2026-12-23).
 - Company (4): name, representative, address, founding date.
 - Privacy policy (1): the date it takes effect (the day the site goes live).
 
-**To confirm (仮, 30):**
+**To confirm (仮, 31):**
 - Added with "No placeholders left" (10): update turnaround, time to launch,
   meetings, payment, the area covered, and the five safety measures.
 - Recommended contract terms (11; 2026-12-25, see ASSURANCE terms):
@@ -986,13 +994,27 @@ closes by itself when the window gets wider.
 
 **Footer** (`components/layout/SiteFooter`, redesigned 2026-12-26). It has a
 light blue ground of its own with round upper corners, so the waves and the map
-end above it. From the top: the logo with both buttons, the tagline
-(`SITE_TAGLINE`, `SERVICE_CATEGORY`) beside three groups of links
-(`FOOTER_LINKS` in `content/site.ts`), and a closing bar in `--footer-tone`
-with the copyright and "back to top". Up to 700px every group has a line of its
-own with its links in two columns, so an even number of links per group leaves
-no gap. With `stickyCta` (home page) the footer leaves its buttons out up to
-900px, because the bar of `StickyCta` shows the same ones.
+end above it. From 1180px three columns: logo and tagline (`SITE_TAGLINE`,
+`SERVICE_CATEGORY`), three groups of links (`FOOTER_LINKS` in
+`content/site.ts`), both buttons. Below them KOMIKOMI in lights, then the
+copyright and "back to top". Up to 700px every group has a line of its own with
+its links in two columns, so an even number of links per group leaves no gap.
+With `stickyCta` (home page) the footer leaves its buttons out up to 900px,
+because the bar of `StickyCta` shows the same ones.
+
+**The footer's lights** (`FooterLights.tsx`, `lib/footer-lights.ts`). Modelled on
+the footer of the client's reference site, written for this one: a slanted band
+of light sweeps over a field of dots and writes KOMIKOMI; the next one puts it
+out (about every 14 s). The dots near the mouse light up.
+- The word is designed in dots (`LARGE`, `SMALL`: letter widths, stem, spaces).
+  `.stage` in `SiteFooter.module.css` must have the same proportions.
+- Dots behind text and thin rules stay dim. The places are measured from the
+  page, so new links need no change here.
+- The timing is at the top of the file (`HOLD`, `PAUSE`, `FRONT`, `TAIL`).
+- It starts when the word comes into view, runs only while the footer is on
+  screen, at 30 pictures a second (15 while nothing sweeps). Reduced motion: one
+  still picture with the word lit. Without JavaScript, on paper and in forced
+  colours there are no lights and no gap.
 
 **Sub-pages** (`components/inner`). `InnerPage` puts a breadcrumb, the home
 page's brush-stroke title and the content on the same background as the home
@@ -1007,6 +1029,7 @@ scripts/
   build-logo.mjs        the logo, its K for the icons, logo.png, from the client's file
   build-problem-city.mjs  the PROBLEM section's building drawings (SVG)
   build-solution-scene.mjs  the SOLUTION section's photo, office and leaves (WebP)
+  build-flow-scene.mjs  FLOW's stairs and objects, rendered in 3D (WebP)
   build-price-art.mjs   the PRICE photograph, cut from the mock-up (WebP)
   build-works-shots.mjs  the WORKS section's screenshots of the customers' sites (WebP)
   encode-hero-video.sh  the hero video (WebM, MP4) and its poster from a source file
@@ -1041,6 +1064,7 @@ src/
     analytics.ts        GA_ID, track()
     metadata.ts         root metadata, pageMetadata()
     appear.ts, modal.ts scroll-in, menu (ported from STUDIO)
+    footer-lights.ts    the footer's board of lights
   assets/images/        images
 ```
 

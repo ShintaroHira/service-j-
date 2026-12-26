@@ -51,7 +51,11 @@ export const PRICE_TAX_NOTE = `表示価格は${TAX_STATUS}です。`;
 export const EXTRA_COST_NOTE = "大幅なページ追加や特殊な機能の開発は、事前にお見積もりいたします。";
 
 /** Reply time for enquiries (from the original contact page). */
-export const REPLY_TIME = "土日祝を除く3営業日以内";
+export const REPLY_DAYS = "3営業日以内";
+export const REPLY_TIME = `土日祝を除く${REPLY_DAYS}`;
+
+/** Time from the order to the launch, for a site of this size. */
+export const LEAD_TIME = { size: ASSUMED("5ページ程度"), time: ASSUMED("約2ヶ月") } as const;
 
 /** The brand name's reading, used in the home page title for search. */
 export const BRAND_READING = ASSUMED("コミコミ");
@@ -75,7 +79,7 @@ export const TERMS = {
   /** Slot: 「反映までの目安は…です。」 */
   updateTurnaround: ASSUMED("3営業日以内"),
   /** Slot: 「お申し込みから公開までの目安は…です。」 */
-  leadTime: ASSUMED("5ページ程度で約2ヶ月"),
+  leadTime: `${LEAD_TIME.size}で${LEAD_TIME.time}`,
   /** Sentence. Also answers the FAQ 「月に何回まで」 and completes 「更新の目安：」 on the price section. */
   updateScope: ASSUMED("テキストや画像の差し替えなど、簡単な更新は月5回まで、追加料金なしで承ります。"),
   /** Sentence. The FAQ puts it after afterCancel. */

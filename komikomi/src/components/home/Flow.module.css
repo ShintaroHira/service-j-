@@ -1,322 +1,489 @@
 /*
- * FLOW section (third design, 2026-12-26): no cards. Two legs of three steps,
- * each on a stream that crosses the window. Up to 759px the steps stand along
- * a line, the disc at the left and the text beside it.
+ * FLOW section (sixth design, 2026-12-26). A rendered flight of six stairs
+ * (scripts/build-flow-scene.mjs) stands on a white sheet. From 1200px the
+ * sheet has one column under each stair, so that the six names stand in one
+ * line; at its foot, what to expect in each of the three phases.
  */
-.section {
-  --disc: 60px;
-}
-
-.legs {
-  position: relative;
-  isolation: isolate;
+.board {
   width: var(--inner);
   margin-inline: auto;
   font-family: var(--font-ja);
-}
-
-.leg {
-  position: relative;
-}
-
-.stream {
-  display: none;
-}
-
-/* 「ご契約まで」「ご契約後」 */
-.label {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  margin: 0;
-  padding: 7px 18px 7px 14px;
-  border-radius: 99px;
-  background: var(--color-white);
-  box-shadow:
-    0 0 0 1px rgb(28 147 216 / 0.16),
-    0 10px 20px -12px rgb(11 84 138 / 0.4);
-  font-size: 14.5px;
-  font-weight: 700;
-  line-height: 1.5;
-  letter-spacing: 0.06em;
   color: var(--color-navy);
 }
 
-.label::before {
-  content: "";
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--color-sky);
+.stairs {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
 }
 
-.steps {
+.picture {
+  grid-area: 1 / 1 / 2 / -1;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* The numbers on the stairs' fronts. */
+.mark {
+  position: relative;
+  z-index: 1; /* over the picture, also while that is being uncovered */
+  grid-area: 1 / calc(var(--i) + 1);
+  align-self: end;
+  padding: 0 0 12px 18px;
+}
+
+.mark,
+.number {
+  font-family: var(--font-ja-serif);
+  font-weight: 800;
+  font-feature-settings: normal;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--color-blue);
+}
+
+/* Darker on the deeper stairs. */
+.mark:nth-of-type(n + 4) {
+  color: var(--color-blue-deep);
+}
+
+.sheet {
+  position: relative;
+  background: #fff;
+  box-shadow: 0 40px 60px -34px rgb(9 66 112 / 0.32);
+}
+
+.steps,
+.phases {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-/* ---- The disc ---- */
-
-.disc {
-  display: grid;
-  place-items: center;
-  box-sizing: border-box;
-  width: var(--disc);
-  height: var(--disc);
-  border-radius: 50%;
-  background: linear-gradient(150deg, #fff 30%, #e9f6fe);
-  box-shadow:
-    0 0 0 calc(0.075 * var(--disc)) rgb(255 255 255 / 0.55),
-    0 calc(0.17 * var(--disc)) calc(0.3 * var(--disc)) calc(-0.08 * var(--disc)) rgb(11 84 138 / 0.42);
-  color: var(--color-blue);
-}
-
-.disc svg {
-  width: 50%;
-  height: 50%;
-}
-
-/* ---- The text ---- */
-
-.text {
-  position: relative;
-  isolation: isolate;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
-}
-
-/* A soft light under the words, so that the dots of the page's map fade behind them. */
-.text::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 4px 0 0 -4px;
-  border-radius: 40px;
-  background: rgb(255 255 255 / 0.72);
-  filter: blur(20px);
-}
-
-.number {
+.name {
   margin: 0;
-  padding-right: 14px;
-  border-right: 1.5px solid #8fcff5;
-  font-family: var(--font-ja-serif);
-  font-size: 30px;
-  font-weight: 800;
-  line-height: 1;
-  color: var(--color-blue);
-}
-
-.stepTitle {
-  margin: 0;
-  padding-left: 14px;
-  font-family: var(--font-ja);
-  font-size: 20px;
   font-weight: 700;
   font-feature-settings: "palt";
-  line-height: 1.45;
-  letter-spacing: 0.05em;
-  word-break: auto-phrase;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
   color: var(--color-navy);
 }
 
-.body {
-  grid-column: 1 / -1;
-  margin: 14px 0 0;
-  font-size: 15.5px;
+.brief {
+  margin: 0;
   font-weight: 500;
-  line-height: 1.9;
-  letter-spacing: 0.03em;
+  font-feature-settings: "palt";
+  line-height: 1.75;
+  letter-spacing: 0.02em;
   word-break: auto-phrase;
-  color: #3b4d5f;
+  color: #2f4b66;
 }
 
-/* ------------------------------------------------------------ along a line (phones) */
+/* ---- The three phases: arrows, one after the other ---- */
 
-/* The line runs from disc to disc, and to the label between the legs. */
-@media (max-width: 759px) {
+.phase {
+  position: relative;
+  box-sizing: border-box;
+}
+
+.phase:nth-child(1) {
+  --ground: linear-gradient(90deg, #eef8ff, #d9effe);
+}
+
+.phase:nth-child(2) {
+  --ground: linear-gradient(90deg, #c6e6fd, #aedcfb);
+}
+
+.phase:nth-child(3) {
+  --ground: linear-gradient(90deg, #92d2fb, #7cc8f8);
+}
+
+.phaseName {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  font-feature-settings: "palt";
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--color-blue-deep);
+}
+
+.phase:nth-child(3) .phaseName {
+  color: #064a78;
+}
+
+.fact {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  font-feature-settings: "palt";
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.figure {
+  margin: 0 0.06em 0 0.16em;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.note {
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------ tablets and wide screens */
+
+@media (min-width: 700px) {
+  .object {
+    display: none;
+  }
+
+  .sheet {
+    border-radius: 0 0 28px 28px;
+  }
+
   .steps {
-    padding-top: 26px;
+    display: grid;
+  }
+
+  .brief > span {
+    display: block;
+    white-space: nowrap;
+  }
+
+  .phases {
+    display: grid;
+    overflow: hidden;
+    border-radius: 0 0 28px 28px;
+  }
+
+  .phase {
+    --tip: 18px;
+
+    padding: 15px 0 18px calc(var(--tip) + 16px);
+    background: var(--ground);
+  }
+
+  .phase:first-child {
+    padding-left: 18px;
+  }
+
+  .phase:not(:last-child) {
+    z-index: 1;
+    margin-right: calc(-1 * var(--tip));
+    clip-path: polygon(0 0, calc(100% - var(--tip)) 0, 100% 50%, calc(100% - var(--tip)) 100%, 0 100%);
+  }
+
+  .phase:first-child {
+    z-index: 2;
+  }
+}
+
+@media (min-width: 1200px) {
+  /* The title stands in the space over the lower stairs. */
+  .section {
+    display: grid;
+  }
+
+  .section > * {
+    grid-area: 1 / 1;
+  }
+
+  .head {
+    align-items: flex-start;
+    align-self: start;
+    justify-self: start;
+    margin: 0 0 0 calc(50cqi - var(--inner) / 2);
+    text-align: left;
+  }
+
+  .head h2 > span:last-child {
+    margin-left: 0;
+    transform: none;
+  }
+
+  .board {
+    margin-top: 54px;
+  }
+
+  .mark {
+    font-size: 42px;
+  }
+
+  .steps {
+    grid-template-columns: repeat(6, 1fr);
+    padding: 20px 0 26px;
   }
 
   .step {
     position: relative;
-    display: grid;
-    grid-template-columns: var(--disc) minmax(0, 1fr);
-    column-gap: 18px;
-    padding-bottom: 30px;
+    padding: 0 2px 0 18px;
   }
 
-  .step::before {
+  /* The stairs' edges run on between the columns. */
+  .step + .step::before {
     content: "";
     position: absolute;
-    z-index: -1;
-    top: -26px;
+    top: 4px;
     bottom: 0;
-    left: calc(var(--disc) / 2 - 1.25px);
-    width: 2.5px;
-    background: #8fcff5;
+    left: 0;
+    width: 1px;
+    background: linear-gradient(#bfe0f6, #e6f3fc);
   }
 
-  .leg:last-child .step:last-child {
-    padding-bottom: 0;
-  }
-
-  .leg:last-child .step:last-child::before {
-    bottom: auto;
-    height: 26px;
-  }
-
-  .text {
-    align-content: start;
-    padding-top: 7px;
-  }
-
+  /* The number is on the stair above; here it is only read out. */
   .number {
-    font-size: 27px;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
 
-  .number {
-    padding-right: 11px;
+  .name {
+    font-size: clamp(18.6px, 1.57cqi, 20px);
+    white-space: nowrap;
   }
 
-  .stepTitle {
-    padding-left: 11px;
-    font-size: 18px;
-    letter-spacing: 0.02em;
+  .brief {
+    margin-top: 8px;
+    font-size: clamp(13.9px, 1.14cqi, 14.5px);
   }
 
-  .body {
-    margin-top: 9px;
-    font-size: 15px;
-    line-height: 1.8;
+  .phases {
+    grid-template-columns: 3fr 2fr 1fr;
+  }
+
+  .figure {
+    font-size: clamp(22.5px, 1.95cqi, 25px);
   }
 }
 
-/* ------------------------------------------------------------ on the stream */
-
-@media (min-width: 760px) {
-  .section {
-    --disc: clamp(92px, 9.4cqi, 112px);
-  }
-
-  .legs {
-    padding-top: 20px;
-  }
-
-  .leg + .leg {
-    margin-top: clamp(48px, 5.4cqi, 72px);
-  }
-
-  /* As wide as the window; its svg as wide as the column. */
-  .stream {
-    position: absolute;
-    z-index: -1;
-    top: 0;
-    left: 50%;
-    display: block;
-    width: calc(100cqi + 4px);
-    height: 230px;
-    translate: -50% 0;
-  }
-
-  .stream svg {
-    position: absolute;
-    left: calc(50% - var(--inner) / 2);
-    width: var(--inner);
-    height: 230px;
-    overflow: visible;
-    fill: none;
-  }
-
-  .line,
-  .rim {
-    vector-effect: non-scaling-stroke;
-    stroke-width: 2.5;
-  }
-
-  .rim {
-    stroke: rgb(255 255 255 / 0.9);
-  }
-
-  .label {
-    position: absolute;
-    top: -20px;
-    left: 0;
+/* Tablets: the stairs, then the steps in two rows of three. */
+@media (min-width: 700px) and (max-width: 1199px) {
+  .mark {
+    padding: 0 0 1cqi 1.5cqi;
+    font-size: clamp(24px, 3.4cqi, 38px);
   }
 
   .steps {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    column-gap: clamp(24px, 3.4cqi, 48px);
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 26px;
+    padding: 26px 0 30px;
   }
 
   .step {
-    padding-top: calc(var(--y) - var(--disc) / 2);
+    padding: 0 4px 0 clamp(18px, 2.6cqi, 30px);
   }
 
-  .text {
-    margin-top: 30px;
+  .step:not(:nth-child(3n + 1)) {
+    border-left: 1px solid #d3e9f8;
+  }
+
+  .name {
+    display: grid;
+    gap: 6px;
+    font-size: clamp(18px, 2.2cqi, 21px);
+  }
+
+  .number {
+    font-size: 26px;
+  }
+
+  .brief {
+    margin-top: 7px;
+    font-size: 15px;
+  }
+
+  .phases {
+    grid-template-columns: 1.06fr 1fr 0.86fr;
+  }
+
+  .phase {
+    --tip: 14px;
+
+    padding-left: clamp(26px, 3.6cqi, 40px);
+  }
+
+  .phase:first-child {
+    padding-left: clamp(18px, 2.6cqi, 30px);
+  }
+
+  .from,
+  .note {
+    display: block;
+  }
+
+  .from {
+    margin-top: 3px;
+    font-size: 14px;
+  }
+
+  .figure {
+    margin-left: 0;
   }
 }
 
-/*
- * Entrance (src/app/motion.css): the stream is uncovered from left to right and
- * the steps come up along it. On phones step after step, as one scrolls.
- */
-.text {
-  --d: 120ms;
-  --move: 18px;
+/* ------------------------------------------------------------------- phones */
+
+@media (max-width: 699px) {
+  .stairs {
+    display: none;
+  }
+
+  /* Each phase stands over its steps. */
+  .sheet {
+    display: grid;
+    overflow: hidden;
+    border-radius: 24px;
+  }
+
+  .steps,
+  .phases {
+    display: contents;
+  }
+
+  .phase {
+    padding: 13px 20px 21px;
+    background: var(--ground);
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 9px), 38px calc(100% - 9px), 29px 100%, 20px calc(100% - 9px), 0 calc(100% - 9px));
+  }
+
+  .phase:nth-child(1) {
+    order: 0;
+  }
+
+  .step:nth-child(-n + 3) {
+    order: 1;
+  }
+
+  .phase:nth-child(2) {
+    order: 2;
+  }
+
+  .step:nth-child(4),
+  .step:nth-child(5) {
+    order: 3;
+  }
+
+  .phase:nth-child(3) {
+    order: 4;
+  }
+
+  .step:nth-child(6) {
+    order: 5;
+  }
+
+  .step {
+    display: grid;
+    grid-template-columns: 92px minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    column-gap: 16px;
+    margin-inline: 16px;
+    padding: 15px 0;
+  }
+
+  .step:not(:nth-child(3), :nth-child(5), :nth-child(6)) {
+    border-bottom: 1px solid #dcedf9;
+  }
+
+  .object {
+    grid-row: 1 / span 2;
+    align-self: center;
+    width: 92px;
+    height: auto;
+  }
+
+  .name {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    align-self: end;
+    column-gap: 9px;
+    font-size: 18.5px;
+  }
+
+  .number {
+    font-size: 23px;
+  }
+
+  .brief {
+    margin-top: 5px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .phase:not(:last-child) .from {
+    display: block;
+    margin: 2px 0 -1px;
+    font-size: 14px;
+  }
+
+  .phase:not(:last-child) .figure {
+    margin-left: 0;
+  }
+
+  .figure {
+    font-size: 24px;
+  }
 }
 
-@media (max-width: 759px) {
-  .disc,
-  .text {
+@media (max-width: 359px) {
+  .step {
+    grid-template-columns: 72px minmax(0, 1fr);
+    column-gap: 12px;
+  }
+
+  .object {
+    width: 72px;
+  }
+}
+
+/* ---- Entrance (src/app/motion.css): the flight from the first step to the last, then the text ---- */
+
+.stairs .picture {
+  animation-duration: 1.9s;
+}
+
+.mark {
+  --d: 380ms;
+  --step: 200ms;
+}
+
+.name,
+.brief {
+  --move: 14px;
+}
+
+.phase {
+  --d: 600ms;
+  --step: 420ms;
+}
+
+/* Each step's text comes with its stair. */
+@media (min-width: 1200px) {
+  .step {
+    --d: 380ms;
+    --step: 200ms;
+  }
+}
+
+@media (max-width: 699px) {
+  .step,
+  .phase {
+    --d: 0ms;
     --step: 0ms;
   }
 }
 
-@media (min-width: 760px) {
-  .disc {
-    --d: 260ms;
-    --step: 240ms;
-  }
-
-  .text {
-    --d: 380ms;
-    --step: 240ms;
-  }
-}
-
-@media screen and (max-width: 759px) and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
-  .step::before {
-    transform-origin: top;
-    animation: var(--anim-line-y);
-  }
-
-  .step:global(.appear)::before {
-    scale: 1 0;
-    animation: none;
-  }
-}
-
 @media (forced-colors: active) {
-  .disc {
-    background: Canvas;
-  }
-
-  .step::before {
-    background: CanvasText;
-  }
-
-  .text::before {
-    content: none;
-  }
-
-  .disc,
-  .label {
-    outline: 1px solid CanvasText;
+  .sheet {
+    border: 1px solid CanvasText;
   }
 }

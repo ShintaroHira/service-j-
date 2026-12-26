@@ -10,6 +10,12 @@ import heroVideoPoster from "@/assets/images/hero-video-poster.webp";
 import feature01 from "@/assets/images/feature-01-woman.webp";
 import feature02 from "@/assets/images/feature-02-laptop.jpg";
 import feature03 from "@/assets/images/feature-03-meeting.webp";
+import flowObject01 from "@/assets/images/flow-object-01.webp";
+import flowObject02 from "@/assets/images/flow-object-02.webp";
+import flowObject03 from "@/assets/images/flow-object-03.webp";
+import flowObject04 from "@/assets/images/flow-object-04.webp";
+import flowObject05 from "@/assets/images/flow-object-05.webp";
+import flowObject06 from "@/assets/images/flow-object-06.webp";
 import flowStep01 from "@/assets/images/flow-step-01.webp";
 import flowStep02 from "@/assets/images/flow-step-02.webp";
 import flowStep03 from "@/assets/images/flow-step-03.webp";
@@ -23,7 +29,7 @@ import iconShield from "@/assets/images/support-security.png";
 import iconPencil from "@/assets/images/thanks-download.webp";
 import type { StaticImageData } from "next/image";
 import type { HeroVideoSource } from "@/components/home/HeroVideo";
-import { EXTRA_COST_NOTE, PRICE_TAX_NOTE, PRICES, REPLY_TIME, TERMS } from "./facts";
+import { EXTRA_COST_NOTE, LEAD_TIME, PRICE_TAX_NOTE, PRICES, REPLY_DAYS, REPLY_TIME, TERMS } from "./facts";
 import { ASSUMED } from "./markers";
 import { BROCHURE_PAGES, SERVICE_CATEGORY } from "./site";
 
@@ -455,59 +461,94 @@ export const assurance = {
 
 export const assuranceHeading = `${assurance.heading.lead}${assurance.heading.accent}`;
 
-/** The line icon of each FLOW step (Flow.tsx). */
-export type FlowGlyph = "mail" | "meeting" | "checklist" | "laptop" | "launch" | "headset";
+type FlowStep = {
+  number: string;
+  /** On the page: a name to take in at a glance, and its text in three short lines. */
+  name: string;
+  brief: readonly [string, string, string];
+  /** The object on the step (scripts/build-flow-scene.mjs). */
+  object: StaticImageData;
+  /** In the brochure. */
+  title: string;
+  lines: readonly string[];
+  icon: StaticImageData;
+};
+
+type FlowPhase = {
+  name: string;
+  /** What to expect: 「お問い合わせから／3営業日以内／にご連絡」, the middle part large. */
+  from: string;
+  figure: string;
+  until: string;
+  note?: string;
+};
 
 export const flow = {
   heading: { lead: "ご利用の", accent: "流れ" },
   lead: ["お問い合わせから", "公開・運用まで、", "わかりやすいステップで", "ご案内します。"],
-  /** The two halves of the way, three steps each. */
-  legs: ["ご契約まで", "ご契約後"],
-  /** `icon` is the brochure's picture. */
+  /** `brief` is `lines` in short: change both together. */
   steps: [
     {
       number: "01",
-      glyph: "mail",
-      icon: flowStep01,
+      name: "お問い合わせ",
+      brief: ["フォームから、", "お気軽にご相談ください。", "無料の資料もございます。"],
+      object: flowObject01,
       title: "お問い合わせ・資料請求",
       lines: ["お問い合わせフォームから、お気軽にご相談ください。", "サービスの詳細は、無料の資料でもご覧いただけます。"],
+      icon: flowStep01,
     },
     {
       number: "02",
-      glyph: "meeting",
-      icon: flowStep02,
+      name: "ヒアリング",
+      brief: ["事業のことや目的、", "掲載したい内容を", "お伺いします。"],
+      object: flowObject02,
       title: "ヒアリング",
       lines: ["事業の内容やホームページの目的、掲載したい内容をお伺いし、", "必要なページや機能を整理します。"],
+      icon: flowStep02,
     },
     {
       number: "03",
-      glyph: "checklist",
-      icon: flowStep03,
+      name: "ご提案・お見積もり",
+      brief: ["最適なプランをご案内。", "ご確認いただき、", "ご契約へ進みます。"],
+      object: flowObject03,
       title: "ご提案・お見積もり",
       lines: ["最適なプランとお見積もりをご案内します。", "内容をご確認いただき、ご契約へ進みます。"],
+      icon: flowStep03,
     },
     {
       number: "04",
-      glyph: "laptop",
-      icon: iconLaptop,
+      name: "制作",
+      brief: ["構成・文章・デザインを", "プロが制作。途中でも", "ご確認いただけます。"],
+      object: flowObject04,
       title: "制作",
       lines: ["構成・文章・デザインをプロが制作します。", ASSUMED("制作の途中でも、内容をご確認いただけます。")],
+      icon: iconLaptop,
     },
     {
       number: "05",
-      glyph: "launch",
-      icon: flowStep04,
+      name: "公開",
+      brief: ["最終確認のうえ、", "ホームページを", "公開します。"],
+      object: flowObject05,
       title: "公開",
       lines: ["最終確認のうえ、ホームページを公開します。", `お申し込みから公開までの目安は、${TERMS.leadTime}です。`],
+      icon: flowStep04,
     },
     {
       number: "06",
-      glyph: "headset",
-      icon: iconPerson,
+      name: "更新・運用サポート",
+      brief: ["文章や写真の更新も、", "サーバー・ドメインの", "管理もお任せください。"],
+      object: flowObject06,
       title: "更新・運用サポート",
       lines: ["公開後は、文章や写真の更新から、サーバー・ドメインの管理まで、", `月額${PRICES.monthly}〜でお任せいただけます。`],
+      icon: iconPerson,
     },
-  ] satisfies { number: string; glyph: FlowGlyph; icon: StaticImageData; title: string; lines: string[] }[],
+  ] satisfies FlowStep[],
+  /** The stretches of the way: steps 01–03, 04–05 and 06 (Flow.module.css knows which). */
+  phases: [
+    { name: "ご相談・ご契約", from: "お問い合わせから", figure: REPLY_DAYS, until: "にご連絡", note: "土日祝を除く" },
+    { name: "制作・公開", from: "お申し込みから", figure: LEAD_TIME.time, until: "で公開", note: LEAD_TIME.size },
+    { name: "公開後", from: "月額", figure: PRICES.monthly, until: "〜" },
+  ] satisfies FlowPhase[],
 };
 
 export const flowHeading = `${flow.heading.lead}${flow.heading.accent}`;
