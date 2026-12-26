@@ -5,7 +5,8 @@
  * covers it).
  *
  * ≥1024px three cards in a row; 768–1023px two; ≤767px one. Only about two
- * rows are shown at first (.short, see WorksList.tsx).
+ * rows are shown at first (.short, see WorksList.tsx). The panel of fields
+ * above them has its own file, WorksFilter.module.css.
  */
 .section {
   --radius: 16px;
@@ -18,6 +19,17 @@
 .inner {
   width: var(--inner);
   margin-inline: auto;
+}
+
+/* Under the lead: there is nothing to choose from without JavaScript. */
+.hint {
+  display: block;
+}
+
+@media (scripting: none), print {
+  .hint {
+    display: none;
+  }
 }
 
 .list {
@@ -279,6 +291,12 @@
   min-width: min(300px, 100%);
 }
 
+/* How many works the chosen field has in all. */
+.total {
+  font-size: 0.86em;
+  font-weight: 500;
+}
+
 /* 「閉じる」 stays in reach at the window's lower edge while the long list goes by. */
 .less {
   position: sticky;
@@ -302,12 +320,22 @@
 }
 
 /*
- * About two rows: six cards on a computer (all that the page has at first,
- * FIRST_WORKS), four on a tablet; on a phone, with one card in a row, three.
- * The button is there only when a card is left over.
+ * About two rows: six cards on a computer, four on a tablet; on a phone, with
+ * one card in a row, three. The button is there only when a card is left over:
+ * a hidden one, or (.needed) one that the page doesn't have yet.
  */
 @media screen and (scripting: enabled) {
   .needed {
+    display: flex;
+  }
+}
+
+@media screen and (scripting: enabled) and (min-width: 1024px) {
+  .short > :nth-child(n + 7) {
+    display: none;
+  }
+
+  .short:has(> :nth-child(7)) + .more {
     display: flex;
   }
 }
@@ -401,6 +429,27 @@
 .phone {
   --d: 420ms;
   --move: 48px;
+}
+
+/* The cards of a chosen field answer the click: the same moves, but quicker. */
+.filtered .card {
+  --step: 60ms;
+}
+
+.filtered .desktop {
+  --d: 60ms;
+  --move: 20px;
+}
+
+.filtered .phone {
+  --d: 160ms;
+  --move: 28px;
+}
+
+.filtered .card,
+.filtered .desktop,
+.filtered .phone {
+  animation-duration: 0.6s;
 }
 
 @media (hover: hover) {

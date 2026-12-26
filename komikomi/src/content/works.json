@@ -3,6 +3,7 @@
     "id": "enman",
     "title": "円満相続にいがた",
     "client": "株式会社地産地消 様",
+    "field": "finance",
     "industry": "相続コンサルティング",
     "area": "新潟市",
     "scope": "8ページ＋ブログ",
@@ -13,6 +14,7 @@
     "id": "fpc",
     "title": "岡崎謙二｜医師専門の独立系FP相談",
     "client": "株式会社FPコンサルティング 様",
+    "field": "finance",
     "industry": "ファイナンシャルプランナー",
     "area": "全国対応",
     "scope": "6ページ＋コラム",
@@ -23,6 +25,7 @@
     "id": "caro",
     "title": "美容室 Caro・Lucia・Lily",
     "client": "株式会社Caro 様",
+    "field": "beauty",
     "industry": "美容室（3店舗）",
     "area": "横浜市",
     "scope": "1ページ",
@@ -33,6 +36,7 @@
     "id": "rikyu",
     "title": "リキュー｜建築家とつくる注文住宅",
     "client": "リキュー 様",
+    "field": "housing",
     "industry": "注文住宅",
     "area": "愛知県蒲郡市",
     "kind": "コーポレートサイト",
@@ -42,6 +46,7 @@
   {
     "id": "shinka",
     "title": "シンカ株式会社",
+    "field": "housing",
     "industry": "通信・電気工事",
     "area": "福岡市",
     "kind": "コーポレートサイト",
@@ -51,6 +56,7 @@
   {
     "id": "bstem",
     "title": "株式会社ハリマビステム",
+    "field": "housing",
     "industry": "建物管理",
     "kind": "コーポレートサイト",
     "body": "清掃・設備・警備からビルマネジメントまでを担う、建物管理会社のサイトです。事業の内容と実績、日々のお知らせを発信しています。",
@@ -59,6 +65,7 @@
   {
     "id": "eicoh",
     "title": "株式会社エイコー",
+    "field": "it",
     "industry": "企業向けソリューション",
     "area": "大阪市",
     "kind": "コーポレートサイト",
@@ -69,6 +76,7 @@
     "id": "nelu",
     "title": "NELU 高麗橋",
     "client": "株式会社クレ・ドゥ・レーブ 様",
+    "field": "food",
     "industry": "フレンチレストラン",
     "area": "大阪市",
     "kind": "店舗サイト",
@@ -78,6 +86,7 @@
   {
     "id": "cantina",
     "title": "シーサイドイタリアン カンティーナ",
+    "field": "food",
     "industry": "イタリアンレストラン",
     "area": "神奈川県逗子市",
     "kind": "店舗サイト",
@@ -88,6 +97,7 @@
     "id": "oceanplace",
     "title": "OCEAN PLACE",
     "client": "株式会社クレ・ドゥ・レーブ 様",
+    "field": "food",
     "industry": "レストラン・ウエディング",
     "area": "神戸市",
     "kind": "店舗サイト",
@@ -98,6 +108,7 @@
     "id": "blueyard",
     "title": "BLUE YARD",
     "client": "BLUE NOTE JAPAN, INC. 様",
+    "field": "food",
     "industry": "ダイニング・カフェ",
     "area": "大阪市",
     "kind": "店舗サイト",
@@ -107,6 +118,7 @@
   {
     "id": "haruka",
     "title": "アトリエはるか リクルートサイト",
+    "field": "beauty",
     "industry": "ヘアメイク・ネイルサロン",
     "kind": "採用サイト",
     "body": "ヘアメイクとネイルのサロン「アトリエはるか」の採用サイトです。職種と、新卒・中途・アルバイトの区分から募集内容へ案内しています。",
@@ -115,6 +127,7 @@
   {
     "id": "pias",
     "title": "ピアスグループ 美容職採用サイト",
+    "field": "beauty",
     "industry": "化粧品・美容",
     "kind": "採用サイト",
     "body": "30のブランドを展開するピアスグループの、美容職の採用サイトです。ブランドと職種から仕事を探せ、スタッフのインタビューも読めます。",
@@ -123,6 +136,7 @@
   {
     "id": "groen",
     "title": "Hair Salon GROEN",
+    "field": "beauty",
     "industry": "美容室",
     "area": "札幌市",
     "kind": "店舗サイト",
@@ -133,6 +147,7 @@
     "id": "perenoel",
     "title": "ペールノエル 採用ページ",
     "client": "株式会社ペールノエル 様",
+    "field": "beauty",
     "industry": "エステサロン",
     "area": "静岡",
     "kind": "採用サイト",
@@ -142,6 +157,7 @@
   {
     "id": "bluepoint",
     "title": "THE BLUE POINT SEASIDE VILLA",
+    "field": "leisure",
     "industry": "一棟貸しの宿",
     "area": "千葉県一宮町",
     "kind": "施設サイト",
@@ -151,6 +167,7 @@
   {
     "id": "wonderbaggage",
     "title": "WONDER BAGGAGE",
+    "field": "goods",
     "industry": "ビジネスバッグ",
     "kind": "ブランドサイト",
     "body": "国内の職人がつくる、ビジネスバッグのブランドサイトです。製品のコレクションとブランドの考え方、読みもの、お知らせを掲載しています。",
@@ -159,6 +176,7 @@
   {
     "id": "kyokarou",
     "title": "横浜中華街 四川料理 京華樓",
+    "field": "food",
     "industry": "四川料理店",
     "area": "横浜市",
     "kind": "店舗サイト",
@@ -168,6 +186,7 @@
   {
     "id": "kanademono",
     "title": "KANADEMONO for BUSINESS",
+    "field": "goods",
     "industry": "家具・空間づくり",
     "kind": "サービスサイト",
     "body": "オフィスや店舗に向けた、法人用の家具サービスの紹介ページです。スマート造作家具とコーディネート相談の内容を案内しています。",
@@ -177,6 +196,7 @@
     "id": "herlipto",
     "title": "Her lip to",
     "client": "heart relation Inc. 様",
+    "field": "goods",
     "industry": "アパレル",
     "kind": "ブランドサイト",
     "body": "小嶋陽菜さんがクリエイティブディレクターを務める、アパレルブランドのサイトです。新作とランキング、スタイリングの提案を掲載しています。",
@@ -185,6 +205,7 @@
   {
     "id": "kooge",
     "title": "郡家コンクリート工業株式会社",
+    "field": "making",
     "industry": "コンクリート製品",
     "area": "鳥取県八頭町",
     "kind": "コーポレートサイト",
@@ -194,6 +215,7 @@
   {
     "id": "angelux",
     "title": "株式会社アンジェラックス",
+    "field": "beauty",
     "industry": "エステ・スパ・化粧品",
     "kind": "コーポレートサイト",
     "body": "エステサロン、コスメ、スパの事業を展開する会社のサイトです。会社の考え方と、展開する4つのブランドを紹介しています。",
@@ -202,6 +224,7 @@
   {
     "id": "nakamurahotel",
     "title": "中村国際ホテル専門学校",
+    "field": "education",
     "industry": "専門学校",
     "area": "福岡市",
     "kind": "学校サイト",
@@ -211,6 +234,7 @@
   {
     "id": "sorridente",
     "title": "ソリデンテ南青山",
+    "field": "beauty",
     "industry": "エステサロン",
     "area": "東京都港区",
     "kind": "店舗サイト",
@@ -220,6 +244,7 @@
   {
     "id": "infordio",
     "title": "株式会社インフォディオ",
+    "field": "it",
     "industry": "AI・ソフトウェア開発",
     "kind": "コーポレートサイト",
     "body": "AIを使った製品・サービスを開発する会社のサイトです。文書AIなどの事業内容と会社の強み、採用情報を紹介しています。",
@@ -228,6 +253,7 @@
   {
     "id": "shinetsu",
     "title": "信越電装株式会社",
+    "field": "making",
     "industry": "自動車リビルト部品",
     "area": "長野県大町市",
     "kind": "コーポレートサイト",
@@ -238,6 +264,7 @@
     "id": "epon",
     "title": "EPON GOLF",
     "client": "エポンゴルフ株式会社 様",
+    "field": "goods",
     "industry": "ゴルフクラブ",
     "kind": "ブランドサイト",
     "body": "ゴルフクラブのブランド「EPON」の公式サイトです。製品紹介のほか、コラム、取扱店、フィッティングの情報を発信しています。",
@@ -246,6 +273,7 @@
   {
     "id": "lenz",
     "title": "LENZ&Co.",
+    "field": "finance",
     "industry": "IRコンサルティング",
     "kind": "コーポレートサイト",
     "body": "IRとIPOのコンサルティングに、クリエイティブを組み合わせる会社のサイトです。支援の内容と、企業との取り組みを紹介しています。",
@@ -254,6 +282,7 @@
   {
     "id": "nabeshima",
     "title": "開窯三五〇年 鍋島焼",
+    "field": "making",
     "industry": "伝統工芸",
     "area": "佐賀県伊万里市",
     "kind": "特設サイト",
@@ -264,6 +293,7 @@
     "id": "tsutsumi",
     "title": "つつみクリニック 採用サイト",
     "client": "医療法人 徳隣会 様",
+    "field": "medical",
     "industry": "訪問診療",
     "area": "福岡・鳥栖・東京",
     "kind": "採用サイト",
@@ -274,6 +304,7 @@
     "id": "kumon",
     "title": "Harmonies with KUMON",
     "client": "株式会社公文教育研究会 様",
+    "field": "education",
     "industry": "教育",
     "kind": "メディアサイト",
     "body": "子育て家族に向けた、読みもののサイトです。子育てや仕事との両立、レシピなどの記事を、カテゴリとタグから探せます。",
@@ -282,6 +313,7 @@
   {
     "id": "yasutakesoba",
     "title": "蕎麦 安武",
+    "field": "food",
     "industry": "蕎麦店",
     "area": "福岡県太宰府市",
     "kind": "店舗サイト",
@@ -291,6 +323,7 @@
   {
     "id": "fukuo",
     "title": "福尾誠 オフィシャルサイト",
+    "field": "leisure",
     "industry": "タレント",
     "kind": "公式サイト",
     "body": "第12代「体操のお兄さん」、福尾誠さんの公式サイトです。親子でからだを動かして遊ぶ楽しさを伝えています。",
@@ -299,6 +332,7 @@
   {
     "id": "umegaemochi",
     "title": "梅ヶ枝餅 やす武本店",
+    "field": "food",
     "industry": "和菓子店",
     "area": "福岡県太宰府市",
     "kind": "店舗サイト",
@@ -309,6 +343,7 @@
     "id": "glowmita",
     "title": "The glow Mita",
     "client": "安田不動産株式会社 様",
+    "field": "housing",
     "industry": "不動産",
     "area": "東京都港区",
     "kind": "物件サイト",
@@ -318,6 +353,7 @@
   {
     "id": "moheim",
     "title": "MOHEIM",
+    "field": "goods",
     "industry": "生活雑貨",
     "area": "福井市",
     "kind": "ブランドサイト",
@@ -327,6 +363,7 @@
   {
     "id": "nakamurachori",
     "title": "中村調理製菓専門学校 夜間コース",
+    "field": "education",
     "industry": "専門学校",
     "area": "福岡市",
     "kind": "ランディングページ",
@@ -336,6 +373,7 @@
   {
     "id": "cosmic",
     "title": "コスミックビジネス株式会社",
+    "field": "it",
     "industry": "ITソリューション",
     "kind": "コーポレートサイト",
     "body": "福岡で創業し、業務システムの導入と運用を支える会社のサイトです。システム開発、エンジニアリング、保守のサービスを紹介しています。",
@@ -344,6 +382,7 @@
   {
     "id": "datagrid",
     "title": "株式会社データグリッド",
+    "field": "it",
     "industry": "生成AI",
     "kind": "コーポレートサイト",
     "body": "生成AIと合成データの技術を開発する会社のサイトです。デジタルヒューマンやトレーニングデータなどの技術と、導入の提案を紹介しています。",
@@ -352,6 +391,7 @@
   {
     "id": "mamiya",
     "title": "間宮商店",
+    "field": "food",
     "industry": "水産加工・食品",
     "area": "宮城県塩竈市",
     "kind": "店舗サイト",
@@ -361,6 +401,7 @@
   {
     "id": "tadami",
     "title": "只見線ポータルサイト",
+    "field": "leisure",
     "industry": "鉄道・観光",
     "area": "福島県・新潟県",
     "kind": "観光サイト",
@@ -371,6 +412,7 @@
     "id": "shogakukan",
     "title": "0から考えよう。小学館100周年特設サイト",
     "client": "株式会社小学館 様",
+    "field": "education",
     "industry": "出版",
     "kind": "特設サイト",
     "body": "小学館の創業100周年の特設サイトです。「本の読み方」「街の歩き方」など、身近なテーマを0から考える企画を紹介しています。",
@@ -379,6 +421,7 @@
   {
     "id": "haruni",
     "title": "アプリファクトリーはるni株式会社",
+    "field": "it",
     "industry": "ゲーム開発",
     "area": "鹿児島市",
     "kind": "コーポレートサイト",
@@ -388,6 +431,7 @@
   {
     "id": "rerise",
     "title": "株式会社RERISE",
+    "field": "housing",
     "industry": "不動産",
     "kind": "コーポレートサイト",
     "body": "不動産の仲介・売買・コンサルティングを行う会社のサイトです。スローガンと代表メッセージ、採用情報で、会社の考え方を伝えています。",
@@ -397,6 +441,7 @@
     "id": "tsm",
     "title": "TSM VTuber特設サイト",
     "client": "東京スクールオブミュージック＆ダンス専門学校 様",
+    "field": "education",
     "industry": "専門学校",
     "area": "東京都江戸川区",
     "kind": "特設サイト",
@@ -407,6 +452,7 @@
   {
     "id": "botanist",
     "title": "BOTANIST",
+    "field": "beauty",
     "industry": "ヘアケア・ボディケア",
     "kind": "ブランドサイト",
     "body": "植物と暮らす生き方を伝える、ヘアケア・ボディケアブランドのサイトです。商品紹介と特集、Webマガジンを組み合わせています。",
@@ -415,6 +461,7 @@
   {
     "id": "shiroito",
     "title": "SHIROITO",
+    "field": "goods",
     "industry": "刺しゅう・手芸",
     "area": "東京・南青山",
     "kind": "ブランドサイト",
@@ -425,6 +472,7 @@
   {
     "id": "finetuning",
     "title": "FINE TUNING®",
+    "field": "making",
     "industry": "素材・加工技術",
     "kind": "サービスサイト",
     "body": "製品の見た目を変えずに機能性を加える、加工技術の紹介サイトです。技術の仕組み、検証の結果、活用例を順に説明しています。",
@@ -434,6 +482,7 @@
     "id": "fujiiryoki",
     "title": "フジ医療器の補聴器出張便",
     "client": "株式会社フジ医療器 様",
+    "field": "medical",
     "industry": "補聴器",
     "kind": "ランディングページ",
     "body": "専門スタッフが自宅や施設を訪ねる、補聴器サービスの紹介ページです。補聴器選びの原則を3つに整理し、出張相談の申し込みへつなげています。",
@@ -442,6 +491,7 @@
   {
     "id": "seijo",
     "title": "成城松村クリニック 池袋院",
+    "field": "medical",
     "industry": "美容クリニック",
     "area": "東京・池袋",
     "kind": "ランディングページ",
@@ -451,6 +501,7 @@
   {
     "id": "calore",
     "title": "パーソナルジム CALORE 豊中",
+    "field": "beauty",
     "industry": "パーソナルジム",
     "area": "大阪府豊中市",
     "kind": "ランディングページ",
@@ -460,6 +511,7 @@
   {
     "id": "gosgym",
     "title": "GO’S GYM",
+    "field": "beauty",
     "industry": "パーソナルジム",
     "area": "東京",
     "kind": "ランディングページ",
@@ -470,6 +522,7 @@
     "id": "jewelrain",
     "title": "ジュエルレイン",
     "client": "株式会社ピカイチ 様",
+    "field": "beauty",
     "industry": "スキンケア用品",
     "kind": "ランディングページ",
     "body": "背中や胸元、二の腕のケアに使う、スキンケア商品の紹介・注文ページです。お届け方法と支払い方法を選び、そのまま申し込めます。",
@@ -478,6 +531,7 @@
   {
     "id": "lamutee",
     "title": "ラ・ミューテ",
+    "field": "beauty",
     "industry": "基礎化粧品",
     "kind": "ランディングページ",
     "body": "ダマスクローズを使った、基礎化粧品の紹介ページです。大人の肌の悩みから、商品の特長へと順に案内しています。",
@@ -487,6 +541,7 @@
     "id": "reestate",
     "title": "リースバック高額査定",
     "client": "株式会社リアルエステート 様",
+    "field": "housing",
     "industry": "不動産",
     "kind": "ランディングページ",
     "body": "自宅を売却したあとも住み続けられる、リースバックの紹介ページです。よくある悩みから仕組みを説明し、査定の依頼へつなげています。",
@@ -496,6 +551,7 @@
     "id": "crossoffice",
     "title": "クロスオフィス三田",
     "client": "オリックス株式会社 様",
+    "field": "housing",
     "industry": "サービスオフィス",
     "area": "東京都港区",
     "kind": "施設サイト",
@@ -505,6 +561,7 @@
   {
     "id": "hailey5",
     "title": "Hailey’5 Café 京都店",
+    "field": "leisure",
     "industry": "漫画喫茶・ネットカフェ",
     "area": "京都市",
     "kind": "店舗サイト",
@@ -514,6 +571,7 @@
   {
     "id": "bsearch",
     "title": "株式会社bサーチ",
+    "field": "business",
     "industry": "採用代行",
     "kind": "ランディングページ",
     "body": "求人広告の運用から応募管理までを任せられる、採用代行の紹介ページです。取り扱い媒体とよくある質問を示し、無料プランニングへ案内しています。",
@@ -522,6 +580,7 @@
   {
     "id": "system8",
     "title": "システムエイトのオリジナルマイソク",
+    "field": "housing",
     "industry": "不動産向けサービス",
     "area": "東京都新宿区",
     "kind": "ランディングページ",
@@ -531,6 +590,7 @@
   {
     "id": "fellows",
     "title": "株式会社フェローズ 新卒採用サイト",
+    "field": "business",
     "industry": "人材サービス",
     "area": "東京都渋谷区",
     "kind": "採用サイト",
@@ -540,6 +600,7 @@
   {
     "id": "maruibridal",
     "title": "丸井今井ブライダルサロン",
+    "field": "ceremony",
     "industry": "ブライダル",
     "area": "札幌市",
     "kind": "ランディングページ",
@@ -549,6 +610,7 @@
   {
     "id": "tutu",
     "title": "TUTUリゾートウエディング沖縄",
+    "field": "ceremony",
     "industry": "リゾートウエディング",
     "area": "沖縄県",
     "kind": "サービスサイト",
@@ -559,6 +621,7 @@
     "id": "aderans",
     "title": "メンズアデランス",
     "client": "株式会社アデランス 様",
+    "field": "beauty",
     "industry": "毛髪関連サービス",
     "kind": "サービスサイト",
     "body": "男性の髪の悩みに向けた、サービスの紹介サイトです。増毛、ウィッグ、育毛などの商品・サービスを整理し、ヘアチェックの予約へ案内しています。",
@@ -568,6 +631,7 @@
     "id": "alchemy",
     "title": "アルケミー",
     "client": "LEXIA Inc. 様",
+    "field": "beauty",
     "industry": "スキンケア用品",
     "kind": "ランディングページ",
     "body": "酵母エキスを配合した、スキンケア化粧品の紹介ページです。商品の特長と、お試しセットの案内をまとめています。",
@@ -577,6 +641,7 @@
     "id": "fukuibank",
     "title": "福井銀行 デジタル化支援サービス",
     "client": "株式会社福井銀行 様",
+    "field": "finance",
     "industry": "金融",
     "area": "福井県",
     "kind": "ランディングページ",
@@ -587,6 +652,7 @@
     "id": "chugin",
     "title": "中国銀行 LINE NISAサポート",
     "client": "株式会社中国銀行 様",
+    "field": "finance",
     "industry": "金融",
     "kind": "ランディングページ",
     "body": "LINEで届けるNISAサポートの紹介ページです。サービスでできることと友だち追加の手順を、順を追って説明しています。",
@@ -596,6 +662,7 @@
     "id": "npb",
     "title": "日本パーソナルビジネス 登録ページ",
     "client": "株式会社日本パーソナルビジネス 様",
+    "field": "business",
     "industry": "人材サービス",
     "kind": "ランディングページ",
     "body": "就職・転職支援サービスの登録ページです。エントリーから仕事の紹介までを3つのステップで示し、専任コンサルタントへの相談を案内しています。",
@@ -604,6 +671,7 @@
   {
     "id": "tarushiru",
     "title": "TARUSHIRUライフキャリア",
+    "field": "business",
     "industry": "転職支援",
     "kind": "ランディングページ",
     "body": "若手に向けた、コーチング型の転職支援の紹介ページです。自己分析から始める進め方と、転職後のコミュニティ活動を伝えています。",
@@ -613,6 +681,7 @@
     "id": "hipro",
     "title": "HiPro",
     "client": "パーソルキャリア株式会社 様",
+    "field": "business",
     "industry": "人材サービス",
     "kind": "ランディングページ",
     "body": "プロ人材を探す企業に向けた、サービスの紹介ページです。企業の課題を示し、探し方の異なる3つのサービスへ案内しています。",
@@ -622,6 +691,7 @@
     "id": "hikakubiz",
     "title": "比較ビズ 掲載・登録のご案内",
     "client": "株式会社ワンズマインド 様",
+    "field": "business",
     "industry": "ビジネスマッチング",
     "kind": "ランディングページ",
     "body": "仕事を受注したい企業に向けた、マッチングサービスの紹介ページです。選ばれる理由と利用事例、案件の例、料金をまとめています。",
@@ -630,6 +700,7 @@
   {
     "id": "ohara",
     "title": "資格の大原 資格フェス",
+    "field": "education",
     "industry": "資格スクール",
     "kind": "特設サイト",
     "body": "資格の学習を始める人に向けた、オンラインイベントの特設ページです。イベントの内容と、参加までの流れを案内しています。",
@@ -639,6 +710,7 @@
     "id": "caplico",
     "title": "カプリコのブーケ",
     "client": "江崎グリコ株式会社 様",
+    "field": "food",
     "industry": "菓子",
     "kind": "特設サイト",
     "body": "お菓子の「カプリコ」を花束のように贈る、キャンペーンのページです。包装紙をダウンロードして、ブーケをつくれます。",
@@ -648,6 +720,7 @@
     "id": "esprique",
     "title": "エスプリーク",
     "client": "株式会社コーセー 様",
+    "field": "beauty",
     "industry": "化粧品",
     "kind": "ブランドサイト",
     "body": "化粧品ブランド「エスプリーク」のサイトです。ブランドのメッセージと、商品の一覧を紹介しています。",
@@ -656,6 +729,7 @@
   {
     "id": "nailquick",
     "title": "ネイルクイック",
+    "field": "beauty",
     "industry": "ネイルサロン",
     "area": "東京・神奈川ほか",
     "kind": "店舗サイト",
@@ -666,6 +740,7 @@
     "id": "koikeya",
     "title": "湖池屋ストロング",
     "client": "株式会社湖池屋 様",
+    "field": "food",
     "industry": "菓子",
     "kind": "ブランドサイト",
     "body": "ポテトチップス「湖池屋ストロング」のブランドサイトです。濃厚な味わいとザクザクとした食感を、力強いデザインで伝えています。",
@@ -675,6 +750,7 @@
     "id": "clearpro",
     "title": "クリアプロ",
     "client": "コーセーコスメポート株式会社 様",
+    "field": "beauty",
     "industry": "化粧品",
     "kind": "ブランドサイト",
     "body": "クレンジングシリーズ「クリアプロ」のブランドサイトです。ブランドの考え方と、肌の悩みに合わせた商品を紹介しています。",
@@ -684,6 +760,7 @@
     "id": "eveunblue",
     "title": "EVE un BLUE",
     "client": "BROS JAPAN GROUP 様",
+    "field": "goods",
     "industry": "眼鏡・フレグランス",
     "kind": "ブランドサイト",
     "body": "眼鏡とフレグランスをそろえるブランドのサイトです。カテゴリーとシリーズから、コレクションを見られます。",
@@ -692,6 +769,7 @@
   {
     "id": "ryodental",
     "title": "千里丘りょうデンタルクリニック",
+    "field": "medical",
     "industry": "歯科医院",
     "area": "大阪府摂津市",
     "kind": "医院サイト",
@@ -701,6 +779,7 @@
   {
     "id": "misaclinic",
     "title": "MiSA Clinic 毛穴治療",
+    "field": "medical",
     "industry": "美容クリニック",
     "area": "東京都港区",
     "kind": "ランディングページ",
@@ -710,6 +789,7 @@
   {
     "id": "shimashika",
     "title": "しま歯科院",
+    "field": "medical",
     "industry": "歯科医院",
     "area": "沖縄県豊見城市",
     "kind": "医院サイト",
@@ -719,6 +799,7 @@
   {
     "id": "hiraishi",
     "title": "平石こどもクリニック",
+    "field": "medical",
     "industry": "クリニック",
     "area": "東京都渋谷区",
     "kind": "医院サイト",
@@ -729,6 +810,7 @@
     "id": "shinkokyu",
     "title": "シンコキュウ",
     "client": "株式会社シンコキュウ 様",
+    "field": "making",
     "industry": "生活家電",
     "kind": "製品サイト",
     "body": "深呼吸を促す、卓上デバイスの製品サイトです。ゆっくりとした動きと音の特長、3ステップの使い方、体験者の声を紹介しています。",
@@ -737,6 +819,7 @@
   {
     "id": "squidmania",
     "title": "SQUID MANIA",
+    "field": "goods",
     "industry": "釣具",
     "area": "高知県",
     "kind": "ブランドサイト",
@@ -747,6 +830,7 @@
     "id": "eizo",
     "title": "EIZO FlexScan FLT",
     "client": "EIZO株式会社 様",
+    "field": "making",
     "industry": "モニター",
     "kind": "製品サイト",
     "body": "環境への配慮を掲げる、モニターの製品サイトです。消費電力や再生素材の使用、薄さと軽さなど、製品の特長を順に紹介しています。",
@@ -756,6 +840,7 @@
     "id": "diskgarage",
     "title": "DISK GARAGE",
     "client": "株式会社ディスクガレージ 様",
+    "field": "leisure",
     "industry": "ライブ・コンサート",
     "kind": "サービスサイト",
     "body": "ライブやコンサートの主催会社による、チケットの直販サイトです。公演の検索と先行受付、当日券の情報を掲載しています。",
@@ -764,6 +849,7 @@
   {
     "id": "fujiwara",
     "title": "藤原印刷株式会社",
+    "field": "making",
     "industry": "印刷",
     "kind": "コーポレートサイト",
     "body": "「つくるよろこびをつくる」を理念に掲げる、印刷会社のサイトです。クラフトプレスの取り組みと、会社の歩みを伝えています。",
@@ -773,6 +859,7 @@
     "id": "workwithart",
     "title": "WORK with ART",
     "client": "ミュージアムタワー京橋 様",
+    "field": "housing",
     "industry": "オフィスビル・アート",
     "area": "東京・京橋",
     "kind": "特設サイト",
@@ -782,6 +869,7 @@
   {
     "id": "shinpaku",
     "title": "心拍 Shinpaku",
+    "field": "leisure",
     "industry": "農家滞在・宿泊",
     "area": "兵庫県三木市",
     "kind": "施設サイト",
@@ -791,6 +879,7 @@
   {
     "id": "skymill",
     "title": "SKYMILL",
+    "field": "it",
     "industry": "3DCG制作",
     "kind": "コーポレートサイト",
     "body": "ゲームや映像、VTuber向けの3DCGを手がける会社のサイトです。アニメ調の表現を強みに、制作事例と会社の情報、採用情報を紹介しています。",
@@ -799,6 +888,7 @@
   {
     "id": "narikoma",
     "title": "ナリコマグループ",
+    "field": "food",
     "industry": "食事サービス",
     "kind": "コーポレートサイト",
     "body": "介護施設や病院などの食事を支える、企業グループのサイトです。食事サービスの内容と品質への取り組み、これからのビジョンを紹介しています。",
@@ -807,6 +897,7 @@
   {
     "id": "ryukyuindigo",
     "title": "琉球藍研究所",
+    "field": "making",
     "industry": "藍染・染料",
     "area": "沖縄県",
     "kind": "ブランドサイト",
@@ -816,6 +907,7 @@
   {
     "id": "suguro",
     "title": "株式会社スグロ鉄工",
+    "field": "making",
     "industry": "金属加工",
     "area": "静岡県沼津市",
     "kind": "コーポレートサイト",
@@ -826,6 +918,7 @@
     "id": "buncomo",
     "title": "ぶんこも",
     "client": "京都大学 大学院文学研究科 様",
+    "field": "education",
     "industry": "大学",
     "area": "京都市",
     "kind": "施設サイト",
@@ -835,6 +928,7 @@
   {
     "id": "flyingfish",
     "title": "フライングフィッシュ株式会社",
+    "field": "business",
     "industry": "国際物流",
     "kind": "コーポレートサイト",
     "body": "食品をはじめ、さまざまな貨物を扱う国際物流会社のサイトです。輸送サービスの紹介と、イタリアの様子を伝えるブログを掲載しています。",
@@ -843,6 +937,7 @@
   {
     "id": "hattori",
     "title": "服部エンジニア株式会社",
+    "field": "housing",
     "industry": "建設コンサルタント",
     "area": "静岡市",
     "kind": "コーポレートサイト",
@@ -852,6 +947,7 @@
   {
     "id": "hokkaidoaero",
     "title": "株式会社北海道朝日航洋",
+    "field": "housing",
     "industry": "測量・空間情報",
     "area": "北海道",
     "kind": "コーポレートサイト",
@@ -861,6 +957,7 @@
   {
     "id": "connect",
     "title": "就労移行支援 CONNECT",
+    "field": "medical",
     "industry": "就労移行支援",
     "area": "関西・関東",
     "kind": "サービスサイト",
@@ -870,6 +967,7 @@
   {
     "id": "arinomama",
     "title": "arinomama Professional",
+    "field": "goods",
     "industry": "カーコーティング",
     "kind": "サービスサイト",
     "body": "カーコーティングのブランドを比べ、専門店を探せるサイトです。ブランドの紹介とコラム、全国の施工店の一覧を掲載しています。",
@@ -879,6 +977,7 @@
     "id": "shichiken",
     "title": "七賢",
     "client": "山梨銘醸株式会社 様",
+    "field": "food",
     "industry": "酒蔵",
     "area": "山梨県北杜市",
     "kind": "ブランドサイト",
@@ -889,6 +988,7 @@
     "id": "vectiv",
     "title": "VECTIV｜THE NORTH FACE",
     "client": "株式会社ゴールドウイン 様",
+    "field": "goods",
     "industry": "ランニングシューズ",
     "kind": "ブランドサイト",
     "body": "ランニングシューズのシリーズ「VECTIV」のサイトです。シューズの技術と製品、イベントの情報を発信しています。",
@@ -897,6 +997,7 @@
   {
     "id": "unionart",
     "title": "ユニオンアートジャパンコーポレーション",
+    "field": "making",
     "industry": "タイル・デザイン製品",
     "kind": "コーポレートサイト",
     "body": "日本を拠点に、デザインを施した製品を各国へ届ける会社のサイトです。国内メーカーと共同開発したタイルなどを紹介しています。",
@@ -906,6 +1007,7 @@
     "id": "fukuokakenbi",
     "title": "福岡県立バーチャル美術館",
     "client": "福岡県立美術館 様",
+    "field": "education",
     "industry": "美術館",
     "area": "福岡県",
     "kind": "施設サイト",
@@ -916,6 +1018,7 @@
     "id": "mytrex",
     "title": "MYTREX 公式オンラインストア",
     "client": "株式会社創通メディカル 様",
+    "field": "beauty",
     "industry": "健康・美容機器",
     "kind": "オンラインショップ",
     "body": "マッサージガンや美容機器などをそろえる、公式オンラインストアです。製品と技術の紹介、受賞やメディア掲載の情報をまとめています。",
@@ -924,6 +1027,7 @@
   {
     "id": "roversi",
     "title": "ROVERSI",
+    "field": "beauty",
     "industry": "美容室",
     "area": "大阪市",
     "kind": "店舗サイト",
@@ -933,6 +1037,7 @@
   {
     "id": "norikura",
     "title": "のりくら観光協会",
+    "field": "leisure",
     "industry": "観光",
     "area": "長野県松本市",
     "kind": "観光サイト",
@@ -942,6 +1047,7 @@
   {
     "id": "yellowstars",
     "title": "北海道イエロースターズ",
+    "field": "leisure",
     "industry": "プロバレーボール",
     "area": "北海道",
     "kind": "チームサイト",
@@ -951,6 +1057,7 @@
   {
     "id": "atletico",
     "title": "アトレチコ鈴鹿クラブ",
+    "field": "leisure",
     "industry": "サッカークラブ",
     "area": "三重県鈴鹿市",
     "kind": "チームサイト",
@@ -962,6 +1069,7 @@
     "id": "returntonature",
     "title": "循環葬 RETURN TO NATURE",
     "client": "at FOREST株式会社 様",
+    "field": "ceremony",
     "industry": "森林埋葬",
     "kind": "サービスサイト",
     "body": "遺骨を森に還す、森林埋葬のサービスのサイトです。考え方と埋葬の方法、森の景観づくり、お客様の声を静かなトーンで伝えています。",
@@ -970,6 +1078,7 @@
   {
     "id": "shioya",
     "title": "しおや内科・内視鏡クリニック",
+    "field": "medical",
     "industry": "内科・消化器内科",
     "area": "熊本市",
     "kind": "医院サイト",
@@ -979,6 +1088,7 @@
   {
     "id": "hoshigaoka",
     "title": "星ヶ丘矯正歯科",
+    "field": "medical",
     "industry": "矯正歯科",
     "area": "名古屋市",
     "kind": "医院サイト",
@@ -988,6 +1098,7 @@
   {
     "id": "nishiwaki",
     "title": "なんばにしわき形成・美容クリニック",
+    "field": "medical",
     "industry": "形成外科・美容皮膚科",
     "area": "大阪市",
     "kind": "医院サイト",
@@ -997,6 +1108,7 @@
   {
     "id": "biophilia",
     "title": "株式会社バイオフィリア",
+    "field": "goods",
     "industry": "ペットフード",
     "kind": "コーポレートサイト",
     "body": "フレッシュペットフードを手がける会社のサイトです。会社のビジョンと事業、商品に関するお知らせを発信しています。",
@@ -1005,6 +1117,7 @@
   {
     "id": "fuyuugai",
     "title": "浮遊街 Floating City Uii",
+    "field": "leisure",
     "industry": "コミュニティ",
     "kind": "サービスサイト",
     "body": "参加者が店を開き、仲間とともに街を育てていくプロジェクトのサイトです。街の考え方と遊び方、参加の方法を伝えています。",
@@ -1014,6 +1127,7 @@
     "id": "kindai",
     "title": "近畿大学 創立100周年記念サイト",
     "client": "学校法人近畿大学 様",
+    "field": "education",
     "industry": "大学",
     "kind": "特設サイト",
     "body": "近畿大学の創立100周年の記念サイトです。大学の歴史と未来への挑戦、記念プロジェクト、イベントの情報を紹介しています。",
@@ -1023,6 +1137,7 @@
   {
     "id": "tou",
     "title": "東京通信大学",
+    "field": "education",
     "industry": "通信制大学",
     "kind": "学校サイト",
     "body": "インターネットで学べる、通信制大学のサイトです。大学の特長、学びの内容、キャンパスライフを、入学を考える人に向けて案内しています。",
@@ -1031,6 +1146,7 @@
   {
     "id": "infinityvector",
     "title": "INFINITY VECTOR",
+    "field": "it",
     "industry": "ゲーム開発",
     "kind": "コーポレートサイト",
     "body": "少人数のチームで大きなゲームをつくる、ゲーム開発会社のサイトです。ゲームづくりの考え方とブログ、採用情報を英語で発信しています。",
@@ -1040,6 +1156,7 @@
     "id": "comme",
     "title": "comme",
     "client": "P&O Inc. 様",
+    "field": "beauty",
     "industry": "パーソナルジム",
     "area": "東京都渋谷区",
     "kind": "店舗サイト",
@@ -1049,6 +1166,7 @@
   {
     "id": "tamadic",
     "title": "株式会社タマディック 新卒採用サイト",
+    "field": "making",
     "industry": "エンジニアリング",
     "kind": "採用サイト",
     "body": "自動車や航空・宇宙などの分野で設計・開発を担う、エンジニアリング会社の採用サイトです。事業と技術の紹介、社員インタビュー、動画を掲載しています。",
@@ -1057,6 +1175,7 @@
   {
     "id": "zeque",
     "title": "Zeque",
+    "field": "goods",
     "industry": "偏光サングラス",
     "kind": "ブランドサイト",
     "body": "釣りとアウトドアのための、偏光サングラスのブランドサイトです。製品一覧、使用する釣り人の声、販売店の一覧をまとめています。",
@@ -1066,6 +1185,7 @@
     "id": "medipal",
     "title": "メディパルホールディングス ブランドサイト",
     "client": "株式会社メディパルホールディングス 様",
+    "field": "medical",
     "industry": "医薬品・日用品の流通",
     "kind": "ブランドサイト",
     "body": "医薬品と日用品の流通を担う会社の、ブランドサイトです。「毎日を、つむぐ。」を軸に、会社の役割と取り組みを伝えています。",
@@ -1074,6 +1194,7 @@
   {
     "id": "roadninja",
     "title": "Road Ninja",
+    "field": "business",
     "industry": "運送業向けサービス",
     "area": "ニュージーランド",
     "kind": "ランディングページ",
@@ -1084,6 +1205,7 @@
     "id": "quuu",
     "title": "Quuu",
     "client": "Quuu Limited 様",
+    "field": "it",
     "industry": "SNS運用ツール",
     "kind": "サービスサイト",
     "body": "AIがSNSの投稿をつくる、海外向けサービスのサイトです。できることと料金、よくある質問を英語でまとめています。",
@@ -1092,6 +1214,7 @@
   {
     "id": "fastread",
     "title": "fastread",
+    "field": "it",
     "industry": "AIライティングツール",
     "kind": "サービスサイト",
     "body": "AIで本の執筆を助ける、海外向けツールのサイトです。文章や画像の作成、多言語への対応などの機能を英語で紹介しています。",
@@ -1100,6 +1223,7 @@
   {
     "id": "labnote",
     "title": "LABNOTE",
+    "field": "it",
     "industry": "研究支援ツール",
     "kind": "サービスサイト",
     "body": "実験の記録からレポート作成までを助ける、研究者向けツールのサイトです。記録ウィザードや統計解析などの機能と、料金を紹介しています。",
@@ -1108,6 +1232,7 @@
   {
     "id": "luckycoin",
     "title": "ラッキーコインゲーム",
+    "field": "leisure",
     "industry": "ブラウザゲーム",
     "kind": "サービスサイト",
     "body": "毎日のコイン集めを楽しむ、ブラウザゲームのサイトです。50枚のタイルから1枚を選んで割る遊び方を、3ステップで案内しています。",

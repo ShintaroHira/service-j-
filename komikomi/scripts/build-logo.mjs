@@ -5,6 +5,7 @@
  *
  *   src/assets/images/logo.png        the whole logo, cropped to its edges
  *   src/assets/images/logo-mark.png   its initial K, for the icons (/share-card)
+ *   src/assets/images/logo-white.webp the logo in white light, for the footer
  *   public/logo.png                   the logo on white, for structured data
  *
  * The shapes and colours are the client's. Only the file is cleaned: stray,
@@ -32,6 +33,8 @@ const SOLID = 235;
 const K_SEED = { x: 380, y: 280 };
 /** The square cut out for the icon: the K with even margins; its long stroke runs off the right side. */
 const K_FRAME = { x: 49, y: 0, size: 780 };
+/** The white of the strokes that are light blue in the logo. */
+const WHITE_COOL = [231, 246, 255];
 
 const { data, info } = await sharp(source).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
 const { width: W, height: H } = info;
@@ -119,6 +122,19 @@ await sharp(logo)
   .flatten({ background: "#fff" })
   .png({ compressionLevel: 9 })
   .toFile(join(root, "public/logo.png"));
+
+// In white. The brush strokes keep the shading of the logo: where it is a light
+// blue there, the white is a little cooler here. Twice the footer's 860px.
+const white = await sharp(logo).resize({ width: 1720 }).raw().toBuffer({ resolveWithObject: true });
+for (let i = 0; i < white.data.length; i += 4) {
+  const green = Math.min(1, Math.max(0, (white.data[i + 1] - 90) / 85)); // 75 in the letters, 175 in the lightest strokes
+  WHITE_COOL.forEach((cool, c) => {
+    white.data[i + c] = Math.round(255 + (cool - 255) * green);
+  });
+}
+await sharp(white.data, { raw: white.info })
+  .webp({ quality: 88, alphaQuality: 100, effort: 6 })
+  .toFile(join(root, "src/assets/images/logo-white.webp"));
 
 const mark = Buffer.alloc(W * H * 4);
 for (const i of shapeAt(K_SEED.y * W + K_SEED.x)) out.copy(mark, i * 4, i * 4, i * 4 + 4);

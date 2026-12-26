@@ -14,7 +14,7 @@
   margin-top: clamp(24px, 3vw, 44px); /* room for the wave above */
   overflow: clip;
   border-radius: var(--footer-corner) var(--footer-corner) 0 0;
-  background: linear-gradient(174deg, #ebf7ff 0%, #cfeafd 36%, #8fd0fb 74%, var(--footer-tone) 100%);
+  background: linear-gradient(174deg, #ebf7ff 0%, #cfeafd 32%, #8fd0fb 64%, var(--footer-tone) 100%);
   box-shadow: inset 0 1.5px 0 var(--color-white);
   font-family: var(--font-ja);
   color: var(--color-navy);
@@ -141,9 +141,11 @@
   pointer-events: none;
 }
 
-/* The box that the word fills: its size in dots (lib/footer-lights.ts). */
+/* The box that the word fills, in the logo's proportions. */
 .stage {
-  aspect-ratio: 119 / 16;
+  width: min(100%, 860px);
+  margin-inline: auto;
+  aspect-ratio: 2000 / 547;
 }
 
 /* ---- Closing line ---- */
@@ -153,7 +155,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  margin-top: 34px;
+  margin-top: 38px;
   padding: 16px 0 20px;
   border-top: 1px solid rgb(9 98 154 / 0.26);
 }
@@ -306,12 +308,6 @@
   .bar {
     margin-top: 24px;
     padding: 12px 0 14px;
-  }
-}
-
-@media (max-width: 600px) {
-  .stage {
-    aspect-ratio: 76 / 10;
   }
 }
 

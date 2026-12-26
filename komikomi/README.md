@@ -399,16 +399,29 @@ tab.
 - **Layout.** Three cards in a row from 1024px up, two from 768px, one below
   that (at most 520px wide). Picture, name, text and foot line up across a row
   (CSS subgrid).
-- **「もっと見る」** (`WorksList.tsx`). About two rows are shown at first: six cards
-  on a computer, four on a tablet, three on a phone. The button shows all the
-  others. 「閉じる」 then stays at the window's lower edge and goes back to the
-  first two rows. The page itself carries only six cards (`FIRST_WORKS`); the
-  others are loaded when the button is used (`WorksRest.tsx`), because all of
-  them together would more than double the page's weight. Without JavaScript the
-  first six are shown.
+- **Fields** (`WorksFilter.tsx`, `FIELDS` in `works.ts`). The panel over the
+  cards shows the works of one field: twelve lines of business, because the
+  visitors are owners looking for a site like theirs. Each site is in one field,
+  by what the business does, not by the type of site.
+  - The numbers are counted from the works on the page, so they can't be wrong. A
+    field without works isn't shown.
+  - `FIELDS` has the names and the order. A new field also needs an icon in
+    `WorkFieldIcon.tsx`, and the panel is drawn for twelve (6 × 2, 4 × 3, 2 × 6).
+  - They are radio buttons: the arrow keys work, and the choice is announced.
+    The blue plate glides to the chosen field (not with reduced motion).
+  - If the cards can't be loaded, the choice goes back to where it was.
+  - Without JavaScript and on paper the panel is left out.
+- **「もっと見る」** (`WorksList.tsx`). About two rows are shown at first, in every
+  field: six cards on a computer, four on a tablet, three on a phone. The button
+  names the number of works in the field and shows all the others. 「閉じる」 then stays at the window's lower edge and goes
+  back to the first two rows. The page itself carries only six cards
+  (`FIRST_WORKS`); the others are loaded when the button or a field is used
+  (`WorksRest.tsx`), because all of them together would more than double the
+  page's weight. Without JavaScript the first six are shown.
 - **Adding a work.** Only sites KOMIKOMI made, with the customer's permission:
   the heading and the lead tell visitors so.
-  1. Add an entry to `src/content/works.json`.
+  1. Add an entry to `src/content/works.json`, with its `field` (the ids are in
+     `FIELDS`; the build stops at an unknown one).
   2. Make its pictures and the list of pictures:
 
      ```bash
@@ -617,7 +630,8 @@ Rules to keep when changing it:
   band has curved edges like the waves. A tone ends at zero on both sides,
   otherwise a line appears between two sections.
 - WORKS and the FAQ place their shapes by length, because their height changes
-  when the list opens or the category is switched.
+  when the list opens or the category is switched. `.trail` starts below the
+  closed WORKS section (2125px at most), so it moves if that gets taller.
 - Below 768px only the blobs, the waves and the dots show, because streaks and
   stars would run through the text.
 - Measure the contrast of text again after making a colour deeper.
@@ -639,10 +653,11 @@ the COMPARE table, the brochure and the share image. Text inside sentences
 stays text.
 
 - `scripts/build-logo.mjs <logo.png>` makes `src/assets/images/logo.png`,
-  `logo-mark.png` (the initial K, for the favicon and touch icon) and
-  `public/logo.png` (structured data) from the client's 2172 × 724 PNG. It
-  removes faint specks around the letters; shapes and colours are unchanged.
-  For a new logo, run it, then regenerate the icons, share image and PDF.
+  `logo-mark.png` (the initial K, for the favicon and touch icon),
+  `logo-white.webp` (for the footer) and `public/logo.png` (structured data)
+  from the client's 2172 × 724 PNG. It removes faint specks around the letters;
+  shapes and colours are unchanged. For a new logo, run it, then regenerate the
+  icons, share image and PDF.
 - `components/ui/Logo.tsx` shows it; `className` sets the height.
 - Over the hero video the logo is white (a CSS filter), because its dark blue
   can't be read there. It turns blue with the white header.
@@ -996,25 +1011,31 @@ closes by itself when the window gets wider.
 light blue ground of its own with round upper corners, so the waves and the map
 end above it. From 1180px three columns: logo and tagline (`SITE_TAGLINE`,
 `SERVICE_CATEGORY`), three groups of links (`FOOTER_LINKS` in
-`content/site.ts`), both buttons. Below them KOMIKOMI in lights, then the
+`content/site.ts`), both buttons. Below them KOMIKOMI in white brush letters, then the
 copyright and "back to top". Up to 700px every group has a line of its own with
 its links in two columns, so an even number of links per group leaves no gap.
 With `stickyCta` (home page) the footer leaves its buttons out up to 900px,
 because the bar of `StickyCta` shows the same ones.
 
-**The footer's lights** (`FooterLights.tsx`, `lib/footer-lights.ts`). Modelled on
-the footer of the client's reference site, written for this one: a slanted band
-of light sweeps over a field of dots and writes KOMIKOMI; the next one puts it
-out (about every 14 s). The dots near the mouse light up.
-- The word is designed in dots (`LARGE`, `SMALL`: letter widths, stem, spaces).
-  `.stage` in `SiteFooter.module.css` must have the same proportions.
+**The footer's lights** (`FooterLights.tsx`, `lib/footer-lights.ts`,
+`lib/footer-lettering.ts`). Modelled on the footer of the client's reference
+site, written for this one: a slanted band of light sweeps over a field of dots.
+Where it meets KOMIKOMI, light writes the word in the logo's own brush letters,
+in the order of a hand (K, its tail, the small letters, the sweep on top); the
+next band puts it out (about every 15 s). The dots near the mouse light up.
+- The letters are `assets/images/logo-white.webp`, made from the logo by
+  `scripts/build-logo.mjs`. The order of the strokes, their ways and seconds are
+  in `STROKES` and `LETTERS` in `footer-lettering.ts`, in the logo's pixels. A
+  new logo needs new ones; `.stage` in `SiteFooter.module.css` has its proportions.
 - Dots behind text and thin rules stay dim. The places are measured from the
-  page, so new links need no change here.
-- The timing is at the top of the file (`HOLD`, `PAUSE`, `FRONT`, `TAIL`).
-- It starts when the word comes into view, runs only while the footer is on
-  screen, at 30 pictures a second (15 while nothing sweeps). Reduced motion: one
-  still picture with the word lit. Without JavaScript, on paper and in forced
-  colours there are no lights and no gap.
+  page, so new links need no change here. Around the word there are none (`GROUND`).
+- The timing of the band is at the top of `footer-lights.ts` (`HOLD`, `PAUSE`,
+  `FRONT`, `TAIL`).
+- The picture is loaded when the footer comes into view, and the writing starts
+  when the word does. All of it runs only while the footer is on screen, at 30
+  pictures a second (15 while nothing moves). Reduced motion: one still picture
+  with the word lit. Without JavaScript, on paper and in forced colours there are
+  no lights and no gap.
 
 **Sub-pages** (`components/inner`). `InnerPage` puts a breadcrumb, the home
 page's brush-stroke title and the content on the same background as the home
@@ -1026,7 +1047,7 @@ page. The 404 page uses it too. The photo banners were removed.
 scripts/
   check-content.mjs     lists 要確認 / 仮 markers (npm run check:content)
   build-assets.mjs      PDF, share image, icons, the brochure's pages as pictures (see above)
-  build-logo.mjs        the logo, its K for the icons, logo.png, from the client's file
+  build-logo.mjs        the logo, its K for the icons, the white one, logo.png, from the client's file
   build-problem-city.mjs  the PROBLEM section's building drawings (SVG)
   build-solution-scene.mjs  the SOLUTION section's photo, office and leaves (WebP)
   build-flow-scene.mjs  FLOW's stairs and objects, rendered in 3D (WebP)
@@ -1064,7 +1085,8 @@ src/
     analytics.ts        GA_ID, track()
     metadata.ts         root metadata, pageMetadata()
     appear.ts, modal.ts scroll-in, menu (ported from STUDIO)
-    footer-lights.ts    the footer's board of lights
+    footer-lights.ts    the footer's dots and band of light
+    footer-lettering.ts KOMIKOMI in the footer, written stroke by stroke
   assets/images/        images
 ```
 
@@ -1395,6 +1417,18 @@ Chromium can't play H.264), with Chrome's real autoplay rules:
   - `tsc`, lint and the build pass, with no console warnings.
   - `check:content` lists 18 + 9 markers (the five WORKS markers are gone).
 - The brochure has no WORKS page, so the PDF is unchanged.
+
+**WORKS fields (2026-12-26),** on a production build in headless Chrome:
+
+- In all twelve fields and in 「すべて」: the number on the panel is the number of
+  cards, only that field's sites are shown, 「もっと見る」 and 「閉じる」 work, and the
+  focus moves on. The twelve together are the 121 sites, each once.
+- At 24 widths from 320 to 2560px nothing overflows or wraps in the panel or its
+  button, and every field is at least 52px high. Names and numbers keep 6px or
+  more apart. Choosing a field doesn't move the page.
+- Arrow keys, focus ring, fast switching, a failed load, reduced motion, no
+  JavaScript, print and forced colours.
+- `tsc`, lint and the build pass, with no console messages.
 
 **No placeholders left (2026-12-25),** on a production build in headless
 Chromium:

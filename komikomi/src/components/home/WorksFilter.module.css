@@ -1,0 +1,339 @@
+/*
+ * WORKS: the panel of fields over the cards (WorksFilter.tsx). One white panel,
+ * divided by hairlines: 「すべて」 on a light blue ground, then the twelve fields.
+ *
+ * ≥1024px 「すべて」 at the left, two rows high, and the fields six by six;
+ * 768–1023px four in a row under it; ≤767px two in a row, each on one line.
+ */
+.wrap {
+  margin-bottom: clamp(28px, 3vw, 40px);
+  font-family: var(--font-ja);
+  font-feature-settings: "palt";
+  color: var(--color-navy);
+}
+
+.panel {
+  --line: #d9e9f5;
+  --icon-ground: var(--color-sky-pale);
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  overflow: clip;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: var(--color-white);
+  box-shadow: 0 0 0 1px rgb(6 62 93 / 0.05), 0 18px 36px -22px rgb(20 90 140 / 0.42);
+}
+
+/* The hairlines lie outside the cell: the panel cuts off the ones at its edge. */
+.cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 52px;
+  padding: 8px 14px 8px 13px;
+  box-shadow: 1px 0 0 var(--line), 0 1px 0 var(--line);
+  line-height: 1.4;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+
+/* The radio button lies over its cell, invisible. */
+.input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+/* Below the text of all cells, so that it passes under them on its way. */
+.plate {
+  position: absolute;
+  z-index: -1;
+  inset: 4px;
+  display: none;
+  border-radius: 12px;
+  background: linear-gradient(150deg, #147cbd, var(--color-blue) 62%);
+  box-shadow: 0 8px 14px -10px rgb(11 84 138 / 0.7);
+}
+
+.cell:has(:checked) {
+  --icon-ground: rgb(255 255 255 / 0.24);
+
+  color: var(--color-white);
+}
+
+.cell:has(:checked) .plate {
+  display: block;
+}
+
+.cell:has(:focus-visible) {
+  outline: 3px solid var(--color-navy);
+  outline-offset: -3px;
+  border-radius: 14px;
+}
+
+.icon {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  color: var(--color-blue);
+  transition: color 0.3s ease;
+}
+
+.cell:has(:checked) .icon {
+  color: inherit;
+}
+
+.icon * {
+  transition: fill 0.3s ease;
+}
+
+.label {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.count {
+  display: flex;
+  flex: none;
+  align-items: baseline;
+  gap: 2px;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: #55687a;
+  transition: color 0.3s ease;
+}
+
+.number {
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.cell:has(:checked) .count {
+  color: inherit;
+}
+
+/* Two fields in a row leave no room for 「件」: there it is for screen readers. */
+@media (max-width: 559px) {
+  .cell:not(.all) .unit {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+  }
+}
+
+/* ---- 「すべて」 ------------------------------------------------------------- */
+
+.all {
+  grid-column: 1 / -1;
+}
+
+.all::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  background: linear-gradient(158deg, #edf7fe, #d2ebfb);
+}
+
+.all:not(:has(:checked)) {
+  --icon-ground: var(--color-white);
+}
+
+@media (hover: hover) {
+  .cell:not(:has(:checked)):hover {
+    color: var(--color-blue);
+  }
+
+  .cell:not(.all, :has(:checked)):hover {
+    background: rgb(233 245 254 / 0.6);
+  }
+}
+
+/* ---- Wider screens: icon and number above, the name below ---------------- */
+
+@media (min-width: 768px) {
+  .panel {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-radius: 20px;
+  }
+
+  .cell:not(.all) {
+    display: grid;
+    grid-template: auto 1fr / 1fr auto;
+    align-items: start;
+    gap: 12px 8px;
+    min-height: 96px;
+    padding: 17px 18px 15px;
+  }
+
+  .cell:not(.all) .label {
+    grid-area: 2 / 1 / auto / -1;
+    align-self: end;
+  }
+
+  .all {
+    min-height: 58px;
+    padding-inline: 18px;
+  }
+
+  .plate {
+    inset: 5px;
+    border-radius: 15px;
+  }
+
+  .icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .label {
+    font-size: 15px;
+  }
+
+  .count {
+    font-size: 12px;
+  }
+
+  .number {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .panel {
+    grid-template-columns: minmax(0, 0.94fr) repeat(6, minmax(0, 1fr));
+  }
+
+  .all {
+    flex-direction: column;
+    align-items: flex-start;
+    grid-row: span 2;
+    grid-column: auto;
+    gap: 0;
+    padding: 22px 20px 19px;
+  }
+
+  .all .icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .all .label {
+    flex: none;
+    margin-top: auto;
+    font-size: 16px;
+  }
+
+  .all .count {
+    gap: 3px;
+    margin-top: 4px;
+    font-size: 13px;
+  }
+
+  .all .number {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    color: var(--color-blue);
+    transition: color 0.3s ease;
+  }
+
+  .all:has(:checked) .number {
+    color: inherit;
+  }
+}
+
+/* Small phones: the longest name keeps clear of its number. */
+@media (max-width: 389px) {
+  .cell {
+    gap: 7px;
+    padding-inline: 10px;
+  }
+
+  .icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .label {
+    font-size: 13px;
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 345px) {
+  .cell {
+    gap: 5px;
+    padding-inline: 8px;
+  }
+
+  .icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .label {
+    font-size: 12px;
+  }
+
+  .number {
+    font-size: 13px;
+  }
+}
+
+/* ---- Other circumstances ------------------------------------------------- */
+
+/* Only the first works are there without JavaScript, and paper has no buttons. */
+@media (scripting: none), print {
+  .wrap {
+    display: none;
+  }
+}
+
+/* Forced colours drop the plate and the hairlines. */
+@media (forced-colors: active) {
+  .panel {
+    outline: 1px solid CanvasText;
+  }
+
+  .cell {
+    border: 1px solid GrayText;
+  }
+
+  .cell:has(:checked) {
+    forced-color-adjust: none;
+    background: Highlight;
+    color: HighlightText;
+  }
+
+  .plate {
+    display: none !important;
+  }
+
+  .all::before {
+    content: none;
+  }
+}

@@ -228,7 +228,7 @@
  */
 .trail {
   position: absolute;
-  inset: 1900px 0 0;
+  inset: 2140px 0 0;
   background-image:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3ClinearGradient id='g' x1='.7' y1='0' x2='.3' y2='1'%3E%3Cstop stop-color='%23c3e2fc' stop-opacity='.34'/%3E%3Cstop offset='1' stop-color='%238ecbf8' stop-opacity='.5'/%3E%3C/linearGradient%3E%3Cpath fill='url(%23g)' stroke='%23fff' stroke-opacity='.85' stroke-width='1.2' d='M591 345C592 405 465 448 406 480C347 511 288 549 238 534C189 520 135 443 107 390C79 338 50 273 69 219C88 165 166 84 222 67C277 50 339 71 400 117C462 163 591 285 591 345Z'/%3E%3C/svg%3E"),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3ClinearGradient id='g' x1='.7' y1='0' x2='.3' y2='1'%3E%3Cstop stop-color='%23d5dcfd' stop-opacity='.4'/%3E%3Cstop offset='1' stop-color='%23a9c6fa' stop-opacity='.46'/%3E%3C/linearGradient%3E%3Cpath fill='url(%23g)' stroke='%23fff' stroke-opacity='.85' stroke-width='1.2' d='M553 276C552 338 523 459 472 496C420 533 312 504 245 499C178 494 95 512 70 466C44 419 55 290 91 221C128 152 224 69 289 53C353 38 433 89 477 126C521 164 554 214 553 276Z'/%3E%3C/svg%3E");
