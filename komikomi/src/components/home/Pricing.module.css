@@ -38,43 +38,6 @@
   display: block;
 }
 
-/* ------------------------------------------------------------ backdrop */
-
-.backdrop {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  background: radial-gradient(60% 34% at 50% 14%, #fff, rgb(255 255 255 / 0)), linear-gradient(180deg, #f2f8fd, #f6fafe 60%, #f1f8fe);
-}
-
-.backdrop svg {
-  position: absolute;
-  overflow: visible;
-}
-
-.ribbonLeft {
-  top: calc(60px - calc(100 * var(--m)));
-  left: 0;
-  width: calc(330 * var(--m));
-  height: calc(270 * var(--m));
-}
-
-.ribbonRight {
-  top: calc(60px + calc(148 * var(--m)));
-  right: 0;
-  width: calc(330 * var(--m));
-  height: calc(190 * var(--m));
-  mask-image: linear-gradient(90deg, transparent, #000 60%);
-}
-
-.ribbonBottom {
-  right: 0;
-  bottom: 0;
-  width: calc(130 * var(--m));
-  height: calc(150 * var(--m));
-}
-
 /* ------------------------------------------------------------ plans */
 
 .plans {
@@ -590,7 +553,7 @@
   margin-top: calc(27 * var(--m));
   padding: calc(12 * var(--m)) calc(30 * var(--m)) calc(11 * var(--m)) calc(47 * var(--m));
   border-radius: calc(18 * var(--m));
-  background: linear-gradient(90deg, #e7f3fc, #ebf5fd);
+  background: rgb(255 255 255 / 0.6);
 }
 
 .exampleTitle {
@@ -1110,14 +1073,6 @@
   }
 }
 
-/* The title is close to the ribbons here: fainter, so it stays clear. */
-@media (max-width: 767px) {
-  .ribbonLeft,
-  .ribbonRight {
-    opacity: 0.45;
-  }
-}
-
 /* Forced colours: plain text colours, and outlines in place of the fills. */
 @media (forced-colors: active) {
   .amountWords,
@@ -1127,7 +1082,6 @@
     color: inherit;
   }
 
-  .backdrop,
   .cardWave,
   .headWave {
     display: none;

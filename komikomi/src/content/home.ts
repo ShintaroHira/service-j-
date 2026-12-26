@@ -19,25 +19,13 @@ import iconChart from "@/assets/images/support-02.webp";
 import iconLaptop from "@/assets/images/support-03.webp";
 import iconPerson from "@/assets/images/support-05.webp";
 import iconNotepad from "@/assets/images/support-06.webp";
-import supportArt01 from "@/assets/images/support-art-01.webp";
-import supportArt02 from "@/assets/images/support-art-02.webp";
-import supportArt03 from "@/assets/images/support-art-03.webp";
-import supportArt04 from "@/assets/images/support-art-04.webp";
-import supportArt05 from "@/assets/images/support-art-05.webp";
-import supportArt06 from "@/assets/images/support-art-06.webp";
 import iconShield from "@/assets/images/support-security.png";
 import iconPencil from "@/assets/images/thanks-download.webp";
-import workCaroPc from "@/assets/images/works/caro-pc.webp";
-import workCaroSp from "@/assets/images/works/caro-sp.webp";
-import workEnmanPc from "@/assets/images/works/enman-pc.webp";
-import workEnmanSp from "@/assets/images/works/enman-sp.webp";
-import workFpcPc from "@/assets/images/works/fpc-pc.webp";
-import workFpcSp from "@/assets/images/works/fpc-sp.webp";
 import type { StaticImageData } from "next/image";
 import type { HeroVideoSource } from "@/components/home/HeroVideo";
-import { EXTRA_COST_NOTE, PRICE_TAX_NOTE, PRICES, TERMS } from "./facts";
+import { EXTRA_COST_NOTE, PRICE_TAX_NOTE, PRICES, REPLY_TIME, TERMS } from "./facts";
 import { ASSUMED } from "./markers";
-import { SERVICE_CATEGORY } from "./site";
+import { BROCHURE_PAGES, SERVICE_CATEGORY } from "./site";
 
 export const hero = {
   eyebrow: SERVICE_CATEGORY,
@@ -142,114 +130,66 @@ export const solutionClosingLines = [
   `${solution.closing.name.before}${solution.closing.name.brand}${solution.closing.name.after}`,
 ] as const;
 
-/** The line icon of a SUPPORT card on the home page (drawn in Support.tsx). */
-export type SupportGlyph = "website" | "update" | "posting" | "server" | "security" | "chat";
+/** The picture beside a service of SUPPORT on the home page (SupportScene.tsx). */
+export type SupportSceneName = "website" | "update" | "posting" | "server" | "security" | "chat";
 
 export type SupportItem = {
   number: string;
   /** The brochure's icon. */
   icon: StaticImageData;
-  glyph: SupportGlyph;
-  /** The picture on the right of the home page's card. */
-  art: StaticImageData;
-  /** The title's lines, as designed. */
+  scene: SupportSceneName;
+  /** The title's phrases: on the home page a line breaks only between them. */
   title: readonly string[];
-  /** The design's line breaks (desktop); on smaller screens the text runs on. */
-  bodyLines: readonly string[];
   body: string;
 };
-
-const supportItem = (item: Omit<SupportItem, "body">): SupportItem => ({ ...item, body: item.bodyLines.join("") });
 
 export const support = {
   heading: { lead: "サポート", accent: "内容" },
   intro: "KOMIKOMIが提供する主なサポートをご紹介します",
   items: [
-    supportItem({
+    {
       number: "01",
       icon: iconLaptop,
-      glyph: "website",
-      art: supportArt01,
+      scene: "website",
       title: ["ホームページ制作"],
-      bodyLines: [
-        "構成や文章づくりから、",
-        "貴社の強みや魅力が伝わる",
-        "デザインまで、スマホ対応",
-        "（レスポンシブ）で一から",
-        "丁寧に制作します。",
-      ],
-    }),
-    supportItem({
+      body: "構成や文章づくりから、貴社の強みや魅力が伝わるデザインまで、スマホ対応（レスポンシブ）で一から丁寧に制作します。",
+    },
+    {
       number: "02",
       icon: iconPencil,
-      glyph: "update",
-      art: supportArt02,
+      scene: "update",
       title: ["テキスト・画像の", "更新代行"],
-      bodyLines: [
-        "「営業時間を変えたい」",
-        "「新しい写真を載せたい」",
-        "といった日々の変更も、",
-        "チャットやメールで伝える",
-        "だけですぐに反映します。",
-      ],
-    }),
-    supportItem({
+      body: "「営業時間を変えたい」「新しい写真を載せたい」といった日々の変更も、チャットやメールで伝えるだけですぐに反映します。",
+    },
+    {
       number: "03",
       icon: iconNotepad,
-      glyph: "posting",
-      art: supportArt03,
+      scene: "posting",
       title: ["お知らせ・ブログ記事の", "投稿代行"],
-      bodyLines: [
-        "キャンペーン情報や日々の",
-        "新着お知らせなど、原稿を",
-        "お送りいただくだけで",
-        "ページの更新作業を",
-        "まるっと代行します。",
-      ],
-    }),
-    supportItem({
+      body: "キャンペーン情報や日々の新着お知らせなど、原稿をお送りいただくだけでページの更新作業をまるっと代行します。",
+    },
+    {
       number: "04",
       icon: iconFolder,
-      glyph: "server",
-      art: supportArt04,
+      scene: "server",
       title: ["サーバー・ドメインの", "保守管理"],
-      bodyLines: [
-        "専門知識が必要な",
-        "サーバー契約やドメインの",
-        "更新手続き、システム管理まで、",
-        "面倒なインフラ周りを一括で",
-        "お任せいただけます。",
-      ],
-    }),
-    supportItem({
+      body: "専門知識が必要なサーバー契約やドメインの更新手続き、システム管理まで、面倒なインフラ周りを一括でお任せいただけます。",
+    },
+    {
       number: "05",
       icon: iconShield,
-      glyph: "security",
-      art: supportArt05,
+      scene: "security",
       title: ["セキュリティ対策・", "SSL化対応"],
-      bodyLines: [
-        "サイトの安全性を守る常時",
-        "SSL化（https化）や定期的な",
-        "バックアップなど、万が一の",
-        "トラブルを防ぐ環境を",
-        "整えます。",
-      ],
-    }),
-    supportItem({
+      body: "サイトの安全性を守る常時SSL化（https化）や定期的なバックアップなど、万が一のトラブルを防ぐ環境を整えます。",
+    },
+    {
       number: "06",
       icon: iconChart,
-      glyph: "chat",
-      art: supportArt06,
+      scene: "chat",
       title: ["Web運用・改善の", "チャット相談"],
-      bodyLines: [
-        "「もっとアクセスを増やしたい」",
-        "「こんなページを追加したい」",
-        "など、公開後のちょっとした",
-        "疑問や改善も、いつでも気軽に",
-        "ご相談いただけます。",
-      ],
-    }),
-  ],
+      body: "「もっとアクセスを増やしたい」「こんなページを追加したい」など、公開後のちょっとした疑問や改善も、いつでも気軽にご相談いただけます。",
+    },
+  ] satisfies SupportItem[],
 };
 
 export const supportHeading = `${support.heading.lead}${support.heading.accent}`;
@@ -378,82 +318,6 @@ export const compare = {
 };
 
 export const compareHeading = `${compare.heading.lead}${compare.heading.accent}`;
-
-export type WorkItem = {
-  /** The site's name, as the site gives it. */
-  title: string;
-  /** The customer (the site's operator, from its footer or company profile). */
-  client: string;
-  industry: string;
-  area: string;
-  /**
-   * The pages in the site's menu, without the privacy policy, terms and the
-   * blog (counted on the live site, 2026-12-24).
-   */
-  scope: string;
-  /** What the site offers, as it can be seen on the site. */
-  body: string;
-  url: string;
-  /** The panel behind the screenshots: a pale tint of the site's main colour. */
-  tint: string;
-  /** Screenshots of the first view (scripts/build-works-shots.mjs). */
-  desktop: StaticImageData;
-  phone: StaticImageData;
-  /** The customer's own words about KOMIKOMI, with their permission. */
-  voice?: string;
-};
-
-/*
- * Sites KOMIKOMI built, shown with the customer's permission. The texts say
- * only what can be seen on each site: no background, results or quotes are
- * invented. With no cases, empty `items` and the section is not shown.
- */
-export const works = {
-  // Becomes 「制作実績・お客様の声」 once customers' own words are added.
-  heading: "制作実績",
-  lead: "KOMIKOMIが制作したホームページをご紹介します。",
-  items: [
-    {
-      title: "円満相続にいがた",
-      client: "株式会社地産地消 様",
-      industry: "相続コンサルティング",
-      area: "新潟市",
-      scope: "8ページ＋ブログ",
-      body:
-        "新潟市で相続の相談や勉強会を行う、相続コンサルタントのサイトです。初回無料の相談は、電話・フォーム・LINEのどれからでも申し込めます。ブログでは相続の実例や生前対策を発信しています。",
-      url: "https://enmansozoku-niigata.jp/",
-      tint: "#e3f2fc",
-      desktop: workEnmanPc,
-      phone: workEnmanSp,
-    },
-    {
-      title: "岡崎謙二｜医師専門の独立系FP相談",
-      client: "株式会社FPコンサルティング 様",
-      industry: "ファイナンシャルプランナー",
-      area: "全国対応",
-      scope: "6ページ＋コラム",
-      body:
-        "医師・歯科医師を専門とする、独立系ファイナンシャルプランナーのサイトです。勤務医・開業医それぞれのお悩みから8つの相談テーマへ案内し、相談実績や著書で専門性を伝えています。相談は全国からオンラインで受け付けています。",
-      url: "https://14fpc.com/",
-      tint: "#e3f2fc",
-      desktop: workFpcPc,
-      phone: workFpcSp,
-    },
-    {
-      title: "美容室 Caro・Lucia・Lily",
-      client: "株式会社Caro 様",
-      industry: "美容室（3店舗）",
-      area: "横浜市",
-      scope: "1ページ",
-      body:
-        "横浜駅西口・横浜駅鶴屋町・白楽に3店舗を構える美容室のサイトです。3店舗のメニューと料金、店舗までの道順を1ページにまとめ、各店のネット予約へすぐに進めます。",
-      url: "https://caro-group.jp/",
-      tint: "#e3f2fc",
-      desktop: workCaroPc,
-      phone: workCaroSp,
-    },
-  ] as WorkItem[],
-};
 
 /** The line icon drawn beside each plan's name (Pricing.tsx). */
 export type PlanGlyph = "sprout" | "layers" | "building";
@@ -597,7 +461,9 @@ export type FlowGlyph = "mail" | "meeting" | "checklist" | "laptop" | "launch" |
 export const flow = {
   heading: { lead: "ご利用の", accent: "流れ" },
   lead: ["お問い合わせから", "公開・運用まで、", "わかりやすいステップで", "ご案内します。"],
-  /** `lines` are the design's lines; `icon` is the brochure's picture. */
+  /** The two halves of the way, three steps each. */
+  legs: ["ご契約まで", "ご契約後"],
+  /** `icon` is the brochure's picture. */
   steps: [
     {
       number: "01",
@@ -647,74 +513,78 @@ export const flow = {
 export const flowHeading = `${flow.heading.lead}${flow.heading.accent}`;
 
 export const cta = {
-  title: "ホームページのこと、まずはお気軽にご相談ください",
+  /** Two lines on the page, the second one large. */
+  title: ["ホームページのこと、", "まずはお気軽にご相談ください"],
   subtitle: "サービス内容や料金をまとめた資料も、無料でダウンロードいただけます。",
+  /** Under the buttons. */
+  downloadNote: `PDF・全${BROCHURE_PAGES}ページ`,
+  contactNote: `${REPLY_TIME}にご連絡`,
 };
 
-const FAQ_GROUPS = ["料金・お支払いについて", "制作について", "更新・サポートについて", "ご契約・解約について"] as const;
+const FAQ_GROUPS = ["料金・お支払い", "制作", "更新・サポート", "ご契約・解約"] as const;
 
 export const faq = {
   heading: "よくある質問",
-  /** The groups on the page, in order; each question names its own. */
+  /** The tabs on the page, in order; each question names its own. */
   groups: FAQ_GROUPS,
   items: [
     {
-      group: "料金・お支払いについて",
+      group: "料金・お支払い",
       question: "月額料金以外に、後から追加費用がかかることはありますか？",
       answer:
         "初期制作費と月額料金のほかに、原則として追加費用はかかりません。公開後のテキスト・画像の更新や、サーバー・ドメインの保守管理は月額料金に含まれています。大幅なページ追加や特殊なシステム開発をご希望の場合のみ、事前にお見積もりをご提示いたしますのでご安心ください。",
     },
     {
-      group: "制作について",
+      group: "制作",
       question: "Webの知識がなく、写真や文章も用意できていませんが大丈夫ですか？",
       answer:
         "もちろん大丈夫です。専門知識は一切不要です。ヒアリングでお伺いした内容をもとに、構成案や掲載する文章の作成からデザインまでプロがまるっと代行いたします。お持ちの写真がない場合も、貴社のイメージに合う素材をご提案いたします。",
     },
     {
-      group: "更新・サポートについて",
+      group: "更新・サポート",
       question: "公開後の修正や更新は、どのように依頼すればよいですか？",
       answer: `チャットやメールで「ここの文章を変えたい」「新しい写真を載せたい」とご連絡いただくだけで完了します。面倒な操作や管理画面の習得は必要なく、ご連絡をいただいてから迅速にプロが反映作業を行います。反映までの目安は${TERMS.updateTurnaround}です。`,
     },
     {
-      group: "更新・サポートについて",
+      group: "更新・サポート",
       question: "修正や更新は、月に何回までお願いできますか？",
       answer: `${TERMS.updateScope}大幅なページ追加など、大きな変更をご希望の場合は、事前にお見積もりをご提示いたします。`,
     },
     {
-      group: "制作について",
+      group: "制作",
       question: "申し込みから公開まで、どのくらいかかりますか？",
       answer: `ページ数や内容によって異なりますが、${TERMS.leadTime}が目安です。ヒアリングの際に、公開までのスケジュールをご案内いたします。`,
     },
     {
-      group: "ご契約・解約について",
+      group: "ご契約・解約",
       question: "最低契約期間や解約時の縛りはありますか？",
       answer: `初期費用を大幅に抑えてご提供しているため、${TERMS.minimumTerm}の最低契約期間を設けております。${TERMS.afterTerm}`,
     },
     {
-      group: "ご契約・解約について",
+      group: "ご契約・解約",
       question: "解約したら、ホームページやドメインはどうなりますか？",
       answer: `${TERMS.afterCancel}${TERMS.domain}`,
     },
     {
-      group: "制作について",
+      group: "制作",
       question: "今あるホームページのリニューアルもお願いできますか？",
       answer: ASSUMED(
         "はい、対応しております。現在のホームページの内容を活かしながら、デザインの刷新や構成の見直しをご提案いたします。",
       ),
     },
     {
-      group: "制作について",
+      group: "制作",
       question: "スマートフォンにも対応していますか？",
       answer:
         "はい。ホームページはスマートフォン対応（レスポンシブデザイン）で制作しますので、パソコン・スマートフォン・タブレットのどの画面でも見やすく表示されます。",
     },
     {
-      group: "制作について",
+      group: "制作",
       question: "打ち合わせはどのように行いますか？",
       answer: `${TERMS.meetings}公開後の更新のご依頼は、チャットやメールで承ります。`,
     },
     {
-      group: "料金・お支払いについて",
+      group: "料金・お支払い",
       question: "支払い方法を教えてください。",
       answer: TERMS.payment,
     },

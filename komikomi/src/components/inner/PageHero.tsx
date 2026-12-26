@@ -1,13 +1,11 @@
 import Link from "next/link";
-import { Ribbons } from "@/components/ui/Ribbons";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import styles from "./PageHero.module.css";
 
-/** The top of the inner pages: where the visitor is, and the page's title, on the site's pale ground. */
+/** The top of the inner pages: where the visitor is, and the page's title. */
 export function PageHero({ title }: { title: string }) {
   return (
     <div className={styles.hero}>
-      <Ribbons className={styles.ribbons} />
       <nav className={`${styles.trail} m-fade`} aria-label="パンくずリスト">
         <ol>
           <li>

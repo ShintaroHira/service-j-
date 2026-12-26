@@ -1,10 +1,26 @@
 .head {
+  position: relative;
+  isolation: isolate;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: clamp(14px, 1.6vw, 22px);
   margin-bottom: clamp(36px, 4.6vw, 60px);
   text-align: center;
+}
+
+/* A light behind the title, where its surroundings ask for one (Scenery.module.css). */
+.head::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -75px;
+  bottom: -75px;
+  left: 50%;
+  width: min(1000px, 130%);
+  translate: -50% 0;
+  background: var(--title-light, none);
+  pointer-events: none;
 }
 
 .title {
@@ -15,19 +31,11 @@
   font-feature-settings: "palt";
   line-height: 1.4;
   letter-spacing: 0.06em;
-  color: var(--title-color, #1580c2);
+  color: var(--title-color, #0f74b4);
 }
 
 .phrase {
   display: inline-block;
-}
-
-.hand {
-  font-family: var(--font-yusei-magic), var(--font-ja);
-  font-size: clamp(27px, 16px + 1.75vw, 44px);
-  font-weight: 400;
-  font-synthesis: none;
-  letter-spacing: 0.04em;
 }
 
 /* The drawing is out of the flow, so that it doesn't widen the title. */

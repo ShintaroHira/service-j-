@@ -1,20 +1,8 @@
 .hero {
-  position: relative;
-  isolation: isolate;
-  overflow: clip;
   box-sizing: border-box;
   width: 100%;
-  /* Clear of the fixed header; the sheet below stands over the lower part. */
-  padding: clamp(104px, 11vw, 152px) var(--gutter) clamp(128px, 13vw, 184px);
-}
-
-.ribbons {
-  position: absolute;
-  z-index: -1;
-  top: 0;
-  right: 0;
-  width: clamp(320px, 52vw, 860px);
-  height: auto;
+  /* Clear of the fixed header. */
+  padding: clamp(104px, 11vw, 152px) var(--gutter) 0;
 }
 
 .trail ol {

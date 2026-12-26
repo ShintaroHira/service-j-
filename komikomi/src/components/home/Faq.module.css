@@ -1,228 +1,254 @@
 /*
- * FAQ section (redesign, December 2026), after the client's reference page.
- * The animations are started by FaqMotion.tsx (src/lib/faq-motion.ts).
+ * FAQ section (second redesign, 2026-12-26): one panel with the title and the
+ * categories on the left and the questions on the right; below 900px the
+ * categories stand above the questions. See FaqPanel.tsx for the switching.
  */
 .section {
-  --sky: #1c93d8;
-  --sky-pale: #e3f2fc;
-  --ink: var(--color-navy);
-  --glide: clamp(32px, 6vw, 80px);
-}
-
-/* The sheet also clips the questions while they glide in. */
-.sheet {
   font-family: var(--font-ja);
-  font-size: 17px;
   font-feature-settings: "palt";
-  line-height: 2;
-  letter-spacing: 0.015em;
-  color: var(--ink);
+  color: var(--color-navy);
 }
 
-.inner {
+.panel {
+  overflow: hidden;
+  overflow: clip; /* never scrolls, whatever the focus moves to */
   width: var(--inner);
   margin-inline: auto;
+  border-radius: 24px;
+  background: var(--color-white);
+  box-shadow:
+    0 0 0 1px rgb(28 147 216 / 0.12),
+    0 2px 6px rgb(11 74 122 / 0.04),
+    0 48px 90px -44px rgb(11 84 138 / 0.38);
 }
 
-/* ------------------------------------------------------------ questions */
+/* ------------------------------------------------------------ the light blue side */
 
-.group {
-  margin-bottom: clamp(32px, 4vw, 44px);
+.side {
+  padding: 34px 18px 22px;
+  /* Two soft waves at the lower edge, like those of the page's background. */
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 372 300' preserveAspectRatio='none' fill='%23fff'%3E%3Cpath d='M0 116C70 52 150 78 214 128S330 170 372 78V300H0Z' opacity='.2'/%3E%3Cpath d='M0 206C90 152 170 188 240 220S340 228 372 184V300H0Z' opacity='.22'/%3E%3C/svg%3E")
+      left bottom / 100% 150px no-repeat,
+    linear-gradient(158deg, #e9f6fe 0%, #cdeafc 52%, #abdaf8 100%);
 }
 
-.group:last-child {
-  margin-bottom: 0;
+.side .heading {
+  margin-bottom: 24px;
 }
 
-.groupTitle {
-  display: inline-flex;
+/* The light behind a title is for the page's background. */
+.side .heading::before {
+  content: none;
+}
+
+/*
+ * --tab is the chosen tab's place, --pair its place counted in twos. --col and
+ * --row say where that is in the layout. The rows are equally high, so that
+ * the plate fits them all.
+ */
+.tabs {
+  --cols: 2;
+  --col: calc(var(--tab) - 2 * var(--pair));
+  --row: var(--pair);
+  --gap: 8px;
+
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: var(--gap);
+}
+
+.tabs::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  grid-area: 1 / 1 / 2 / 2; /* the first tab's cell, without taking it up */
+  border-radius: 14px;
+  background: var(--color-blue);
+  box-shadow: 0 16px 28px -14px rgb(11 84 138 / 0.75);
+  translate: calc(var(--col) * (100% + var(--gap))) calc(var(--row) * (100% + var(--gap)));
+  transition: translate 0.5s var(--ease-out);
+}
+
+.tab {
+  display: flex;
   align-items: center;
-  margin: 0 0 24px;
-  padding: 6.08px 16.8px;
-  border-radius: 999px;
-  background: var(--color-sky-fill);
-  font-size: 12.8px;
-  font-weight: 700;
-  line-height: 2;
-  letter-spacing: 0.12em;
-  color: var(--ink);
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 50px;
+  padding: 6px;
+  border-radius: 14px;
+  background: rgb(255 255 255 / 0.72);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: inherit;
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease;
 }
 
-.item {
-  margin-bottom: 10.4px;
-  border: 1px solid rgb(28 147 216 / 0.16);
-  border-radius: clamp(12px, 1.8vw, 17.6px);
-  background: #fff;
-  box-shadow: 0 8px 20px -18px rgb(0 0 0 / 0.4);
+.tab[aria-selected="true"] {
+  background: transparent;
+  color: var(--color-white);
 }
 
-.item[open] {
-  border-color: rgb(28 147 216 / 0.4);
+.tab:focus-visible {
+  outline: 3px solid var(--color-blue);
+  outline-offset: 3px;
+}
+
+.count {
+  font-size: 12px;
+  letter-spacing: 0;
+  color: #33597a;
+  transition: color 0.3s ease;
+}
+
+.tab[aria-selected="true"] .count {
+  color: inherit;
+}
+
+@media (hover: hover) {
+  .tab[aria-selected="false"]:hover {
+    background: rgb(255 255 255 / 0.95);
+  }
+}
+
+/* ------------------------------------------------------------ the questions */
+
+.list {
+  position: relative;
+  box-sizing: border-box;
+  padding: 8px 22px 12px;
+}
+
+.group[data-active="false"] {
+  display: none;
+}
+
+/* Hidden, but open to the browser's "find in page" (FaqPanel.tsx). */
+.group[hidden="until-found"] {
+  display: block;
+  content-visibility: hidden;
+}
+
+/* The tabs name the groups; the titles are for screen readers. */
+.groupTitle {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.item + .item {
+  border-top: 1px solid #d8e8f3;
 }
 
 .question {
-  --disc: var(--sky-pale);
-
-  position: relative;
-  display: block;
-  padding: 16.8px 54.4px 16.8px 18.4px;
-  /* The disc behind the +/−. Its centre is the middle of the two strokes. */
-  background: radial-gradient(circle 17.6px at calc(100% - 25.4px) 50%, var(--disc) 99%, rgb(255 255 255 / 0) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 22px;
   font-size: 16px;
   font-weight: 700;
-  line-height: 1.75;
+  line-height: 1.7;
+  letter-spacing: 0.03em;
   word-break: auto-phrase;
   list-style: none;
-  color: #000;
   cursor: pointer;
-  transition: color 0.16s ease;
+  transition:
+    color 0.3s ease,
+    padding 0.45s var(--ease-out);
 }
 
 .question::-webkit-details-marker {
   display: none;
 }
 
-.question:hover {
+.item[open] .question {
+  padding-bottom: 12px;
   color: var(--color-blue);
 }
 
 .question:focus-visible {
-  border-radius: 4px;
-  outline: 3px solid #000;
-  outline-offset: 2px;
+  border-radius: 8px;
+  outline: 3px solid var(--color-blue);
+  outline-offset: -6px;
 }
 
-/* A plus that turns into a minus. */
-.question::before,
-.question::after {
+/* A plus in a ring that turns into a minus on a blue disc. */
+.icon {
+  position: relative;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px #b5d9ef;
+  color: var(--color-blue);
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.icon::before,
+.icon::after {
   content: "";
   position: absolute;
-  top: 50%;
-  background: var(--sky);
-  transform: translateY(-50%);
-  transition:
-    transform 0.2s ease,
-    opacity 0.2s ease;
-}
-
-.question::before {
-  right: 18.4px;
-  width: 14px;
+  top: calc(50% - 1px);
+  left: calc(50% - 6px);
+  width: 12px;
   height: 2px;
+  border-radius: 1px;
+  background: currentcolor;
+  transition: rotate 0.45s var(--ease-out);
 }
 
-.question::after {
-  right: 24.4px;
-  width: 2px;
-  height: 14px;
+.icon::after {
+  rotate: 90deg;
 }
 
-.item[open] .question {
-  --disc: var(--sky);
+.item[open] .icon {
+  background: var(--color-blue);
+  box-shadow: inset 0 0 0 1px var(--color-blue);
+  color: var(--color-white);
 }
 
-.item[open] .question::before {
-  background: #fff;
+.item[open] .icon::before,
+.item[open] .icon::after {
+  rotate: 180deg;
 }
 
-.item[open] .question::after {
-  opacity: 0;
-  transform: translateY(-50%) rotate(90deg);
+@media (hover: hover) {
+  .question:hover {
+    color: var(--color-blue);
+  }
+
+  .item:not([open]) .question:hover .icon {
+    background: var(--color-sky-pale);
+  }
 }
 
 .answer {
-  padding: 0 18.4px 21.6px;
-  font-size: 15px;
-}
-
-.answer p {
   margin: 0;
-}
-
-/* ------------------------------------------------------------ animations */
-
-/* Questions glide in from alternate sides; the labels fade up in place. */
-.sheet[data-faq-armed] .item {
-  opacity: 0;
-  translate: calc(-1 * var(--glide)) 0;
-  transition:
-    opacity 0.95s cubic-bezier(0.25, 0.8, 0.3, 1),
-    translate 1.2s cubic-bezier(0.16, 1, 0.3, 1),
-    border-color 0.24s ease,
-    box-shadow 0.24s ease;
-}
-
-.sheet[data-faq-armed] .item[data-faq-from="right"] {
-  translate: var(--glide) 0;
-}
-
-.sheet[data-faq-armed] .groupTitle {
-  opacity: 0;
-  translate: 0 9.6px;
-  transition:
-    opacity 0.8s cubic-bezier(0.25, 0.8, 0.3, 1),
-    translate 0.9s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.sheet[data-faq-armed] .item[data-faq-in],
-.sheet[data-faq-armed] .groupTitle[data-faq-in] {
-  opacity: 1;
-  translate: 0 0;
-}
-
-/* A ？ or ！ beside a question. It stands inside the question's row, so it
-   moves with it when an answer above opens. */
-.mark {
-  position: absolute;
-  z-index: 1;
-  width: 1em;
-  font-family: var(--font-yusei-magic), var(--font-ja);
-  font-size: var(--size, 32px);
-  font-weight: 400;
-  font-synthesis: none;
-  line-height: 1;
-  text-align: center;
-  color: var(--shade, #1c93d8);
-  /* The font draws the marks thin: a stroke in the same colour adds weight. */
-  -webkit-text-stroke: 0.04em currentColor;
-  paint-order: stroke fill;
-  rotate: var(--tilt, 0deg);
-  opacity: 0;
-  pointer-events: none;
-  user-select: none;
-}
-
-@media print {
-  .sheet[data-faq-armed] .item,
-  .sheet[data-faq-armed] .groupTitle {
-    opacity: 1;
-    translate: none;
-  }
-
-  .mark {
-    display: none;
-  }
-}
-
-/* ------------------------------------------------------------ screens */
-
-@media (max-width: 599px) {
-  .question {
-    padding-right: 49.6px;
-  }
-}
-
-/* Forced colours: the disc is not drawn, so the strokes take the text colour. */
-@media (forced-colors: active) {
-  .question::before,
-  .question::after,
-  .item[open] .question::before {
-    background: CanvasText;
-  }
-
-  .groupTitle {
-    border: 1px solid CanvasText;
-  }
+  padding-bottom: 26px;
+  font-size: 15px;
+  line-height: 1.95;
+  letter-spacing: 0.03em;
+  color: #3b4d5f;
 }
 
 /* An answer opens and closes smoothly (browsers without ::details-content just open it). */
@@ -244,5 +270,183 @@
   .item[open]::details-content {
     height: auto;
     opacity: 1;
+  }
+}
+
+/* ------------------------------------------------------------ screens */
+
+@media (min-width: 640px) {
+  .side {
+    padding: 44px 32px 32px;
+  }
+
+  .tabs {
+    --cols: 4;
+    --col: var(--tab);
+    --row: 0;
+  }
+
+  .list {
+    padding: 14px 40px 20px;
+  }
+}
+
+@media (min-width: 900px) {
+  .panel {
+    --pad: clamp(40px, 4.2vw, 60px);
+
+    display: grid;
+    grid-template-columns: minmax(276px, 32%) minmax(0, 1fr);
+    border-radius: 32px;
+  }
+
+  .side {
+    padding: var(--pad) 24px calc(var(--pad) - 8px) 28px;
+    background-size:
+      100% 300px,
+      auto;
+  }
+
+  .side .heading {
+    align-items: flex-start;
+    margin: 0 0 clamp(32px, 3vw, 44px) 20px;
+  }
+
+  .tabs {
+    --cols: 1;
+    --col: 0;
+    --row: var(--tab);
+    --gap: 6px;
+  }
+
+  .tabs::before {
+    border-radius: 16px;
+  }
+
+  .tab {
+    justify-content: space-between;
+    min-height: 56px;
+    padding: 8px 22px 8px 20px;
+    border-radius: 16px;
+    background: transparent;
+    font-size: 16px;
+    letter-spacing: 0.05em;
+    text-align: left;
+  }
+
+  .count {
+    font-size: 13px;
+  }
+
+  .list {
+    /* The first question stands level with the title. */
+    padding: calc(var(--pad) - 19px) var(--pad) calc(var(--pad) - 26px);
+  }
+
+  .question {
+    gap: 28px;
+    padding-block: 28px;
+    font-size: 18px;
+  }
+
+  .item[open] .question {
+    padding-bottom: 14px;
+  }
+
+  .icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .answer {
+    padding: 0 64px 34px 0;
+    font-size: 16px;
+    line-height: 2.05;
+  }
+}
+
+@media (min-width: 900px) and (hover: hover) {
+  .tab[aria-selected="false"]:hover {
+    background: rgb(255 255 255 / 0.5);
+  }
+}
+
+/* ------------------------------------------------------------ other circumstances */
+
+@media (prefers-reduced-motion: reduce) {
+  .tabs::before,
+  .question,
+  .icon::before,
+  .icon::after {
+    transition: none;
+  }
+}
+
+/* Without JavaScript and on paper: every category under its title, without tabs. */
+@media (scripting: none), print {
+  .tabs {
+    display: none;
+  }
+
+  .group,
+  .group[data-active="false"] {
+    display: block;
+    content-visibility: visible;
+  }
+
+  .groupTitle {
+    position: static;
+    overflow: visible;
+    width: auto;
+    height: auto;
+    padding-top: 28px;
+    clip-path: none;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--color-blue);
+  }
+}
+
+@media print {
+  .panel {
+    box-shadow: none;
+  }
+
+  .icon {
+    display: none;
+  }
+
+  .item::details-content {
+    height: auto;
+    content-visibility: visible;
+    opacity: 1;
+  }
+}
+
+/* Forced colours drop the plate and the discs. */
+@media (forced-colors: active) {
+  .panel {
+    border: 1px solid CanvasText;
+  }
+
+  .side {
+    background: none;
+  }
+
+  .tab {
+    border: 1px solid ButtonBorder;
+  }
+
+  .tab[aria-selected="true"] {
+    forced-color-adjust: none;
+    border-color: Highlight;
+    background: Highlight;
+    color: HighlightText;
+  }
+
+  .icon::before,
+  .icon::after {
+    background: CanvasText;
   }
 }

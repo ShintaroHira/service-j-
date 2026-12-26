@@ -1,40 +1,45 @@
-/* One large corner, like the page's sheets; the page above ends in white. */
+/*
+ * A light blue ground of its own, with round upper corners, over the page's sky:
+ * no wave and no map runs behind the logo or the links.
+ */
 .footer {
+  --footer-line: rgb(9 98 154 / 0.2);
+  --footer-corner: clamp(28px, 4.4vw, 64px);
+
   position: relative;
-  isolation: isolate;
   box-sizing: border-box;
   width: 100%;
+  margin-top: clamp(24px, 3vw, 44px); /* room for the wave above */
   overflow: clip;
-  border-radius: var(--sheet-corner) 0 0 0;
-  background: linear-gradient(180deg, #eef8fe 0%, var(--footer-end) 100%);
+  border-radius: var(--footer-corner) var(--footer-corner) 0 0;
+  background: linear-gradient(180deg, #e9f6ff, #cfe9fc);
+  box-shadow: inset 0 1.5px 0 var(--color-white);
   font-family: var(--font-ja);
   color: var(--color-navy);
 }
 
-.ribbons {
-  position: absolute;
-  z-index: -1;
-  top: -1px;
-  right: -1px;
-  width: clamp(280px, 46vw, 760px);
-  height: auto;
-  opacity: 0.8;
-}
-
-.inner {
+.inner,
+.barInner {
   box-sizing: border-box;
   width: min(var(--wrap), 100% - 2 * var(--gutter));
   margin-inline: auto;
-  padding: clamp(60px, 7vw, 100px) 0 28px;
 }
 
-.main {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 56px clamp(40px, 6vw, 96px);
+.inner {
+  padding: clamp(44px, 4.8vw, 68px) 0 clamp(48px, 5vw, 72px);
 }
 
-/* ---- Brand ---- */
+/* ---- Logo and buttons ---- */
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 40px;
+  padding-bottom: clamp(32px, 3.2vw, 44px);
+  border-bottom: 1px solid var(--footer-line);
+}
 
 .logo {
   display: inline-block;
@@ -42,51 +47,70 @@
 }
 
 .logoImage {
-  height: 72px;
-}
-
-.tagline {
-  display: grid;
-  margin: 20px 0 0;
-  font-size: 15px;
-  font-weight: 500;
-  line-height: 2;
-  letter-spacing: 0.05em;
-  word-break: auto-phrase;
+  height: 66px;
 }
 
 .buttons {
   display: flex;
-  flex-wrap: wrap;
   gap: 12px;
-  margin-top: 30px;
 }
 
 .button {
-  min-width: 210px;
+  min-width: 216px;
+  min-height: 54px;
+  padding: 10px 24px;
+  font-size: 16px;
 }
 
-/* ---- Links ---- */
+/* ---- Tagline and links ---- */
+
+.main {
+  display: grid;
+  grid-template-columns: minmax(312px, 1fr) minmax(0, 700px);
+  gap: 48px clamp(32px, 4vw, 56px);
+  padding-top: clamp(36px, 3.8vw, 52px);
+}
+
+.tagline {
+  display: grid;
+  margin: -0.4em 0 0;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.8;
+  letter-spacing: 0.05em;
+}
+
+.category {
+  margin: 18px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.8;
+  letter-spacing: 0.04em;
+  word-break: auto-phrase;
+  color: #2d4d6d;
+}
 
 .nav {
   display: grid;
-  grid-template-columns: repeat(3, minmax(156px, auto));
-  gap: 40px clamp(32px, 4.4vw, 64px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.group {
+  padding-left: clamp(20px, 2.4vw, 32px);
+  border-left: 1px solid var(--footer-line);
 }
 
 .groupTitle {
-  margin: 0 0 14px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid rgb(28 147 216 / 0.28);
-  font-size: 13px;
+  margin: 0 0 12px;
+  font-size: 14px;
   font-weight: 700;
-  line-height: 1.5;
-  letter-spacing: 0.08em;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
   color: var(--color-blue-deep);
 }
 
 .links {
-  margin: 0;
+  margin: 0 0 -7px;
   padding: 0;
   list-style: none;
 }
@@ -94,52 +118,59 @@
 .link {
   display: inline-block;
   padding: 7px 0;
-  /* The line under the words, drawn on hover. */
-  background: linear-gradient(currentColor, currentColor) 0 calc(100% - 7px) / 0 1px no-repeat;
-  font-size: 14.5px;
+  font-size: 15px;
   font-weight: 500;
   line-height: 1.6;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   color: var(--color-navy);
+}
+
+/* The line under the words, drawn on hover. */
+.link span {
+  padding-bottom: 3px;
+  background: linear-gradient(var(--color-blue), var(--color-blue)) 0 100% / 0 1.5px no-repeat;
   transition:
     background-size 0.5s var(--ease-out),
     color 0.4s var(--ease-out);
 }
 
 @media (hover: hover) {
-  .link:hover {
-    background-size: 100% 1px;
-    color: var(--color-blue);
+  .link:hover span {
+    background-size: 100% 1.5px;
+    color: var(--color-blue-deep);
   }
 }
 
-/* ---- Last line ---- */
+/* ---- Closing bar ---- */
 
-.bottom {
+.bar {
+  background: var(--footer-tone);
+}
+
+.barInner {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  margin-top: clamp(44px, 5vw, 68px);
-  padding-top: 20px;
-  border-top: 1px solid rgb(28 147 216 / 0.24);
+  min-height: 76px;
 }
 
 .copyright {
   margin: 0;
   font-size: 13px;
+  font-weight: 500;
   line-height: 1.5;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
 }
 
 .toTop {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  font-size: 13px;
+  gap: 14px;
+  font-size: 13.5px;
   font-weight: 600;
   line-height: 1.5;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   color: var(--color-navy);
 }
 
@@ -150,9 +181,11 @@
   height: 44px;
   border-radius: 50%;
   background: var(--color-white);
-  box-shadow: 0 8px 18px -10px rgb(20 90 140 / 0.5);
   color: var(--color-blue);
-  transition: translate 0.45s var(--ease-out);
+  transition:
+    translate 0.45s var(--ease-out),
+    background-color 0.45s var(--ease-out),
+    color 0.45s var(--ease-out);
 }
 
 .toTopIcon svg {
@@ -167,7 +200,9 @@
 
 @media (hover: hover) {
   .toTop:hover .toTopIcon {
-    translate: 0 -4px;
+    translate: 0 -3px;
+    background: var(--color-blue);
+    color: var(--color-white);
   }
 }
 
@@ -179,52 +214,173 @@
   outline-offset: 4px;
 }
 
+/* ---- Smaller screens ---- */
+
 @media (max-width: 1100px) {
   .main {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .nav {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .tagline {
+    display: block;
+  }
+
+  .tagline span:first-child {
+    display: block;
+  }
+
+  .category {
+    margin-top: 8px;
+  }
+
+  .group:first-child {
+    padding-left: 0;
+    border-left: 0;
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 900px) {
+  /* Logo and buttons still fit on one line. */
+  .head {
+    column-gap: 24px;
+  }
+
   .logoImage {
-    height: 60px;
+    height: 58px;
+  }
+
+  .button {
+    min-width: 192px;
+    padding-inline: 16px;
+    font-size: 15px;
+  }
+
+  .stickyCta .buttons {
+    display: none;
+  }
+
+  .stickyCta .head {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .stickyCta .main {
+    padding-top: 36px;
+  }
+}
+
+/* Each group on a line of its own, its links in two columns: 4, 4 and 2 fill them. */
+@media (max-width: 700px) {
+  .head {
+    gap: 28px;
+  }
+
+  .buttons {
+    width: 100%;
+  }
+
+  .button {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .main {
+    gap: 32px;
   }
 
   .tagline {
-    font-size: 14.5px;
+    font-size: 20px;
+  }
+
+  .tagline span {
+    display: block;
   }
 
   .nav {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 32px 24px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .group {
+    padding: 22px 0 16px;
+    border-top: 1px solid var(--footer-line);
+    border-left: 0;
+  }
+
+  .group:last-child {
+    padding-bottom: 0;
+  }
+
+  .groupTitle {
+    margin-bottom: 4px;
+  }
+
+  .links {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: 0 12px;
+    margin: 0;
   }
 
   .link {
-    padding: 9px 0;
-    background-position: 0 calc(100% - 9px);
-    font-size: 14px;
-    word-break: auto-phrase;
+    display: block;
+    padding: 11px 0;
+    font-size: 14.5px;
+  }
+
+  .barInner {
+    min-height: 72px;
   }
 }
 
+/* As in the bar of StickyCta: two buttons side by side, without arrows. */
 @media (max-width: 480px) {
   .button {
-    width: 100%;
+    padding-inline: 8px;
+    letter-spacing: 0.02em;
+  }
+
+  .button svg {
+    display: none;
+  }
+}
+
+@media (max-width: 374px) {
+  .tagline {
+    font-size: 18px;
+  }
+
+  .category {
+    font-size: 13px;
+    letter-spacing: 0;
+  }
+
+  .links {
+    column-gap: 8px;
+  }
+
+  .link {
+    padding: 12px 0;
+    font-size: 13.5px;
+    letter-spacing: 0;
+  }
+
+  .button {
+    font-size: 14px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .link,
+  .link span,
   .toTopIcon {
     transition: none;
   }
 }
 
 @media (forced-colors: active) {
+  .footer {
+    border-top: 1px solid CanvasText;
+  }
+
   .toTopIcon {
     border: 1px solid CanvasText;
   }

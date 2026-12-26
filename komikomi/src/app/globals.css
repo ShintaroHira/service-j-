@@ -35,7 +35,6 @@
   --color-sky-fill: #6cbff0; /* main buttons and badges */
   --color-sky-soft: #b4e0fa; /* second buttons, bands, borders */
   --color-sky-pale: #dff1fd;
-  --footer-end: #d3ebfb; /* the footer's lower end */
   --color-sky-mist: #f0f8fe; /* panels and table heads */
   --color-sky-tint: #1c93d834;
   --color-sky-tint-strong: #1c93d866;
@@ -56,8 +55,8 @@
   --gutter: clamp(20px, 4.4vw, 64px);
   --inner: min(var(--wrap), 100cqi - 2 * var(--gutter));
   --section-pad: clamp(60px, 8.5vw, 120px);
-  --sheet-inset: clamp(8px, 2.6vw, 40px);
-  --sheet-corner: clamp(36px, 6vw, 88px);
+  --corner: clamp(36px, 6vw, 88px); /* SOLUTION's panel */
+  --footer-tone: #b4dcf8; /* the footer's closing bar, the end of the page */
 
   --ease-standard: cubic-bezier(0.4, 0.4, 0, 1);
 

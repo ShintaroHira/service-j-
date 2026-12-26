@@ -23,7 +23,7 @@
   width: var(--inner);
   margin-inline: auto;
   overflow: clip;
-  border-radius: 0 var(--sheet-corner);
+  border-radius: 0 var(--corner);
   box-shadow: 0 28px 76px -34px rgb(20 90 140 / 0.34);
   container-type: inline-size;
   isolation: isolate;

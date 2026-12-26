@@ -27,7 +27,7 @@ export function Assurance() {
   const { more } = assurance;
 
   return (
-    <section id="assurance" className={`${frame.open} ${styles.section}`} aria-labelledby="assurance-heading">
+    <section id="assurance" className={`${frame.section} ${styles.section}`} aria-labelledby="assurance-heading">
       <div className={styles.inner}>
         <SectionTitle id="assurance-heading" title={[assurance.heading.lead, assurance.heading.accent]} lead={assurance.lead.map((phrases) => phrases.join(""))} />
 

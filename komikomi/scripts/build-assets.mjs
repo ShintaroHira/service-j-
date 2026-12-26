@@ -6,12 +6,13 @@
  *   public/documents/komikomi-service-guide.pdf   ← /brochure (A4)
  *   public/og-image.png                           ← /share-card #card (1200×630)
  *   src/app/icon.png, src/app/apple-icon.png      ← /share-card #mark
+ *   src/assets/images/guide-*.webp                ← /brochure, the pages shown in the closing call to action
  *   src/assets/images/support-security.png        ← the shield icon below (no server needed)
  *
  * The logo itself comes from scripts/build-logo.mjs.
  *
  * Usage (with the site running, e.g. `npx next start -p 3100`):
- *   node scripts/build-assets.mjs [--base http://localhost:3100] [--only icon|pages]
+ *   node scripts/build-assets.mjs [--base http://localhost:3100] [--only icon|pages|guide]
  *
  * Playwright is not a dependency of the site. Install it once outside the
  * project (`npx playwright install chromium`) and point PLAYWRIGHT_PATH at the
@@ -22,6 +23,7 @@ import { mkdirSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import sharp from "sharp";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -106,6 +108,25 @@ try {
       margin: { top: 0, right: 0, bottom: 0, left: 0 },
     });
     console.log("wrote public/documents/komikomi-service-guide.pdf");
+    await context.close();
+  }
+
+  if (only === "all" || only === "guide") {
+    const context = await browser.newContext({ viewport: { width: 1000, height: 1200 }, deviceScaleFactor: 2 });
+    const page = await context.newPage();
+    await page.goto(`${base}/brochure`, { waitUntil: "networkidle" });
+    await page.evaluate(() => document.fonts.ready);
+    const sheets = page.locator("main > section");
+    for (const [index, name] of [
+      [0, "cover"],
+      [2, "feature"],
+      [3, "price"],
+    ]) {
+      const file = `src/assets/images/guide-${name}.webp`;
+      const png = await sheets.nth(index).screenshot();
+      await sharp(png).resize({ width: 900 }).webp({ quality: 86 }).toFile(join(root, file));
+      console.log("wrote", file);
+    }
     await context.close();
   }
 } finally {

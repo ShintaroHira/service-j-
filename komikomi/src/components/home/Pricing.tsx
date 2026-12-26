@@ -22,8 +22,7 @@ export function Pricing() {
   const plans: readonly Plan[] = pricing.plans;
 
   return (
-    <section id="price" className={`${frame.sheet} ${styles.section}`} aria-labelledby="price-heading">
-      <Backdrop />
+    <section id="price" className={`${frame.section} ${styles.section}`} aria-labelledby="price-heading">
       <div className={styles.inner}>
         <SectionTitle id="price-heading" title={pricing.heading.lead + pricing.heading.accent} lead={pricing.intro} />
 
@@ -296,42 +295,5 @@ function HeadWave() {
       <path fill="#4fb0ea" fillOpacity="0.5" d="M190 123C215 114 245 111 275 107C312 101 346 72 384 43V146H190Z" />
       <path fill="#87ccf4" fillOpacity="0.3" d="M214 123C262 108 330 100 384 77V146H214Z" />
     </svg>
-  );
-}
-
-/** The section's pale sky, with ribbons at the upper left and right and the lower right. */
-function Backdrop() {
-  const id = useId();
-  return (
-    <div className={styles.backdrop} aria-hidden="true">
-      <svg className={styles.ribbonLeft} viewBox="0 -100 330 270" focusable="false">
-        <linearGradient id={`${id}a`} x1="125" y1="38" x2="215" y2="138" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#a3dafd" stopOpacity="0.95" />
-          <stop offset="0.35" stopColor="#c6e6fd" stopOpacity="0.8" />
-          <stop offset="1" stopColor="#e6f4fe" stopOpacity="0.5" />
-        </linearGradient>
-        <linearGradient id={`${id}b`} x1="0" y1="110" x2="105" y2="70" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#d3ebfe" stopOpacity="0.8" />
-          <stop offset="0.5" stopColor="#a6dbfd" stopOpacity="0.9" />
-          <stop offset="1" stopColor="#7ecbfc" stopOpacity="0.9" />
-        </linearGradient>
-        <path fill={`url(#${id}a)`} d="M0 93C45 93 85 70 123 42C140 29 156 13 170 0L275 -100H490C440 -62 370 -20 330 0C310 10 280 27 240 44C160 78 90 100 0 93Z" />
-        <path fill={`url(#${id}b)`} d="M0 155C25 133 45 113 65 93C84 75 103 58 123 42C85 70 45 93 0 93Z" />
-      </svg>
-      <svg className={styles.ribbonRight} viewBox="0 0 330 190" focusable="false">
-        <linearGradient id={`${id}c`} x1="165" y1="52" x2="221" y2="196" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#c0e3fd" stopOpacity="0.95" />
-          <stop offset="1" stopColor="#e6f3fe" stopOpacity="0" />
-        </linearGradient>
-        <path fill={`url(#${id}c)`} d="M0 134C90 104 160 60 236 28C272 13 305 5 330 0V190H-60Z" />
-      </svg>
-      <svg className={styles.ribbonBottom} viewBox="0 0 130 150" focusable="false">
-        <linearGradient id={`${id}d`} x1="130" y1="0" x2="40" y2="130" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#c4e2fd" />
-          <stop offset="1" stopColor="#e2f2fd" />
-        </linearGradient>
-        <path fill={`url(#${id}d)`} d="M-80 150C-50 124 -30 107 0 90C50 62 90 30 130 0V150Z" />
-      </svg>
-    </div>
   );
 }

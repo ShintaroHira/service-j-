@@ -8,6 +8,7 @@ import {
   assuranceHeading,
   compare,
   compareHeading,
+  cta,
   faq,
   features,
   featuresHeading,
@@ -26,7 +27,7 @@ import {
 import { companyPage } from "@/content/legal";
 import { plain } from "@/content/markers";
 import { Logo } from "@/components/ui/Logo";
-import { SERVICE_CATEGORY, SITE_NAME, SITE_URL } from "@/content/site";
+import { BROCHURE_PAGES, SERVICE_CATEGORY, SITE_NAME, SITE_URL } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./brochure.module.css";
 
@@ -40,7 +41,6 @@ import styles from "./brochure.module.css";
 export const metadata = pageMetadata({ path: "/brochure", title: "サービス資料", noindex: true });
 
 const SITE_HOST = SITE_URL.replace(/^https?:\/\//, "");
-const TOTAL_PAGES = 7;
 
 function Sheet({ page, title, label, children }: { page: number; title?: string; label?: string; children: ReactNode }) {
   return (
@@ -59,7 +59,7 @@ function Sheet({ page, title, label, children }: { page: number; title?: string;
           {SITE_NAME}｜サービス資料
         </span>
         <span>
-          {page} / {TOTAL_PAGES}
+          {page} / {BROCHURE_PAGES}
         </span>
       </footer>
     </section>
@@ -314,7 +314,7 @@ export default function BrochurePage() {
       {/* 7. Contact and company */}
       <Sheet page={7} label="CONTACT" title={`お問い合わせ・${companyPage.heading}`}>
         <div className={styles.contact}>
-          <p className={styles.contactTitle}>ホームページのこと、まずはお気軽にご相談ください</p>
+          <p className={styles.contactTitle}>{cta.title.join("")}</p>
           <p className={styles.text}>
             お見積もりやご質問は、ホームページのお問い合わせフォームから承ります。{REPLY_TIME}に、担当者よりご連絡いたします。
           </p>

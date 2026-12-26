@@ -20,6 +20,7 @@
   width: 100%;
   border-collapse: collapse;
   border-top: 2px solid var(--color-sky);
+  background: rgb(255 255 255 / 0.62);
   font-family: var(--font-ja);
   font-size: 16px;
   letter-spacing: 0.02em;
@@ -38,14 +39,14 @@
 
 .table th {
   width: 28%;
-  background: var(--color-sky-mist);
+  background: rgb(190 226 249 / 0.42);
   font-weight: 700;
   color: var(--color-navy);
 }
 
 .link {
-  border-bottom: 1px solid var(--color-blue);
-  color: var(--color-blue);
+  border-bottom: 1px solid currentColor;
+  color: var(--color-blue-deep);
 }
 
 /* ---- Policy ---- */
@@ -59,7 +60,7 @@
 .heading {
   margin: 8px 0 0;
   padding: 0 0 8px;
-  border-bottom: 2px solid var(--color-sky-soft);
+  border-bottom: 2px solid #9ad4f8;
   font-family: var(--font-ja);
   font-size: 19px;
   font-weight: 700;

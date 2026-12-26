@@ -2,46 +2,40 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 import frame from "@/components/ui/SectionFrame.module.css";
 import { faq } from "@/content/home";
 import { plain } from "@/content/markers";
-import { FaqMotion } from "./FaqMotion";
+import { FaqPanel } from "./FaqPanel";
 import styles from "./Faq.module.css";
 
 /*
- * FAQ: a white sheet with two large opposite corners, the handwritten title
- * over a brush stroke, and the questions in groups. Each question is a native
- * <details>, so it opens without JavaScript. The questions glide in from
- * alternate sides and ？/！ marks pop up beside them (see FaqMotion).
+ * FAQ: one panel. On its light blue side the title and the categories, on its
+ * white side the questions of the chosen category, the first of them open.
+ * Each question is a native <details>. FaqPanel switches the categories;
+ * without JavaScript all of them stand below one another.
  */
 export function Faq() {
-  const groups = faq.groups.map((title) => ({ title, items: faq.items.filter((item) => item.group === title) }));
-  const order = groups.flatMap((group) => group.items);
+  const groups = faq.groups.map((label) => {
+    const items = faq.items.filter((item) => item.group === label);
+    return {
+      label,
+      count: items.length,
+      questions: items.map((item, index) => (
+        <details key={item.question} className={styles.item} open={index === 0}>
+          <summary className={styles.question}>
+            <span>{item.question}</span>
+            <span className={styles.icon} aria-hidden="true" />
+          </summary>
+          <p className={styles.answer}>{plain(item.answer)}</p>
+        </details>
+      )),
+    };
+  });
 
   return (
-    <section id="faq" className={styles.section} aria-labelledby="faq-heading">
-      <FaqMotion className={`${frame.sheet} ${styles.sheet}`} markClassName={styles.mark}>
-        <div className={styles.inner}>
-          <SectionTitle id="faq-heading" title={faq.heading} look="hand" />
-          {groups.map((group) => (
-            <div key={group.title} className={styles.group}>
-              <h3 className={styles.groupTitle} data-faq-reveal>
-                {group.title}
-              </h3>
-              {group.items.map((item) => (
-                <details
-                  key={item.question}
-                  className={styles.item}
-                  data-faq-reveal
-                  data-faq-from={order.indexOf(item) % 2 ? "right" : "left"}
-                >
-                  <summary className={styles.question}>{item.question}</summary>
-                  <div className={styles.answer}>
-                    <p>{plain(item.answer)}</p>
-                  </div>
-                </details>
-              ))}
-            </div>
-          ))}
-        </div>
-      </FaqMotion>
+    <section id="faq" className={`${frame.section} ${styles.section}`} aria-labelledby="faq-heading">
+      <FaqPanel
+        heading={<SectionTitle id="faq-heading" title={faq.heading} className={styles.heading} />}
+        labelledBy="faq-heading"
+        groups={groups}
+      />
     </section>
   );
 }

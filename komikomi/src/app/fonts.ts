@@ -1,5 +1,4 @@
 import { Josefin_Sans, Noto_Sans_JP, Noto_Serif_JP, Raleway } from "next/font/google";
-import localFont from "next/font/local";
 
 /*
  * Typefaces of the original site (komikomi-service.com):
@@ -9,7 +8,6 @@ import localFont from "next/font/local";
  * - Josefin Sans 700: small English labels, now only in the service guide (/brochure)
  * Added in the redesign:
  * - Noto Serif JP 800: the FEATURE section's point numbers
- * - Yusei Magic: the FAQ section's title and marks (a local subset)
  */
 export const notoSansJp = Noto_Sans_JP({
   subsets: ["latin"],
@@ -42,24 +40,11 @@ export const josefinSans = Josefin_Sans({
   preload: false,
 });
 
-// The handwriting of the FAQ's title and of its ？/！ marks: only the glyphs of
-// 「よくある質問」, ？ and ！ (see README → FAQ section). Not preloaded: the FAQ
-// is at the end of the home page.
-export const yuseiMagic = localFont({
-  src: "../fonts/yusei-magic-subset.woff2",
-  weight: "400",
-  variable: "--font-yusei-magic",
-  display: "swap",
-  preload: false,
-  adjustFontFallback: false,
-});
-
 export const fontVariables = [
   notoSansJp,
   notoSerifJp,
   raleway,
   josefinSans,
-  yuseiMagic,
 ]
   .map((font) => font.variable)
   .join(" ");

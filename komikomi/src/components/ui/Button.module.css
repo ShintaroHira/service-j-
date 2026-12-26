@@ -91,8 +91,12 @@
     translate: 5px 0;
   }
 
-  .button:hover .download {
+  .button:hover :is(.download, .down) {
     translate: 0 2px;
+  }
+
+  .button:hover .up {
+    translate: 0 -2px;
   }
 
   .solid:hover {

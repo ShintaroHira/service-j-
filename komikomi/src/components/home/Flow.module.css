@@ -1,411 +1,322 @@
 /*
- * FLOW section (redesign, December 2026).
- *
- * Every size is the design's px times --m. From 1200px up the photograph and
- * the steps fill the page's column (--inner). Below that --m is fixed and the
- * steps stand alone, without the photograph.
- *
- * The photograph is the design's, clipped to an arrow that points at the
- * steps. The design's canvas ends 38px before the arrow's lower edge meets
- * the page's side; here the arrow is completed (the image is a little taller
- * than the design's, see scripts/build-price-flow-art.mjs).
+ * FLOW section (third design, 2026-12-26): no cards. Two legs of three steps,
+ * each on a stream that crosses the window. Up to 759px the steps stand along
+ * a line, the disc at the left and the text beside it.
  */
 .section {
-  /* Palette of this section, taken from the design. */
-  --ink: #03090e;
-  --blue: #0b74b5;
-  /* One px of the design's picture and steps (1427px wide), in the page's column. */
-  --m: calc(var(--inner) / 1427);
-
-  text-rendering: geometricPrecision;
+  --disc: 60px;
 }
 
-.inner {
+.legs {
   position: relative;
   isolation: isolate;
   width: var(--inner);
   margin-inline: auto;
   font-family: var(--font-ja);
-  color: var(--ink);
 }
 
-.inner p,
-.inner h3 {
+.leg {
+  position: relative;
+}
+
+.stream {
+  display: none;
+}
+
+/* 「ご契約まで」「ご契約後」 */
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   margin: 0;
+  padding: 7px 18px 7px 14px;
+  border-radius: 99px;
+  background: var(--color-white);
+  box-shadow:
+    0 0 0 1px rgb(28 147 216 / 0.16),
+    0 10px 20px -12px rgb(11 84 138 / 0.4);
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+  color: var(--color-navy);
 }
 
-/* ------------------------------------------------------------ photograph */
-
-/* At the sheet's left side, beside the steps. */
-.art {
-  position: absolute;
-  z-index: -1;
-  /* A size larger than in the design, in the middle of the steps' height. */
-  --m: calc(var(--inner) / 1427 * 1.16);
-
-  top: 50%;
-  left: calc((var(--inner) - 100cqi) / 2);
-  translate: 0 -54%;
-  width: calc(450 * var(--m));
-  height: calc(581 * var(--m));
-  overflow: hidden;
+.label::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--color-sky);
 }
-
-.shade {
-  position: absolute;
-  inset: 0;
-  clip-path: polygon(35.3% 34.3%, 100% 0.7%, 100% 100%, 0 100%, 82.9% 57.3%);
-  background: linear-gradient(180deg, #d9eaf7 34%, #dfeef9 62%, #ddecf8 84%, #e8f2fa 94%, #fff 100%);
-  mask-image: linear-gradient(98deg, #000 38%, rgb(0 0 0 / 0.45) 62%, transparent 84%);
-}
-
-.photoBox {
-  position: absolute;
-  inset: 0;
-  clip-path: polygon(0 17.2%, 82.9% 57.3%, 0 100%);
-}
-
-.photo {
-  position: absolute;
-  top: calc(100 * var(--m));
-  left: 0;
-  width: calc(373 * var(--m));
-  height: calc(481 * var(--m));
-  max-width: none;
-}
-
-/* ------------------------------------------------------------ steps */
 
 .steps {
-  display: grid;
-  row-gap: calc(9.3 * var(--m));
-  margin: 0 0 0 calc(444 * var(--m));
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.step {
-  --dot: calc(18 * var(--m));
+/* ---- The disc ---- */
 
-  position: relative;
-  display: grid;
-  grid-template-columns: calc(99.5 * var(--m)) calc(110 * var(--m)) minmax(0, 1fr);
-  align-items: center;
-  box-sizing: border-box;
-  min-height: calc(137 * var(--m));
-  padding-left: calc(47 * var(--m));
-  border-radius: calc(6 * var(--m));
-}
-
-.step:nth-child(even) {
-  background: #f0f8fe;
-}
-
-/* The line runs from dot to dot, across the gaps between the steps. */
-.step:not(:last-child)::before {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  top: 50%;
-  left: max(-1px, calc(-2 * var(--m)));
-  width: max(1.5px, calc(2 * var(--m)));
-  height: calc(100% + calc(9.3 * var(--m)));
-  background: #7cc8f3;
-}
-
-.dot {
-  position: absolute;
-  z-index: 2;
-  top: 50%;
-  left: calc(-1 * var(--m));
-  width: var(--dot);
-  height: var(--dot);
-  translate: -50% -50%;
-  border-radius: 50%;
-  background: #1c93d8;
-  box-shadow: 0 0 0 calc(4.5 * var(--m)) #fff;
-}
-
-.number {
-  width: calc(52 * var(--m));
-  padding-bottom: calc(4 * var(--m));
-  font-weight: 700;
-  text-align: center;
-  color: var(--blue);
-}
-
-.stepWord {
-  display: block;
-  font-size: calc(18 * var(--m));
-  line-height: calc(21 * var(--m));
-  letter-spacing: 0.02em;
-}
-
-.digits {
-  display: block;
-  font-size: calc(44 * var(--m));
-  line-height: calc(46 * var(--m));
-  letter-spacing: -0.01em;
-}
-
-.tile {
+.disc {
   display: grid;
   place-items: center;
-  width: calc(110 * var(--m));
-  height: calc(101 * var(--m));
-  border-radius: calc(24 * var(--m));
-  background: linear-gradient(150deg, #e6f0f8, #eef6fb);
-  color: #0b74b5;
+  box-sizing: border-box;
+  width: var(--disc);
+  height: var(--disc);
+  border-radius: 50%;
+  background: linear-gradient(150deg, #fff 30%, #e9f6fe);
+  box-shadow:
+    0 0 0 calc(0.075 * var(--disc)) rgb(255 255 255 / 0.55),
+    0 calc(0.17 * var(--disc)) calc(0.3 * var(--disc)) calc(-0.08 * var(--disc)) rgb(11 84 138 / 0.42);
+  color: var(--color-blue);
 }
 
-.tile svg {
-  width: calc(72 * var(--m));
-  height: calc(72 * var(--m));
+.disc svg {
+  width: 50%;
+  height: 50%;
 }
+
+/* ---- The text ---- */
 
 .text {
   position: relative;
-  padding: 0 0 calc(3 * var(--m)) calc(59 * var(--m));
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
 }
 
+/* A soft light under the words, so that the dots of the page's map fade behind them. */
 .text::before {
   content: "";
   position: absolute;
-  top: 50%;
-  left: calc(29 * var(--m));
-  width: max(1px, calc(1.75 * var(--m)));
-  height: calc(72 * var(--m));
-  translate: 0 -50%;
-  background: #a6dbf9;
+  z-index: -1;
+  inset: 4px 0 0 -4px;
+  border-radius: 40px;
+  background: rgb(255 255 255 / 0.72);
+  filter: blur(20px);
+}
+
+.number {
+  margin: 0;
+  padding-right: 14px;
+  border-right: 1.5px solid #8fcff5;
+  font-family: var(--font-ja-serif);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-blue);
 }
 
 .stepTitle {
+  margin: 0;
+  padding-left: 14px;
   font-family: var(--font-ja);
-  font-size: calc(29.8 * var(--m));
+  font-size: 20px;
   font-weight: 700;
-  line-height: calc(40 * var(--m));
-  letter-spacing: 0;
-  color: #000;
+  font-feature-settings: "palt";
+  line-height: 1.45;
+  letter-spacing: 0.05em;
+  word-break: auto-phrase;
+  color: var(--color-navy);
 }
 
 .body {
-  margin-top: calc(6 * var(--m)) !important;
-  font-size: calc(20.2 * var(--m));
-  line-height: calc(30.6 * var(--m));
-  letter-spacing: 0.008em;
+  grid-column: 1 / -1;
+  margin: 14px 0 0;
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.9;
+  letter-spacing: 0.03em;
+  word-break: auto-phrase;
+  color: #3b4d5f;
 }
 
-.bodyLine {
-  display: block;
-  white-space: nowrap;
-}
+/* ------------------------------------------------------------ along a line (phones) */
 
-/* ------------------------------------------------------------ smaller screens */
-
-@media (max-width: 1199px) {
-  .section {
-    --m: 0.84px;
-  }
-
-  .inner {
-    max-width: 820px;
-  }
-
-  /* No room beside the steps for the photograph. */
-  .art {
-    display: none;
-  }
-
+/* The line runs from disc to disc, and to the label between the legs. */
+@media (max-width: 759px) {
   .steps {
-    margin: 0 0 0 9px;
+    padding-top: 26px;
   }
 
   .step {
-    padding: 14px 0 14px 32px;
+    position: relative;
+    display: grid;
+    grid-template-columns: var(--disc) minmax(0, 1fr);
+    column-gap: 18px;
+    padding-bottom: 30px;
   }
 
-  .step .bodyLine {
-    display: inline;
-    white-space: normal;
+  .step::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -26px;
+    bottom: 0;
+    left: calc(var(--disc) / 2 - 1.25px);
+    width: 2.5px;
+    background: #8fcff5;
   }
 
-  .text {
-    padding-right: 16px;
-  }
-}
-
-@media (max-width: 599px) {
-  .steps {
-    row-gap: 8px;
-    margin: 0 0 0 7px;
-  }
-
-  /* The number, the icon and the title in a row; the text below them. */
-  .step {
-    --dot: 14px;
-
-    grid-template-columns: 44px 58px minmax(0, 1fr);
-    align-items: center;
-    column-gap: 10px;
-    padding: 16px 14px 18px 20px;
-  }
-
-  .step:not(:last-child)::before {
-    top: 45px;
-    height: calc(100% + 8px);
-  }
-
-  .dot {
-    top: 45px;
-  }
-
-  .number {
-    width: 44px;
+  .leg:last-child .step:last-child {
     padding-bottom: 0;
   }
 
-  .stepWord {
-    font-size: 13px;
-    line-height: 16px;
-  }
-
-  .digits {
-    font-size: 32px;
-    line-height: 34px;
-  }
-
-  .tile {
-    width: 58px;
-    height: 56px;
-    border-radius: 15px;
-  }
-
-  .tile svg {
-    width: 38px;
-    height: 38px;
+  .leg:last-child .step:last-child::before {
+    bottom: auto;
+    height: 26px;
   }
 
   .text {
-    display: contents;
-  }
-
-  .text::before {
-    content: none;
-  }
-
-  .stepTitle {
-    font-size: min(19px, (100cqi - 212px) / 8);
-    line-height: 1.4;
-  }
-
-  .body {
-    grid-column: 1 / -1;
-    margin-top: 10px !important;
-    font-size: 15px;
-    line-height: 1.75;
-  }
-}
-
-/* Forced colours: outlines in place of the fills. */
-/* The smallest phones: a smaller icon, so that the title stays larger than the text. */
-@media (max-width: 374px) {
-  .step {
-    grid-template-columns: 42px 46px minmax(0, 1fr);
-    column-gap: 9px;
+    align-content: start;
+    padding-top: 7px;
   }
 
   .number {
-    width: 42px;
+    font-size: 27px;
   }
 
-  .tile {
-    width: 46px;
-    height: 46px;
-    border-radius: 13px;
-  }
-
-  .tile svg {
-    width: 31px;
-    height: 31px;
+  .number {
+    padding-right: 11px;
   }
 
   .stepTitle {
-    font-size: clamp(16px, (100cqi - 190px) / 7, 18px);
+    padding-left: 11px;
+    font-size: 18px;
+    letter-spacing: 0.02em;
+  }
+
+  .body {
+    margin-top: 9px;
+    font-size: 15px;
+    line-height: 1.8;
   }
 }
 
-@media (forced-colors: active) {
-  .shade {
-    display: none;
+/* ------------------------------------------------------------ on the stream */
+
+@media (min-width: 760px) {
+  .section {
+    --disc: clamp(92px, 9.4cqi, 112px);
   }
 
-  .step,
-  .tile {
-    outline: 1px solid CanvasText;
+  .legs {
+    padding-top: 20px;
   }
 
-  .dot,
-  .step:not(:last-child)::before,
-  .text::before {
-    background: CanvasText;
+  .leg + .leg {
+    margin-top: clamp(48px, 5.4cqi, 72px);
+  }
+
+  /* As wide as the window; its svg as wide as the column. */
+  .stream {
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 50%;
+    display: block;
+    width: calc(100cqi + 4px);
+    height: 230px;
+    translate: -50% 0;
+  }
+
+  .stream svg {
+    position: absolute;
+    left: calc(50% - var(--inner) / 2);
+    width: var(--inner);
+    height: 230px;
+    overflow: visible;
+    fill: none;
+  }
+
+  .line,
+  .rim {
+    vector-effect: non-scaling-stroke;
+    stroke-width: 2.5;
+  }
+
+  .rim {
+    stroke: rgb(255 255 255 / 0.9);
+  }
+
+  .label {
+    position: absolute;
+    top: -20px;
+    left: 0;
+  }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: clamp(24px, 3.4cqi, 48px);
+  }
+
+  .step {
+    padding-top: calc(var(--y) - var(--disc) / 2);
+  }
+
+  .text {
+    margin-top: 30px;
   }
 }
 
 /*
- * Motion (src/app/motion.css): step by step down the page. The dot appears,
- * the line runs on from it to the next, and the step's parts come up, its
- * icon drawing itself.
+ * Entrance (src/app/motion.css): the stream is uncovered from left to right and
+ * the steps come up along it. On phones step after step, as one scrolls.
  */
-.number,
-.tile,
 .text {
+  --d: 120ms;
   --move: 18px;
 }
 
-.number {
-  --d: 120ms;
+@media (max-width: 759px) {
+  .disc,
+  .text {
+    --step: 0ms;
+  }
 }
 
-.tile {
-  --d: 200ms;
+@media (min-width: 760px) {
+  .disc {
+    --d: 260ms;
+    --step: 240ms;
+  }
+
+  .text {
+    --d: 380ms;
+    --step: 240ms;
+  }
 }
 
-.text {
-  --d: 280ms;
-}
-
-@media screen and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
-  .step:not(:last-child)::before {
+@media screen and (max-width: 759px) and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .step::before {
     transform-origin: top;
     animation: var(--anim-line-y);
-    animation-delay: 250ms;
   }
 
   .step:global(.appear)::before {
     scale: 1 0;
     animation: none;
   }
-
-  /* The pale band behind every other step. */
-  .step:nth-child(even) {
-    transition: background-color 0.9s var(--ease-out);
-  }
-
-  .step:nth-child(even):global(.appear) {
-    background-color: transparent;
-  }
 }
 
-/* Phones: the text's parts stand in the step's own grid (display: contents). */
-@media screen and (max-width: 599px) and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
-  .stepTitle,
-  .body {
-    animation: var(--anim-rise);
-    animation-delay: 280ms;
+@media (forced-colors: active) {
+  .disc {
+    background: Canvas;
   }
 
-  .step:global(.appear) :is(.stepTitle, .body) {
-    opacity: 0;
-    animation: none;
+  .step::before {
+    background: CanvasText;
+  }
+
+  .text::before {
+    content: none;
+  }
+
+  .disc,
+  .label {
+    outline: 1px solid CanvasText;
   }
 }

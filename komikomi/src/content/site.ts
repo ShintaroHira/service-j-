@@ -64,4 +64,7 @@ export const FOOTER_LINKS = [
   },
 ] as const;
 
+/** Pages of the service brochure (src/app/brochure/page.tsx). */
+export const BROCHURE_PAGES = 7;
+
 export const COPYRIGHT = `© ${SITE_NAME}`;

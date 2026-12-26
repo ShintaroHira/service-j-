@@ -20,7 +20,7 @@ export function Compare() {
   const ours = compare.columns.length - 1;
 
   return (
-    <section id="compare" className={`${frame.sheet} ${frame.flip} ${styles.section}`} aria-labelledby="compare-heading">
+    <section id="compare" className={`${frame.section} ${styles.section}`} aria-labelledby="compare-heading">
       <div className={styles.inner}>
         <SectionTitle id="compare-heading" title={compareHeading} lead={compare.leadLines} />
 

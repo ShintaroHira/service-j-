@@ -1,9 +1,10 @@
 import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { Scene, Scenery } from "@/components/ui/Scenery";
 import { PageHero } from "./PageHero";
 import styles from "./InnerPage.module.css";
 
-/** Layout of the inner pages: the title on the pale ground, then a white sheet, as on the home page. */
+/** Layout of the inner pages: the same ground as on the home page. */
 export function InnerPage({
   title,
   panelClassName,
@@ -16,10 +17,14 @@ export function InnerPage({
   return (
     <>
       <main className={styles.main}>
-        <PageHero title={title} />
-        <div className={`${styles.sheet} m-rise`}>
-          <div className={`box ${panelClassName}`}>{children}</div>
-        </div>
+        <Scenery>
+          <Scene look="page">
+            <PageHero title={title} />
+            <div className={`${styles.content} m-rise`}>
+              <div className={`box ${panelClassName}`}>{children}</div>
+            </div>
+          </Scene>
+        </Scenery>
       </main>
       <SiteFooter />
     </>

@@ -1,0 +1,792 @@
+/*
+ * The pictures of SUPPORT (SupportScene.tsx): one website in one window.
+ *
+ * Sizes are drawing units times --u. From 1024px, and for the first picture
+ * everywhere, the whole drawing shows: 660 × 560 units. On smaller screens the
+ * other five show only the part of the website they are about, larger (400
+ * units wide), with what lies over it.
+ */
+.scene {
+  container-type: inline-size;
+}
+
+.canvas {
+  --u: calc(100cqi / 660);
+  --shadow: 0 calc(26 * var(--u)) calc(52 * var(--u)) calc(-24 * var(--u)) rgb(16 74 118 / 0.42);
+
+  position: relative;
+  font-family: var(--font-ja);
+  font-feature-settings: "palt";
+  line-height: 1.5;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  color: var(--color-navy);
+}
+
+.canvas i {
+  font-style: normal;
+}
+
+/* ------------------------------------------------------------ the window */
+
+.window {
+  position: absolute;
+  inset: 0 auto auto 0;
+  overflow: hidden;
+  width: calc(620 * var(--u));
+  height: calc(508 * var(--u));
+  border-radius: calc(16 * var(--u));
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: calc(7 * var(--u));
+  box-sizing: border-box;
+  height: calc(44 * var(--u));
+  padding-left: calc(18 * var(--u));
+  background: #eef7fd;
+}
+
+.bar > i {
+  width: calc(9 * var(--u));
+  height: calc(9 * var(--u));
+  border-radius: 50%;
+  background: #bfe0f4;
+}
+
+.address {
+  position: absolute;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(6 * var(--u));
+  box-sizing: border-box;
+  width: calc(290 * var(--u));
+  height: calc(28 * var(--u));
+  border-radius: 99px;
+  background: #fff;
+  translate: -50% 0;
+  font-size: calc(13 * var(--u));
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.address .glyph {
+  width: calc(13 * var(--u));
+  stroke-width: 2.4;
+  color: var(--color-blue);
+}
+
+.scheme {
+  display: none;
+}
+
+/* ----------------------------------------------------------- the website */
+
+.siteHeader {
+  display: flex;
+  align-items: center;
+  gap: calc(24 * var(--u));
+  box-sizing: border-box;
+  height: calc(56 * var(--u));
+  padding: 0 calc(24 * var(--u));
+  font-size: calc(12.5 * var(--u));
+  font-weight: 500;
+}
+
+.siteHeader > b {
+  padding: calc(7 * var(--u)) calc(16 * var(--u));
+  border-radius: 99px;
+  background: var(--color-navy);
+  font-weight: 700;
+  font-size: calc(12 * var(--u));
+  color: #fff;
+}
+
+.siteLogo {
+  display: flex;
+  align-items: center;
+  gap: calc(7 * var(--u));
+  margin-right: auto;
+  font-size: calc(15 * var(--u));
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.siteLogo svg {
+  width: calc(20 * var(--u));
+}
+
+.siteHero {
+  position: relative;
+  overflow: hidden;
+  height: calc(226 * var(--u));
+}
+
+.canvas .sitePhoto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 22%;
+}
+
+.headline {
+  position: absolute;
+  top: calc(66 * var(--u));
+  left: calc(36 * var(--u));
+  font-size: calc(30 * var(--u));
+  line-height: 1.55;
+  letter-spacing: 0.06em;
+}
+
+.headline b {
+  display: block;
+  font-weight: 700;
+}
+
+/* A veil on the photo's left, for the headline. */
+.siteHero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(255 255 255 / 0.86) 12%, rgb(255 255 255 / 0) 58%);
+}
+
+.headline {
+  z-index: 1;
+}
+
+.siteBody {
+  display: grid;
+  grid-template-columns: 1fr calc(212 * var(--u));
+  gap: calc(14 * var(--u));
+  padding: calc(14 * var(--u)) calc(16 * var(--u));
+}
+
+.news,
+.hours {
+  box-sizing: border-box;
+  height: calc(154 * var(--u));
+  padding: calc(14 * var(--u)) calc(16 * var(--u));
+  border-radius: calc(12 * var(--u));
+}
+
+.siteTitle {
+  display: block;
+  font-size: calc(14 * var(--u));
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.news ul {
+  margin: calc(6 * var(--u)) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news li {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+  height: calc(33 * var(--u));
+  border-top: 1px solid #dcebf6;
+  font-size: calc(12.5 * var(--u));
+  font-weight: 500;
+}
+
+.news li:first-child {
+  border-top: 0;
+}
+
+.chip {
+  flex: none;
+  width: calc(58 * var(--u));
+  border-radius: 99px;
+  background: #e3f2fc;
+  font-size: calc(10.5 * var(--u));
+  font-weight: 700;
+  line-height: calc(19 * var(--u));
+  text-align: center;
+  color: var(--color-blue-deep);
+}
+
+.news em {
+  margin-left: auto;
+  font-size: calc(11 * var(--u));
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-blue);
+}
+
+.time {
+  display: block;
+  width: fit-content;
+  margin-top: calc(10 * var(--u));
+  font-size: calc(22 * var(--u));
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.closed {
+  display: block;
+  margin-top: calc(6 * var(--u));
+  font-size: calc(12.5 * var(--u));
+  font-weight: 500;
+  color: #4a6076;
+}
+
+/* ------------------------------------- the part a picture is about */
+
+.update .partHours,
+.posting .partNews {
+  box-shadow:
+    0 0 0 calc(2.5 * var(--u)) var(--color-sky-fill),
+    0 calc(14 * var(--u)) calc(30 * var(--u)) calc(-14 * var(--u)) rgb(16 74 118 / 0.4);
+}
+
+:is(.server, .security) .partAddress {
+  box-shadow: 0 0 0 calc(2.5 * var(--u)) var(--color-sky-fill);
+  font-weight: 700;
+}
+
+.security .scheme {
+  display: inline;
+  color: var(--color-blue);
+}
+
+/* ------------------------------------------------- what lies over it */
+
+.over {
+  font-size: calc(15 * var(--u));
+}
+
+.card {
+  position: absolute;
+  box-sizing: border-box;
+  border-radius: calc(18 * var(--u));
+  background: #fff;
+  box-shadow:
+    0 0 calc(26 * var(--u)) rgb(16 74 118 / 0.14),
+    var(--shadow);
+}
+
+/* 01: the same site on a phone. */
+.phone {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  box-sizing: border-box;
+  width: calc(172 * var(--u));
+  height: calc(348 * var(--u));
+  padding: calc(7 * var(--u));
+  border-radius: calc(28 * var(--u));
+  background: var(--color-navy);
+  box-shadow: var(--shadow);
+}
+
+.screen {
+  overflow: hidden;
+  height: 100%;
+  border-radius: calc(21 * var(--u));
+  background: #fff;
+}
+
+.screen .siteHeader {
+  height: calc(44 * var(--u));
+  padding: 0 calc(14 * var(--u));
+}
+
+.screen .siteLogo {
+  font-size: calc(12 * var(--u));
+}
+
+.screen .siteLogo svg {
+  width: calc(16 * var(--u));
+}
+
+.screen .siteHeader > i {
+  width: calc(16 * var(--u));
+  height: calc(5 * var(--u));
+  border-block: calc(1.6 * var(--u)) solid var(--color-navy);
+}
+
+.screen .siteHero {
+  height: calc(178 * var(--u));
+}
+
+.screen .sitePhoto {
+  object-position: 66% 50%;
+}
+
+.screen .siteHero::after {
+  background: linear-gradient(0deg, rgb(255 255 255 / 0.92) 14%, rgb(255 255 255 / 0) 62%);
+}
+
+.screen .headline {
+  top: auto;
+  bottom: calc(8 * var(--u));
+  left: calc(14 * var(--u));
+  font-size: calc(17 * var(--u));
+  line-height: 1.45;
+}
+
+.phoneBody {
+  padding: calc(14 * var(--u));
+}
+
+.phoneBody .siteTitle {
+  font-size: calc(12 * var(--u));
+}
+
+.phoneBody .time {
+  margin-top: calc(6 * var(--u));
+  font-size: calc(18 * var(--u));
+}
+
+.phoneBody .closed {
+  margin-top: calc(2 * var(--u));
+  font-size: calc(11 * var(--u));
+}
+
+/* 02: the message that asks for the change. */
+.request {
+  position: absolute;
+  top: calc(236 * var(--u));
+  right: 0;
+  padding: calc(18 * var(--u)) calc(26 * var(--u));
+  border-radius: calc(22 * var(--u)) calc(22 * var(--u)) calc(5 * var(--u));
+  background: var(--color-sky-fill);
+  box-shadow: var(--shadow);
+  font-size: calc(17 * var(--u));
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.update .partHours {
+  position: relative;
+}
+
+.update .time:not(.newTime) {
+  position: relative;
+  margin-top: calc(7 * var(--u));
+  font-size: calc(15 * var(--u));
+  font-weight: 500;
+  color: #5d7388;
+}
+
+.update .time:not(.newTime)::after {
+  content: "";
+  position: absolute;
+  inset: 52% -4% auto;
+  height: calc(1.5 * var(--u));
+  background: currentColor;
+}
+
+.newTime {
+  margin-top: 0;
+  font-size: calc(27 * var(--u));
+  color: var(--color-blue);
+}
+
+/* 03: a text and a photo, and the entry they became. */
+.files {
+  top: calc(196 * var(--u));
+  right: 0;
+  display: flex;
+  gap: calc(20 * var(--u));
+  padding: calc(16 * var(--u)) calc(22 * var(--u)) calc(12 * var(--u));
+}
+
+.file {
+  display: grid;
+  justify-items: center;
+  gap: calc(8 * var(--u));
+  font-size: calc(14 * var(--u));
+  font-weight: 700;
+}
+
+.file > .glyph,
+.filePhoto {
+  box-sizing: border-box;
+  width: calc(76 * var(--u));
+  height: calc(76 * var(--u));
+  border-radius: calc(12 * var(--u));
+  background: #e6f4fd;
+}
+
+.file > .glyph {
+  padding: calc(18 * var(--u));
+  stroke-width: 1.5;
+  color: var(--color-blue);
+}
+
+.filePhoto {
+  overflow: hidden;
+}
+
+.canvas .filePhoto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 66% 20%;
+}
+
+.posting .newEntry {
+  font-size: calc(14 * var(--u));
+  font-weight: 700;
+}
+
+/* 04 and 05: what is looked after. */
+.checks {
+  right: 0;
+  bottom: 0;
+  display: grid;
+  gap: calc(14 * var(--u));
+  min-width: calc(318 * var(--u));
+  padding: calc(28 * var(--u)) calc(36 * var(--u)) calc(32 * var(--u));
+}
+
+.checks > .glyph {
+  width: calc(56 * var(--u));
+  margin-bottom: calc(6 * var(--u));
+  stroke-width: 1.2;
+  color: var(--color-sky);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--u));
+  font-size: calc(18 * var(--u));
+  font-weight: 700;
+}
+
+.check svg {
+  flex: none;
+  width: calc(26 * var(--u));
+}
+
+/* 06: a chat; the questions are the ones in the text. */
+.chatCard {
+  right: 0;
+  bottom: 0;
+  display: grid;
+  gap: calc(10 * var(--u));
+  width: calc(352 * var(--u));
+  padding: calc(20 * var(--u)) calc(24 * var(--u)) calc(26 * var(--u));
+}
+
+.chatName {
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--u));
+  margin-bottom: calc(6 * var(--u));
+  font-size: calc(16 * var(--u));
+  font-weight: 700;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: calc(42 * var(--u));
+  height: calc(42 * var(--u));
+  border-radius: 50%;
+  background: #e6f4fd;
+}
+
+.canvas .avatar img {
+  width: 62%;
+  height: auto;
+}
+
+.bubble {
+  justify-self: start;
+  padding: calc(11 * var(--u)) calc(18 * var(--u));
+  border-radius: calc(18 * var(--u)) calc(18 * var(--u)) calc(18 * var(--u)) calc(4 * var(--u));
+  background: #eaf5fd;
+  font-size: calc(15.5 * var(--u));
+  font-weight: 500;
+}
+
+.mine {
+  justify-self: end;
+  border-radius: calc(18 * var(--u)) calc(18 * var(--u)) calc(4 * var(--u));
+  background: var(--color-sky-fill);
+}
+
+/* --------------------------------------------- from 1024px: one place */
+
+@media (min-width: 1024px) {
+  .scene {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: calc(100% - var(--list) - var(--gap));
+    translate: 0 -50%;
+  }
+
+  .canvas {
+    height: calc(560 * var(--u));
+  }
+
+  /*
+   * The next picture fades in over the last one, which stays until it is
+   * covered. As both show the same window, the window seems to stay.
+   */
+  [data-active] > .scene {
+    visibility: hidden;
+    opacity: 0;
+    transition:
+      opacity 0s var(--swap),
+      visibility 0s var(--swap);
+  }
+
+  [data-active="true"] > .scene {
+    z-index: 1;
+    visibility: visible;
+    opacity: 1;
+    transition: opacity var(--swap) ease-out;
+  }
+
+  [data-active="false"] .over {
+    opacity: 0;
+    transition: opacity 0.24s;
+  }
+
+  /* The moves of a picture start when it is shown. */
+  [data-active="false"] > .scene * {
+    animation: none;
+  }
+}
+
+/* The order of the moves (src/app/motion.css). */
+.over > * {
+  --d: 260ms;
+  --move: 22px;
+}
+
+.update .newTime {
+  --d: 1100ms;
+  --move: 10px;
+}
+
+.posting .newEntry {
+  --d: 1100ms;
+  --move: -12px;
+}
+
+.check,
+.bubble {
+  --move: 10px;
+  --d: 520ms;
+}
+
+.check:nth-of-type(2),
+.bubble:nth-of-type(3) {
+  --d: 700ms;
+}
+
+.check:nth-of-type(3) {
+  --d: 880ms;
+}
+
+.bubble:nth-of-type(4) {
+  --d: 1300ms;
+}
+
+/* ------------------------------------- smaller: only the part itself */
+
+@media (max-width: 1023px) {
+  .website .canvas {
+    height: calc(560 * var(--u));
+  }
+
+  .scene:not(.website) .canvas {
+    --u: calc(100cqi / 400);
+
+    display: flex;
+    flex-direction: column;
+  }
+
+  .scene:not(.website) .window {
+    position: static;
+    overflow: visible;
+    width: auto;
+    height: auto;
+    background: none;
+    box-shadow: none;
+  }
+
+  .scene:not(.website) :is(.siteHeader, .siteHero, .news, .hours),
+  :is(.update, .posting, .chat) .bar,
+  .bar > i {
+    display: none;
+  }
+
+  .website .bar > i {
+    display: block;
+  }
+
+  .siteBody {
+    display: block;
+    padding: 0;
+  }
+
+  .website .siteBody {
+    display: grid;
+    padding: calc(14 * var(--u)) calc(16 * var(--u));
+  }
+
+  .over > :is(.request, .card) {
+    position: relative;
+    inset: auto;
+  }
+
+  /* 02: the message, and the opening hours it changed. */
+  .scene.update .canvas,
+  .scene.posting .canvas {
+    flex-direction: column-reverse;
+  }
+
+  .request {
+    width: fit-content;
+    margin-left: auto;
+  }
+
+  .update .siteBody .hours {
+    display: block;
+    width: calc(286 * var(--u));
+    height: auto;
+    margin-top: calc(14 * var(--u));
+    padding: calc(20 * var(--u)) calc(26 * var(--u)) calc(22 * var(--u));
+    background: #fff;
+  }
+
+  .update .siteTitle {
+    font-size: calc(16 * var(--u));
+  }
+
+  .update .time:not(.newTime) {
+    font-size: calc(17 * var(--u));
+  }
+
+  .newTime {
+    font-size: calc(34 * var(--u));
+  }
+
+  .update .closed {
+    font-size: calc(14 * var(--u));
+  }
+
+  /* 03: the files, and the news they became. */
+  .files {
+    width: fit-content;
+    margin: 0 calc(18 * var(--u)) 0 auto;
+    padding: calc(18 * var(--u)) calc(24 * var(--u)) calc(28 * var(--u));
+  }
+
+  .posting .siteBody .news {
+    position: relative;
+    z-index: 1;
+    display: block;
+    height: auto;
+    margin-top: calc(-14 * var(--u));
+    padding: calc(20 * var(--u)) calc(22 * var(--u)) calc(12 * var(--u));
+    background: #fff;
+  }
+
+  .posting .siteTitle {
+    font-size: calc(16 * var(--u));
+  }
+
+  .posting .news li {
+    height: calc(44 * var(--u));
+    font-size: calc(14.5 * var(--u));
+  }
+
+  .posting .newEntry {
+    font-size: calc(15.5 * var(--u));
+  }
+
+  .posting .chip {
+    width: calc(68 * var(--u));
+    font-size: calc(12 * var(--u));
+    line-height: calc(23 * var(--u));
+  }
+
+  /* 04, 05: the address, joined to what is looked after. */
+  .scene:not(.website) .bar {
+    height: auto;
+    padding: 0;
+    background: none;
+  }
+
+  .scene:not(.website) .address {
+    position: relative;
+    width: calc(300 * var(--u));
+    height: calc(42 * var(--u));
+    translate: -50% 0;
+    font-size: calc(16.5 * var(--u));
+  }
+
+  .checks {
+    grid-template-columns: auto 1fr;
+    column-gap: calc(30 * var(--u));
+    align-items: center;
+    margin-top: calc(26 * var(--u));
+    padding: calc(28 * var(--u)) calc(34 * var(--u));
+  }
+
+  .checks::before {
+    content: "";
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    width: calc(2.5 * var(--u));
+    height: calc(24 * var(--u));
+    background: var(--color-sky-fill);
+    translate: -50% 0;
+  }
+
+  .checks > .glyph {
+    grid-row: 1 / span 3;
+    width: calc(72 * var(--u));
+    margin: 0;
+  }
+
+  .security .checks > .glyph {
+    grid-row: 1 / span 2;
+  }
+
+  /* 06 */
+  .chatCard {
+    width: auto;
+    padding: calc(22 * var(--u)) calc(26 * var(--u)) calc(28 * var(--u));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-active] > .scene,
+  [data-active="true"] > .scene,
+  [data-active="false"] .over {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .window,
+  .card,
+  .request,
+  .phone {
+    border: 1px solid CanvasText;
+  }
+}

@@ -1,0 +1,307 @@
+/*
+ * The page's background (Scenery.tsx), in the style of the client's own site
+ * company-site-xi-vert.vercel.app. Nothing here takes part in the layout.
+ */
+
+/* ------------------------------------------------------------ in place behind the page */
+
+.sky {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(circle, rgb(60 148 228 / 0.17) 1.2px, rgb(60 148 228 / 0) 1.6px) 0 0 / 30px 30px,
+    radial-gradient(50% 60% at 88% 16%, rgb(166 216 250 / 0.34), rgb(166 216 250 / 0) 70%),
+    radial-gradient(46% 56% at 6% 84%, rgb(196 230 252 / 0.36), rgb(196 230 252 / 0) 70%),
+    linear-gradient(160deg, #fff 0%, #f6fbff 55%, #eaf5fe 100%);
+}
+
+.paints {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+/*
+ * Japan in dots (drawn from Natural Earth's public-domain coastlines). Its
+ * lattice divides the grid's 30px and its corner stands on the grid's step, so
+ * the land is the same grid made denser. Centred on the four main islands.
+ */
+.map {
+  --map-w: 1060px;
+  --map-h: 1070px;
+  --map-cx: 656px; /* the main islands' centre in the map */
+  --map-cy: 382px;
+
+  position: absolute;
+  top: calc(47% - var(--map-cy));
+  top: round(nearest, 47svh - var(--map-cy), 30px);
+  left: calc(50% - var(--map-cx));
+  left: round(nearest, 50% - var(--map-cx), 30px);
+  width: var(--map-w);
+  height: var(--map-h);
+}
+
+.map img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+}
+
+@media (max-width: 1023px), (max-height: 639px) {
+  .map {
+    --map-w: 636px;
+    --map-h: 642px;
+    --map-cx: 394px;
+    --map-cy: 229px;
+  }
+}
+
+/* A phone is narrower than the islands: Kyushu stays on the screen. */
+@media (max-width: 559px) {
+  .map {
+    --map-cx: 354px;
+  }
+}
+
+/* A bright head and a fading tail that cross a short stretch, one after another. */
+.meteor {
+  position: absolute;
+  width: 170px;
+  height: 2px;
+  border-radius: 2px;
+  opacity: 0;
+  transform: rotate(-35deg);
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, #2a8fe0 0%, #5fb6f2 10%, rgb(95 182 242 / 0.5) 45%, rgb(95 182 242 / 0) 100%);
+  animation: meteor 21s linear var(--d) infinite;
+}
+
+@keyframes meteor {
+  0% {
+    opacity: 0;
+    transform: rotate(-35deg) translateX(0);
+  }
+
+  2% {
+    opacity: 0.9;
+  }
+
+  9%,
+  100% {
+    opacity: 0;
+    transform: rotate(-35deg) translateX(-560px);
+  }
+}
+
+/* ------------------------------------------------------------ with the content */
+
+.scenery {
+  /* A soft white light lifts every title off the dots and the waves (SectionTitle.module.css). */
+  --title-light: radial-gradient(
+    closest-side,
+    rgb(255 255 255 / 0.8),
+    rgb(255 255 255 / 0.56) 34%,
+    rgb(255 255 255 / 0.2) 68%,
+    rgb(255 255 255 / 0)
+  );
+
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  overflow-x: clip;
+}
+
+.scene {
+  position: relative;
+}
+
+.shapes {
+  /* 1% of the window; no less than on a small tablet, and no more than the sections grow. */
+  --unit: clamp(7.2px, 1vw, 21px);
+
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* A section's soft tone fades to nothing at both ends, so that no section begins or ends in a line. */
+.skyTone {
+  background: linear-gradient(180deg, rgb(218 237 254 / 0), rgb(218 237 254 / 0.62) 20%, rgb(218 237 254 / 0.62) 78%, rgb(218 237 254 / 0));
+}
+
+.blob {
+  position: absolute;
+  top: var(--y);
+  width: calc(var(--size) * var(--unit));
+  height: auto;
+  aspect-ratio: 1;
+  overflow: visible;
+  translate: 0 -50%;
+}
+
+.left {
+  left: calc(var(--out) * -1 * var(--unit));
+}
+
+.right {
+  right: calc(var(--out) * -1 * var(--unit));
+}
+
+.rim,
+.line {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+
+.rim {
+  stroke: rgb(255 255 255 / 0.85);
+  stroke-width: 1.5;
+}
+
+.line {
+  stroke: rgb(60 150 228 / 0.36);
+  stroke-width: 1;
+}
+
+.wave {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: clamp(200px, 22vw, 430px);
+  translate: 0 -50%;
+}
+
+.flip {
+  scale: -1 1;
+}
+
+/* A streak of light at 55 degrees with a softer, shorter one beside it. */
+.beam {
+  position: absolute;
+  top: var(--y);
+  width: 2px;
+  height: clamp(170px, 15vw, 300px);
+  border-radius: 2px;
+  rotate: 55deg;
+  background: linear-gradient(180deg, rgb(42 143 224 / 0) 0%, rgb(42 143 224 / 0.7) 55%, rgb(42 143 224 / 0) 100%);
+}
+
+.beam.pale {
+  background: linear-gradient(180deg, rgb(120 196 246 / 0) 0%, rgb(120 196 246 / 0.8) 55%, rgb(120 196 246 / 0) 100%);
+}
+
+.beam::after {
+  content: "";
+  position: absolute;
+  top: 46%;
+  left: 26px;
+  width: 10px;
+  height: 34%;
+  border-radius: 10px;
+  background: linear-gradient(180deg, rgb(150 212 250 / 0), rgb(110 188 244 / 0.42));
+}
+
+.spark {
+  position: absolute;
+  top: var(--y);
+  width: 14px;
+  height: 14px;
+  opacity: 0.75;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0C8.6 5.2 10.8 7.4 16 8C10.8 8.6 8.6 10.8 8 16C7.4 10.8 5.2 8.6 0 8C5.2 7.4 7.4 5.2 8 0Z' fill='%232a8fe0'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
+.spark.small {
+  width: 10px;
+  height: 10px;
+}
+
+/*
+ * Below the first rows of WORKS: nothing while the list is closed, because the
+ * section then ends above this layer. Opened, a blob follows every 950px, left
+ * and right in turn.
+ */
+.trail {
+  position: absolute;
+  inset: 1900px 0 0;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3ClinearGradient id='g' x1='.7' y1='0' x2='.3' y2='1'%3E%3Cstop stop-color='%23c3e2fc' stop-opacity='.34'/%3E%3Cstop offset='1' stop-color='%238ecbf8' stop-opacity='.5'/%3E%3C/linearGradient%3E%3Cpath fill='url(%23g)' stroke='%23fff' stroke-opacity='.85' stroke-width='1.2' d='M591 345C592 405 465 448 406 480C347 511 288 549 238 534C189 520 135 443 107 390C79 338 50 273 69 219C88 165 166 84 222 67C277 50 339 71 400 117C462 163 591 285 591 345Z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3ClinearGradient id='g' x1='.7' y1='0' x2='.3' y2='1'%3E%3Cstop stop-color='%23d5dcfd' stop-opacity='.4'/%3E%3Cstop offset='1' stop-color='%23a9c6fa' stop-opacity='.46'/%3E%3C/linearGradient%3E%3Cpath fill='url(%23g)' stroke='%23fff' stroke-opacity='.85' stroke-width='1.2' d='M553 276C552 338 523 459 472 496C420 533 312 504 245 499C178 494 95 512 70 466C44 419 55 290 91 221C128 152 224 69 289 53C353 38 433 89 477 126C521 164 554 214 553 276Z'/%3E%3C/svg%3E");
+  background-repeat: repeat-y;
+  background-position:
+    left calc(-14 * var(--unit)) top 700px,
+    right calc(-14 * var(--unit)) top 1650px;
+  background-size:
+    calc(40 * var(--unit)) 1900px,
+    calc(40 * var(--unit)) 1900px;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 500px, #000 calc(100% - 1100px), transparent);
+  mask-image: linear-gradient(180deg, transparent, #000 500px, #000 calc(100% - 1100px), transparent);
+}
+
+/* On a phone the text fills the width: only the large shapes and the waves stay. */
+@media (max-width: 767px) {
+  .beam,
+  .spark,
+  .trail,
+  .meteor {
+    display: none;
+  }
+}
+
+/* ------------------------------------------------------------ PROBLEM's lower edge */
+
+/* White that gathers above the edge and is the page's own white below it. */
+.opening {
+  --above: clamp(56px, 7.2vw, 116px);
+
+  position: absolute;
+  z-index: 0;
+  top: calc(var(--above) * -1);
+  left: 0;
+  width: 100%;
+  height: calc(var(--above) * 3);
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgb(255 255 255 / 0) 0%,
+    rgb(255 255 255 / 0.05) 5%,
+    rgb(255 255 255 / 0.2) 11%,
+    rgb(255 255 255 / 0.5) 18%,
+    rgb(255 255 255 / 0.8) 25%,
+    rgb(255 255 255 / 0.96) 31%,
+    #fff 33.4%,
+    rgb(255 255 255 / 0.9) 45%,
+    rgb(255 255 255 / 0.5) 66%,
+    rgb(255 255 255 / 0.15) 86%,
+    rgb(255 255 255 / 0) 100%
+  );
+}
+
+/* ------------------------------------------------------------ paper and settings */
+
+@media (prefers-reduced-motion: reduce) {
+  .meteor {
+    display: none;
+  }
+}
+
+@media print {
+  .sky,
+  .shapes,
+  .opening {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .sky,
+  .shapes,
+  .opening {
+    display: none;
+  }
+}

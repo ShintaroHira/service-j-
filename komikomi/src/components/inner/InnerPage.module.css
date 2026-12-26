@@ -1,17 +1,12 @@
 .main {
   display: block;
   width: 100%;
-  padding-bottom: clamp(56px, 7vw, 100px);
-  background: linear-gradient(180deg, #eaf6fe 0, #dceffb 420px, #edf7fd 900px, #fff 100%);
 }
 
-/* The home page's white sheet (ui/SectionFrame.module.css). */
-.sheet {
+/* At its end: room for the wave above the footer. */
+.content {
   --d: 180ms;
 
   position: relative;
-  margin: calc(-1 * clamp(64px, 6.5vw, 92px)) var(--sheet-inset) 0;
-  border-radius: var(--sheet-corner) 0;
-  background: var(--color-white);
-  box-shadow: 0 28px 76px -34px rgb(20 90 140 / 0.34);
+  padding-bottom: clamp(56px, 9vw, 120px);
 }

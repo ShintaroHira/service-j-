@@ -3,35 +3,44 @@ import type { CSSProperties } from "react";
 import { Appear } from "@/components/ui/Appear";
 import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
-import { Ribbons } from "@/components/ui/Ribbons";
-import { COPYRIGHT, CTA, FOOTER_LINKS, SITE_TAGLINE } from "@/content/site";
+import { COPYRIGHT, CTA, FOOTER_LINKS, SERVICE_CATEGORY, SITE_TAGLINE } from "@/content/site";
 import styles from "./SiteFooter.module.css";
 
-/** The site footer, the same on every page. */
-export function SiteFooter() {
+/** The tagline in short lines: a new one after each sentence and after 「…は、」. */
+const TAGLINE = SITE_TAGLINE.split(/(?<=。|は、)/);
+
+/**
+ * The site footer, the same on every page: a light blue ground of its own with
+ * the logo and both buttons, the tagline beside the links, and a closing bar.
+ *
+ * `stickyCta`: the page has the bar of StickyCta, which shows the same two
+ * buttons up to 900px, so the footer leaves them out there.
+ */
+export function SiteFooter({ stickyCta }: { stickyCta?: boolean }) {
   return (
-    <footer className={styles.footer}>
-      <Ribbons className={styles.ribbons} />
-      <div className={styles.inner}>
-        <Appear className={styles.main}>
-          <div className={`${styles.brand} m-rise`}>
-            <Link href="/" className={styles.logo}>
-              <Logo className={styles.logoImage} sizes="270px" />
-            </Link>
+    <footer className={`${styles.footer} ${stickyCta ? styles.stickyCta : ""}`}>
+      <Appear className={styles.inner}>
+        <div className={`${styles.head} m-rise`}>
+          <Link href="/" className={styles.logo}>
+            <Logo className={styles.logoImage} sizes="250px" />
+          </Link>
+          <div className={styles.buttons}>
+            <Button href="/download" label={CTA.downloadShort} tone="line" className={styles.button} cta="footer-download" />
+            <Button href="/contact" label={CTA.contactShort} className={styles.button} cta="footer-contact" />
+          </div>
+        </div>
+        <div className={styles.main}>
+          <div className="m-rise" style={{ "--i": 1 } as CSSProperties}>
             <p className={styles.tagline}>
-              {/* One sentence a line. */}
-              {SITE_TAGLINE.split(/(?<=。)/).map((sentence) => (
-                <span key={sentence}>{sentence}</span>
+              {TAGLINE.map((line) => (
+                <span key={line}>{line}</span>
               ))}
             </p>
-            <div className={styles.buttons}>
-              <Button href="/contact" label={CTA.contactShort} className={styles.button} cta="footer-contact" />
-              <Button href="/download" label={CTA.downloadShort} tone="line" className={styles.button} cta="footer-download" />
-            </div>
+            <p className={styles.category}>{SERVICE_CATEGORY}</p>
           </div>
           <nav className={styles.nav} aria-label="フッターメニュー">
             {FOOTER_LINKS.map((group, index) => (
-              <div key={group.title} className="m-rise" style={{ "--i": index + 1 } as CSSProperties}>
+              <div key={group.title} className={`${styles.group} m-rise`} style={{ "--i": index + 2 } as CSSProperties}>
                 <p className={styles.groupTitle}>{group.title}</p>
                 <ul className={styles.links}>
                   {group.links.map((link) => (
@@ -39,11 +48,11 @@ export function SiteFooter() {
                       {/* Section links are plain anchors: they scroll smoothly on the home page. */}
                       {link.href.includes("#") ? (
                         <a href={link.href} className={styles.link}>
-                          {link.label}
+                          <span>{link.label}</span>
                         </a>
                       ) : (
                         <Link href={link.href} className={styles.link}>
-                          {link.label}
+                          <span>{link.label}</span>
                         </Link>
                       )}
                     </li>
@@ -52,8 +61,10 @@ export function SiteFooter() {
               </div>
             ))}
           </nav>
-        </Appear>
-        <div className={styles.bottom}>
+        </div>
+      </Appear>
+      <div className={styles.bar}>
+        <div className={styles.barInner}>
           <p className={styles.copyright}>{COPYRIGHT}</p>
           <a href="#top" className={styles.toTop}>
             ページの先頭へ

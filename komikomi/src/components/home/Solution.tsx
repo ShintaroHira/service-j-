@@ -20,7 +20,7 @@ import styles from "./Solution.module.css";
 export function Solution() {
   const { heading, closing } = solution;
   return (
-    <section className={frame.open} aria-labelledby="solution-heading">
+    <section className={frame.section} aria-labelledby="solution-heading">
       <SectionTitle id="solution-heading" title={[heading.lead, `${heading.brand}${heading.particle}`, heading.accent]} />
       <Appear className={`${styles.panel} m-rise`}>
         <div className={styles.inner}>

@@ -24,7 +24,7 @@ const PHOTO_FOCUS: Record<string, string> = {
 
 export function Features() {
   return (
-    <section id="feature" className={`${frame.open} ${styles.section}`} aria-labelledby="feature-heading">
+    <section id="feature" className={`${frame.section} ${styles.section}`} aria-labelledby="feature-heading">
       <div className={styles.inner}>
         <SectionTitle id="feature-heading" title={featuresHeading} lead={features.lead} />
 

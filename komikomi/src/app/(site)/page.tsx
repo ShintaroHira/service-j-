@@ -12,6 +12,7 @@ import { StickyCta } from "@/components/home/StickyCta";
 import { Support } from "@/components/home/Support";
 import { Works } from "@/components/home/Works";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { Scene, Scenery } from "@/components/ui/Scenery";
 import { BRAND_READING } from "@/content/facts";
 import { plain } from "@/content/markers";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/content/site";
@@ -53,20 +54,36 @@ export default function HomePage() {
       <main className={`box ${styles.main}`}>
         <Hero />
         <Problem />
-        <div className={styles.ground}>
-          <Solution />
-          <Support />
-          <Features />
-          <Compare />
-          <Works />
-          <Pricing />
-          <Assurance />
+        <Scenery opening>
+          <Scene look="solution">
+            <Solution />
+          </Scene>
+          <Scene look="support">
+            <Support />
+          </Scene>
+          <Scene look="feature">
+            <Features />
+          </Scene>
+          <Scene look="compare">
+            <Compare />
+          </Scene>
+          <Scene look="works">
+            <Works />
+          </Scene>
+          <Scene look="price">
+            <Pricing />
+          </Scene>
+          <Scene look="assurance">
+            <Assurance />
+          </Scene>
           <Flow />
           <CtaBand />
-          <Faq />
-        </div>
+          <Scene look="faq">
+            <Faq />
+          </Scene>
+        </Scenery>
       </main>
-      <SiteFooter />
+      <SiteFooter stickyCta />
       <StickyCta />
     </>
   );

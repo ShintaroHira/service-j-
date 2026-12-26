@@ -1,51 +1,278 @@
-/* The closing call to action: a light blue sheet on the page's ground. */
+/*
+ * The closing call to action. The band's edges are the curve of <Edge>
+ * (CtaBand.tsx); below, the same curve turned by 180 degrees.
+ */
 .section {
-  --title-color: var(--color-navy);
-  --title-brush: #fff;
-  --title-brush-end: rgb(255 255 255 / 0.7);
-  --title-lead: var(--color-navy);
+  --curve: clamp(44px, 8.4cqi, 150px);
 
   position: relative;
   isolation: isolate;
-  box-sizing: border-box;
   container-type: inline-size;
-  overflow: clip;
-  margin: var(--section-pad) var(--sheet-inset);
-  padding: clamp(44px, 5vw, 72px) var(--gutter);
-  border-radius: 0 var(--sheet-corner);
-  background:
-    radial-gradient(60% 130% at 100% 0%, rgb(255 255 255 / 0.55), rgb(255 255 255 / 0) 70%),
-    linear-gradient(120deg, #d9f0fd 0%, var(--color-sky-soft) 45%, #93d2f7 100%);
-  box-shadow: 0 28px 76px -34px rgb(20 90 140 / 0.34);
 }
 
-.head {
-  margin-bottom: clamp(24px, 2.6vw, 36px);
-}
+.ground {
+  --edge: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath d='M0 84C260 128 520 116 780 68S1230 -14 1440 22V120H0Z'/%3E%3C/svg%3E");
+  --edge-end: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath transform='rotate(180 720 60)' d='M0 84C260 128 520 116 780 68S1230 -14 1440 22V120H0Z'/%3E%3C/svg%3E");
 
-.ribbons {
   position: absolute;
   z-index: -1;
-  top: -1px;
-  right: -1px;
-  width: 52cqi;
-  height: auto;
-  mix-blend-mode: soft-light;
+  inset: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(42% 78% at 76% 50%, rgb(255 255 255 / 0.55), rgb(255 255 255 / 0) 72%),
+    linear-gradient(100deg, #e3f3fe 0%, #c9e8fd 46%, #92cff7 100%);
+  mask:
+    var(--edge) top / 100% var(--curve) no-repeat,
+    linear-gradient(#000 0 0) center / 100% calc(100% - 2 * var(--curve) + 2px) no-repeat,
+    var(--edge-end) bottom / 100% var(--curve) no-repeat;
 }
+
+.upperEdge,
+.lowerEdge {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: var(--curve);
+  overflow: visible;
+  fill: none;
+}
+
+.upperEdge {
+  top: 0;
+}
+
+.lowerEdge {
+  bottom: 0;
+  rotate: 180deg;
+}
+
+.rim,
+.line {
+  vector-effect: non-scaling-stroke;
+}
+
+.rim {
+  stroke: #fff;
+  stroke-width: 4;
+}
+
+.line {
+  stroke: rgb(255 255 255 / 0.75);
+  stroke-width: 1.25;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: var(--inner);
+  margin-inline: auto;
+  padding-block: calc(var(--curve) + 28px) calc(var(--curve) + 24px);
+}
+
+/* ---- Title ---- */
+
+.head {
+  --title-color: #0a69a8;
+
+  margin-bottom: 0;
+}
+
+/* The second line in one piece, down to 360px. */
+@media (max-width: 430px) {
+  .head h2 {
+    font-size: clamp(21.5px, (100cqi - 40px) / 14.6, 24px);
+  }
+}
+
+/* The light behind a title is for the page's background. */
+.head::before {
+  content: none;
+}
+
+.head h2 > span:first-child {
+  display: block;
+  font-size: 0.74em;
+  color: var(--color-navy);
+}
+
+/* ---- The brochure's pages ---- */
+
+/* Every length counts in the width of the cover. */
+.guide {
+  --w: clamp(124px, 40cqi, 196px);
+
+  display: grid;
+  place-items: center;
+  margin: 28px 0 36px;
+}
+
+.pages {
+  position: relative;
+  width: calc(1.78 * var(--w));
+  height: calc(1.5 * var(--w));
+}
+
+.page {
+  position: absolute;
+  bottom: calc(0.03 * var(--w));
+  left: calc(0.2 * var(--w));
+  display: block;
+  width: var(--w);
+  max-width: none;
+  height: auto;
+  border-radius: 3px;
+  background: var(--color-white);
+  box-shadow:
+    0 0 0 1px rgb(11 84 138 / 0.07),
+    0 calc(0.03 * var(--w)) calc(0.06 * var(--w)) rgb(8 66 112 / 0.1),
+    0 calc(0.11 * var(--w)) calc(0.2 * var(--w)) calc(-0.06 * var(--w)) rgb(8 66 112 / 0.36);
+  transform-origin: 50% 100%;
+}
+
+.cover {
+  rotate: -6deg;
+  translate: -17% 0;
+}
+
+.feature {
+  rotate: 3.5deg;
+  translate: 11% -1.5%;
+}
+
+.price {
+  rotate: 12.5deg;
+  translate: 36% -1%;
+}
+
+/* ---- Buttons ---- */
 
 .actions {
-  --d: 350ms;
-
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px 20px;
-}
-
-.action {
-  flex: 0 1 350px;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  max-width: 420px;
 }
 
 .button {
   width: 100%;
+}
+
+.note {
+  margin: 10px 0 0;
+  font-family: var(--font-ja);
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: #2d4d6d;
+}
+
+@media (min-width: 700px) {
+  .actions {
+    flex-direction: row;
+    gap: 16px;
+    max-width: 640px;
+  }
+
+  .action {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+/* Title and buttons at the left, the pages at the right, rising above the band. */
+@media (min-width: 1160px) {
+  .inner {
+    display: grid;
+    grid-template:
+      "head guide" 1fr
+      "actions guide" 1fr
+      / minmax(0, 1fr) auto;
+    column-gap: clamp(30px, 3.4cqi, 56px);
+    align-items: center;
+    /* The upper edge lies deepest at the left, over the title. */
+    padding-block: calc(0.92 * var(--curve) + clamp(32px, 3.2cqi, 52px)) calc(0.5 * var(--curve) + clamp(28px, 2.8cqi, 44px));
+  }
+
+  .head {
+    grid-area: head;
+    align-items: flex-start;
+    align-self: end;
+    text-align: left;
+  }
+
+  .head h2 {
+    font-size: clamp(33px, 3.05cqi, 44px);
+  }
+
+  .head h2 > span:last-child {
+    margin-left: 0;
+    transform: none;
+  }
+
+  .guide {
+    --w: clamp(218px, 18.8cqi, 272px);
+
+    grid-area: guide;
+    /* Taller than the text: it stands out over the band's edges. */
+    margin: calc(-0.42 * var(--w)) 0 calc(-0.3 * var(--w));
+  }
+
+  .actions {
+    grid-area: actions;
+    align-self: start;
+    max-width: 604px;
+    margin-top: clamp(26px, 2.6cqi, 36px);
+  }
+
+  .button {
+    padding-inline: 18px;
+  }
+
+  .pages {
+    width: calc(1.74 * var(--w));
+  }
+}
+
+/* ---- Entrance (src/app/motion.css): the pages fan out as they rise ---- */
+
+.pages {
+  --d: 160ms;
+}
+
+.actions {
+  --d: 320ms;
+}
+
+@media screen and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .page {
+    transition:
+      rotate 1.3s var(--ease-out) 0.45s,
+      translate 1.3s var(--ease-out) 0.45s;
+  }
+
+  .guide:global(.appear) .page {
+    rotate: -2deg;
+    translate: 8% 0;
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .ground {
+    display: none;
+  }
+
+  .page {
+    outline: 1px solid CanvasText;
+  }
+}
+
+@media print {
+  .ground {
+    background: #dff1fd;
+  }
 }

@@ -1,352 +1,304 @@
 /*
- * SUPPORT section (redesign, December 2026).
+ * SUPPORT section (redesign, 2026-12-25).
  *
- * Sizes are the design's px times --c, the card's scale. From 1280px up the
- * three cards fill the page's column (--inner); smaller screens set --c.
+ *   from 1024px   the list on the left with one service open, its picture on
+ *                 the right; the six pictures lie on top of one another
+ *   from 640px    one row per service: picture and text side by side
+ *   below         one column: the picture, then its text
  *
- * Pictures (scripts/build-support-art.mjs): each card's picture, which fades
- * out towards the card's text.
+ * Nothing has a card of its own: the type stands on the page's background and
+ * the pictures (SupportScene.module.css) are the only surfaces.
  */
-.section {
-  /* Palette of this section, taken from the design. */
-  --navy: var(--color-navy);
-  --ink: #1f2a32;
-  --blue: #0b74b5;
-  /* One px of the design's three cards (1484px wide), in the page's column. */
-  --c: calc(var(--inner) / 1484);
-
-  /*
-   * Exact (unhinted) glyph widths: Chrome on Linux otherwise rounds each
-   * character to whole pixels, so a scaled line could outgrow its place.
-   */
-  text-rendering: geometricPrecision;
-}
-
-/* The ribbons, in the sheet's two square corners. */
-.backdrop {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-}
-
-.backdrop svg {
-  position: absolute;
-  width: clamp(240px, 44cqi, 700px);
-  height: auto;
-}
-
-.ribbonsTop {
-  top: -1px;
-  right: -1px;
-}
-
-.ribbonsBottom {
-  bottom: -1px;
-  left: -1px;
-  rotate: 180deg;
-}
-
 .inner {
   box-sizing: border-box;
   width: var(--inner);
   margin-inline: auto;
 }
 
-/* -------------------------------------------------------------- cards */
+.tour {
+  position: relative;
+}
 
 .list {
-  display: grid;
-  grid-template-columns: repeat(3, calc(476 * var(--c)));
-  gap: calc(28 * var(--c));
-  justify-content: center;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.card {
+.head {
   position: relative;
-  box-sizing: border-box;
-  min-height: calc(314 * var(--c));
-  padding: 0 calc(12 * var(--c)) calc(28 * var(--c)) calc(42 * var(--c));
-  border: calc(5 * var(--c)) solid #fff;
-  border-radius: calc(22 * var(--c));
-  background: #fdfdfe;
-  /* The outer shadow matches the design's (measured as in scripts/build-support-art.mjs). */
-  box-shadow:
-    0 0 0 1px rgb(150 195 235 / 0.35),
-    0 calc(12.4 * var(--c)) calc(27.9 * var(--c)) calc(-7.2 * var(--c)) rgb(38 144 206 / 0.25),
-    inset 0 0 calc(22 * var(--c)) rgb(181 214 238 / 0.3);
-}
-
-/* The picture, clipped to the inside of the white rim. */
-.media {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  border-radius: calc(17 * var(--c));
-  pointer-events: none;
-}
-
-.art {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: auto;
-  height: 100%;
-}
-
-/* The number, on a blue corner over the rim. */
-.tab {
-  position: absolute;
-  top: calc(-5 * var(--c));
-  left: calc(-5 * var(--c));
-  width: calc(104 * var(--c));
-  height: calc(87 * var(--c));
-  border-top-left-radius: calc(22 * var(--c));
-  clip-path: polygon(0 0, 100% 0, 0 100%);
-  background: linear-gradient(180deg, #a6dbf9 0%, #87ccf4 45%, #6cbff0 100%);
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
 }
 
 .number {
-  position: absolute;
-  top: calc(11.5 * var(--c));
-  left: calc(21 * var(--c));
-  font-family: var(--font-ja);
-  font-size: calc(28 * var(--c));
-  font-weight: 700;
+  flex: none;
+  width: 1.5em;
+  font-family: var(--font-ja-serif);
+  font-size: 20px;
+  font-weight: 800;
   line-height: 1;
   letter-spacing: 0.02em;
-  color: var(--navy);
+  color: var(--color-blue-deep);
 }
 
-.iconCircle {
-  position: absolute;
-  top: calc(48 * var(--c));
-  left: calc(34 * var(--c));
-  display: grid;
-  place-items: center;
-  width: calc(70 * var(--c));
-  height: calc(70 * var(--c));
-  border-radius: 50%;
-  background: linear-gradient(150deg, #f3f9fe 0%, #e3f0fb 55%, #d2e7f8 100%);
-  box-shadow:
-    0 calc(4 * var(--c)) calc(10 * var(--c)) rgb(43 145 205 / 0.16),
-    inset 0 calc(1 * var(--c)) calc(2 * var(--c)) rgb(255 255 255 / 0.9);
-}
-
-.icon {
-  width: calc(48 * var(--c));
-  height: calc(48 * var(--c));
-}
-
-/* The title, centred beside the icon, with its light blue rule. */
-.cardHead {
-  position: relative;
-  display: flex;
-  align-items: center;
-  min-height: calc(140 * var(--c));
-  margin-left: calc(80 * var(--c));
-}
-
-.cardTitle {
-  position: relative;
+.title {
   margin: 0;
   font-family: var(--font-ja);
-  font-size: calc(26.5 * var(--c));
-  font-weight: 900;
-  line-height: calc(34.5 * var(--c));
-  white-space: nowrap;
-  word-break: keep-all;
-  color: var(--navy);
+  font-size: 20px;
+  font-weight: 700;
+  font-feature-settings: "palt";
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--color-navy);
 }
 
-.cardTitleLine {
-  display: block;
+.phrase {
+  display: inline-block;
 }
 
-/* 「・」 at half width, as designed. */
-.halfWidth {
-  font-feature-settings: "halt";
-}
-
-.cardTitle::after {
-  content: "";
-  position: absolute;
-  top: calc(100% + 12 * var(--c));
-  left: 0;
-  width: calc(51 * var(--c));
-  height: calc(4.5 * var(--c));
-  border-radius: calc(2.25 * var(--c));
-  background: linear-gradient(90deg, #87ccf4, #4fb0ea);
-}
-
-.cardBody {
-  position: relative;
-  margin: calc(-1.5 * var(--c)) 0 0;
+.text {
+  margin: 0;
   font-family: var(--font-ja);
-  font-size: calc(18.5 * var(--c));
-  font-weight: 550;
-  line-height: calc(27.5 * var(--c));
-  letter-spacing: 0.06em;
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.95;
+  letter-spacing: 0.03em;
   text-spacing-trim: trim-start;
-  color: var(--ink);
+  text-wrap: pretty;
+  word-break: auto-phrase;
+  color: #31465a;
 }
 
-.bodyLine {
-  display: block;
-  white-space: nowrap;
+.line {
+  display: none;
 }
 
-/* ------------------------------------------------- smaller screens */
+/* ------------------------------------------------- the list, one open */
 
-/*
- * Below 1280px (where the design's card text would fall under 15px) the
- * cards stand in two columns, then one.
- */
-@media (max-width: 1279px) {
-  .list {
-    margin-top: 36px;
-  }
-}
+@media (min-width: 1024px) {
+  .tour {
+    --list: 36.5%;
+    --gap: clamp(40px, 5vw, 68px);
+    --swap: 480ms;
+    --lines: 4;
 
-/* Two columns of the design's card, scaled to fit. */
-@media (min-width: 860px) and (max-width: 1279px) {
-  .section {
-    --c: min(1px, var(--inner) / 980);
+    /* The picture's height: 560 of its 100% = 660 drawing units. */
+    display: flex;
+    align-items: center;
+    min-height: calc((var(--inner) * 0.635 - var(--gap)) * 0.848);
   }
 
   .list {
-    grid-template-columns: repeat(2, calc(476 * var(--c)));
-  }
-}
-
-/* One column of the design's card (at its own size, wider when there is room). */
-@media (max-width: 859px) {
-  .section {
-    --c: 1px;
+    width: var(--list);
   }
 
-  .list {
-    grid-template-columns: min(100%, 600px);
-    gap: 24px;
-  }
-}
-
-/*
- * Phones: a card of its own. The title sits beside the icon (breaking after
- * 「・」 only if it must), the text runs on, and the picture stands in a band
- * at the bottom of the card.
- */
-@media (max-width: 539px) {
-  .list {
-    grid-template-columns: 100%;
-    margin-top: 28px;
-    gap: 20px;
+  .copy {
+    position: relative;
   }
 
-  .card {
-    min-height: 0;
-    padding: 0 18px 170px 20px;
-    border-width: 4px;
-    border-radius: 18px;
+  .head {
+    padding-block: 17px 16px;
   }
 
-  .media {
-    border-radius: 14px;
-    mask-image: linear-gradient(180deg, transparent calc(100% - 178px), #000 calc(100% - 128px));
+  .title {
+    font-size: clamp(18px, 1.45vw, 20px);
+    white-space: nowrap;
   }
 
-  .art {
-    top: auto;
-    bottom: 0;
-    height: 280px;
+  .button {
+    font: inherit;
+    letter-spacing: inherit;
+    text-align: left;
+    color: inherit;
+    transition: color 0.3s;
   }
 
-  .tab {
-    top: -4px;
-    left: -4px;
-    width: 80px;
-    height: 67px;
-    border-top-left-radius: 18px;
+  /* The whole row can be clicked. */
+  .button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  .button[aria-disabled="true"] {
+    cursor: default;
+  }
+
+  .button:hover {
+    color: var(--color-blue-deep);
+  }
+
+  .button:focus-visible {
+    outline: none;
+  }
+
+  .button:focus-visible::after {
+    inset: 7px -14px 6px;
+    border-radius: 8px;
+    outline: 2px solid var(--color-blue);
   }
 
   .number {
-    top: 8px;
-    left: 15px;
-    font-size: 21px;
+    font-size: 18px;
   }
 
-  .iconCircle {
-    top: 44px;
-    left: 20px;
-    width: 56px;
-    height: 56px;
+  .item[data-active="true"] .title {
+    color: var(--color-blue-deep);
   }
 
-  .icon {
-    width: 38px;
-    height: 38px;
+  /* Every open panel is equally high, so the list keeps its height. */
+  .text {
+    min-height: calc(var(--lines) * 1lh);
+    padding: 0 0 22px calc(18px * 1.5 + 18px);
+    font-size: clamp(14px, 1.12vw, 15.5px);
+    line-height: 1.9;
   }
 
-  .cardHead {
-    min-height: 72px;
-    margin: 36px 0 0 74px;
+  .line {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: block;
+    height: 1px;
+    background: rgb(11 116 181 / 0.22);
   }
 
-  .cardTitle {
-    font-size: clamp(16px, 4.9cqi, 19px);
-    line-height: 1.4;
-    white-space: normal;
-  }
-
-  .cardTitle::after {
-    top: calc(100% + 8px);
-    width: 40px;
-    height: 3.5px;
+  .progress {
+    position: absolute;
+    inset: -1px 0 0;
     border-radius: 2px;
-  }
-
-  .cardBody {
-    margin-top: 26px;
-    font-size: 15px;
-    line-height: 1.85;
-    letter-spacing: 0.04em;
-  }
-
-  .bodyLine {
-    display: inline;
-    white-space: normal;
-  }
-}
-
-/*
- * Motion (src/app/motion.css): the cards come up along each row; then the
- * icon, the rule under the title and the picture, inside the card.
- */
-.card {
-  --step: 120ms;
-}
-
-.iconCircle {
-  --d: 250ms;
-}
-
-.art {
-  --d: 300ms;
-  --move: 18px;
-}
-
-@media screen and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
-  .cardTitle::after {
-    transform-origin: left;
-    animation: var(--anim-line-x);
-    animation-delay: calc(450ms + var(--i) * 120ms);
-  }
-
-  .card:global(.appear) .cardTitle::after {
+    background: var(--color-sky);
+    transform-origin: 0 50%;
     scale: 0 1;
-    animation: none;
+  }
+
+  .item[data-active="true"] .progress {
+    scale: 1;
+  }
+
+  /* Without JavaScript the list stays open; nothing would open it. */
+  @media (scripting: enabled) {
+    .panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      visibility: hidden;
+      transition:
+        grid-template-rows 0.5s var(--ease-out),
+        visibility 0s 0.5s;
+    }
+
+    .clip {
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .text {
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+
+    .item[data-active="true"] .panel {
+      grid-template-rows: 1fr;
+      visibility: visible;
+      transition:
+        grid-template-rows 0.5s var(--ease-out),
+        visibility 0s;
+    }
+
+    .item[data-active="true"] .text {
+      opacity: 1;
+      transition: opacity 0.45s 0.12s;
+    }
+  }
+}
+
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .tour:not([data-tour="over"]) .item[data-active="true"] .progress {
+    animation: progress 5.6s linear both;
+    animation-play-state: paused;
+  }
+
+  .tour[data-tour="running"]:not(:has(.list:hover, .button:focus-visible)) .item[data-active="true"] .progress {
+    animation-play-state: running;
+  }
+}
+
+@keyframes progress {
+  from {
+    scale: 0 1;
+  }
+
+  to {
+    scale: 1;
+  }
+}
+
+@media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+  .panel,
+  .text,
+  .item[data-active="true"] .panel,
+  .item[data-active="true"] .text {
+    transition: none;
+  }
+}
+
+@media (min-width: 1200px) {
+  .tour {
+    --lines: 3;
+  }
+}
+
+/* ------------------------------------------------------ smaller screens */
+
+@media (max-width: 1023px) {
+  .list {
+    display: grid;
+    gap: clamp(48px, 7vw, 64px);
+  }
+
+  .item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(28px, 5vw, 52px);
+  }
+
+  .panel {
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 639px) {
+  .list {
+    gap: 56px;
+  }
+
+  .item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .copy {
+    order: 1;
+  }
+
+  .head {
+    gap: 12px;
+  }
+
+  .title {
+    font-size: 19px;
+  }
+
+  .panel {
+    margin-top: 8px;
+  }
+
+  .text {
+    font-size: 15px;
+    line-height: 1.9;
   }
 }

@@ -39,7 +39,7 @@
     display: block;
     width: 100%;
     height: calc(68px + env(safe-area-inset-bottom));
-    background: var(--footer-end);
+    background: var(--footer-tone);
   }
 
   .button {
