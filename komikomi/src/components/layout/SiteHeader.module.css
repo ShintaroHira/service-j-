@@ -266,6 +266,17 @@
   }
 }
 
+/* As the opening's stage opens, the logo comes from there (Opening.tsx) and the rest of the bar follows. */
+:global(html[data-opening="open"]) .bar > :not(.logo) {
+  animation: var(--anim-rise);
+  animation-delay: calc(var(--entrance) + 160ms);
+  --move: -14px;
+}
+
+:global(html[data-opening="open"]) .bar > .buttons {
+  animation-delay: calc(var(--entrance) + 260ms);
+}
+
 @media print {
   .header {
     display: none;

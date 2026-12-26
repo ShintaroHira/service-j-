@@ -506,20 +506,27 @@
   }
 }
 
-/* The opening (src/app/motion.css): the copy from the top down, then the card. */
+/*
+ * The entrance (src/app/motion.css): the copy from the top down, then the card.
+ * After an opening it waits until the stage has opened that far.
+ */
+.eyebrow {
+  --d: var(--entrance);
+}
+
 .titleLine {
-  --d: 60ms;
+  --d: calc(var(--entrance) + 60ms);
   --step: 110ms;
 }
 
 .lead {
-  --d: 280ms;
+  --d: calc(var(--entrance) + 280ms);
 }
 
 .actions {
-  --d: 380ms;
+  --d: calc(var(--entrance) + 380ms);
 }
 
 .offer {
-  --d: 480ms;
+  --d: calc(var(--entrance) + 480ms);
 }

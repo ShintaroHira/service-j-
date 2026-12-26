@@ -129,6 +129,12 @@
   visibility: visible;
 }
 
+/* After an opening they come last: on phones the logo passes here on its way to the header. */
+:global(html[data-opening="open"]) .controls {
+  animation: var(--anim-fade);
+  animation-delay: calc(var(--entrance) + 480ms);
+}
+
 .control {
   box-sizing: border-box;
   display: inline-flex;

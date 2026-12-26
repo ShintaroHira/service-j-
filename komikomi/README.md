@@ -713,6 +713,45 @@ gliding in from both sides, random ？ and ！ marks).
   below, everything is centred, with the pages between text and buttons.
 - `StickyCta` watches this section by its id, `cta-band`.
 
+## Opening (2026-12-27)
+
+`components/home/Opening.tsx`, `lib/opening.ts`, `lib/opening-scene.ts`. When the
+home page is loaded, a light blue stage covers it for about 3.5 s. Modelled on
+the opening of the client's reference site, written for this one:
+
+1. A light goes round on a thin orbit until the script is ready (CSS only).
+2. About 400 pieces of glass, cut from the logo, come in on that orbit and land
+   in the order in which a hand writes the logo. The six services ride on the
+   orbit and go into the logo: 込み込み, everything included.
+3. A ring closes round the logo; under it 「更新も、管理も、込み込み。」.
+4. The stage opens inside the ring, the logo goes to its place in the header
+   (white over the film), and the hero's copy, the header's links and the film
+   follow.
+
+- **When.** On every load of `/`, also with a #hash (it opens onto that section).
+  From the second time of a visit (`sessionStorage`) it takes half the time. Not
+  on links within the site, on the browser's "back", with "reduce motion", high
+  contrast, data saving, without JavaScript or on paper.
+- **Ending it.** A click, a tap, a key, scrolling or SKIP, from the first paint on.
+- **If something is missing.** The page shows after 5 s without the script, after
+  2.5 s without the logo's picture, and at once if the canvas fails.
+- **State.** `<html data-opening>`, set before the first paint by the script in
+  `app/layout.tsx`. `onOpened()` lets others wait for it (scroll-in, film).
+  `--entrance` in `motion.css` delays the hero's parts.
+- **Search and speed.** The page lies complete under the stage. In a test its
+  largest picture still counted as shown after 0.6 s (LCP), layout shift 0.
+- **Changing it.** Words: `opening` in `content/home.ts`. Times: `FIRST`, `PEN`
+  and `OPENING` in `opening-scene.ts`, `STAND` and `HURRY` in `Opening.tsx` (then
+  also the bar's 3.45 s in the CSS). A new logo needs new strokes in
+  `logo-strokes.ts`. To remove the opening, take `<Opening>` out of the home page
+  and `OPENING_SCRIPT` out of `app/layout.tsx`.
+- Do not scale the film while the stage opens: without a graphics card that alone
+  took the rate from about 30 pictures a second to 10.
+
+Checked 2026-12-27 in headless Chrome only, at eleven sizes from 320 × 568 to
+2560 × 1300: 36–58 pictures a second while the pieces fly and about 30 while the
+stage opens, on a machine without a graphics card. Safari and Firefox are not checked.
+
 ## Hero video (2026-12-23)
 
 The client's 10-second clip (two people talking in an office, with music)
@@ -727,6 +766,7 @@ header's CSS (`src/components/layout/SiteHeader.module.css`).
   is below the middle of the window). Once the next sections take over, it
   pauses, and its sound fades out with it. Scrolling back resumes it.
 - It pauses at once while the tab is in the background.
+- After an opening (see above) it starts once the stage is open.
 - When the visitor opens another page, Next keeps the home page in memory,
   hidden. The video is paused there and resumes on return, if the hero is
   on screen.
@@ -1025,7 +1065,7 @@ in the order of a hand (K, its tail, the small letters, the sweep on top); the
 next band puts it out (about every 15 s). The dots near the mouse light up.
 - The letters are `assets/images/logo-white.webp`, made from the logo by
   `scripts/build-logo.mjs`. The order of the strokes, their ways and seconds are
-  in `STROKES` and `LETTERS` in `footer-lettering.ts`, in the logo's pixels. A
+  in `STROKES` and `LETTERS` in `lib/logo-strokes.ts`, in the logo's pixels. A
   new logo needs new ones; `.stage` in `SiteFooter.module.css` has its proportions.
 - Dots behind text and thin rules stay dim. The places are measured from the
   page, so new links need no change here. Around the word there are none (`GROUND`).
@@ -1066,7 +1106,7 @@ src/
     not-found.tsx, sitemap.ts, robots.txt, icon.png, apple-icon.png
   components/
     layout/             header, its links and menu, footer, SiteChrome (header + main + footer)
-    home/               the home sections, StickyCta
+    home/               the opening, the home sections, StickyCta
     inner/              title block, inner-page frame, SuccessMark, DownloadGate
     forms/              contact and download forms, fields
     ui/                 Button, SectionTitle, Logo, Appear, Scenery, Img, Lines,
@@ -1087,6 +1127,9 @@ src/
     appear.ts, modal.ts scroll-in, menu (ported from STUDIO)
     footer-lights.ts    the footer's dots and band of light
     footer-lettering.ts KOMIKOMI in the footer, written stroke by stroke
+    logo-strokes.ts     how a hand writes the logo (footer and opening)
+    opening.ts          whether there is an opening, and its state
+    opening-scene.ts    the opening's picture (canvas)
   assets/images/        images
 ```
 

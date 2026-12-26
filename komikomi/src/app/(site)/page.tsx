@@ -5,6 +5,7 @@ import { Faq } from "@/components/home/Faq";
 import { Features } from "@/components/home/Features";
 import { Flow } from "@/components/home/Flow";
 import { Hero } from "@/components/home/Hero";
+import { Opening } from "@/components/home/Opening";
 import { Pricing } from "@/components/home/Pricing";
 import { Problem } from "@/components/home/Problem";
 import { Solution } from "@/components/home/Solution";
@@ -14,6 +15,7 @@ import { Works } from "@/components/home/Works";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { Scene, Scenery } from "@/components/ui/Scenery";
 import { BRAND_READING } from "@/content/facts";
+import { opening } from "@/content/home";
 import { plain } from "@/content/markers";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
@@ -51,6 +53,7 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
+      <Opening {...opening} />
       <main className={`box ${styles.main}`}>
         <Hero />
         <Problem />

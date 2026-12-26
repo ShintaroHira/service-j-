@@ -2,6 +2,7 @@
 
 import Image, { type StaticImageData } from "next/image";
 import { useLayoutEffect, useRef, useState } from "react";
+import { isCovered, onOpened } from "@/lib/opening";
 import styles from "./HeroVideo.module.css";
 
 export type HeroVideoSource = { src: string; type: string };
@@ -16,6 +17,7 @@ export type HeroVideoSource = { src: string; type: string };
  *   the tab is hidden and when the visitor leaves the page: Next keeps a page
  *   the visitor left in the DOM, hidden by React's <Activity>, and the
  *   layout-effect cleanup below runs before it is hidden.
+ * - Under the opening (Opening.tsx) it only loads; it starts once the stage is open.
  * - The pause button stops it for good (WCAG 2.2.2). Visitors who prefer
  *   reduced motion see the first frame until they press play.
  * - Until the video plays, its first frame is shown as an optimised image.
@@ -46,6 +48,8 @@ type View = {
 };
 
 const SOUND_KEY = "komikomi:hero-sound";
+/** The opening's stage needs the browser's full attention: the film starts when it is out of the way. */
+const STAGE_MS = 1300;
 const FADE_IN_MS = 800;
 const FADE_OUT_MS = 300;
 /*
@@ -96,6 +100,7 @@ export function HeroVideo({ sources, poster }: { sources: readonly HeroVideoSour
 
     const nav = navigator as AutoplayNavigator;
     const motion = window.matchMedia(REDUCED_MOTION);
+    let covered = isCovered();
     let inView = false;
     let pageShown = document.visibilityState === "visible";
     let soundOff = soundTurnedOff();
@@ -107,7 +112,7 @@ export function HeroVideo({ sources, poster }: { sources: readonly HeroVideoSour
     let fadeFrame = 0;
 
     const wanted = () => choice.current === "playing" || (choice.current === "auto" && !motion.matches);
-    const shouldPlay = () => wanted() && inView && pageShown;
+    const shouldPlay = () => wanted() && !covered && inView && pageShown;
 
     const render = () =>
       setView({ ready: true, shown: shown.current, playing: wanted() && !refused, soundOn: !soundOff && !video.muted });
@@ -287,6 +292,12 @@ export function HeroVideo({ sources, poster }: { sources: readonly HeroVideoSour
     );
     observer.observe(area);
 
+    if (covered) video.preload = "auto";
+    const forget = onOpened(() => {
+      covered = false;
+      update();
+    }, STAGE_MS);
+
     document.addEventListener("visibilitychange", onVisibility);
     motion.addEventListener("change", onMotion);
     for (const type of GESTURES) document.addEventListener(type, onGesture, { capture: true, passive: true });
@@ -310,6 +321,7 @@ export function HeroVideo({ sources, poster }: { sources: readonly HeroVideoSour
 
     return () => {
       observer.disconnect();
+      forget();
       document.removeEventListener("visibilitychange", onVisibility);
       motion.removeEventListener("change", onMotion);
       for (const type of GESTURES) document.removeEventListener(type, onGesture, { capture: true });

@@ -1,4 +1,5 @@
-import { createLettering, WRITING, type Lettering } from "./footer-lettering";
+import { createLettering, type Lettering } from "./footer-lettering";
+import { WRITING } from "./logo-strokes";
 
 /*
  * The footer's lights. A slanted band of light sweeps over a field of dots;

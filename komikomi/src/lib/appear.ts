@@ -1,3 +1,5 @@
+import { onOpened } from "./opening";
+
 /*
  * Scroll-in ("appear") runtime. An element is rendered with the `appear`
  * class; it loses the class, once, when it scrolls into view. What moves,
@@ -31,6 +33,10 @@ function getObserver() {
 export function observeAppear(element: HTMLElement): () => void {
   if (!element.classList.contains("appear")) return () => {};
   const io = getObserver();
-  io.observe(element);
-  return () => io.unobserve(element);
+  // Not under the closed stage of the opening: nobody would see it.
+  const forget = onOpened(() => io.observe(element));
+  return () => {
+    forget();
+    io.unobserve(element);
+  };
 }

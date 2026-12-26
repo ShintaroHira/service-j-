@@ -1,0 +1,294 @@
+/*
+ * The opening's stage (Opening.tsx). It exists only while <html> has
+ * data-opening (lib/opening.ts); --speed is higher from the second time on.
+ */
+.stage {
+  /* The logo: its width, and its middle's distance from the top. */
+  --wide: min(620px, 78vw, 100svh);
+  --middle: 46.5%;
+  position: fixed;
+  inset: 0;
+  z-index: 5; /* above the header, the bar at the bottom (3) and .root::before (SiteChrome.module.css) */
+  display: none;
+  overflow: hidden;
+  font-family: var(--font-ja);
+  cursor: pointer;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media screen {
+  :global(html[data-opening]) .stage {
+    display: block;
+  }
+}
+
+/* The floor until the canvas has it: the same colours as `floor` in lib/opening-scene.ts. */
+.stage:not([data-running]) {
+  background:
+    radial-gradient(
+      62% 58% at 50% 50%,
+      rgb(255 255 255 / 0.9),
+      rgb(255 255 255 / 0.861) 12.5%,
+      rgb(255 255 255 / 0.759) 25%,
+      rgb(255 255 255 / 0.615) 37.5%,
+      rgb(255 255 255 / 0.45) 50%,
+      rgb(255 255 255 / 0.285) 62.5%,
+      rgb(255 255 255 / 0.141) 75%,
+      rgb(255 255 255 / 0.039) 87.5%,
+      rgb(255 255 255 / 0)
+    ),
+    linear-gradient(#f9fcff, #eff7fd 55%, #dceefa);
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* A light goes round on the orbit from the first moment on, until the pieces come in. */
+.wait {
+  position: absolute;
+  --round: min(var(--wide) * 1.45, 97vw);
+  top: calc(var(--middle) - var(--round) / 2);
+  left: calc(50% - var(--round) / 2);
+  width: var(--round);
+  aspect-ratio: 1;
+  transform: rotate(-11.5deg) scaleY(0.5);
+  transition:
+    opacity 0.4s ease,
+    visibility 0.4s;
+}
+
+.stage[data-running] .wait {
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (orientation: portrait) {
+  .wait {
+    transform: rotate(-11.5deg) scaleY(0.92);
+  }
+}
+
+.wait::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(rgb(108 191 240 / 0) 35%, #6cbff0);
+  -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
+  mask: radial-gradient(closest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
+  animation:
+    round 1.5s linear infinite,
+    early 0.5s ease 0.1s backwards;
+}
+
+@keyframes round {
+  to {
+    rotate: 1turn;
+  }
+}
+
+/* The finished logo takes the place of its pieces, and later goes to the header. */
+.logo {
+  position: absolute;
+  top: calc(var(--middle) - var(--wide) * 547 / 4000);
+  left: calc(50% - var(--wide) / 2);
+  width: var(--wide);
+  aspect-ratio: 2000 / 547;
+  transform-origin: 0 0;
+  visibility: hidden;
+}
+
+.stage:is([data-whole], [data-open]) .logo {
+  visibility: visible;
+}
+
+/* Ended early: it takes over from the pieces in the air. */
+.stage[data-open]:not([data-whole]) .logo {
+  animation: early 0.3s ease backwards;
+}
+
+@keyframes early {
+  from {
+    opacity: 0;
+  }
+}
+
+.blue,
+.white {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.white {
+  opacity: 0;
+  filter: brightness(0) invert(1);
+}
+
+/* ---- The words under it ---- */
+
+.text {
+  position: absolute;
+  top: calc(var(--middle) + var(--wide) * 547 / 4000 + clamp(14px, var(--wide) * 0.045, 28px));
+  right: 0;
+  left: 0;
+  text-align: center;
+  white-space: nowrap;
+  visibility: hidden;
+}
+
+.stage[data-whole] .text {
+  visibility: visible;
+}
+
+.caption {
+  margin: 0;
+  overflow: clip;
+  font-size: clamp(17px, var(--wide) * 0.042, 26px);
+  font-weight: 700;
+  line-height: 1.7;
+  letter-spacing: 0.16em;
+  text-indent: 0.16em;
+  color: var(--color-navy);
+}
+
+.accent {
+  color: var(--color-blue);
+}
+
+/* The letters come up out of the line, one after the other. */
+.letter {
+  display: inline-block;
+  text-indent: 0;
+}
+
+.line {
+  margin: 0;
+  font-size: clamp(11px, var(--wide) * 0.021, 13px);
+  font-weight: 500;
+  line-height: 1.9;
+  letter-spacing: 0.12em;
+  text-indent: 0.12em;
+  color: #3d6584;
+}
+
+/* It stays clear of the ring. */
+@media (max-width: 400px) {
+  .line {
+    letter-spacing: 0.05em;
+    text-indent: 0.05em;
+  }
+}
+
+@media (max-width: 350px) {
+  .line {
+    font-size: 10px;
+  }
+}
+
+@media (max-height: 520px) {
+  .line {
+    display: none;
+  }
+}
+
+.stage[data-whole] .letter {
+  animation: letter calc(0.7s / var(--speed)) var(--ease-out) backwards;
+  animation-delay: calc(var(--i) * 0.032s / var(--speed));
+}
+
+.stage[data-whole] .line {
+  animation: line calc(0.7s / var(--speed)) ease-out calc(0.35s / var(--speed)) backwards;
+}
+
+@keyframes letter {
+  from {
+    opacity: 0;
+    translate: 0 105%;
+  }
+}
+
+@keyframes line {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+}
+
+/* ---- The way out ---- */
+
+.skip {
+  position: absolute;
+  right: 0;
+  bottom: max(20px, 3.4svh);
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: max-content;
+  height: 44px;
+  margin: 0 auto;
+  padding: 0 18px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  color: #3d6584;
+}
+
+/* Phones on their side: the ring needs the middle. */
+@media (max-height: 520px) {
+  .skip {
+    left: auto;
+    right: 12px;
+    bottom: 8px;
+  }
+}
+
+.skip:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 2px;
+}
+
+/* How far it is. */
+.bar {
+  position: relative;
+  width: 72px;
+  height: 1px;
+  background: rgb(11 116 181 / 0.2);
+}
+
+.bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-sky);
+  transform-origin: left;
+  scale: 0 1;
+}
+
+.stage[data-running] .bar::after {
+  scale: 1 1;
+  transition: scale calc(3.45s / var(--speed)) cubic-bezier(0.3, 0.2, 0.5, 1);
+}
+
+/* The stage opens: everything but the logo goes, and the page can be used. */
+.stage[data-open] {
+  pointer-events: none;
+}
+
+.stage[data-open] :is(.text, .skip) {
+  opacity: 0;
+  translate: 0 -8px;
+  transition:
+    opacity 0.28s ease,
+    translate 0.4s ease;
+}

@@ -7,3 +7,14 @@
   overflow: clip;
   background: #f7fbff; /* under the sky (Scenery.tsx) */
 }
+
+/* The opening's floor, from the first paint on, until its stage is there (components/home/Opening.tsx). */
+@media screen {
+  :global(html[data-opening]:not([data-opening="open"])) .root::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 4;
+    background: #f1f8fe;
+  }
+}

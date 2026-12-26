@@ -25,6 +25,9 @@
   --anim-line-x: km-line-x 0.9s var(--ease-out) backwards;
   --anim-line-y: km-line-y 0.9s var(--ease-out) backwards;
   --anim-pop: km-pop 0.7s var(--ease-out) backwards;
+
+  /* When the hero's parts begin: later while the opening's stage is opening (components/home/Opening.tsx). */
+  --entrance: 0ms;
 }
 
 @keyframes km-rise {
@@ -185,5 +188,14 @@
   .appear.m-wipe,
   .appear :is(.m-rise, .m-side, .m-soft, .m-fade, .m-pop, .m-settle, .m-wipe, .m-draw > *) {
     animation: none;
+  }
+
+  /* Under the opening's closed stage nothing moves yet. */
+  html[data-opening]:not([data-opening="open"]) :is(.m-rise, .m-soft) {
+    animation: none;
+  }
+
+  html[data-opening="open"] {
+    --entrance: 640ms;
   }
 }

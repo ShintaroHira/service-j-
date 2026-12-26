@@ -62,6 +62,15 @@ export const hero = {
   },
 };
 
+/** The opening of the home page (components/home/Opening.tsx). */
+export const opening = {
+  /** The name explained, after the client's 「更新も、管理も、月額料金に「込み込み」。」 (`solution` below). */
+  caption: ["更新も、", "管理も、", "込み込み。"],
+  line: SERVICE_CATEGORY,
+  /** The six services of `support`, in short. */
+  words: ["ホームページ制作", "更新代行", "投稿代行", "保守管理", "SSL化対応", "チャット相談"],
+};
+
 /** A phrase set in the accent colour, bold and larger on the home page. */
 export type ProblemEmphasis = { em: string };
 
