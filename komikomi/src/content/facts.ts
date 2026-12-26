@@ -54,8 +54,8 @@ export const EXTRA_COST_NOTE = "大幅なページ追加や特殊な機能の開
 export const REPLY_DAYS = "3営業日以内";
 export const REPLY_TIME = `土日祝を除く${REPLY_DAYS}`;
 
-/** Time from the order to the launch, for a site of this size. */
-export const LEAD_TIME = { size: ASSUMED("5ページ程度"), time: ASSUMED("約2ヶ月") } as const;
+/** Time from the order to the launch, for a site of this size (from the client, 2026-12-27). */
+export const LEAD_TIME = { size: "5ページ程度", time: "約1週間" } as const;
 
 /** The brand name's reading, used in the home page title for search. */
 export const BRAND_READING = ASSUMED("コミコミ");

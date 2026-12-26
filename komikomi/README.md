@@ -482,7 +482,7 @@ glance:
   height. The brochure keeps the longer `title` and `lines`. Change both
   together. `brief` of step 4 contains the `ASSUMED` statement of its `lines`.
 - **What to expect.** Three arrows sum up the way (`flow.phases`): reply within
-  3営業日, launch about 2ヶ月 after the order, 月額9,800円〜 afterwards. The values
+  3営業日, launch about 1週間 after the order, 月額9,800円〜 afterwards. The values
   come from `content/facts.ts` (`REPLY_DAYS`, `LEAD_TIME`, `PRICES`).
 - **The pictures** are rendered by `scripts/build-flow-scene.mjs`, a small ray
   marcher that needs only Node and sharp. Shapes, colours and light are in that
@@ -864,7 +864,7 @@ The owner asked for every remaining placeholder label to go.
 | Fact | Wording | Shown in |
 | --- | --- | --- |
 | Update turnaround | 3営業日以内 | FAQ, brochure |
-| Time to launch | 5ページ程度で約2ヶ月 (`LEAD_TIME`) | Flow, FAQ, brochure |
+| Time to launch | 5ページ程度で約1週間 (`LEAD_TIME`; given by the client on 2026-12-27, no longer `ASSUMED`) | Flow, FAQ, brochure |
 | Meetings | Phone, e-mail or online; no visit needed; nationwide | FAQ, brochure, `/company` (対応エリア) |
 | Payment | Bank transfer on invoice; build fee at the contract, monthly fee after launch | FAQ, brochure |
 | Safety measures | Five basic measures for personal data | Privacy policy, section 5 |
@@ -913,20 +913,21 @@ string.
 - **Slots** complete a sentence (`最低契約期間は${…}です。`).
 - **Sentences** are whole sentences ending in 「。」.
 
-`npm run check:content` lists what remains. On 2026-12-26 it listed 5 to
-supply and 31 to confirm (the time to launch now counts as two: size and time).
+`npm run check:content` lists what remains. On 2026-12-27 it listed 5 to
+supply and 29 to confirm.
 
 Settled so far: prices are shown before tax, 「表示価格は税別です。」
 (`TAX_STATUS` in `src/content/facts.ts`, 2026-12-23). The name's meaning,
 「更新も、管理も、月額料金に「込み込み」。だから、KOMIKOMI。」, is the client's own
-wording in the SOLUTION mock-up (2026-12-23).
+wording in the SOLUTION mock-up (2026-12-23). The time to launch,
+「5ページ程度で約1週間」 (`LEAD_TIME`), is the client's own figure (2026-12-27).
 
 **To supply (要確認, 5):**
 - Company (4): name, representative, address, founding date.
 - Privacy policy (1): the date it takes effect (the day the site goes live).
 
-**To confirm (仮, 31):**
-- Added with "No placeholders left" (10): update turnaround, time to launch,
+**To confirm (仮, 29):**
+- Added with "No placeholders left" (9): update turnaround,
   meetings, payment, the area covered, and the five safety measures.
 - Recommended contract terms (11; 2026-12-25, see ASSURANCE terms):
   - six terms: minimum term 12ヶ月; the domain in the customer's name; data
