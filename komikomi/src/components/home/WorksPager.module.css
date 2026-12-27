@@ -1,0 +1,357 @@
+/*
+ * WORKS: 「← 前へ　1 / 20　次へ →」, one blue pill under the cards, of the same
+ * blue as the chosen field above them. Once a page has been turned (.floating)
+ * it stays at the window's lower edge as long as the cards are there, so that
+ * the button is always at the same place.
+ *
+ * A fine white light goes round along its edge; one round (--lap) is the time a
+ * page is shown (WorksPager.tsx).
+ */
+.pager {
+  --lap: 12s;
+  --edge: 24px; /* from the window's lower edge */
+
+  position: relative;
+  z-index: 1;
+  display: none;
+  justify-content: center;
+  margin-top: clamp(32px, 4vw, 52px);
+  font-family: var(--font-ja);
+  font-feature-settings: "palt";
+  pointer-events: none; /* beside the pill the cards can be clicked */
+}
+
+@media screen and (scripting: enabled) {
+  .pager {
+    display: flex;
+  }
+}
+
+.floating {
+  position: sticky;
+  bottom: var(--edge);
+}
+
+/* From the pill's upper edge to the window's, once it floats: in the window as a whole, nothing will move. */
+.reach {
+  position: absolute;
+  inset: 0 50% calc(-1 * var(--edge));
+}
+
+.bar {
+  --height: 60px;
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: var(--height);
+  padding: 0 9px;
+  border-radius: 999px;
+  background: linear-gradient(150deg, #137abb, var(--color-blue) 45%, var(--color-blue-deep));
+  box-shadow: 0 16px 30px -14px rgb(7 83 132 / 0.6);
+  color: var(--color-white);
+  pointer-events: auto;
+}
+
+/* The line the light runs on. */
+.bar::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+/* ---- The light ---- */
+
+/*
+ * Its strokes lie on the line's middle, 4.5px from the edge. A rectangle begins
+ * at its upper left corner; turned round, the light sets out from under 「→」,
+ * goes clockwise, and comes back there.
+ */
+.light {
+  position: absolute;
+  inset: 4.5px;
+  width: calc(100% - 9px);
+  height: calc(100% - 9px);
+  overflow: visible;
+  rotate: 180deg;
+  fill: none;
+  stroke: var(--color-white);
+  pointer-events: none;
+  animation: round var(--lap) linear both paused;
+}
+
+.running {
+  animation-play-state: running;
+}
+
+/* All the strokes inherit it. They repeat after 100, so the end is the beginning. */
+@keyframes round {
+  from {
+    stroke-dashoffset: 100;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.light rect {
+  rx: calc(var(--height) / 2 - 4.5px);
+}
+
+.beam {
+  stroke-width: 1;
+  stroke-opacity: 0.085;
+}
+
+/* What it sheds on the blue around it. */
+.glow {
+  stroke-width: 2;
+  stroke-opacity: 0.22;
+  filter: blur(1.5px);
+}
+
+.head {
+  stroke-width: 1.25;
+  stroke-linecap: round;
+}
+
+/* 「自動切り替えを止める」: only seen when it has the focus. */
+.stop {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  margin: 0;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-navy);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  color: var(--color-white);
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.stop:not(:focus-visible) {
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  clip-path: inset(50%);
+}
+
+/* ---- The two buttons ---- */
+
+.button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  height: calc(var(--height) - 18px);
+  margin: 0;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(5 58 96 / 0);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation; /* no zoom on quick taps */
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.35s var(--ease-out);
+}
+
+.previous {
+  flex-direction: row-reverse;
+}
+
+.icon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: translate 0.35s var(--ease-out);
+}
+
+/* ---- 1 / 20 ---- */
+
+/* Between two fine lines. */
+.place {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 88px; /* the buttons don't move when the number gets longer */
+  margin: 0 4px;
+  border: solid rgb(255 255 255 / 0.28);
+  border-width: 0 1px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.page {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.pages {
+  margin-left: 3px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  white-space: pre;
+}
+
+/* ---- States ---- */
+
+@media (hover: hover) {
+  .button:hover {
+    background: rgb(5 58 96 / 0.32);
+  }
+
+  .next:hover .icon {
+    translate: 3px 0;
+  }
+
+  .previous:hover .icon {
+    translate: -3px 0;
+  }
+}
+
+.button:focus-visible {
+  outline: 1.5px solid var(--color-white);
+  outline-offset: -1.5px;
+  background: rgb(5 58 96 / 0.32);
+}
+
+.stop:focus-visible {
+  outline: 3px solid var(--color-blue);
+  outline-offset: 2px;
+}
+
+/* ---- Smaller screens ---- */
+
+/* Above the bar with the two buttons (StickyCta.module.css). */
+@media (max-width: 900px) {
+  .pager {
+    --edge: calc(84px + env(safe-area-inset-bottom));
+  }
+}
+
+/* Between the edges of the window there is also the page-top button (PageTop.module.css). */
+@media (max-width: 540px) {
+  .bar {
+    --height: 56px;
+
+    padding: 0 7px;
+  }
+
+  .button {
+    gap: 7px;
+    height: 44px;
+    padding: 0 10px;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+  }
+
+  .icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .place {
+    min-width: 66px;
+    margin: 0 1px;
+  }
+
+  .page {
+    font-size: 18px;
+  }
+
+  .pages {
+    margin-left: 2px;
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 389px) {
+  .button {
+    gap: 5px;
+    padding: 0 8px;
+    letter-spacing: 0.02em;
+  }
+
+  .place {
+    min-width: 60px;
+    margin: 0;
+  }
+}
+
+@media (max-width: 359px) {
+  .button {
+    justify-content: center;
+    width: 44px;
+  }
+
+  .label {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+  }
+}
+
+/* ---- Settings ---- */
+
+/* Pages that turn by themselves are motion too. */
+@media (prefers-reduced-motion: reduce) {
+  .light,
+  .reach,
+  .stop {
+    display: none;
+  }
+
+  .button,
+  .icon {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .bar {
+    outline: 1px solid CanvasText;
+  }
+
+  .light {
+    stroke: Highlight;
+  }
+
+  .glow {
+    display: none;
+  }
+
+  .button:focus-visible {
+    outline-color: Highlight;
+  }
+}

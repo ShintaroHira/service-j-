@@ -31,8 +31,7 @@ type Shape =
   | { kind: "beam"; y: Y; side: Side; out: number; pale?: true }
   | { kind: "spark"; y: Y; side: Side; out: number; small?: true };
 
-/** `trail`: more shapes follow further down when the section grows very long (WORKS opened). */
-type Look = { tone?: "sky"; trail?: true; shapes: readonly Shape[] };
+type Look = { tone?: "sky"; shapes: readonly Shape[] };
 
 /** One large shape at a time on each side, never two on top of each other, and nothing under a title. */
 const LOOKS = {
@@ -69,7 +68,6 @@ const LOOKS = {
     ],
   },
   works: {
-    trail: true,
     shapes: [
       { kind: "blob", y: "640px", side: "left", out: 14, size: 42, form: 1, look: "sky", line: true },
       { kind: "beam", y: "460px", side: "right", out: -4 },
@@ -178,14 +176,13 @@ export function Scenery({ opening, children }: { opening?: boolean; children: Re
 }
 
 export function Scene({ look, children }: { look: keyof typeof LOOKS; children: ReactNode }) {
-  const { tone, trail, shapes }: Look = LOOKS[look];
+  const { tone, shapes }: Look = LOOKS[look];
   return (
     <div className={styles.scene}>
       <div className={`${styles.shapes} ${tone ? styles[`${tone}Tone`] : ""}`} aria-hidden="true">
         {shapes.map((shape) => (
           <Drawn key={`${shape.kind}${shape.y}`} {...shape} />
         ))}
-        {trail && <div className={styles.trail} />}
       </div>
       {children}
     </div>

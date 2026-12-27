@@ -4,12 +4,21 @@ import { Img } from "@/components/ui/Img";
 import type { Work } from "@/content/works";
 import styles from "./Works.module.css";
 
-/** One work: its site on a computer and a phone, in a card that links to it. */
-export function WorkCard({ item, index }: { item: Work; index: number }) {
+/** The widths of the two pictures. */
+export const SHOT_SIZES = {
+  desktop: "(max-width: 560px) calc(82vw - 33px), (max-width: 767px) 427px, (max-width: 1023px) 380px, 302px",
+  phone: "(max-width: 560px) calc(21vw - 9px), (max-width: 767px) 110px, (max-width: 1023px) 97px, 78px",
+};
+
+/**
+ * One work: its site on a computer and a phone, in a card that links to it.
+ * On a turned page it comes in from the side.
+ */
+export function WorkCard({ item, index, turned }: { item: Work; index: number; turned?: boolean }) {
   return (
     <Appear
       as="li"
-      className={`${styles.card} m-rise`}
+      className={`${styles.card} ${turned ? "m-side" : "m-rise"}`}
       style={{ "--i": index % 3 } as CSSProperties}
     >
       <div className={styles.visual}>
@@ -18,7 +27,7 @@ export function WorkCard({ item, index }: { item: Work; index: number }) {
             <Img
               src={item.shot.desktop}
               alt={`${item.title}のトップページ`}
-              sizes="(max-width: 560px) calc(82vw - 33px), (max-width: 767px) 427px, (max-width: 1023px) 380px, 302px"
+              sizes={SHOT_SIZES.desktop}
               className={styles.shot}
             />
           </div>
@@ -27,7 +36,7 @@ export function WorkCard({ item, index }: { item: Work; index: number }) {
               <Img
                 src={item.shot.phone}
                 alt="同じページのスマートフォン表示"
-                sizes="(max-width: 560px) calc(21vw - 9px), (max-width: 767px) 110px, (max-width: 1023px) 97px, 78px"
+                sizes={SHOT_SIZES.phone}
                 className={styles.shot}
               />
             </div>

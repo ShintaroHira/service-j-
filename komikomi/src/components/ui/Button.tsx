@@ -10,7 +10,7 @@ type ButtonStyle = {
   tone?: "solid" | "line" | "light" | "glass";
   /** sm: header bar. md: everywhere else. */
   size?: "sm" | "md";
-  icon?: "arrow" | "download" | "down" | "up" | "none";
+  icon?: "arrow" | "download" | "none";
 };
 
 type ButtonProps = ButtonStyle & {
@@ -29,8 +29,6 @@ const classes = ({ tone = "solid", size = "md" }: ButtonStyle, className = "") =
 const ICONS = {
   arrow: "M3 10H17M11.5 4.5L17 10L11.5 15.5",
   download: "M10 3V13M5 8.5L10 13.5L15 8.5M3.5 17H16.5",
-  down: "M4 7L10 13L16 7",
-  up: "M4 13L10 7L16 13",
 };
 
 function Face({ icon = "arrow", children }: { icon?: ButtonStyle["icon"]; children: ReactNode }) {
@@ -64,34 +62,6 @@ export function SubmitButton({ children, className }: { children: ReactNode; cla
   return (
     <button type="submit" className={classes({}, className)}>
       <Face>{children}</Face>
-    </button>
-  );
-}
-
-type PushButtonProps = ButtonStyle & {
-  onClick: () => void;
-  /** Runs when the pointer or the focus reaches it: time to load what it will show. */
-  onApproach?: () => void;
-  /** The id of the element it changes. */
-  controls: string;
-  /** Whether that element is open. */
-  expanded: boolean;
-  children: ReactNode;
-};
-
-/** The same button, changing something on the page (in client components). */
-export function PushButton({ onClick, onApproach, controls, expanded, icon, children, ...look }: PushButtonProps) {
-  return (
-    <button
-      type="button"
-      className={classes(look)}
-      onClick={onClick}
-      onPointerEnter={onApproach}
-      onFocus={onApproach}
-      aria-controls={controls}
-      aria-expanded={expanded}
-    >
-      <Face icon={icon}>{children}</Face>
     </button>
   );
 }

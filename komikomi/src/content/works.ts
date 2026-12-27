@@ -54,7 +54,7 @@ type WorkEntry = {
 
 export type Work = WorkEntry & { shot: { desktop: StaticImageData; phone?: StaticImageData } };
 
-/** The page itself has this many cards, two rows on a computer; the others load on demand. */
+/** The page itself has this many cards: a page of the list on a computer (WorksList.tsx). The others load on demand. */
 export const FIRST_WORKS = 6;
 
 /** A work appears once it has a picture (scripts/build-works-shots.mjs). */

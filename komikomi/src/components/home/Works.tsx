@@ -22,7 +22,7 @@ export function Works() {
             </>
           }
         />
-        <WorksList fields={fields} total={items.length} more={items.length > FIRST_WORKS}>
+        <WorksList fields={fields} total={items.length}>
           {items.slice(0, FIRST_WORKS).map((item, index) => (
             <WorkCard key={item.id} item={item} index={index} />
           ))}

@@ -412,13 +412,43 @@ tab.
     The blue plate glides to the chosen field (not with reduced motion).
   - If the cards can't be loaded, the choice goes back to where it was.
   - Without JavaScript and on paper the panel is left out.
-- **「もっと見る」** (`WorksList.tsx`). About two rows are shown at first, in every
-  field: six cards on a computer, four on a tablet, three on a phone. The button
-  names the number of works in the field and shows all the others. 「閉じる」 then stays at the window's lower edge and goes
-  back to the first two rows. The page itself carries only six cards
-  (`FIRST_WORKS`); the others are loaded when the button or a field is used
-  (`WorksRest.tsx`), because all of them together would more than double the
-  page's weight. Without JavaScript the first six are shown.
+- **Pages** (`WorksList.tsx`, `WorksPager.tsx`; since 2026-12-27, instead of
+  「もっと見る」, which made the page some 22,000px longer). The cards come in
+  pages of about two rows: six on a computer, four on a tablet, three on a
+  phone. 「← 前へ　1 / 20　次へ →」 turns them in place, so PRICE is always near.
+  - The pager stands under the cards. Once a page has been turned it stays at
+    the window's lower edge while the cards are there: the button is always at
+    the same place. A new page begins at its first card, below the header.
+  - On touch screens a swipe turns the page too.
+  - The pages go round in a circle, both ways: after the last comes the first.
+  - **The light.** A white light goes round the pager's edge, clockwise from
+    「→」 and back to it; then the next page comes by itself. One round is
+    `--lap` in `WorksPager.module.css` (12 seconds). The light is as fine as the
+    line it runs on (1px, with a long tail and hardly any glow): the client found
+    the first one, 4px on a white pager, far too thick. White needs a dark
+    ground to be seen that fine, so the pager has the blue of the chosen field,
+    with white text (4.6 : 1 or more). It is an SVG stroke, so that
+    it has the same speed on the straight parts and in the bends, and the page
+    turns when its CSS animation ends: the two can't drift apart.
+    - It moves only while the whole pager is in the window. It waits while the
+      mouse has moved onto a card, a finger is on one, or a card has the
+      keyboard's focus. A mouse that only lies over a card after scrolling
+      doesn't count.
+    - Any turn, a chosen field, a failed load and coming back from another tab
+      start a new round.
+    - A page that turns by itself doesn't scroll to its first card and isn't
+      announced. The window is scrolled by the difference in height, so that the
+      pager and PRICE stay where they are (`holdPager`).
+    - 「自動切り替えを止める」 comes first in the pager for keyboards and screen
+      readers, and is seen when it has the focus (WCAG 2.2.2). With reduced
+      motion there is no light, and no page turns by itself.
+  - A field starts at its first page; with one page there is no pager. When the
+    window changes its width, the page with the same work is shown.
+  - The page itself carries only six cards (`FIRST_WORKS`). The others are
+    loaded with the first turn or field (`WorksPage.tsx`), because all of them
+    together would more than double the page's weight. The pictures of the next
+    page are loaded ahead, unless the visitor saves data.
+  - Without JavaScript the first six are shown.
 - **Adding a work.** Only sites KOMIKOMI made, with the customer's permission:
   the heading and the lead tell visitors so.
   1. Add an entry to `src/content/works.json`, with its `field` (the ids are in
@@ -618,7 +648,6 @@ The code is in `components/ui/Scenery.tsx` and `Scenery.module.css`:
 | `line` | A thin line beside the blob's edge |
 | `flip` | A wave the other way round |
 | `tone` | A soft tone behind the whole section (`sky`) |
-| `trail` | WORKS only: more blobs further down while the full list is open |
 
 `out` and `size` count in `--unit`, which is 1% of the window, but at least
 7.2px and at most 21px.
@@ -631,8 +660,7 @@ Rules to keep when changing it:
   band has curved edges like the waves. A tone ends at zero on both sides,
   otherwise a line appears between two sections.
 - WORKS and the FAQ place their shapes by length, because their height changes
-  when the list opens or the category is switched. `.trail` starts below the
-  closed WORKS section (2125px at most), so it moves if that gets taller.
+  when the page is turned or the category is switched.
 - Below 768px only the blobs, the waves and the dots show, because streaks and
   stars would run through the text.
 - Measure the contrast of text again after making a colour deeper.
@@ -1079,6 +1107,21 @@ next band puts it out (about every 15 s). The dots near the mouse light up.
   with the word lit. Without JavaScript, on paper and in forced colours there are
   no lights and no gap.
 
+**Page-top button** (`components/layout/PageTop`, 2026-12-27). The round button
+at the lower right of every page, after the one on the client's reference site:
+a 58px circle with a fine chevron, in a ring that fills as the page is read; on
+hover the circle fills. It scrolls to the top.
+- It has a ground of white glass, so that it can be seen on every section and
+  on the blue footer.
+- It shows from 100px down; on the home page once the header has turned white,
+  so never over the film. At the end of the page it makes way for the footer's
+  own 「ページの先頭へ」; the ring is full there.
+- From about 1360px up it stands beside the content without touching it. Up to
+  900px it sits above the bar of `StickyCta` while that is there (its
+  `data-visible`).
+- It scrolls by script and leaves no `#top` in the address: Next's router does
+  not know such entries, and 「戻る」 from the next page would stop there.
+
 **Sub-pages** (`components/inner`). `InnerPage` puts a breadcrumb, the home
 page's brush-stroke title and the content on the same background as the home
 page. The 404 page uses it too. The photo banners were removed.
@@ -1107,7 +1150,7 @@ src/
     api/forms/[form]/   form endpoint
     not-found.tsx, sitemap.ts, robots.txt, icon.png, apple-icon.png
   components/
-    layout/             header, its links and menu, footer, SiteChrome (header + main + footer)
+    layout/             header, its links and menu, footer, PageTop, SiteChrome (header + main + footer)
     home/               the opening, the home sections, StickyCta
     inner/              title block, inner-page frame, SuccessMark, DownloadGate
     forms/              contact and download forms, fields
@@ -1462,6 +1505,25 @@ Chromium can't play H.264), with Chrome's real autoplay rules:
   - `tsc`, lint and the build pass, with no console warnings.
   - `check:content` lists 18 + 9 markers (the five WORKS markers are gone).
 - The brochure has no WORKS page, so the PDF is unchanged.
+
+**WORKS pages (2026-12-27),** on a production build in headless Chrome:
+
+- With six, four and three cards on a page: turning through 「すべて」 and every
+  field shows each of its works once, in order (120 in all).
+- In 「すべて」 the section is between 1905 and 2032px high at 1440px (2366 and
+  2646px on a 375px phone), whatever the page; the opened list was some 22,000px
+  longer. The pager's place in the window doesn't change.
+- The light: 12.0 seconds from page to page; all pages come in order and begin
+  again at the first (at 1440, 768 and 375px, and in every field at 1440px). The
+  pager and the next section move by less than 1px when a page turns by itself.
+  It waits, goes on and stops as described above. 60 frames a second, 54 with the
+  processor slowed down to a quarter.
+- Quick clicks never open a customer's site by accident. Swiping, scrolling and
+  tapping don't get in each other's way.
+- Keyboard, going away and back, changing the width, a failed load, reduced
+  motion, no JavaScript, print and forced colours.
+- From 320 to 2560px the pager keeps clear of the page-top button. No card is
+  wider than its place any more (before, long names pushed some out of it).
 
 **WORKS fields (2026-12-26),** on a production build in headless Chrome:
 

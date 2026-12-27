@@ -29,7 +29,13 @@ export function StickyCta() {
 
   return (
     <>
-      <div className={`box ${styles.bar} ${visible ? styles.visible : ""}`} inert={!visible} aria-hidden={!visible}>
+      {/* data-visible: the page-top button makes room for the bar (PageTop.module.css). */}
+      <div
+        className={`box ${styles.bar} ${visible ? styles.visible : ""}`}
+        data-visible={visible || undefined}
+        inert={!visible}
+        aria-hidden={!visible}
+      >
         <Button href="/download" label={CTA.downloadShort} tone="line" size="sm" icon="none" className={styles.button} cta="sticky-download" />
         <Button href="/contact" label={CTA.contact} size="sm" icon="none" className={styles.button} cta="sticky-contact" />
       </div>

@@ -4,9 +4,9 @@
  * on a phone. Each card is one link to the live site (the link's ::after
  * covers it).
  *
- * ≥1024px three cards in a row; 768–1023px two; ≤767px one. Only about two
- * rows are shown at first (.short, see WorksList.tsx). The panel of fields
- * above them has its own file, WorksFilter.module.css.
+ * ≥1024px three cards in a row; 768–1023px two; ≤767px one. A page has about
+ * two rows (WorksList.tsx). The panel of fields above them and the pager under
+ * them have their own files, WorksFilter.module.css and WorksPager.module.css.
  */
 .section {
   --radius: 16px;
@@ -41,6 +41,8 @@
   margin: 0;
   padding: 0;
   list-style: none;
+  scroll-margin-top: 94px; /* where a new page begins: 20px below the header */
+  touch-action: pan-y pinch-zoom; /* swiping sideways turns the page */
 }
 
 /* Four rows shared by the cards beside it: picture, name, text and foot line up. */
@@ -48,7 +50,7 @@
   position: relative;
   display: grid;
   grid-row: span 4;
-  grid-template-rows: subgrid;
+  grid-template: subgrid / minmax(0, 1fr); /* never wider than the card, whatever is in it */
   row-gap: 0;
   min-width: 0;
   overflow: clip;
@@ -176,6 +178,7 @@
   font-weight: 700;
   line-height: 1.5;
   letter-spacing: 0.02em;
+  overflow-wrap: anywhere; /* a name in one long word */
   color: var(--color-navy);
 }
 
@@ -279,84 +282,18 @@
   transition: translate 0.45s var(--ease-out);
 }
 
-/* ---- 「もっと見る」 --------------------------------------------------------- */
+/* ---- A page of works ----------------------------------------------------- */
 
-.more {
-  display: none;
-  justify-content: center;
-  margin-top: clamp(32px, 4vw, 52px);
-}
-
-.more button {
-  min-width: min(300px, 100%);
-}
-
-/* How many works the chosen field has in all. */
-.total {
-  font-size: 0.86em;
-  font-weight: 500;
-}
-
-/* 「閉じる」 stays in reach at the window's lower edge while the long list goes by. */
-.less {
-  position: sticky;
-  z-index: 1;
-  bottom: 24px;
-  display: flex;
-  justify-content: center;
-  margin-top: clamp(32px, 4vw, 52px);
-  pointer-events: none;
-}
-
-.less button {
-  pointer-events: auto;
-}
-
-/* Above the bar with the two buttons (StickyCta.module.css). */
-@media (max-width: 900px) {
-  .less {
-    bottom: calc(84px + env(safe-area-inset-bottom));
-  }
-}
-
-/*
- * About two rows: six cards on a computer, four on a tablet; on a phone, with
- * one card in a row, three. The button is there only when a card is left over:
- * a hidden one, or (.needed) one that the page doesn't have yet.
- */
-@media screen and (scripting: enabled) {
-  .needed {
-    display: flex;
-  }
-}
-
-@media screen and (scripting: enabled) and (min-width: 1024px) {
-  .short > :nth-child(n + 7) {
-    display: none;
-  }
-
-  .short:has(> :nth-child(7)) + .more {
-    display: flex;
-  }
-}
-
+/* On a phone or tablet the first page comes with cards that belong to the next one (WorksList.tsx). */
 @media screen and (scripting: enabled) and (min-width: 768px) and (max-width: 1023px) {
-  .short > :nth-child(n + 5) {
+  .list > :nth-child(n + 5) {
     display: none;
-  }
-
-  .short:has(> :nth-child(5)) + .more {
-    display: flex;
   }
 }
 
 @media screen and (scripting: enabled) and (max-width: 767px) {
-  .short > :nth-child(n + 4) {
+  .list > :nth-child(n + 4) {
     display: none;
-  }
-
-  .short:has(> :nth-child(4)) + .more {
-    display: flex;
   }
 }
 
@@ -402,12 +339,35 @@
 
   .list {
     grid-template-columns: minmax(0, 1fr);
+    scroll-margin-top: 74px;
     max-width: 520px;
     margin-inline: auto;
   }
 
   .head {
     padding-top: 20px;
+  }
+}
+
+/* The type of site and the link stay on one line. */
+@media (max-width: 359px) {
+  .foot {
+    gap: 6px;
+  }
+
+  .scope,
+  .link {
+    font-size: 13px;
+    letter-spacing: 0;
+  }
+
+  .link {
+    gap: 6px;
+  }
+
+  .linkIcon {
+    width: 30px;
+    height: 30px;
   }
 }
 
@@ -431,24 +391,31 @@
   --move: 48px;
 }
 
-/* The cards of a chosen field answer the click: the same moves, but quicker. */
-.filtered .card {
+/*
+ * The cards of a chosen field or a turned page answer the click: the same
+ * moves, but quicker. A turned page comes from the side it was called from.
+ */
+.quick .card {
   --step: 60ms;
 }
 
-.filtered .desktop {
+.turned .card {
+  --move: calc(var(--turn) * 56px);
+}
+
+.quick .desktop {
   --d: 60ms;
   --move: 20px;
 }
 
-.filtered .phone {
+.quick .phone {
   --d: 160ms;
   --move: 28px;
 }
 
-.filtered .card,
-.filtered .desktop,
-.filtered .phone {
+.quick .card,
+.quick .desktop,
+.quick .phone {
   animation-duration: 0.6s;
 }
 

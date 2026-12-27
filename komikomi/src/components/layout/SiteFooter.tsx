@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
 import { COPYRIGHT, CTA, FOOTER_LINKS, SERVICE_CATEGORY, SITE_TAGLINE } from "@/content/site";
 import { FooterLights } from "./FooterLights";
+import { PageTop } from "./PageTop";
 import styles from "./SiteFooter.module.css";
 
 /** The tagline in short lines: a new one after each sentence and after 「…は、」. */
@@ -74,6 +75,7 @@ export function SiteFooter({ stickyCta }: { stickyCta?: boolean }) {
               </svg>
             </span>
           </a>
+          <PageTop />
         </div>
       </div>
     </footer>
