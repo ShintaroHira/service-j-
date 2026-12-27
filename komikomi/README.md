@@ -49,8 +49,15 @@ Environment variables:
 
 | Name | Purpose |
 | --- | --- |
-| `FORM_WEBHOOK_URL` | Where form submissions are forwarded (see Forms). **Not set → submissions are only written to the server log.** |
+| `CONTACT_MAIL_TO` | Where the contact form's enquiries arrive (see Forms). |
+| `SMTP_USER`, `SMTP_PASSWORD` | The account that sends the contact form's e-mails. Gmail: the address and a 16-letter app password. **While one of these three is missing, the contact form answers with an error.** |
+| `SMTP_HOST`, `SMTP_PORT`, `MAIL_FROM` | Optional: a mail server other than Gmail (`smtp.gmail.com`, 465), and a sender's address other than `SMTP_USER`. |
+| `FORM_WEBHOOK_URL` | Where brochure requests are forwarded (see Forms). **Not set → they are only written to the server log.** |
 | `NEXT_PUBLIC_GA_ID` | Optional Google Analytics 4 measurement ID (`G-…`), read at build time. Not set → no analytics script is loaded. |
+
+On a computer they go into `.env.local` (`.env.example` is its template; it is
+never committed). On the hosting service, set the same names there. All but
+`NEXT_PUBLIC_GA_ID` are read when the server starts: restart it after a change.
 
 ## Content enhancement (2026-12-22)
 
@@ -249,8 +256,9 @@ want: the cards of the mock-up of 2026-12-24 and six tiles of 2026-12-25.
 - **Below 1024px.** Every service is open, with its picture: beside the text
   from 640px, above it on phones. 01 shows the whole website, 02–06 only the
   part that matters.
-- **Copy.** Unchanged. Each service's `body` in `support.items`
-  (`src/content/home.ts`) is used here and in the brochure.
+- **Copy.** Each service's `body` in `support.items` (`src/content/home.ts`) is
+  used here and in the brochure. 02 says 「スピーディーに」, not 「すぐに」, because
+  the FAQ gives 3営業日以内 for an update.
 - **Pictures** (`SupportScene.tsx`, `SupportScene.module.css`). Drawn in HTML,
   CSS and SVG, so they are sharp at any size. The website is joined by a phone
   (01), a request and the changed opening hours (02), files and a new entry in
@@ -259,8 +267,8 @@ want: the cards of the mock-up of 2026-12-24 and six tiles of 2026-12-25.
   `example.co.jp` and the chat's answer are sample text, and screen readers
   skip them. Every size is a drawing unit times `--u`.
 - **Photos.** The website shows `hero-slide-man-pc.webp`; the chat shows
-  `logo-mark.png`. The brochure keeps its flat icons (`support-01..06.webp`,
-  `support-security.png`).
+  `logo-mark.png`. The brochure keeps its flat icons (`support-01`, `02`, `03`, `05`
+  and `06.webp`, `support-security.png`).
 - **Without motion or JavaScript.** With reduced motion there is no tour and
   nothing slides. Without JavaScript all six texts are open.
 
@@ -316,7 +324,8 @@ Rebuilt to match the client's mock-up (1199 × 1312). From the top:
 - faint teal ribbons behind the top left of the section;
 - a 「FEATURE」 label between two teal rules;
 - the serif heading 「サービスの**特徴**」 (Noto Serif JP 800, 「特徴」 in teal);
-- the lead 「KOMIKOMIの主な特長をご紹介します」;
+- the lead 「KOMIKOMIの主な特徴をご紹介します」 (the mock-up has 「特長」; the site
+  says 「特徴」 everywhere);
 - three white cards. Each has its number in serif, a short rule and
   「POINT」; a line icon in a pale teal circle; the title in two lines; the
   text; and a photo cut by a slanted edge, with a pale teal band along the
@@ -1022,8 +1031,10 @@ on a machine that has that font.
    terms on the site (ASSURANCE, FAQ) are recommendations: make the real
    contract say the same, or change the site.
 2. Regenerate the PDF, the share image and the icons, then build (see above).
-3. Set `FORM_WEBHOOK_URL`, and send a test from both forms. The rate limit is
-   kept in memory (per server instance), so it slows spam down but does not
+3. Set the mail settings (`CONTACT_MAIL_TO`, `SMTP_USER`, `SMTP_PASSWORD`) and
+   `FORM_WEBHOOK_URL` on the hosting service, and send a test from both forms:
+   the enquiry, the automatic reply and the brochure request must arrive. The
+   rate limit is kept in memory (per server instance), so it slows spam down but does not
    guarantee a limit. Add a captcha (for example Cloudflare Turnstile) if spam
    gets through.
 4. Fill in the company details, and have the privacy policy checked by a
@@ -1052,7 +1063,7 @@ on a machine that has that font.
      2 is not on the site.
    - The hero video, including its music: confirm the client may use both
      on the website (the music's licence in particular).
-   - WORKS: each of the three customers agrees to be shown, with their
+   - WORKS: every customer shown (120 sites) agrees to it, with their
      names, their site's screenshots and a link. The screenshots show their
      photos and copy.
 7. Check that `SITE_URL` in `src/content/site.ts` is the production address.
@@ -1119,8 +1130,15 @@ hover the circle fills. It scrolls to the top.
 - From about 1360px up it stands beside the content without touching it. Up to
   900px it sits above the bar of `StickyCta` while that is there (its
   `data-visible`).
-- It scrolls by script and leaves no `#top` in the address: Next's router does
-  not know such entries, and 「戻る」 from the next page would stop there.
+- It scrolls by script and leaves no `#top` in the address, so that 「戻る」 leads to
+  the page before, not down the same page again.
+
+**Section links and 「戻る」** (`components/layout/SectionHistory.tsx`, 2026-12-27).
+Links like `/#price` are plain anchors, so that they glide. The browser's history
+entry for them lacks the state by which Next's router knows its entries, and the
+router skips those: after `/#price` and then 「お問い合わせ」, 「戻る」 changed the
+address, but the page stayed. `SectionHistory` gives such an entry the state of
+the one before it (the same page).
 
 **Sub-pages** (`components/inner`). `InnerPage` puts a breadcrumb, the home
 page's brush-stroke title and the content on the same background as the home
@@ -1150,7 +1168,8 @@ src/
     api/forms/[form]/   form endpoint
     not-found.tsx, sitemap.ts, robots.txt, icon.png, apple-icon.png
   components/
-    layout/             header, its links and menu, footer, PageTop, SiteChrome (header + main + footer)
+    layout/             header, its links and menu, footer, PageTop, NoticeArea, SectionHistory,
+                        SiteChrome (the frame around every page)
     home/               the opening, the home sections, StickyCta
     inner/              title block, inner-page frame, SuccessMark, DownloadGate
     forms/              contact and download forms, fields
@@ -1162,11 +1181,14 @@ src/
     markers.ts          TBD / ASSUMED helpers
     site.ts             name, URL, navigation, CTA labels, home title and description
     home.ts             home page copy (also used by the brochure)
-    pages.ts            forms, thanks pages, 404
+    pages.ts            forms and their notices, thanks pages, 404
+    mail.ts             the contact form's two e-mails
     legal.ts            company page, privacy policy
   lib/
     form-schema.ts      field names, required fields, honeypot, brochure path
     forms.ts            submission, error messages, brochure access
+    contact-mail.ts     the contact form's e-mails: settings, layout, sending (server)
+    notice.ts           the notice after a form
     analytics.ts        GA_ID, track()
     metadata.ts         root metadata, pageMetadata()
     appear.ts, modal.ts scroll-in, menu (ported from STUDIO)
@@ -1183,14 +1205,21 @@ The STUDIO-derived base is unchanged:
   and a `theme` layer (the text styles).
 - Component CSS Modules are unlayered, so they win over both.
 - The breakpoints are 1140, 900, 540 and 360px. The header also has one at
-  1023px.
+  1060px.
 - `.text` elements are flex rows: inline children become flex items. So text
   that contains a marker uses the block `.rich-text` class.
 
 ## Forms
 
 Both forms post JSON (`{ formName, data }`, with `data` as `[name, value,
-TYPE]` entries) to `/api/forms/{contact|download}`. The route handler:
+TYPE]` entries) to `/api/forms/{contact|download}`.
+
+| Form | What becomes of it |
+| --- | --- |
+| Contact | One e-mail to `CONTACT_MAIL_TO`, and an automatic reply to the visitor |
+| Brochure request | JSON to `FORM_WEBHOOK_URL`; without it, only a line in the server log |
+
+The route handler:
 
 - answers 404 for an unknown form;
 - answers 400 for invalid JSON or entries (at most 50 entries, length limits,
@@ -1201,15 +1230,36 @@ TYPE]` entries) to `/api/forms/{contact|download}`. The route handler:
 - otherwise removes the honeypot field;
 - checks required fields and the e-mail address (400);
 - limits each client IP address (from `X-Forwarded-For` or `X-Real-IP`) to
-  5 submissions per form in 10 minutes (429, with `Retry-After: 600`). A
+  5 submissions per form in 10 minutes (429, with `Retry-After: 600`). The
+  contact form has the same limit per e-mail address, so that the automatic
+  reply can't be used to fill someone else's inbox. A
   submission that could not be delivered does not count. At most 5,000
   addresses are remembered (the least recently used are forgotten first).
   A client can forge these headers unless the host overwrites them, so the
   limit slows spam down but does not guarantee it;
-- forwards `{ form, formName, data, submittedAt }` to `FORM_WEBHOOK_URL`, with
-  a 10-second timeout (502 if that fails).
+- delivers it (502 if that fails). A brochure request goes to
+  `FORM_WEBHOOK_URL` as `{ form, formName, data, submittedAt }`, with a
+  10-second timeout.
 
-Without `FORM_WEBHOOK_URL`, submissions are only logged.
+**The contact form's e-mails** (`src/lib/contact-mail.ts`, words in
+`src/content/mail.ts`) are sent with Nodemailer over SMTP, both on one
+connection, as text and HTML:
+
+1. The notification to `CONTACT_MAIL_TO`, with every field and the time. Its
+   Reply-To is the visitor: answering it writes to them. If it can't be sent,
+   the visitor is told so and nothing else is sent.
+2. The automatic reply to the address entered in the form, with a copy of what
+   was entered. If only this one is refused (an address with a slip in it), the
+   enquiry still counts as sent; the notice then doesn't mention a reply.
+
+- Gmail needs 2-Step Verification and an app password
+  (https://myaccount.google.com/apppasswords); the sign-in password doesn't
+  work. Visitors see `SMTP_USER` as the sender. A personal account may send to
+  about 500 addresses a day.
+- The log says what went wrong (`EAUTH`: wrong address or app password), never
+  what the visitor wrote.
+- Nodemailer is pinned to 10.6.7: no known advisories, and two weeks old when
+  it was added (2026-12-27); 11 was five days old and still changing daily.
 
 Required fields:
 - contact: お名前, メールアドレス, お問い合わせ内容;
@@ -1224,8 +1274,18 @@ In the browser:
   (`name@example.com`; the browser alone would accept `name@example`).
 - On success, the form sends the GA event `generate_lead`, grants brochure
   access and opens the thanks page.
-- On failure, it shows one of three messages (429, invalid input, network or
-  server) and keeps the input.
+- On failure, it says why (429, invalid input, network or server) and keeps
+  the input: the contact form in a notice, the brochure form in an alert.
+
+**Notices** (`src/lib/notice.ts`, `NoticeArea` in `components/layout/`): a card
+at the window's upper right corner, under the header.
+- Blue: 「お問い合わせが正常に送信されました」, for 3 seconds. It stays while the
+  thanks page opens.
+- Red: 「お問い合わせを送信できませんでした」 and the reason. It stays until it is
+  closed, the form is sent again or the page is left. If the browser stopped the
+  form (a required field is empty), it goes after 6 seconds.
+- The time waits while the pointer or the focus is on the card. Screen readers
+  announce it (`role="status"`, `role="alert"`).
 
 **Brochure access.** A successful submission sets a `sessionStorage` flag.
 The thanks pages show the PDF link only with that flag; without it they link
@@ -1525,11 +1585,54 @@ Chromium can't play H.264), with Chrome's real autoplay rules:
 - From 320 to 2560px the pager keeps clear of the page-top button. No card is
   wider than its place any more (before, long names pushed some out of it).
 
+**Contact form's e-mails and notices (2026-12-27),** on a production build in
+headless Chromium, with a mail server on the same computer in Gmail's place
+(real delivery through Gmail still has to be tested, once the app password is
+set):
+
+- One enquiry gives two e-mails over one connection, the right sender,
+  recipient and Reply-To each; line breaks, emoji, `<script>` and a line with
+  only a dot arrive as typed. Line breaks in the name add no header.
+- Wrong password, refused operator's address, no settings: 502, nothing sent to
+  the visitor, red notice, input kept; sending again works. Refused visitor's
+  address or a connection lost before the second e-mail: counts as sent.
+- The sixth enquiry in 10 minutes for one e-mail address, from six different
+  clients: 429.
+- With the default settings: port 465 over TLS to `smtp.gmail.com`, spaces
+  taken out of the app password. Google's server answers, its certificate is
+  valid.
+- The blue notice is there for 3.3 s, its move in and out included, and stays
+  while the thanks page opens. From 320 to 2560px it keeps 7px or more from the
+  header, and nothing overflows. White text is at least 4.6 : 1.
+- The operator's address and the settings are in no file sent to browsers. The
+  brochure form works as before. `tsc`, lint and the build pass.
+
+**Review of the whole site (2026-12-27),** on a production build in headless
+Chromium:
+
+- Ten pages at 320, 390, 768, 901, 1024, 1100, 1440, 1920 and 2560px: no text outside the
+  window, no broken picture, link, `#section` target or ARIA reference, no duplicate
+  id, no skipped heading level, no console error. `/brochure` and `/share-card` are
+  wider than a phone by design (print and picture sources).
+- axe-core (WCAG 2.2 A and AA, best practice) finds nothing on the eight site pages at
+  1440 and 390px, with reduced motion.
+- 「戻る」 and 「進む」 after section links in the header, the phone menu and the footer:
+  the right page, title and scroll position each time.
+- Screenshots before and after the clean-up: the same, pixel for pixel, except for
+  the three corrected texts.
+- WORKS: 120 works, each once, with six, four and three cards on a page; the fields
+  add up to 120; all addresses answer.
+- The contact form's and the FAQ's checks above were run again. The PDF was regenerated:
+  7 pages, only the sentence of support service 02 differs.
+- Chrome's console notes one or two preloaded CSS files as unused. They belong to the
+  pages that Next's links load ahead.
+
 **WORKS fields (2026-12-26),** on a production build in headless Chrome:
 
 - In all twelve fields and in 「すべて」: the number on the panel is the number of
   cards, only that field's sites are shown, 「もっと見る」 and 「閉じる」 work, and the
-  focus moves on. The twelve together are the 121 sites, each once.
+  focus moves on. The twelve together are all the sites, each once (121 then,
+  120 since one was removed).
 - At 24 widths from 320 to 2560px nothing overflows or wraps in the panel or its
   button, and every field is at least 52px high. Names and numbers keep 6px or
   more apart. Choosing a field doesn't move the page.

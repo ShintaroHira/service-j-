@@ -20,8 +20,8 @@ function toTop() {
  * the line reaches the button the ring is full, and the button makes way for
  * the line's own 「ページの先頭へ」.
  *
- * Not a link to #top: that would leave an entry in the history that Next's
- * router doesn't know, and 「戻る」 from the next page would stop there.
+ * Not a link to #top: that would leave an entry of its own in the history, and
+ * 「戻る」 would only go down the page again.
  */
 export function PageTop() {
   const button = useRef<HTMLButtonElement>(null);

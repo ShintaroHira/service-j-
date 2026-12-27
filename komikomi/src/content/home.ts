@@ -41,7 +41,7 @@ export const hero = {
     ["ホームページは、", "まるごとお任せ。"],
   ],
   lead: "初期費用を抑えたプロのホームページ制作から、公開後の文章・写真の更新、サーバー・ドメインの管理まで一気通貫でサポート。Webのことは、連絡ひとつでお任せください。",
-  points: ["原稿・構成づくりからお任せOK", "修正のたびの追加費用なし※", "専門知識・Web担当者は不要"],
+  points: ["原稿・構成づくりからお任せOK", "簡単な修正は追加費用なし※", "専門知識・Web担当者は不要"],
   prices: [
     { label: "初期制作費（1ページ）", value: `${PRICES.perPage}〜` },
     { label: "公開後の更新・管理", value: `月額${PRICES.monthly}〜` },
@@ -174,7 +174,7 @@ export const support = {
       icon: iconPencil,
       scene: "update",
       title: ["テキスト・画像の", "更新代行"],
-      body: "「営業時間を変えたい」「新しい写真を載せたい」といった日々の変更も、チャットやメールで伝えるだけですぐに反映します。",
+      body: "「営業時間を変えたい」「新しい写真を載せたい」といった日々の変更も、チャットやメールで伝えるだけでスピーディーに反映します。",
     },
     {
       number: "03",
@@ -229,7 +229,7 @@ function featureItem(item: Omit<FeatureItem, "body">): FeatureItem {
 
 export const features = {
   heading: { lead: "サービスの", accent: "特徴" },
-  lead: "KOMIKOMIの主な特長をご紹介します",
+  lead: "KOMIKOMIの主な特徴をご紹介します",
   items: [
     featureItem({
       number: "01",

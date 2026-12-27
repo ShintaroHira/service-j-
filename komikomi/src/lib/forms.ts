@@ -6,7 +6,8 @@
  *  - every field is sent as [name, value, TYPE] (TYPE = input type in upper
  *    case, or TEXTAREA / SELECT); unchecked radios and checkboxes are left
  *    out, but each name still appears once, with an empty value;
- *  - on failure: logged, buttons restored, and an alert says what to do;
+ *  - on failure: logged, buttons restored, and the caller's notice (or else an
+ *    alert) says what to do;
  *  - on success: a generate_lead event is reported (when analytics is on),
  *    the form is reset and the visitor goes to the thank-you page.
  *
@@ -19,11 +20,22 @@ export type FormEntry = [name: string, value: string, type: string];
 
 export type FormPayload = { formName: string; data: FormEntry[] };
 
-function failureMessage(status: number | null) {
-  if (status === 429) {
+/** What the server answers when a form has arrived. */
+export type FormReceipt = { ok: true; autoReply?: boolean };
+
+export type FailureKind = "busy" | "invalid" | "network" | "server";
+
+function failureKind(status: number | null): FailureKind {
+  if (status === null) return "network";
+  if (status === 429) return "busy";
+  return status === 400 || status === 413 ? "invalid" : "server";
+}
+
+function failureMessage(kind: FailureKind) {
+  if (kind === "busy") {
     return "短時間に送信が続いたため、受け付けできませんでした。しばらく時間をおいてから、もう一度お試しください。";
   }
-  if (status === 400 || status === 413) {
+  if (kind === "invalid") {
     return "送信に失敗しました。入力内容をご確認のうえ、もう一度お試しください。";
   }
   return "送信に失敗しました。通信環境をご確認のうえ、時間をおいてもう一度お試しください。";
@@ -100,17 +112,20 @@ function lockSubmitControls(form: HTMLFormElement, submitter: HTMLElement | null
 }
 
 /**
- * Sends the form, then calls `onSuccess` (the caller navigates).
+ * Sends the form, then calls `onSuccess` (the caller navigates) or
+ * `onFailure`; without `onFailure`, an alert tells the visitor.
  * Call from the form's submit handler.
  */
 export async function submitForm({
   event,
   formId,
   onSuccess,
+  onFailure = (kind) => alert(failureMessage(kind)),
 }: {
   event: { preventDefault(): void; currentTarget: HTMLFormElement; nativeEvent: Event };
   formId: FormId;
-  onSuccess: () => void;
+  onSuccess: (receipt: FormReceipt) => void;
+  onFailure?: (kind: FailureKind) => void;
 }) {
   event.preventDefault();
   const form = event.currentTarget;
@@ -134,6 +149,7 @@ export async function submitForm({
       : ([...form.querySelectorAll("button, input")].find(isSubmitControl) as HTMLElement | undefined) ?? null;
   const unlock = lockSubmitControls(form, submitter);
 
+  let receipt: FormReceipt;
   try {
     const payload: FormPayload = {
       formName: (form.getAttribute("name") ?? "").normalize("NFC"),
@@ -145,11 +161,12 @@ export async function submitForm({
       body: JSON.stringify(payload),
     });
     if (!response.ok) throw new SubmitError(response.status, response.statusText || `HTTP ${response.status}`);
+    receipt = (await response.json()) as FormReceipt;
   } catch (error) {
     console.error(error);
     unlock();
     sending.delete(form);
-    alert(failureMessage(error instanceof SubmitError ? error.status : null));
+    onFailure(failureKind(error instanceof SubmitError ? error.status : null));
     return;
   } finally {
     unlock();
@@ -158,7 +175,7 @@ export async function submitForm({
 
   track("generate_lead", { form_id: formId });
   form.reset();
-  onSuccess();
+  onSuccess(receipt);
 }
 
 /**

@@ -34,7 +34,7 @@ const ICONS = {
 function Face({ icon = "arrow", children }: { icon?: ButtonStyle["icon"]; children: ReactNode }) {
   return (
     <>
-      <span className={styles.label}>{children}</span>
+      <span>{children}</span>
       {icon !== "none" && (
         <svg className={`${styles.icon} ${styles[icon]}`} viewBox="0 0 20 20" aria-hidden="true" focusable="false">
           <path d={ICONS[icon]} />

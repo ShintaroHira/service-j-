@@ -368,7 +368,6 @@ export function HeroVideo({ sources, poster }: { sources: readonly HeroVideoSour
             ))}
           </video>
         </div>
-        <div className={styles.shade} />
       </div>
       <div className={`${styles.controls} ${view.ready ? styles.ready : ""}`} data-hero-video-control="">
         <button
@@ -394,9 +393,9 @@ export function HeroVideo({ sources, poster }: { sources: readonly HeroVideoSour
           <svg viewBox="0 0 20 16" className={styles.soundIcon} aria-hidden="true">
             <path className={styles.speaker} d="M2 5.5h3l4-3.3v11.6l-4-3.3H2z" />
             {view.soundOn ? (
-              <path className={styles.waves} d="M12 5.2a3.6 3.6 0 0 1 0 5.6M14.4 2.9a6.8 6.8 0 0 1 0 10.2" />
+              <path d="M12 5.2a3.6 3.6 0 0 1 0 5.6M14.4 2.9a6.8 6.8 0 0 1 0 10.2" />
             ) : (
-              <path className={styles.waves} d="M12.4 5.6l4.8 4.8M17.2 5.6l-4.8 4.8" />
+              <path d="M12.4 5.6l4.8 4.8M17.2 5.6l-4.8 4.8" />
             )}
           </svg>
           <span className={styles.soundLabel}>SOUND</span>

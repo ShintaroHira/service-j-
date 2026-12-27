@@ -19,17 +19,3 @@ export function Rich({ text }: { text: string }) {
     </>
   );
 }
-
-/** Lines separated by <br>, each line rendered with <Rich>. */
-export function RichLines({ lines }: { lines: readonly string[] }) {
-  return (
-    <>
-      {lines.map((line, i) => (
-        <Fragment key={i}>
-          {i > 0 && <br />}
-          <Rich text={line} />
-        </Fragment>
-      ))}
-    </>
-  );
-}

@@ -11,7 +11,6 @@
   --gold: #a87822;
   /* Gold for small text: 5.9 : 1 on the cards (WCAG AA). */
   --gold-text: #8a5a08;
-  --gold-rule: rgb(176 138 64);
   /* The title in this section's own colours. */
   --title-color: #a87822;
   --title-brush: #e0c48a;

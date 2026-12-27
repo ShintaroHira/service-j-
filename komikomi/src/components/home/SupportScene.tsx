@@ -38,7 +38,7 @@ export function SupportScene({ scene }: { scene: SupportSceneName }) {
 /** The customer's website: a sample page. */
 function Site({ scene }: { scene: SupportSceneName }) {
   return (
-    <div className={styles.site}>
+    <div>
       <div className={styles.siteHeader}>
         <SiteLogo />
         <span>サービス</span>

@@ -1,17 +1,24 @@
+import { describeMailError, mailSettings, sendContactMails } from "@/lib/contact-mail";
 import { EMAIL_PATTERN, FIELD, FORM_IDS, HONEYPOT_FIELD, REQUIRED_FIELDS, type FormId } from "@/lib/form-schema";
 import type { FormEntry } from "@/lib/forms";
 
 /*
  * Receives the contact and download forms.
  *
- * Submissions are checked and forwarded as JSON to FORM_WEBHOOK_URL (e.g. a
- * mail-sending service, a Slack / Zapier / Make webhook or a CRM). When
- * FORM_WEBHOOK_URL is not set, the submission is written to the server log
- * instead — configure delivery before going live (see README.md).
+ * Contact: the enquiry is e-mailed to the operator, and the visitor gets an
+ * automatic reply (src/lib/contact-mail.ts). It only counts as sent when the
+ * operator's e-mail has been accepted; without the mail settings it fails.
+ *
+ * Download: forwarded as JSON to FORM_WEBHOOK_URL (e.g. a Zapier or Make
+ * webhook, or a CRM). When FORM_WEBHOOK_URL is not set, the submission is
+ * written to the server log instead — configure delivery before going live
+ * (see README.md).
  *
  * Spam protection: a honeypot field (filled in → accepted and dropped) and a
- * per-address limit on submissions. The limit is kept in memory, so on
- * serverless hosting it applies per instance: a brake, not a guarantee.
+ * limit on submissions per client address and, for the automatic reply, per
+ * e-mail address: the form must not serve to fill someone else's inbox. The
+ * limit is kept in memory, so on serverless hosting it applies per instance:
+ * a brake, not a guarantee.
  */
 
 const MAX_BODY_BYTES = 256 * 1024;
@@ -49,11 +56,21 @@ function isRateLimited(key: string, now: number) {
   return limited;
 }
 
-/** Gives back the slot of a submission that could not be delivered. */
-function releaseSlot(key: string, time: number) {
-  const times = recent.get(key);
-  const index = times?.lastIndexOf(time) ?? -1;
-  if (times && index !== -1) times.splice(index, 1);
+/** Gives back the slots of a submission that could not be delivered. */
+function releaseSlots(keys: string[], time: number) {
+  for (const key of keys) {
+    const times = recent.get(key);
+    const index = times?.lastIndexOf(time) ?? -1;
+    if (times && index !== -1) times.splice(index, 1);
+  }
+}
+
+/** Takes one slot for each key; when one of them has none left, takes none. */
+function takeSlots(keys: string[], now: number) {
+  const full = keys.findIndex((key) => isRateLimited(key, now));
+  if (full === -1) return true;
+  releaseSlots(keys.slice(0, full), now);
+  return false;
 }
 
 /*
@@ -150,7 +167,7 @@ export async function POST(request: Request, ctx: RouteContext<"/api/forms/[form
   // Honeypot filled in: a bot. Answer as if it worked, deliver nothing.
   if (data.some(([name, value]) => name === HONEYPOT_FIELD && value !== "")) {
     console.info("[forms] honeypot filled in; submission dropped");
-    return Response.json({ ok: true });
+    return Response.json(form === "contact" ? { ok: true, autoReply: true } : { ok: true });
   }
   const fields = data.filter(([name]) => name !== HONEYPOT_FIELD);
 
@@ -158,17 +175,49 @@ export async function POST(request: Request, ctx: RouteContext<"/api/forms/[form
   if (problem) return Response.json({ error: problem }, { status: 400 });
 
   const now = Date.now();
-  const rateKey = `${form}:${clientAddress(request)}`;
-  if (isRateLimited(rateKey, now)) {
+  const slots = [`${form}:${clientAddress(request)}`];
+  if (form === "contact") {
+    const email = fields.find(([name]) => name === FIELD.email)?.[1] ?? "";
+    slots.push(`${form}:to:${email.trim().toLowerCase()}`);
+  }
+  if (!takeSlots(slots, now)) {
     return Response.json({ error: "Too many submissions" }, { status: 429, headers: { "Retry-After": "600" } });
   }
 
-  const submission = { form, formName, data: fields, submittedAt: new Date(now).toISOString() };
+  const result = form === "contact" ? await deliverByMail(fields, now) : await deliverToWebhook(form, formName, fields, now);
+  // Not delivered: the visitor's retries must not run into the limit.
+  if (!result.ok) {
+    releaseSlots(slots, now);
+    return Response.json({ error: "Delivery failed" }, { status: 502 });
+  }
+  return Response.json(result);
+}
+
+/** `autoReply`: whether the visitor's receipt went out as well (contact form). */
+type Delivery = { ok: true; autoReply?: boolean } | { ok: false };
+
+async function deliverByMail(fields: FormEntry[], now: number): Promise<Delivery> {
+  const settings = mailSettings();
+  if ("missing" in settings) {
+    console.error(`[forms] enquiry not sent: set ${settings.missing.join(", ")} (see README.md → Forms)`);
+    return { ok: false };
+  }
+  try {
+    const { autoReply } = await sendContactMails(settings, fields, new Date(now));
+    return { ok: true, autoReply };
+  } catch (error) {
+    console.error("[forms] enquiry not sent:", describeMailError(error));
+    return { ok: false };
+  }
+}
+
+async function deliverToWebhook(form: FormId, formName: string, data: FormEntry[], now: number): Promise<Delivery> {
+  const submission = { form, formName, data, submittedAt: new Date(now).toISOString() };
   const webhook = process.env.FORM_WEBHOOK_URL;
 
   if (!webhook) {
     console.info("[forms] FORM_WEBHOOK_URL is not set; submission received:", JSON.stringify(submission));
-    return Response.json({ ok: true });
+    return { ok: true };
   }
 
   try {
@@ -179,12 +228,9 @@ export async function POST(request: Request, ctx: RouteContext<"/api/forms/[form
       signal: AbortSignal.timeout(10_000),
     });
     if (!response.ok) throw new Error(`Webhook responded ${response.status}`);
+    return { ok: true };
   } catch (error) {
     console.error("[forms] delivery failed:", error);
-    // Not delivered: the visitor's retries must not run into the limit.
-    releaseSlot(rateKey, now);
-    return Response.json({ error: "Delivery failed" }, { status: 502 });
+    return { ok: false };
   }
-
-  return Response.json({ ok: true });
 }

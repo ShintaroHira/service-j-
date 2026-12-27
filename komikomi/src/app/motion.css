@@ -22,8 +22,6 @@
 
   --anim-rise: km-rise 0.95s var(--ease-out) backwards;
   --anim-fade: km-fade 1.1s ease-out backwards;
-  --anim-line-x: km-line-x 0.9s var(--ease-out) backwards;
-  --anim-line-y: km-line-y 0.9s var(--ease-out) backwards;
   --anim-pop: km-pop 0.7s var(--ease-out) backwards;
 
   /* When the hero's parts begin: later while the opening's stage is opening (components/home/Opening.tsx). */
@@ -78,18 +76,6 @@
 
   to {
     mask: linear-gradient(90deg, #000 45.5%, transparent 54.5%) 0 0 / 220% 100% repeat-y no-clip;
-  }
-}
-
-@keyframes km-line-x {
-  from {
-    scale: 0 1;
-  }
-}
-
-@keyframes km-line-y {
-  from {
-    scale: 1 0;
   }
 }
 

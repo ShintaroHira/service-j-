@@ -61,6 +61,25 @@ export const contactPage = {
   },
   submitLabel: "入力内容を送信する",
   successPath: "/contact/thanks",
+  /** The notices at the window's upper right corner (src/lib/notice.ts). */
+  notices: {
+    sent: {
+      title: "お問い合わせが正常に送信されました",
+      /** When the automatic reply went out as well. */
+      autoReply: "ご入力のメールアドレス宛に、自動返信メールをお送りしました。",
+    },
+    failed: {
+      title: "お問い合わせを送信できませんでした",
+      reasons: {
+        /** Stopped in the browser: nothing has been sent. */
+        incomplete: "未入力の必須項目、または形式の正しくない項目があります。",
+        invalid: "入力内容をご確認のうえ、もう一度お試しください。",
+        busy: "短時間に送信が続いたため、受け付けできませんでした。しばらく時間をおいてから、もう一度お試しください。",
+        network: "通信環境をご確認のうえ、もう一度お試しください。ご入力いただいた内容は、そのまま残っています。",
+        server: "恐れ入りますが、時間をおいてもう一度お試しください。ご入力いただいた内容は、そのまま残っています。",
+      },
+    },
+  },
 };
 
 export const downloadPage = {
@@ -93,7 +112,7 @@ export const downloadPage = {
 export const contactThanksPage = {
   heading: "お問い合わせありがとうございます",
   body: [
-    "お問い合わせいただき、ありがとうございます。",
+    "お問い合わせを受け付けました。",
     `${REPLY_TIME}に、担当者より折り返しご連絡いたします。`,
     "期間を過ぎてもご連絡が届かない場合は、迷惑メールフォルダをご確認のうえ、お手数ですが再度お問い合わせください。",
   ],
