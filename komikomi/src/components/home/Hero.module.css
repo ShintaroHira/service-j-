@@ -27,7 +27,7 @@
   color: var(--color-white);
 }
 
-/* While it is below the top of the window, the hero is behind the header (HeaderOverHero.tsx). */
+/* While it is below the top of the window, the header is clear (HeaderOverHero.tsx): the hero is behind it. */
 .headerMarker {
   position: absolute;
   bottom: var(--header);
@@ -414,25 +414,53 @@
   }
 }
 
-@media (max-width: 540px) {
+/*
+ * ---- Phones ----
+ * The copy runs from side to side, so the header must not stay clear over it:
+ * it turns white when the copy comes up to it.
+ */
+@media (max-width: 767px) {
   .hero {
-    /*
-     * Taller than wide, so it frames the woman (see HeroVideo.module.css) and
-     * leaves the man out entirely rather than half a face at the edge. On
-     * short screens it gives way to the copy.
-     */
-    --hero-window: clamp(360px, 112vw, calc(100svh - var(--header) - 160px));
+    --header: 56px;
+    /* Where the copy starts, below the header. */
+    --copy-top: calc(var(--hero-window) - 150px);
+  }
+
+  .headerMarker {
+    top: calc(var(--copy-top) - 10px);
+    bottom: auto;
   }
 
   .inner {
-    gap: 24px;
-    padding: calc(var(--header) + var(--hero-window) - 132px) 20px 56px;
+    max-width: 600px;
+    padding: calc(var(--header) + var(--copy-top)) 20px 52px;
+  }
+
+  .offer {
+    max-width: none;
+  }
+}
+
+@media (max-width: 540px) {
+  .hero {
+    /*
+     * About as tall as wide: both faces are clear of the copy. It gives way to
+     * the copy: down to the first button it is all on the first screen.
+     */
+    --hero-window: clamp(300px, 102vw, calc(100svh - var(--header) - 242px));
+    --copy-top: calc(var(--hero-window) - 118px);
+  }
+
+  .inner {
+    gap: 26px;
+    padding-bottom: 44px;
   }
 
   .eyebrow {
     gap: 8px;
     padding: 4px 12px 4px 10px;
     font-size: 12px;
+    letter-spacing: 0.04em;
   }
 
   .eyebrow::before {
@@ -442,33 +470,41 @@
 
   /* The first line (12 characters) fills the width. */
   .title {
-    margin-top: 14px;
-    font-size: clamp(22px, calc(100cqi / 12.4), 30px);
+    margin-top: 12px;
+    font-size: clamp(22px, calc(100cqi / 12.3), 34px);
     letter-spacing: 0.02em;
-    line-height: 1.42;
+    line-height: 1.38;
   }
 
   .lead {
-    margin-top: 14px;
-    font-size: 14px;
-    letter-spacing: 0.02em;
+    margin-top: 12px;
+    font-size: 14.5px;
+    letter-spacing: 0.01em;
     line-height: 1.8;
   }
 
   .actions {
     flex-direction: column;
+    gap: 11px;
     max-width: none;
-    margin-top: 22px;
+    margin-top: 20px;
   }
 
   .actions > * {
     flex: none;
     width: 100%;
+    min-height: 54px;
   }
 
   .offer {
-    padding: 16px 18px;
-    border-radius: 16px;
+    padding: 20px 20px 16px;
+    border-radius: 18px;
+  }
+
+  .price,
+  .price:first-child {
+    gap: 4px;
+    padding-bottom: 16px;
   }
 
   .priceLabel {
@@ -476,11 +512,42 @@
   }
 
   .priceValue {
-    font-size: 21px;
+    display: flex;
+    align-items: baseline;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 1.2;
+  }
+
+  .priceFigure {
+    margin-right: 2px;
+    font-size: clamp(23px, 7.2vw, 32px);
+    letter-spacing: 0.01em;
+  }
+
+  .priceBefore {
+    margin-right: 5px;
+  }
+
+  .points {
+    gap: 9px;
+    margin-top: 16px;
+  }
+
+  .point {
+    font-size: 14.5px;
+  }
+
+  .notes {
+    margin-top: 16px;
+    padding-top: 12px;
   }
 
   .note {
+    padding-left: 1em;
     font-size: 11px;
+    line-height: 1.65;
+    text-indent: -1em;
   }
 }
 
@@ -491,18 +558,35 @@
     letter-spacing: 0.02em;
   }
 
+  .lead {
+    font-size: 14px;
+  }
+
+  .offer {
+    padding-inline: 16px;
+  }
+
+  .point {
+    font-size: 13.5px;
+    letter-spacing: 0;
+  }
+
   .priceLabel {
     font-size: 11px;
+    font-feature-settings: "palt";
     letter-spacing: 0;
+  }
+
+  .priceValue {
+    font-size: 13px;
+  }
+
+  .priceBefore {
+    margin-right: 3px;
   }
 
   .price + .price {
     padding-left: 12px;
-  }
-
-  .priceValue {
-    font-size: clamp(18px, 5.7vw, 21px);
-    letter-spacing: 0;
   }
 }
 

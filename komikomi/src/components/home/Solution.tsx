@@ -4,6 +4,7 @@ import man from "@/assets/images/solution-man.webp";
 import office from "@/assets/images/solution-office.webp";
 import { Appear } from "@/components/ui/Appear";
 import { Img } from "@/components/ui/Img";
+import { Phrases } from "@/components/ui/Phrases";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import frame from "@/components/ui/SectionFrame.module.css";
 import { solution } from "@/content/home";
@@ -41,7 +42,9 @@ export function Solution() {
               <SolutionIcon />
               <span className={styles.divider} aria-hidden="true" />
               <p className={styles.closing}>
-                <span className={styles.closingLine}>{closing.reason}</span>
+                <span className={styles.closingLine}>
+                  <Phrases text={closing.reason} />
+                </span>
                 <span className={styles.closingLine}>
                   {closing.name.before}
                   <span className={styles.closingBrand}>{closing.name.brand}</span>

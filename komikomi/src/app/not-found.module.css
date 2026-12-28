@@ -32,3 +32,14 @@
     color: CanvasText;
   }
 }
+
+@media (max-width: 767px) {
+  .panel {
+    padding: 30px 20px 24px;
+    gap: 24px 0;
+  }
+
+  .body {
+    text-wrap: balance;
+  }
+}

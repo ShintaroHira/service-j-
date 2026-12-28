@@ -99,10 +99,19 @@
   }
 }
 
-/* Phones: the window is taller than wide, so it frames the woman, who faces the viewer. */
-@media (max-width: 540px) {
+/*
+ * Phones, held upright: a film of their own, 9:16 (PHONE_FILM in HeroVideo.tsx
+ * has the same condition). It fills the width, so both people are always whole,
+ * and is moved up until the heads are just below the header. Measured in the
+ * film, as a share of its width: the hair of the taller head starts at 55.6%,
+ * the lower chin ends at 89.6%, 34% below it. The heads are 18px below the
+ * header, or less where the screen is short, so that the chin stays 6px clear
+ * of the buttons (50px above the copy).
+ */
+@media (max-width: 540px), (max-width: 767px) and (orientation: portrait) {
   .media {
-    --focus: 77% 50%;
+    --heads: clamp(0px, var(--copy-top) - 34vw - 56px, 18px);
+    --focus: 50% calc(var(--header) + var(--heads) - 55.6vw);
   }
 }
 
@@ -230,18 +239,71 @@
   }
 }
 
-/* Phones frame the woman on the right: top left, over the office behind her. */
-@media (max-width: 540px) {
+/*
+ * Phones: two small round buttons at the picture's lower right, over the copy.
+ * The speaker shows whether the sound is on.
+ */
+@media (max-width: 767px) {
   .controls {
-    left: 12px;
+    top: calc(var(--header) + var(--copy-top) - 50px);
+    right: 20px;
+    left: auto;
     translate: none;
+    gap: 10px;
   }
-}
 
-/* The narrowest phones: the speaker icon alone shows the state, so the button stays clear of her face. */
-@media (max-width: 374px) {
+  .control {
+    position: relative;
+    min-width: 0;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border-color: rgb(255 255 255 / 0.32);
+    background: rgb(var(--hero-ink) / 0.4);
+  }
+
+  /* 48px to tap. */
+  .control::after {
+    content: "";
+    position: absolute;
+    inset: -5px;
+  }
+
+  .icon {
+    width: 12px;
+    height: 12px;
+  }
+
+  .soundIcon {
+    width: 18px;
+    height: 14px;
+  }
+
+  .soundLabel {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+  }
+
   .soundState {
     display: none;
+  }
+
+  /* One pixel past the picture's edge, which would show as a light line. */
+  .media::after {
+    bottom: -1px;
+    background:
+      linear-gradient(
+        to top,
+        rgb(var(--hero-ink)) 3px,
+        rgb(var(--hero-ink) / 0.92) 12%,
+        rgb(var(--hero-ink) / 0.66) 28%,
+        rgb(var(--hero-ink) / 0.24) 44%,
+        rgb(var(--hero-ink) / 0) 58%
+      ),
+      rgb(var(--hero-ink) / 0.05);
   }
 }
 

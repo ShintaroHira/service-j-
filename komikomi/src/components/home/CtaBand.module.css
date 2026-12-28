@@ -78,10 +78,11 @@
   margin-bottom: 0;
 }
 
-/* The second line in one piece, down to 360px. */
-@media (max-width: 430px) {
+/* The second line in one piece, with the page's margins at both sides. */
+@media (max-width: 767px) {
   .head h2 {
-    font-size: clamp(21.5px, (100cqi - 40px) / 14.6, 24px);
+    font-size: clamp(18px, (100cqi - 2 * var(--gutter)) / 14.2, 30px);
+    letter-spacing: 0.02em;
   }
 }
 
@@ -170,7 +171,28 @@
   color: #2d4d6d;
 }
 
-@media (min-width: 700px) {
+@media (max-width: 767px) {
+  .inner {
+    padding-block: calc(var(--curve) + 18px) calc(var(--curve) + 16px);
+  }
+
+  .guide {
+    --w: clamp(112px, 35cqi, 176px);
+
+    margin: 20px 0 26px;
+  }
+
+  .actions {
+    gap: 16px;
+  }
+
+  .note {
+    margin-top: 8px;
+    font-size: 12.5px;
+  }
+}
+
+@media (min-width: 768px) {
   .actions {
     flex-direction: row;
     gap: 16px;

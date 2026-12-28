@@ -289,76 +289,97 @@
   }
 }
 
-@media (max-width: 599px) {
-
-  /* The icon beside the question and answer; the details take the full width. */
-  .card:nth-child(n) {
-    --tile-x: 18px;
-    --text-x: 90px;
-
-    padding-right: 18px;
+/* Phones: one card with the six terms under one another, between hairlines. */
+@media (max-width: 767px) {
+  .cards {
+    gap: 0;
+    margin: 0;
+    padding: 2px 20px;
+    border-radius: var(--card-radius);
+    background: var(--color-white);
+    box-shadow: var(--card-shadow);
   }
 
+  .card:nth-child(n) {
+    --top: 20px;
+    --tile-x: 0px;
+    --text-x: 62px;
+
+    padding: var(--top) 0 20px var(--text-x);
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  /* The hairline above each term but the first. */
   .card::before {
+    top: 0;
+    right: 0;
+    bottom: auto;
+    left: 0;
+    width: auto;
+    height: 1px;
+    background: #d8e8f3;
+  }
+
+  .card:first-child::before,
+  .wave {
     content: none;
+    display: none;
   }
 
   .tile {
-    top: 22px;
-    width: 58px;
-    height: 58px;
-  }
-
-  .point {
-    margin-top: 2px !important;
-    font-size: min(21px, (100cqi - 148px) / 12.2);
-  }
-
-  .card:nth-child(n) .body {
-    margin: 12px 0 0 -72px !important;
-  }
-
-  .more {
-    padding-left: 0;
-    align-items: flex-start;
-    font-size: 15px;
-  }
-
-  .moreLink {
-    font-size: 16px;
-  }
-}
-
-/* The smallest phones: a smaller icon, so that the answer stays larger than the text. */
-@media (max-width: 374px) {
-  .card:nth-child(n) {
-    --tile-x: 16px;
-    --text-x: 72px;
-
-    padding-right: 14px;
-  }
-
-  .tile {
-    width: 46px;
-    height: 46px;
-    border-radius: 14px;
+    top: 21px;
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
   }
 
   .tile svg {
-    width: 27px;
-    height: 27px;
+    width: 26px;
+    height: 26px;
   }
 
   .name {
-    font-size: 14px;
+    font-size: 13px;
+    line-height: 20px;
   }
 
   .point {
-    font-size: min(19px, (100cqi - 128px) / 12);
+    margin-top: 1px !important;
+    font-size: clamp(16px, 4.8vw, 20px);
+    line-height: 30px;
   }
 
   .card:nth-child(n) .body {
-    margin-left: -56px !important;
+    margin: 10px 0 0 calc(-1 * var(--text-x)) !important;
+    font-size: 14.5px;
+    line-height: 1.8;
+    color: #31465a;
+  }
+
+  .more {
+    margin-top: 20px !important;
+    padding-left: 0;
+    font-size: 14px;
+    line-height: 27px;
+    text-align: center;
+  }
+
+  .info {
+    display: none;
+  }
+
+  .moreLink {
+    margin: 0 4px 0 2px;
+    font-size: 14.5px;
+    line-height: 23px;
+  }
+
+  .moreLink svg {
+    width: 7px;
+    height: 11px;
+    margin-left: 5px;
   }
 }
 

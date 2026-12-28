@@ -4,9 +4,9 @@ import cityRight from "@/assets/images/problem-city-right.svg";
 import team from "@/assets/images/problem-team.webp";
 import { Appear } from "@/components/ui/Appear";
 import { Img } from "@/components/ui/Img";
-import { Rich } from "@/components/ui/Rich";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { problem, problemHeading, type ProblemItem } from "@/content/home";
+import { plain } from "@/content/markers";
 import styles from "./Problem.module.css";
 
 /*
@@ -23,7 +23,7 @@ export function Problem() {
         <Img src={cityRight} alt="" className={styles.cityRight} />
       </div>
       <div className={styles.inner}>
-        <SectionTitle id="problem-heading" title={problemHeading} lead={<Rich text={problem.intro} />} />
+        <SectionTitle id="problem-heading" title={problemHeading} lead={plain(problem.intro)} />
         <div className={styles.stage}>
           <Appear as="ul" className={styles.list}>
             {/* The left pair comes from the left, the right pair from the right. */}

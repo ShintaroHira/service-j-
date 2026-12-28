@@ -1,3 +1,4 @@
+import { Phrases } from "@/components/ui/Phrases";
 import { privacyNote, type TextFieldSpec } from "@/content/pages";
 import { EMAIL_PATTERN, HONEYPOT_FIELD } from "@/lib/form-schema";
 import styles from "./Form.module.css";
@@ -36,13 +37,27 @@ export function TextField({ spec }: { spec: TextFieldSpec }) {
   );
 }
 
-/** Hidden from people (and screen readers); bots that fill it in are ignored. */
+/**
+ * Hidden from people (and screen readers); bots that fill it in are ignored.
+ * The data attributes ask password managers (1Password, LastPass, Bitwarden,
+ * Dashlane) not to fill it in: a real visitor's message would be dropped.
+ */
 export function Honeypot() {
   return (
     <div className={styles.honeypot} aria-hidden="true">
       <label>
         この欄は空欄のままにしてください
-        <input type="text" name={HONEYPOT_FIELD} tabIndex={-1} autoComplete="off" defaultValue="" />
+        <input
+          type="text"
+          name={HONEYPOT_FIELD}
+          tabIndex={-1}
+          autoComplete="off"
+          defaultValue=""
+          data-1p-ignore=""
+          data-lpignore="true"
+          data-bwignore=""
+          data-form-type="other"
+        />
       </label>
     </div>
   );
@@ -52,12 +67,12 @@ export function Honeypot() {
 export function PrivacyNote() {
   return (
     <p className={styles.privacyNote}>
-      {privacyNote.before}
+      <span className="phrase">{privacyNote.before}</span>
       {/* A new tab, so that what has been typed in is not lost. */}
       <a href={privacyNote.href} target="_blank" rel="noopener" className={styles.privacyLink}>
         {privacyNote.link}
       </a>
-      {privacyNote.after}
+      <Phrases text={privacyNote.after} />
     </p>
   );
 }

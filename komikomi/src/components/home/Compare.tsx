@@ -1,10 +1,11 @@
 import { type CSSProperties, type ReactNode, useId } from "react";
 import { Appear } from "@/components/ui/Appear";
 import { Logo } from "@/components/ui/Logo";
-import { Rich } from "@/components/ui/Rich";
+import { Phrases } from "@/components/ui/Phrases";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import frame from "@/components/ui/SectionFrame.module.css";
 import { compare, compareHeading, type CompareGlyph } from "@/content/home";
+import { plain } from "@/content/markers";
 import styles from "./Compare.module.css";
 
 /*
@@ -13,8 +14,8 @@ import styles from "./Compare.module.css";
  * card at the left, the alternatives in white cells, and KOMIKOMI's column
  * as a blue-framed card that stands a little taller than the table.
  * Sizes follow the 1536px-wide design and scale with the section's width;
- * smaller screens get a compact table, then one card per criterion on phones
- * (see the CSS module). The table stays a real <table> throughout.
+ * smaller screens get a compact table; on phones each criterion lies as a
+ * strip over its row (see the CSS module). It stays a real <table> throughout.
  */
 export function Compare() {
   const ours = compare.columns.length - 1;
@@ -46,7 +47,9 @@ export function Compare() {
                     <th key={column.name} scope="col" className={styles.otherHead}>
                       <span className={styles.colHeadInner}>
                         {column.glyph && <CompareIcon glyph={column.glyph} className={styles.colIcon} />}
-                        <span className={styles.colName}>{column.name}</span>
+                        <span className={styles.colName}>
+                          <Phrases text={column.name} />
+                        </span>
                       </span>
                     </th>
                   ),
@@ -74,7 +77,7 @@ export function Compare() {
                   </th>
                   {row.lines.map((lines, index) =>
                     index === ours ? (
-                      <td key={compare.columns[index].name} data-label={compare.columns[index].name} className={styles.oursCell}>
+                      <td key={compare.columns[index].name} className={styles.oursCell}>
                         <span className={styles.oursInner}>
                           <CheckMark />
                           <span className={`${styles.value} m-rise`}>
@@ -83,11 +86,11 @@ export function Compare() {
                         </span>
                       </td>
                     ) : (
-                      <td key={compare.columns[index].name} data-label={compare.columns[index].name} className={styles.otherCell}>
+                      <td key={compare.columns[index].name} className={styles.otherCell}>
                         <span className={styles.cellText}>
                           {lines.map((line) => (
                             <span key={line} className={styles.cellLine}>
-                              {line}
+                              <Phrases text={line} />
                             </span>
                           ))}
                         </span>
@@ -104,7 +107,7 @@ export function Compare() {
         <div className={styles.notes}>
           {compare.notes.map((note) => (
             <p key={note} className={styles.note}>
-              <Rich text={note} />
+              <Phrases text={plain(note)} />
             </p>
           ))}
         </div>
@@ -115,10 +118,10 @@ export function Compare() {
 
 /** KOMIKOMI's value; a trailing ※ (it refers to the first note) is set small and raised. */
 function OursValue({ text }: { text: string }) {
-  if (!text.endsWith("※")) return <>{text}</>;
+  if (!text.endsWith("※")) return <Phrases text={text} />;
   return (
     <>
-      {text.slice(0, -1)}
+      <Phrases text={text.slice(0, -1)} />
       <span className={styles.noteMark}>※</span>
     </>
   );

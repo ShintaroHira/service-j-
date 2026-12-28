@@ -12,3 +12,14 @@
   text-align: center;
   word-break: auto-phrase;
 }
+
+@media (max-width: 767px) {
+  .panel {
+    padding: 30px 20px 24px;
+    gap: 26px 0;
+  }
+
+  .intro {
+    text-wrap: balance;
+  }
+}

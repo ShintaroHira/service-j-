@@ -75,6 +75,29 @@
   }
 }
 
+@media (max-width: 767px) {
+  .head {
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .title {
+    max-width: var(--inner);
+    font-size: clamp(21px, 6.4vw, 30px);
+    letter-spacing: 0.04em;
+  }
+
+  .brush {
+    height: 0.62em;
+  }
+
+  .lead {
+    font-size: 15px;
+    line-height: 1.85;
+    letter-spacing: 0.02em;
+  }
+}
+
 /* ---- Entrance (src/app/motion.css): the words, the stroke, the lead ---- */
 
 .brush {

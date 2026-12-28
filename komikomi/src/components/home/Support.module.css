@@ -3,11 +3,11 @@
  *
  *   from 1024px   the list on the left with one service open, its picture on
  *                 the right; the six pictures lie on top of one another
- *   from 640px    one row per service: picture and text side by side
- *   below         one column: the picture, then its text
+ *   from 768px    one row per service: picture and text side by side
+ *   below         one card per service: the picture, then its text
  *
- * Nothing has a card of its own: the type stands on the page's background and
- * the pictures (SupportScene.module.css) are the only surfaces.
+ * From 768px nothing has a card of its own: the type stands on the page's
+ * background and the pictures (SupportScene.module.css) are the only surfaces.
  */
 .inner {
   box-sizing: border-box;
@@ -271,26 +271,38 @@
   }
 }
 
-@media (max-width: 639px) {
+/* Phones: six cards, each with its picture on a pale blue panel of one height. */
+@media (max-width: 767px) {
   .list {
-    gap: 56px;
+    gap: 16px;
   }
 
   .item {
     grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
+    gap: 0;
+    overflow: clip;
+    border-radius: var(--card-radius);
+    background: var(--color-white);
+    box-shadow: var(--card-shadow);
   }
 
   .copy {
     order: 1;
+    padding: 18px 20px 21px;
   }
 
   .head {
-    gap: 12px;
+    gap: 10px;
+  }
+
+  .number {
+    width: auto;
+    font-size: 21px;
   }
 
   .title {
-    font-size: 19px;
+    font-size: clamp(16.5px, 4.7vw, 19px);
+    letter-spacing: 0.02em;
   }
 
   .panel {
@@ -298,7 +310,8 @@
   }
 
   .text {
-    font-size: 15px;
-    line-height: 1.9;
+    font-size: 14.5px;
+    line-height: 1.8;
+    letter-spacing: 0.01em;
   }
 }

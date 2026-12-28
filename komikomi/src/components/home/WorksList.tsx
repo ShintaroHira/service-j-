@@ -18,18 +18,16 @@ import { WorksPager } from "./WorksPager";
 import type { WorksPageProps } from "./WorksPage";
 import styles from "./Works.module.css";
 
-/** Two rows of cards make a page (one card in a row: three). The widths are those of Works.module.css. */
-const PAGES = [
-  ["(min-width: 1024px)", 6],
-  ["(min-width: 768px)", 4],
-] as const;
-const ON_PHONES = 3;
+/** Two rows of cards make a page: three in a row from here up, two below (Works.module.css). */
+const WIDE = "(min-width: 1024px)";
+const ON_WIDE = 6;
+const ON_SMALLER = 4;
 
-const getSize = () => PAGES.find(([query]) => window.matchMedia(query).matches)?.[1] ?? ON_PHONES;
+const getSize = () => (window.matchMedia(WIDE).matches ? ON_WIDE : ON_SMALLER);
 const onSizeChange = (callback: () => void) => {
-  const queries = PAGES.map(([query]) => window.matchMedia(query));
-  for (const query of queries) query.addEventListener("change", callback);
-  return () => queries.forEach((query) => query.removeEventListener("change", callback));
+  const query = window.matchMedia(WIDE);
+  query.addEventListener("change", callback);
+  return () => query.removeEventListener("change", callback);
 };
 
 /** Not in the page's own code: it brings all the works along. If loading fails, the next click tries again. */
@@ -61,13 +59,13 @@ type WorksListProps = {
 };
 
 /**
- * WORKS: the panel of fields, and the cards in pages of about two rows, so that
+ * WORKS: the panel of fields, and the cards in pages of two rows, so that
  * the section stays short however many works there are. The page comes with the
  * first cards for the widest screen (`children`), and the CSS hides what is too
  * many on a smaller one; everything after that is loaded on demand.
  */
 export function WorksList({ fields, total, children }: WorksListProps) {
-  const size = useSyncExternalStore(onSizeChange, getSize, () => PAGES[0][1]);
+  const size = useSyncExternalStore(onSizeChange, getSize, () => ON_WIDE);
   const [Page, setPage] = useState<ComponentType<WorksPageProps>>();
   const [view, setView] = useState(START);
   /** The view asked for: another one than `view` while its cards load. */

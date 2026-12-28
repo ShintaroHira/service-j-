@@ -1,6 +1,6 @@
 /*
  * The window's upper right corner, 12px under the header's bar (its lower edge
- * is at 74px, on phones at 58px). Above the page, the header (2) and the bar of
+ * is at 74px, on phones at 56px). Above the page, the header (2) and the bar of
  * StickyCta (3).
  */
 .area {
@@ -159,6 +159,7 @@
 
 @media (max-width: 540px) {
   .area {
+    top: 66px;
     right: 12px;
     left: 12px;
   }
@@ -166,6 +167,12 @@
   .card {
     gap: 0 12px;
     padding: 16px 8px 16px 16px;
+  }
+
+  .title {
+    font-size: 14.5px;
+    font-feature-settings: "palt";
+    letter-spacing: 0.01em;
   }
 
   @keyframes arrive {

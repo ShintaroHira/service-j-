@@ -308,60 +308,85 @@
 
 /* --------------------------------------------------------------- phone */
 
-@media (max-width: 540px) {
+/* The icon stands in a pale gold tile, as those of ASSURANCE in a blue one. */
+@media (max-width: 767px) {
+  /* The title is smaller here: a darker gold keeps it as legible. */
+  .section {
+    --title-color: #9a6b19;
+  }
+
+  .inner {
+    padding-top: 52px;
+  }
+
   .stage {
-    margin-top: 32px;
+    margin-top: 0;
   }
 
   .list {
-    gap: 14px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
   }
 
   .card {
-    padding: 16px 12px 16px 16px;
+    gap: 16px;
+    padding: 15px 14px 15px 16px;
+    border: 0;
+    border-radius: var(--card-radius);
+    background: rgb(255 255 255 / 0.96);
+    box-shadow: 0 0 0 1px rgb(28 48 82 / 0.05), 0 14px 28px -18px rgb(28 48 82 / 0.32);
   }
 
   .icon {
-    width: 38px;
-    height: 38px;
+    box-sizing: border-box;
+    width: 54px;
+    height: 54px;
+    padding: 12px;
+    border-radius: 16px;
+    background: linear-gradient(160deg, #fcf7ea, #f6ead0);
   }
 
   .rule {
-    height: 52px;
-    margin: 0 14px;
+    display: none;
   }
 
   .text {
-    font-size: 14px;
+    font-size: 14.5px;
     line-height: 24px;
   }
 
   .em {
-    font-size: 16.5px;
+    font-size: 17.5px;
   }
 
-  /* Edge to edge on phones. */
+  /* Edge to edge. */
   .people {
     --w: calc(100% + 40px);
 
-    margin-inline: -20px;
-    margin-top: 24px;
+    margin: 26px -20px calc(var(--w) * -0.035);
   }
 }
 
-/* Very narrow phones: a smaller icon leaves room for the longest line. */
 @media (max-width: 359px) {
   .card {
-    padding-left: 12px;
+    gap: 11px;
+    padding-inline: 11px 8px;
   }
 
   .icon {
-    width: 32px;
-    height: 32px;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    border-radius: 13px;
   }
 
-  .rule {
-    margin: 0 10px;
+  .text {
+    font-size: 13.5px;
+    letter-spacing: 0;
+  }
+
+  .em {
+    font-size: 16.5px;
   }
 }
 

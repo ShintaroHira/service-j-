@@ -14,7 +14,7 @@
  * Submissions go to the route handler src/app/api/forms/[form]/route.ts.
  */
 import { track } from "./analytics";
-import { BROCHURE_SESSION_KEY, type FormId } from "./form-schema";
+import { BROCHURE_SESSION_KEY, MAX_VALUE_LENGTH_TEXT, type FormId } from "./form-schema";
 
 export type FormEntry = [name: string, value: string, type: string];
 
@@ -23,12 +23,13 @@ export type FormPayload = { formName: string; data: FormEntry[] };
 /** What the server answers when a form has arrived. */
 export type FormReceipt = { ok: true; autoReply?: boolean };
 
-export type FailureKind = "busy" | "invalid" | "network" | "server";
+export type FailureKind = "busy" | "invalid" | "tooLong" | "network" | "server";
 
 function failureKind(status: number | null): FailureKind {
   if (status === null) return "network";
   if (status === 429) return "busy";
-  return status === 400 || status === 413 ? "invalid" : "server";
+  if (status === 413) return "tooLong";
+  return status === 400 ? "invalid" : "server";
 }
 
 function failureMessage(kind: FailureKind) {
@@ -37,6 +38,9 @@ function failureMessage(kind: FailureKind) {
   }
   if (kind === "invalid") {
     return "送信に失敗しました。入力内容をご確認のうえ、もう一度お試しください。";
+  }
+  if (kind === "tooLong") {
+    return `送信に失敗しました。ご入力の文章が長すぎます。${MAX_VALUE_LENGTH_TEXT}以内に短くして、再度お試しください。`;
   }
   return "送信に失敗しました。通信環境をご確認のうえ、時間をおいてもう一度お試しください。";
 }

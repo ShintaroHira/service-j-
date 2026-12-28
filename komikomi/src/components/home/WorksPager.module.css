@@ -257,10 +257,15 @@
   }
 }
 
-/* Between the edges of the window there is also the page-top button (PageTop.module.css). */
+@media (max-width: 767px) {
+  .pager {
+    margin-top: 24px;
+  }
+}
+
 @media (max-width: 540px) {
   .bar {
-    --height: 56px;
+    --height: 54px;
 
     padding: 0 7px;
   }

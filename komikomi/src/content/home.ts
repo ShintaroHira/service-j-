@@ -6,6 +6,7 @@
  * from ./facts, and anything only the client can confirm is a TBD / ASSUMED
  * marker (see ./markers.ts). The brochure (/brochure) reuses this copy.
  */
+import heroPhonePoster from "@/assets/images/hero-phone-poster.webp";
 import heroVideoPoster from "@/assets/images/hero-video-poster.webp";
 import feature01 from "@/assets/images/feature-01-woman.webp";
 import feature02 from "@/assets/images/feature-02-laptop.jpg";
@@ -28,7 +29,7 @@ import iconNotepad from "@/assets/images/support-06.webp";
 import iconShield from "@/assets/images/support-security.png";
 import iconPencil from "@/assets/images/thanks-download.webp";
 import type { StaticImageData } from "next/image";
-import type { HeroVideoSource } from "@/components/home/HeroVideo";
+import type { HeroFilm } from "@/components/home/HeroVideo";
 import { EXTRA_COST_NOTE, LEAD_TIME, PRICE_TAX_NOTE, PRICES, REPLY_DAYS, REPLY_TIME, TERMS } from "./facts";
 import { ASSUMED } from "./markers";
 import { BROCHURE_PAGES, SERVICE_CATEGORY } from "./site";
@@ -48,18 +49,26 @@ export const hero = {
   ],
   notes: [`※${EXTRA_COST_NOTE}`, `※${PRICE_TAX_NOTE}`],
   /**
-   * The background video, with sound (10 s, looped). Made from the client's
-   * file by scripts/encode-hero-video.sh; the first source the browser can
-   * play wins.
+   * The background video, with sound, looped: `phone` upright (9 s) for phones,
+   * `wide` (10 s) for everything else. Made from the client's files by
+   * scripts/encode-hero-video.sh; `poster` is the first frame.
    */
-  video: {
-    sources: [
-      { src: "/videos/hero.webm", type: 'video/webm; codecs="av01.0.05M.08, opus"' },
-      { src: "/videos/hero.mp4", type: 'video/mp4; codecs="avc1.64001F, mp4a.40.2"' },
-    ] satisfies HeroVideoSource[],
-    /** Its first frame, shown until it plays. */
-    poster: heroVideoPoster,
-  },
+  films: {
+    wide: {
+      sources: [
+        { src: "/videos/hero.webm", type: 'video/webm; codecs="av01.0.05M.08, opus"' },
+        { src: "/videos/hero.mp4", type: 'video/mp4; codecs="avc1.64001F, mp4a.40.2"' },
+      ],
+      poster: heroVideoPoster,
+    },
+    phone: {
+      sources: [
+        { src: "/videos/hero-phone.webm", type: 'video/webm; codecs="av01.0.05M.08, opus"' },
+        { src: "/videos/hero-phone.mp4", type: 'video/mp4; codecs="avc1.64001F, mp4a.40.2"' },
+      ],
+      poster: heroPhonePoster,
+    },
+  } satisfies Record<string, HeroFilm>,
 };
 
 /** The opening of the home page (components/home/Opening.tsx). */

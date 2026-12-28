@@ -157,13 +157,35 @@
   }
 }
 
-@media (max-width: 540px) {
+/* Phones: the bar itself opens downwards; logo and button stay where they are. */
+@media (max-width: 767px) {
+  .container {
+    padding: 0;
+  }
+
   .panel {
     max-width: none;
+    padding: 6px 9px 26px;
+    border-radius: 0 0 26px 26px;
   }
 
   .logo {
     display: block;
+    height: 38px;
+    margin-left: calc(var(--gutter) - 9px);
+  }
+
+  .list {
+    margin-top: 6px;
+    padding: 0 calc(var(--gutter) - 9px);
+  }
+
+  .link {
+    padding: 15px 2px;
+  }
+
+  .actions {
+    padding: 22px calc(var(--gutter) - 9px) 0;
   }
 }
 

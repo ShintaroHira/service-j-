@@ -1,17 +1,20 @@
 /*
- * Sends the contact form's two e-mails over SMTP: the notification to the
- * operator, then the automatic reply to the visitor. Server only.
+ * Sends the forms' e-mails over SMTP. Server only.
+ *
+ *  - Contact: the notification to the operator, then the automatic reply to
+ *    the visitor.
+ *  - Brochure request: the notification to the operator.
  *
  * Settings (environment variables; see README.md → Forms):
- *   CONTACT_MAIL_TO  where enquiries arrive
- *   SMTP_USER        the account that sends, also the address both mails come from
+ *   CONTACT_MAIL_TO  where enquiries and brochure requests arrive
+ *   SMTP_USER        the account that sends, also the address the e-mails come from
  *   SMTP_PASSWORD    its password (Gmail: a 16-letter app password)
  *   SMTP_HOST, SMTP_PORT, MAIL_FROM  optional; the defaults are Gmail's
  *
  * The words are in src/content/mail.ts.
  */
 import { createTransport } from "nodemailer";
-import { autoReplyMail, mailSignature, notificationMail } from "@/content/mail";
+import { autoReplyMail, brochureMail, mailSignature, notificationMail, operatorRows } from "@/content/mail";
 import { FIELD } from "@/lib/form-schema";
 import type { FormEntry } from "@/lib/forms";
 
@@ -41,10 +44,12 @@ export function mailSettings(): MailSettings | { missing: string[] } {
 
 /* ---- What the e-mails say ---- */
 
-type Row = { label: string; value: string };
+type Row = { label: string; value: string; href?: string };
 
-/** In the order of the form. Only these are quoted: other names in a submission are not the form's. */
-const SINGLE_LINE = [FIELD.company, FIELD.name, FIELD.email, FIELD.phone, FIELD.url, FIELD.topic];
+/** In the order of the forms. Only these are quoted: other names in a submission are not the form's. */
+const PERSON = [FIELD.company, FIELD.name, FIELD.email, FIELD.phone];
+const CONTACT_FIELDS = [...PERSON, FIELD.url, FIELD.topic, FIELD.details];
+const BROCHURE_FIELDS = [...PERSON, FIELD.consent];
 
 /** One line without control characters, shortened: for subjects, salutations and one-line fields. */
 function oneLine(value: string, max = 300) {
@@ -53,13 +58,25 @@ function oneLine(value: string, max = 300) {
   return characters.length > max ? `${characters.slice(0, max).join("")}…` : line;
 }
 
-function readRows(data: FormEntry[]): Row[] {
-  const values = new Map(data.map(([name, value]) => [name, value]));
-  return [
-    ...SINGLE_LINE.map((label) => ({ label, value: oneLine(values.get(label) ?? "") })),
-    { label: FIELD.details, value: (values.get(FIELD.details) ?? "").replace(/\r\n?/g, "\n").trim() },
-  ];
+/** Keeps line breaks and tabs, without other control characters (they come along from Office programs). */
+function severalLines(value: string) {
+  return value
+    .replace(/\r\n?|[\v\f\u2028\u2029]/g, "\n")
+    .replace(/[^\P{Cc}\n\t]/gu, "")
+    .trim();
 }
+
+function readRows(data: FormEntry[], fields: readonly string[]): Row[] {
+  const values = new Map(data.map(([name, value]) => [name, value]));
+  return fields.map((label) => {
+    const value = values.get(label) ?? "";
+    return { label, value: label === FIELD.details ? severalLines(value) : oneLine(value) };
+  });
+}
+
+const valueOf = (rows: Row[], label: string) => rows.find((row) => row.label === label)?.value ?? "";
+
+const visitorOf = (rows: Row[]) => ({ name: oneLine(valueOf(rows, FIELD.name), 60), address: valueOf(rows, FIELD.email) });
 
 const escapeHtml = (text: string) =>
   text.replace(/[&<>"']/g, (character) => `&#${character.charCodeAt(0)};`).replace(/\n/g, "<br>");
@@ -98,10 +115,12 @@ const BODY_TEXT = `${FONT}font-size:15px;line-height:1.9;color:#33475b;`;
 
 function toHtml({ heading, salutation = [], intro, entriesHeading, rows, notes = [], signature }: Letter) {
   const line = (text: string) => `<p style="margin:0;${BODY_TEXT}">${escapeHtml(text)}</p>`;
-  const row = ({ label, value }: Row) => `
+  const content = ({ value, href }: Row) =>
+    href ? `<a href="${escapeHtml(href)}" style="color:#0b74b5;">${escapeHtml(value)}</a>` : escapeHtml(value);
+  const row = (entry: Row) => `
               <tr><td style="padding:14px 0;border-top:1px solid #d9eaf6;">
-                <p style="margin:0 0 4px;${FONT}font-size:12px;line-height:1.6;font-weight:bold;color:#0b74b5;">${escapeHtml(label)}</p>
-                <p style="margin:0;${FONT}font-size:15px;line-height:1.8;color:#0b2a4a;word-break:break-word;overflow-wrap:anywhere;">${escapeHtml(value)}</p>
+                <p style="margin:0 0 4px;${FONT}font-size:12px;line-height:1.6;font-weight:bold;color:#0b74b5;">${escapeHtml(entry.label)}</p>
+                <p style="margin:0;${FONT}font-size:15px;line-height:1.8;color:#0b2a4a;word-break:break-word;overflow-wrap:anywhere;">${content(entry)}</p>
               </td></tr>`;
   return `<!DOCTYPE html>
 <html lang="ja">
@@ -145,13 +164,21 @@ function toHtml({ heading, salutation = [], intro, entriesHeading, rows, notes =
 
 const JAPAN_TIME = new Intl.DateTimeFormat("ja-JP", { dateStyle: "long", timeStyle: "short", timeZone: "Asia/Tokyo" });
 
-function notificationLetter(rows: Row[], submittedAt: Date): Letter {
+type OperatorWords = { heading: string; intro: readonly string[]; answerSubject: string };
+
+function operatorLetter({ heading, intro, answerSubject }: OperatorWords, rows: Row[], submittedAt: Date): Letter {
+  const [local = "", domain = ""] = valueOf(rows, FIELD.email).split("@").map(encodeURIComponent);
+  const answer = `mailto:${local}@${domain}?subject=${encodeURIComponent(answerSubject)}`;
   return {
-    heading: notificationMail.heading,
-    intro: notificationMail.intro,
+    heading,
+    intro,
     rows: [
-      ...rows.map(({ label, value }) => ({ label, value: value || notificationMail.emptyValue })),
-      { label: notificationMail.sentAtLabel, value: JAPAN_TIME.format(submittedAt) },
+      ...rows.map(({ label, value }) => ({
+        label,
+        value: value || operatorRows.emptyValue,
+        href: label === FIELD.email ? answer : undefined,
+      })),
+      { label: operatorRows.sentAtLabel, value: JAPAN_TIME.format(submittedAt) },
     ],
   };
 }
@@ -180,18 +207,9 @@ export function describeMailError(error: unknown) {
   return code === "EAUTH" ? `${facts} (check SMTP_USER and SMTP_PASSWORD)` : facts || "unknown error";
 }
 
-/**
- * Throws when the enquiry could not be delivered to the operator: then nothing
- * is sent to the visitor. The automatic reply may fail alone (an address with
- * a slip in it): the enquiry has arrived, so that is reported, not thrown.
- */
-export async function sendContactMails(settings: MailSettings, data: FormEntry[], submittedAt: Date) {
-  const rows = readRows(data);
-  const valueOf = (label: string) => rows.find((row) => row.label === label)?.value ?? "";
-  const visitor = { name: oneLine(valueOf(FIELD.name), 60), address: valueOf(FIELD.email) };
-
-  // Both e-mails go over one connection; `pool` keeps it open in between.
-  const transport = createTransport({
+/** One connection for all e-mails of a submission; `pool` keeps it open in between. Close it afterwards. */
+function openTransport(settings: MailSettings) {
+  return createTransport({
     pool: true,
     maxConnections: 1,
     maxRequeues: 0,
@@ -207,22 +225,39 @@ export async function sendContactMails(settings: MailSettings, data: FormEntry[]
     disableFileAccess: true,
     disableUrlAccess: true,
   });
+}
+
+/** The e-mail to the operator. Not every mail program follows its Reply-To (see content/mail.ts). */
+function operatorMail(settings: MailSettings, rows: Row[], senderName: string, subject: string, letter: Letter) {
+  return {
+    from: { name: senderName, address: settings.from },
+    to: settings.to,
+    replyTo: visitorOf(rows),
+    subject,
+    text: toText(letter),
+    html: toHtml(letter),
+    headers: { "Auto-Submitted": "auto-generated" },
+    signal: AbortSignal.timeout(DEADLINE_MS),
+  };
+}
+
+/**
+ * Throws when the enquiry could not be delivered to the operator: then nothing
+ * is sent to the visitor. The automatic reply may fail alone (an address with
+ * a slip in it): the enquiry has arrived, so that is reported, not thrown.
+ */
+export async function sendContactMails(settings: MailSettings, data: FormEntry[], submittedAt: Date) {
+  const rows = readRows(data, CONTACT_FIELDS);
+  const visitor = visitorOf(rows);
+  const transport = openTransport(settings);
 
   try {
-    const notification = notificationLetter(rows, submittedAt);
-    await transport.sendMail({
-      from: { name: notificationMail.senderName, address: settings.from },
-      to: settings.to,
-      replyTo: visitor,
-      subject: notificationMail.subject(visitor.name, valueOf(FIELD.topic)),
-      text: toText(notification),
-      html: toHtml(notification),
-      headers: { "Auto-Submitted": "auto-generated" },
-      signal: AbortSignal.timeout(DEADLINE_MS),
-    });
+    const subject = notificationMail.subject(visitor.name, valueOf(rows, FIELD.topic));
+    const notification = operatorLetter(notificationMail, rows, submittedAt);
+    await transport.sendMail(operatorMail(settings, rows, notificationMail.senderName, subject, notification));
 
     try {
-      const reply = autoReplyLetter(rows, oneLine(valueOf(FIELD.company), 60), visitor.name);
+      const reply = autoReplyLetter(rows, oneLine(valueOf(rows, FIELD.company), 60), visitor.name);
       await transport.sendMail({
         from: { name: autoReplyMail.senderName, address: settings.from },
         to: visitor,
@@ -239,6 +274,19 @@ export async function sendContactMails(settings: MailSettings, data: FormEntry[]
       console.error("[forms] enquiry delivered, but the automatic reply failed:", describeMailError(error));
       return { autoReply: false };
     }
+  } finally {
+    transport.close();
+  }
+}
+
+/** Throws when the brochure request could not be delivered to the operator. */
+export async function sendBrochureMail(settings: MailSettings, data: FormEntry[], submittedAt: Date) {
+  const rows = readRows(data, BROCHURE_FIELDS);
+  const transport = openTransport(settings);
+  try {
+    const subject = brochureMail.subject(visitorOf(rows).name);
+    const letter = operatorLetter(brochureMail, rows, submittedAt);
+    await transport.sendMail(operatorMail(settings, rows, brochureMail.senderName, subject, letter));
   } finally {
     transport.close();
   }

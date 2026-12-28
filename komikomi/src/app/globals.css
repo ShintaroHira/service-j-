@@ -66,6 +66,22 @@
   --font-label: var(--font-josefin-sans), sans-serif;
 }
 
+/*
+ * Phones (up to 767px): one scale for all sections. One column, no wider than
+ * a card is good to read, and one look for every white card. Each component
+ * has its own phone rules at the end of its small-screen part.
+ */
+@media (max-width: 767px) {
+  :root {
+    --gutter: 20px;
+    --inner: min(560px, 100cqi - 2 * var(--gutter));
+    --section-pad: 44px;
+
+    --card-radius: 18px;
+    --card-shadow: 0 0 0 1px rgb(20 90 140 / 0.07), 0 16px 32px -20px rgb(20 90 140 / 0.36);
+  }
+}
+
 @layer base {
   html {
     height: 100%;
@@ -389,6 +405,28 @@
     word-break: auto-phrase !important;
     text-wrap: pretty;
   }
+
+  /*
+   * A phone's line holds about twenty characters: broken at phrases, running
+   * text would be ragged. There it fills its lines, as iPhones do anyway
+   * (`pretty` only keeps one or two characters from being left over); titles
+   * and short centred texts keep to their phrases (<Phrases>).
+   */
+  @media screen and (max-width: 767px) {
+    .phrase {
+      display: inline-block;
+      text-indent: 0; /* a hanging indent is the paragraph's, not each phrase's */
+    }
+
+    p,
+    li,
+    dt,
+    dd,
+    td,
+    blockquote {
+      word-break: normal !important;
+    }
+  }
 }
 
 /*
@@ -443,6 +481,19 @@
 
     .t-subheading {
       font-size: 16px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .t-body,
+    .t-body-bold {
+      font-size: 15px;
+      letter-spacing: 0.01em;
+      line-height: 1.8;
+    }
+
+    .t-body-bold {
+      line-height: 1.65;
     }
   }
 }

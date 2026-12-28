@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import stairs from "@/assets/images/flow-stairs.webp";
 import { Appear } from "@/components/ui/Appear";
 import { Img } from "@/components/ui/Img";
+import { Phrases } from "@/components/ui/Phrases";
 import { Rich } from "@/components/ui/Rich";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import frame from "@/components/ui/SectionFrame.module.css";
@@ -51,7 +52,9 @@ export function Flow() {
                 </h3>
                 <p className={`${styles.brief} m-rise`}>
                   {step.brief.map((line) => (
-                    <span key={line}>{line}</span>
+                    <span key={line}>
+                      <Phrases text={line} />
+                    </span>
                   ))}
                 </p>
               </Appear>

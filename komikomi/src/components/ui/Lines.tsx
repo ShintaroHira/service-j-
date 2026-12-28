@@ -1,19 +1,19 @@
 import { Fragment } from "react";
+import { Phrases } from "./Phrases";
 
 /**
- * Renders lines separated by <br>, without wrapper elements: the text
- * elements are flex containers, so the lines must stay plain text nodes.
+ * Centred lines, separated by <br>. In one <span>: the text elements around
+ * them are flex containers, where each phrase would become a box of its own.
  */
-export function Lines({ lines, trailingBreak = false }: { lines: readonly string[]; trailingBreak?: boolean }) {
+export function Lines({ lines }: { lines: readonly string[] }) {
   return (
-    <>
+    <span>
       {lines.map((line, i) => (
         <Fragment key={i}>
           {i > 0 && <br />}
-          {line}
+          <Phrases text={line} />
         </Fragment>
       ))}
-      {trailingBreak && <br />}
-    </>
+    </span>
   );
 }

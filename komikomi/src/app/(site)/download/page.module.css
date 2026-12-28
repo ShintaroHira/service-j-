@@ -95,12 +95,35 @@
 }
 
 /* Phones: the decorative photo goes, so the form comes sooner. */
-@media (max-width: 540px) {
+@media (max-width: 767px) {
+  .panel {
+    padding: 30px 20px 24px;
+  }
+
+  .row {
+    grid-template-columns: minmax(0, 560px);
+    gap: 16px;
+  }
+
+  .aside {
+    gap: 24px;
+  }
+
+  .intro {
+    justify-content: center;
+    text-align: center;
+    text-wrap: balance;
+  }
+
   .document {
     display: none;
   }
 
   .contents {
-    padding: 24px 20px;
+    padding: 22px 20px 24px;
+    gap: 14px 0;
+    border-radius: var(--card-radius);
+    background: var(--color-white);
+    box-shadow: var(--card-shadow);
   }
 }

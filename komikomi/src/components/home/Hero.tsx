@@ -1,8 +1,9 @@
 import type { CSSProperties } from "react";
 import { hero } from "@/content/home";
+import { plain } from "@/content/markers";
 import { CTA } from "@/content/site";
 import { Button } from "@/components/ui/Button";
-import { Rich } from "@/components/ui/Rich";
+import { Phrases } from "@/components/ui/Phrases";
 import { HeaderOverHero } from "./HeaderOverHero";
 import { HeroVideo } from "./HeroVideo";
 import styles from "./Hero.module.css";
@@ -19,7 +20,7 @@ export function Hero() {
     <div id="top" className={styles.hero}>
       <HeaderOverHero className={styles.headerMarker} />
       <div className={styles.stage}>
-        <HeroVideo sources={hero.video.sources} poster={hero.video.poster} />
+        <HeroVideo films={hero.films} />
         <div className={styles.inner}>
           <div className={styles.copy}>
             <p className={`${styles.eyebrow} m-rise`}>{hero.eyebrow}</p>
@@ -45,7 +46,9 @@ export function Hero() {
               {hero.prices.map((price) => (
                 <div key={price.label} className={styles.price}>
                   <dt className={styles.priceLabel}>{price.label}</dt>
-                  <dd className={styles.priceValue}>{price.value}</dd>
+                  <dd className={styles.priceValue}>
+                    <Price value={price.value} />
+                  </dd>
                 </div>
               ))}
             </dl>
@@ -62,7 +65,7 @@ export function Hero() {
             <div className={styles.notes}>
               {hero.notes.map((note) => (
                 <p key={note} className={styles.note}>
-                  <Rich text={note} />
+                  <Phrases text={plain(note)} />
                 </p>
               ))}
             </div>
@@ -70,5 +73,17 @@ export function Hero() {
         </div>
       </div>
     </div>
+  );
+}
+
+/** 「月額9,800円〜」 in three parts: on phones the figure stands out. */
+function Price({ value }: { value: string }) {
+  const [, before, figure, after] = /^(\D*)([\d,]+)(\D*)$/.exec(value)!;
+  return (
+    <>
+      {before && <span className={styles.priceBefore}>{before}</span>}
+      <span className={styles.priceFigure}>{figure}</span>
+      {after}
+    </>
   );
 }

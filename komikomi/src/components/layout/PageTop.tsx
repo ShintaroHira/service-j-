@@ -5,6 +5,10 @@ import styles from "./PageTop.module.css";
 
 /** Up to here (px) the page still counts as being at its top. */
 const BEGIN = 100;
+/** On phones the button would lie over the text: there it only comes when the visitor scrolls back up. */
+const PHONE = "(max-width: 767px)";
+/** Less than this (px) is not a change of direction. */
+const TREMBLE = 8;
 
 /** The page glides or jumps, as `scroll-behavior` says (globals.css). The focus goes along: the button is about to hide. */
 function toTop() {
@@ -29,7 +33,10 @@ export function PageTop() {
   const [shown, setShown] = useState(false);
 
   useEffect(() => {
+    const phone = window.matchMedia(PHONE);
     let frame = 0;
+    let last = window.scrollY;
+    let goingUp = false;
     const update = () => {
       frame = 0;
       const self = button.current;
@@ -37,7 +44,11 @@ export function PageTop() {
       const done = Math.max(0, window.scrollY);
       const left = self.parentElement!.getBoundingClientRect().top - self.getBoundingClientRect().bottom;
       read.current.style.strokeDashoffset = String(left > 0 ? left / (done + left) : 0);
-      setShown(done > BEGIN && left > 0);
+      if (Math.abs(done - last) > TREMBLE) {
+        goingUp = done < last;
+        last = done;
+      }
+      setShown(done > BEGIN && left > 0 && (goingUp || !phone.matches));
     };
     const request = () => {
       frame ||= requestAnimationFrame(update);

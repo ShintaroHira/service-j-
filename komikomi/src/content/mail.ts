@@ -1,11 +1,25 @@
 /*
- * The two e-mails of the contact form (sent by src/lib/contact-mail.ts):
+ * The e-mails of the two forms (sent by src/lib/contact-mail.ts):
  *
- *  - `notification`  to the operator, with everything the visitor entered;
- *  - `autoReply`     to the visitor, as a receipt.
+ *  - `notificationMail`  to the operator: an enquiry, with everything the visitor entered;
+ *  - `autoReplyMail`     to the visitor, as a receipt for the enquiry;
+ *  - `brochureMail`      to the operator: a brochure request.
  */
 import { REPLY_TIME } from "./facts";
 import { SERVICE_CATEGORY, SITE_NAME, SITE_URL } from "./site";
+
+/*
+ * Not "reply to this e-mail": Gmail ignores Reply-To in an e-mail that comes
+ * from one's own address, as it does while SMTP_USER and CONTACT_MAIL_TO are
+ * the same account. The reply would go to the operator, not to the visitor.
+ */
+const REPLY_HINT = [
+  "ご返信は、下のメールアドレスを押して、新しいメールでお送りください。",
+  "このメールにそのまま「返信」すると、お客様に届かないことがあります。",
+];
+
+/** Rows of both e-mails to the operator. */
+export const operatorRows = { emptyValue: "（未入力）", sentAtLabel: "送信日時" };
 
 export const notificationMail = {
   /** The sender's name in the operator's inbox. */
@@ -14,10 +28,22 @@ export const notificationMail = {
   heading: "新しいお問い合わせがありました",
   intro: [
     "ホームページのお問い合わせフォームから、次の内容が送信されました。",
-    "このメールに返信すると、お客様のメールアドレス宛に届きます。",
+    ...REPLY_HINT,
   ],
-  emptyValue: "（未入力）",
-  sentAtLabel: "送信日時",
+  /** Subject of the e-mail that a click on the visitor's address starts. */
+  answerSubject: `【${SITE_NAME}】お問い合わせいただいた件について`,
+};
+
+export const brochureMail = {
+  senderName: `${SITE_NAME} 資料ダウンロードフォーム`,
+  subject: (name: string) => `【${SITE_NAME}】資料ダウンロード：${name} 様`,
+  heading: "資料ダウンロードのお申し込みがありました",
+  intro: [
+    "ホームページの資料ダウンロードフォームから、次の内容が送信されました。",
+    "資料（PDF）は、送信後の画面からお客様ご自身でダウンロードいただけます。",
+    ...REPLY_HINT,
+  ],
+  answerSubject: `【${SITE_NAME}】資料をご請求いただいた件について`,
 };
 
 export const autoReplyMail = {

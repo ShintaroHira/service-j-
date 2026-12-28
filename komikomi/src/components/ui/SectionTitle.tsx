@@ -1,5 +1,6 @@
 import { useId, type CSSProperties, type ReactNode } from "react";
 import { Appear } from "./Appear";
+import { Phrases } from "./Phrases";
 import styles from "./SectionTitle.module.css";
 
 type SectionTitleProps = {
@@ -35,10 +36,12 @@ export function SectionTitle({ id, title, lead, as: Heading = "h2", className = 
           {Array.isArray(lead)
             ? lead.map((line: string) => (
                 <span key={line} className={styles.leadLine}>
-                  {line}
+                  <Phrases text={line} />
                 </span>
               ))
-            : (lead as ReactNode)}
+            : typeof lead === "string"
+              ? <Phrases text={lead} />
+              : (lead as ReactNode)}
         </p>
       )}
     </Appear>

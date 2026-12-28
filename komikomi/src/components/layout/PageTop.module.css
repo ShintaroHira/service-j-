@@ -121,11 +121,19 @@
   }
 }
 
-@media (max-width: 540px) {
+/* Over the text: small, and only there on the way back up (PageTop.tsx). */
+@media (max-width: 767px) {
   .button {
-    right: max(16px, env(safe-area-inset-right));
-    width: 52px;
-    height: 52px;
+    right: max(14px, env(safe-area-inset-right));
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    width: 46px;
+    height: 46px;
+    background: rgb(255 255 255 / 0.94);
+  }
+
+  .icon {
+    width: 18px;
+    height: 18px;
   }
 }
 

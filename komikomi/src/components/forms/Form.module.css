@@ -117,3 +117,40 @@
 .submit {
   width: 340px;
 }
+
+/* Phones: every form is a white card (ContactForm, DownloadForm). */
+@media (max-width: 767px) {
+  .field {
+    gap: 8px;
+  }
+
+  .badge,
+  .badgeOptional {
+    padding: 0 9px;
+    font-size: 11px;
+    line-height: 1.8;
+  }
+
+  .input {
+    height: 52px;
+    padding: 10px 16px;
+    border-radius: 12px;
+  }
+
+  .textarea {
+    height: 170px;
+  }
+
+  .submitArea {
+    gap: 18px 0;
+  }
+
+  .privacyNote {
+    font-size: 13px;
+    text-wrap: balance;
+  }
+
+  .submit {
+    width: 100%;
+  }
+}

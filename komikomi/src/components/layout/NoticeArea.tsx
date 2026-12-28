@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, useSyncExternalStore } from "react";
+import { Phrases } from "@/components/ui/Phrases";
 import { dismissNotice, readNotice, subscribeNotice, type Notice } from "@/lib/notice";
 import styles from "./NoticeArea.module.css";
 
@@ -34,8 +35,14 @@ function Card({ notice }: { notice: Notice }) {
         </svg>
       </span>
       <div className={styles.words}>
-        <p className={styles.title}>{title}</p>
-        {body && <p className={styles.body}>{body}</p>}
+        <p className={styles.title}>
+          <Phrases text={title} />
+        </p>
+        {body && (
+          <p className={styles.body}>
+            <Phrases text={body} />
+          </p>
+        )}
       </div>
       <button type="button" className={styles.close} onClick={() => dismissNotice()} aria-label="通知を閉じる">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">

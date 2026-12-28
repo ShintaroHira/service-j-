@@ -17,14 +17,18 @@ export default function ContactThanksPage() {
       <div className={`box ${styles.message}`}>
         <div className={`box ${styles.heading}`}>
           <SuccessMark />
-          <h2 className={`text t-heading ${styles.title}`}>{page.heading}</h2>
+          <h2 className={`text t-heading ${styles.title}`}>
+              <Lines lines={[page.heading]} />
+            </h2>
         </div>
         <p className={`text t-body ${styles.body}`}>
           <Lines lines={page.body} />
         </p>
       </div>
       <div className={`box ${styles.next}`}>
-        <p className={`text t-body-bold ${styles.nextText}`}>{page.next.text}</p>
+        <p className={`text t-body-bold ${styles.nextText}`}>
+          <Lines lines={[page.next.text]} />
+        </p>
         {/* Visitors who just sent the form get the PDF without filling in another one. */}
         <DownloadGate
           granted={

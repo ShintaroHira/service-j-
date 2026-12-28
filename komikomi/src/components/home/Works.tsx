@@ -1,4 +1,5 @@
 import frame from "@/components/ui/SectionFrame.module.css";
+import { Phrases } from "@/components/ui/Phrases";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { FIRST_WORKS, works } from "@/content/works";
 import { WorkCard } from "./WorkCard";
@@ -18,7 +19,10 @@ export function Works() {
           title={heading}
           lead={
             <>
-              {lead} <span className={styles.hint}>{hint}</span>
+              <Phrases text={lead} />{" "}
+              <span className={styles.hint}>
+                <Phrases text={hint} />
+              </span>
             </>
           }
         />

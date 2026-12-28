@@ -47,3 +47,18 @@
 .title {
   margin-bottom: 0;
 }
+
+@media (max-width: 767px) {
+  .hero {
+    padding-top: 86px;
+  }
+
+  .trail ol {
+    margin-bottom: 12px;
+    font-size: 12px;
+  }
+
+  .trail li + li::before {
+    margin-inline: 10px;
+  }
+}

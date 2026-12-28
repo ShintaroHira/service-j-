@@ -275,7 +275,60 @@
 
 /* ------------------------------------------------------------ screens */
 
-@media (min-width: 640px) {
+@media (max-width: 767px) {
+  .panel {
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-shadow);
+  }
+
+  .side {
+    padding: 28px 16px 18px;
+  }
+
+  .side .heading {
+    margin-bottom: 20px;
+  }
+
+  .tabs::before,
+  .tab {
+    border-radius: 12px;
+  }
+
+  .tab {
+    min-height: 46px;
+    font-size: 13.5px;
+  }
+
+  .list {
+    padding: 4px 20px 8px;
+  }
+
+  .question {
+    gap: 14px;
+    padding-block: 18px;
+    font-size: 15px;
+    line-height: 1.65;
+    letter-spacing: 0.02em;
+  }
+
+  .item[open] .question {
+    padding-bottom: 9px;
+  }
+
+  .icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .answer {
+    padding-bottom: 20px;
+    font-size: 14.5px;
+    line-height: 1.85;
+    letter-spacing: 0.01em;
+  }
+}
+
+@media (min-width: 768px) {
   .side {
     padding: 44px 32px 32px;
   }

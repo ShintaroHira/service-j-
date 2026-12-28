@@ -1,5 +1,14 @@
-import { describeMailError, mailSettings, sendContactMails } from "@/lib/contact-mail";
-import { EMAIL_PATTERN, FIELD, FORM_IDS, HONEYPOT_FIELD, REQUIRED_FIELDS, type FormId } from "@/lib/form-schema";
+import { domainToASCII } from "node:url";
+import { describeMailError, mailSettings, sendBrochureMail, sendContactMails } from "@/lib/contact-mail";
+import {
+  EMAIL_PATTERN,
+  FIELD,
+  FORM_IDS,
+  HONEYPOT_FIELD,
+  MAX_VALUE_LENGTH,
+  REQUIRED_FIELDS,
+  type FormId,
+} from "@/lib/form-schema";
 import type { FormEntry } from "@/lib/forms";
 
 /*
@@ -9,10 +18,10 @@ import type { FormEntry } from "@/lib/forms";
  * automatic reply (src/lib/contact-mail.ts). It only counts as sent when the
  * operator's e-mail has been accepted; without the mail settings it fails.
  *
- * Download: forwarded as JSON to FORM_WEBHOOK_URL (e.g. a Zapier or Make
- * webhook, or a CRM). When FORM_WEBHOOK_URL is not set, the submission is
- * written to the server log instead — configure delivery before going live
- * (see README.md).
+ * Download: the brochure request is e-mailed to the operator, with the same
+ * settings. When FORM_WEBHOOK_URL is set (e.g. a Zapier or Make webhook, or a
+ * CRM), it is forwarded there as JSON as well. It counts as sent when one of
+ * the two has accepted it.
  *
  * Spam protection: a honeypot field (filled in → accepted and dropped) and a
  * limit on submissions per client address and, for the automatic reply, per
@@ -24,7 +33,6 @@ import type { FormEntry } from "@/lib/forms";
 const MAX_BODY_BYTES = 256 * 1024;
 const MAX_ENTRIES = 50;
 const MAX_NAME_LENGTH = 200;
-const MAX_VALUE_LENGTH = 10_000;
 const FIELD_TYPES = new Set(["TEXT", "EMAIL", "TEL", "RADIO", "CHECKBOX", "TEXTAREA", "SELECT"]);
 
 const RATE_LIMIT = 5;
@@ -83,6 +91,12 @@ function clientAddress(request: Request) {
   return forwarded || request.headers.get("x-real-ip") || "unknown";
 }
 
+/** The same for every spelling of one address: the domain as mail servers see it, no "+tag". */
+function mailboxKey(email: string) {
+  const [local = "", domain = ""] = email.trim().toLowerCase().split("@");
+  return `${local.replace(/(?<=.)\+.*$/, "")}@${domainToASCII(domain) || domain}`;
+}
+
 /**
  * Reads the body as JSON without holding more than MAX_BODY_BYTES in memory
  * (a real submission is a few kilobytes).
@@ -123,7 +137,6 @@ function isEntry(value: unknown): value is FormEntry {
     typeof value[0] === "string" &&
     value[0].length <= MAX_NAME_LENGTH &&
     typeof value[1] === "string" &&
-    value[1].length <= MAX_VALUE_LENGTH &&
     typeof value[2] === "string" &&
     FIELD_TYPES.has(value[2])
   );
@@ -163,6 +176,9 @@ export async function POST(request: Request, ctx: RouteContext<"/api/forms/[form
   ) {
     return Response.json({ error: "Invalid submission" }, { status: 400 });
   }
+  if (data.some(([, value]) => value.length > MAX_VALUE_LENGTH)) {
+    return Response.json({ error: "Text too long" }, { status: 413 });
+  }
 
   // Honeypot filled in: a bot. Answer as if it worked, deliver nothing.
   if (data.some(([name, value]) => name === HONEYPOT_FIELD && value !== "")) {
@@ -178,13 +194,13 @@ export async function POST(request: Request, ctx: RouteContext<"/api/forms/[form
   const slots = [`${form}:${clientAddress(request)}`];
   if (form === "contact") {
     const email = fields.find(([name]) => name === FIELD.email)?.[1] ?? "";
-    slots.push(`${form}:to:${email.trim().toLowerCase()}`);
+    slots.push(`${form}:to:${mailboxKey(email)}`);
   }
   if (!takeSlots(slots, now)) {
     return Response.json({ error: "Too many submissions" }, { status: 429, headers: { "Retry-After": "600" } });
   }
 
-  const result = form === "contact" ? await deliverByMail(fields, now) : await deliverToWebhook(form, formName, fields, now);
+  const result = form === "contact" ? await deliverByMail(fields, now) : await deliverBrochureRequest(formName, fields, now);
   // Not delivered: the visitor's retries must not run into the limit.
   if (!result.ok) {
     releaseSlots(slots, now);
@@ -194,14 +210,19 @@ export async function POST(request: Request, ctx: RouteContext<"/api/forms/[form
 }
 
 /** `autoReply`: whether the visitor's receipt went out as well (contact form). */
-type Delivery = { ok: true; autoReply?: boolean } | { ok: false };
+type Delivery = { ok: boolean; autoReply?: boolean };
+
+/** The mail settings; null, with a line in the log, when some are missing. */
+function readyMailSettings(what: string) {
+  const settings = mailSettings();
+  if (!("missing" in settings)) return settings;
+  console.error(`[forms] ${what} not sent: set ${settings.missing.join(", ")} (see README.md → Forms)`);
+  return null;
+}
 
 async function deliverByMail(fields: FormEntry[], now: number): Promise<Delivery> {
-  const settings = mailSettings();
-  if ("missing" in settings) {
-    console.error(`[forms] enquiry not sent: set ${settings.missing.join(", ")} (see README.md → Forms)`);
-    return { ok: false };
-  }
+  const settings = readyMailSettings("enquiry");
+  if (!settings) return { ok: false };
   try {
     const { autoReply } = await sendContactMails(settings, fields, new Date(now));
     return { ok: true, autoReply };
@@ -211,15 +232,28 @@ async function deliverByMail(fields: FormEntry[], now: number): Promise<Delivery
   }
 }
 
-async function deliverToWebhook(form: FormId, formName: string, data: FormEntry[], now: number): Promise<Delivery> {
-  const submission = { form, formName, data, submittedAt: new Date(now).toISOString() };
+async function deliverBrochureRequest(formName: string, data: FormEntry[], now: number): Promise<Delivery> {
   const webhook = process.env.FORM_WEBHOOK_URL;
+  const arrived = await Promise.all([
+    mailBrochureRequest(data, now),
+    webhook ? forwardToWebhook(webhook, { form: "download", formName, data, submittedAt: new Date(now).toISOString() }) : false,
+  ]);
+  return { ok: arrived.includes(true) };
+}
 
-  if (!webhook) {
-    console.info("[forms] FORM_WEBHOOK_URL is not set; submission received:", JSON.stringify(submission));
-    return { ok: true };
+async function mailBrochureRequest(data: FormEntry[], now: number) {
+  const settings = readyMailSettings("brochure request");
+  if (!settings) return false;
+  try {
+    await sendBrochureMail(settings, data, new Date(now));
+    return true;
+  } catch (error) {
+    console.error("[forms] brochure request not sent:", describeMailError(error));
+    return false;
   }
+}
 
+async function forwardToWebhook(webhook: string, submission: object) {
   try {
     const response = await fetch(webhook, {
       method: "POST",
@@ -228,9 +262,9 @@ async function deliverToWebhook(form: FormId, formName: string, data: FormEntry[
       signal: AbortSignal.timeout(10_000),
     });
     if (!response.ok) throw new Error(`Webhook responded ${response.status}`);
-    return { ok: true };
+    return true;
   } catch (error) {
-    console.error("[forms] delivery failed:", error);
-    return { ok: false };
+    console.error("[forms] forwarding to FORM_WEBHOOK_URL failed:", error);
+    return false;
   }
 }

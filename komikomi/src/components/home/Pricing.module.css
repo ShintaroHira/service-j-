@@ -974,101 +974,425 @@
   }
 }
 
-@media (max-width: 620px) {
+/* Phones: every card has the same inner edge (--inset), and the same step to the next one. */
+@media (max-width: 767px) {
+  .plans {
+    row-gap: 16px;
+    margin-top: 0;
+    padding-top: 0 !important;
+  }
 
-  .plan {
+  .plan,
+  .planBest {
     --inset: 22px;
+
+    border-radius: var(--card-radius);
+  }
+
+  .plan:not(.planBest),
+  .monthly {
+    box-shadow: var(--card-shadow);
+  }
+
+  .cardWave {
+    width: 132px;
+    height: 56px;
+    border-bottom-right-radius: var(--card-radius);
+  }
+
+  /* Its badge stands half above the card; the head's blue runs into the frame's without a step. */
+  .planBest {
+    margin: 18px 0 0;
+    background:
+      linear-gradient(180deg, rgb(124 200 243 / 0) 90px, #7cc8f3 200px),
+      linear-gradient(115deg, #cbe9fc, #a6dbf9 38%, #7cc8f3 82%) top / 100% 210px no-repeat,
+      linear-gradient(180deg, #7cc8f3, #6cbff0);
+  }
+
+  .planHead,
+  .planBest .planHead {
+    padding: 20px var(--inset) 16px;
+  }
+
+  .planBest .planHead {
+    padding-top: 28px;
+  }
+
+  .planHead::after {
+    right: var(--inset);
+  }
+
+  .planName {
+    font-size: 27px;
+    line-height: 34px;
   }
 
   .planAudience {
-    padding-right: 52px;
+    margin-top: 3px !important;
+    padding-right: 56px;
+    font-size: 13.5px;
+    line-height: 20px;
   }
 
-  .plan:not(:first-child) .check {
+  .planIcon,
+  .planBest .planIcon {
+    top: 20px;
+    right: var(--inset);
+    width: 48px;
+    height: 48px;
+  }
+
+  .planBest .planIcon {
+    top: 27px;
+  }
+
+  .planIcon svg {
+    width: 29px;
+    height: 29px;
+  }
+
+  .badge {
+    top: -19px;
+    width: 144px;
+    height: 38px;
+    font-size: 16px;
+  }
+
+  .crown {
+    width: 22px;
+    height: 18px;
+  }
+
+  .planBody {
+    padding: 17px var(--inset) 24px;
+  }
+
+  .planBest .planBody {
+    margin: 0 2px 2px;
+    padding: 20px calc(var(--inset) - 2px) 24px;
+    border-radius: var(--card-radius) var(--card-radius) calc(var(--card-radius) - 2px) calc(var(--card-radius) - 2px);
+  }
+
+  .priceNote {
+    margin-left: 0 !important;
+    font-size: 13px;
+  }
+
+  .amountFigure {
+    margin-left: 0;
+    font-size: 40px;
+  }
+
+  .amountAfter {
+    font-size: 20px;
+  }
+
+  .plan .amountPlate,
+  .planBest .amountPlate {
+    margin: 0;
+    padding: 0 16px;
+    border-radius: 12px;
+    font-size: 23px;
+    line-height: 56px;
+    text-align: center;
+  }
+
+  .checks,
+  .plan:not(:first-child) .checks,
+  .planBest .checks {
+    gap: 10px;
+    margin: 16px 0 0;
+  }
+
+  .plan:first-child .checks {
+    margin-top: 10px;
+  }
+
+  .check,
+  .plan:not(:first-child) .check,
+  .monthlyChecks .check {
+    --size: 22px;
+    --lh: 22px;
+
+    column-gap: 11px;
+    font-size: 15px;
+  }
+
+  .checkKey,
+  .plan:not(:first-child) .checkKey {
+    margin-top: 1px;
     font-size: 15.5px;
   }
 
-  .monthlyLead {
-    padding-left: 22px;
+  /* ---- The monthly fee ---- */
+
+  .monthly {
+    margin-top: 16px;
+    border-radius: var(--card-radius);
   }
 
   .monthly::before {
-    width: 84%;
+    width: 78%;
+    height: 186px;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 54px) 100%, 0 100%);
   }
 
   .monthlyPhoto {
-    left: calc(84% - 66px);
+    left: calc(78% - 55px);
+    height: 186px;
+    clip-path: polygon(54px 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .monthlyLead {
+    height: 186px;
+    padding: 20px 0 0 22px;
+  }
+
+  .monthlyKicker {
+    font-size: 11px;
+    line-height: 12px;
+  }
+
+  .monthlyKicker::after {
+    width: 34px;
+    margin-top: 9px;
+  }
+
+  .monthlyTitle {
+    margin-top: 10px !important;
+    font-size: 23px;
+    line-height: 29px;
+  }
+
+  .monthlyPrice {
+    margin-top: 5px !important;
+    line-height: 44px;
+  }
+
+  .monthlyPrice .amountBefore {
+    top: 0;
+    font-size: 16px;
+  }
+
+  .monthlyPrice .amountFigure {
+    margin-left: 6px;
+    font-size: 38px;
+  }
+
+  .monthlyPrice .amountAfter {
+    font-size: 16px;
   }
 
   .monthlyBody {
-    padding: 22px 22px 24px;
+    padding: 20px 22px 22px;
   }
 
   .monthlyLabel {
-    gap: 12px;
-    font-size: min(19px, (100cqi - 104px) / 13.7);
+    gap: 10px;
+    font-size: clamp(15px, 4.6vw, 18px);
+    line-height: 26px;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+
+  .monthlyLabel::before {
+    width: 5px;
+    height: 20px;
+    translate: none;
   }
 
   .monthlyChecks {
     grid-template-columns: minmax(0, 1fr);
+    row-gap: 10px;
+    margin: 13px 0 0;
   }
 
   .scope {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
+    display: block;
+    margin: 18px 0 0;
+    padding: 14px 16px 15px;
+    border-radius: 12px;
+    background: var(--color-sky-mist);
   }
+
+  .scope::before {
+    content: none;
+  }
+
+  .scopeTitle {
+    padding: 0;
+    background: none;
+    font-size: 13.5px;
+    line-height: 22px;
+  }
+
+  .scopeText {
+    margin-top: 2px !important;
+    font-size: 13.5px;
+    line-height: 1.7;
+  }
+
+  /* ---- The example: a bill of two lines ---- */
 
   .example {
     grid-template-columns: minmax(0, 1fr);
-    row-gap: 12px;
-    padding: 20px;
+    row-gap: 0;
+    margin-top: 16px;
+    padding: 18px 16px 16px;
+    border-radius: var(--card-radius);
+    background: rgb(255 255 255 / 0.72);
+    box-shadow: 0 0 0 1px rgb(20 90 140 / 0.07);
   }
 
   .exampleTitle {
-    font-size: min(19px, (100cqi - 84px) / 17);
+    top: 0;
+    margin-bottom: 12px !important;
+    font-size: clamp(14px, 4.2vw, 17px);
+    line-height: 26px;
+    white-space: nowrap;
   }
 
+  .exampleItem {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    padding: 9px 16px 11px;
+    border-radius: 12px;
+  }
+
+  .exampleLabel {
+    font-size: 13.5px;
+  }
+
+  .exampleValue,
+  .exampleMonthly {
+    height: auto;
+    margin: 0 !important;
+    line-height: 38px;
+  }
+
+  .exampleValue .amountFigure {
+    font-size: 28px;
+    letter-spacing: -0.01em;
+  }
+
+  .exampleValue .amountAfter,
+  .exampleMonthly .amountAfter {
+    margin-left: 2px;
+    font-size: 15px;
+  }
+
+  .exampleMonthly .amountBefore {
+    margin-right: 6px;
+    font-size: 15px;
+  }
+
+  .exampleDetail {
+    grid-column: 1 / -1;
+    margin-top: -2px !important;
+    font-size: 12px;
+    text-align: right;
+    color: #3b4d5f;
+  }
+
+  /* On the edge between the two lines. */
   .examplePlus {
-    width: 34px;
-    height: 34px;
+    z-index: 1;
+    width: 26px;
+    height: 26px;
+    margin-block: -9px;
   }
 
-  .button {
-    font-size: 18px;
+  .examplePlus::before,
+  .examplePlus::after {
+    width: 11px;
+    height: 2px;
   }
 
-  .arrow {
+  /* ---- Notes and buttons ---- */
+
+  .notes {
+    display: grid;
+    gap: 3px;
+    margin-top: 18px;
+  }
+
+  .note {
+    padding-left: 1em;
+    font-size: 12px;
+    line-height: 1.65;
+    text-indent: -1em;
+    color: #3b4d5f;
+  }
+
+  .actions {
+    gap: 12px;
+    margin-top: 26px;
+  }
+
+  .button,
+  .buttonLine {
+    height: 56px;
+    padding-right: 0;
+    font-size: 16px;
+    letter-spacing: 0.04em;
+  }
+
+  .arrow,
+  .buttonLine .arrow {
     right: 22px;
+    width: 17px;
+    height: 15px;
   }
 }
 
-@media (max-width: 379px) {
-  .monthlyPrice .amountFigure {
-    font-size: 38px;
+@media (max-width: 359px) {
+  .plan,
+  .planBest {
+    --inset: 18px;
+  }
+
+  /* Clear of the last line of the list. */
+  .cardWave {
+    width: 92px;
+    height: 39px;
   }
 
   .monthlyLead {
     padding-left: 18px;
   }
 
+  .monthlyBody {
+    padding-inline: 18px;
+  }
+
   .monthly::before {
-    width: 94%;
+    width: 88%;
   }
 
   .monthlyPhoto {
-    left: calc(94% - 66px);
+    left: calc(88% - 55px);
   }
 
-  .button {
-    padding-right: 30px;
-    font-size: 16px;
+  .example {
+    padding-inline: 12px;
   }
 
-  .arrow,
-  .buttonLine .arrow {
-    right: 18px;
-    width: 18px;
+  .exampleItem {
+    padding-inline: 12px;
+  }
+
+  .exampleLabel {
+    font-size: 12.5px;
+  }
+
+  .exampleValue .amountFigure {
+    font-size: 24px;
+  }
+
+  .button,
+  .buttonLine {
+    font-size: 15px;
   }
 }
 

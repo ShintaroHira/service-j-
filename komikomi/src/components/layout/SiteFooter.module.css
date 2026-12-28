@@ -253,18 +253,32 @@
 }
 
 /* Each group on a line of its own, its links in two columns: 4, 4 and 2 fill them. */
-@media (max-width: 700px) {
+@media (max-width: 767px) {
+  .footer {
+    --footer-corner: 26px;
+  }
+
   .main {
     grid-template-columns: minmax(0, 1fr);
-    gap: 30px;
+    gap: 26px;
+    padding-block: 40px 30px;
+  }
+
+  .brand {
+    gap: 16px;
   }
 
   .logoImage {
-    height: 56px;
+    height: 50px;
   }
 
   .tagline {
-    font-size: 19px;
+    font-size: 17.5px;
+    line-height: 1.75;
+  }
+
+  .category {
+    margin-top: 6px;
   }
 
   .nav {
@@ -277,7 +291,7 @@
   }
 
   .group {
-    padding: 20px 0 14px;
+    padding: 18px 0 10px;
     border-top: 1px solid var(--footer-line);
   }
 
@@ -306,8 +320,8 @@
   }
 
   .bar {
-    margin-top: 24px;
-    padding: 12px 0 14px;
+    margin-top: 20px;
+    padding: 10px 0 12px;
   }
 }
 

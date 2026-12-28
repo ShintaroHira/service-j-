@@ -1,5 +1,6 @@
 import { useId, type CSSProperties, type ReactNode } from "react";
 import { Appear } from "@/components/ui/Appear";
+import { Phrases } from "@/components/ui/Phrases";
 import { Rich } from "@/components/ui/Rich";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import frame from "@/components/ui/SectionFrame.module.css";
@@ -44,7 +45,9 @@ export function Assurance() {
               <span className={styles.tile}>
                 <TermIcon glyph={item.glyph} />
               </span>
-              <h3 className={styles.name}>{item.title}</h3>
+              <h3 className={styles.name}>
+                <Phrases text={item.title} />
+              </h3>
               <p className={styles.point}>
                 <Rich text={item.point} />
               </p>
@@ -62,13 +65,15 @@ export function Assurance() {
           </svg>
           <span>
             {more.before}
-            <a href={more.href} className={styles.moreLink}>
-              {more.link}
-              <svg viewBox="0 0 10 16" aria-hidden="true" focusable="false">
-                <path d="M1.8 1.8L8 8L1.8 14.2" />
-              </svg>
-            </a>
-            {more.after}
+            <span className="phrase">
+              <a href={more.href} className={styles.moreLink}>
+                {more.link}
+                <svg viewBox="0 0 10 16" aria-hidden="true" focusable="false">
+                  <path d="M1.8 1.8L8 8L1.8 14.2" />
+                </svg>
+              </a>
+              {more.after}
+            </span>
           </span>
         </p>
       </div>

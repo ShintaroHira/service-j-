@@ -49,10 +49,10 @@ Environment variables:
 
 | Name | Purpose |
 | --- | --- |
-| `CONTACT_MAIL_TO` | Where the contact form's enquiries arrive (see Forms). |
-| `SMTP_USER`, `SMTP_PASSWORD` | The account that sends the contact form's e-mails. Gmail: the address and a 16-letter app password. **While one of these three is missing, the contact form answers with an error.** |
+| `CONTACT_MAIL_TO` | Where enquiries and brochure requests arrive (see Forms). |
+| `SMTP_USER`, `SMTP_PASSWORD` | The account that sends the forms' e-mails. Gmail: the address and a 16-letter app password. **While one of these three is missing, both forms answer with an error.** |
 | `SMTP_HOST`, `SMTP_PORT`, `MAIL_FROM` | Optional: a mail server other than Gmail (`smtp.gmail.com`, 465), and a sender's address other than `SMTP_USER`. |
-| `FORM_WEBHOOK_URL` | Where brochure requests are forwarded (see Forms). **Not set → they are only written to the server log.** |
+| `FORM_WEBHOOK_URL` | Optional: forwards brochure requests as JSON as well, for example to a CRM (see Forms). |
 | `NEXT_PUBLIC_GA_ID` | Optional Google Analytics 4 measurement ID (`G-…`), read at build time. Not set → no analytics script is loaded. |
 
 On a computer they go into `.env.local` (`.env.example` is its template; it is
@@ -166,8 +166,8 @@ still needs the operator's details and a professional's review.
 **Typography and layout:**
 - Japanese line breaking is strict: no line starts with ー or a small kana.
 - Text wraps only between phrases, and the browser avoids a last line of one
-  or two characters. This applies at every width and in the brochure (the
-  original did it on phones only).
+  or two characters. This applies from 768px up and in the brochure; phones
+  have their own rule (see [Phones](#phones-2026-12-27)).
 - Between 541 and 900px the three plan cards are narrow, so their prices
   shrink to fit (「個別お見積もり」 used to wrap).
 - On narrow screens the header drops 「特徴」 (still in the menu and footer),
@@ -226,7 +226,7 @@ PROBLEM.
 - **Below 1200px** the copy comes first, the body as one paragraph, and the
   picture side of the composition (gold line included) stands under it,
   scaled to the width; above 880px it stops growing and shows a little more
-  of the light panel. On phones the heading takes three lines.
+  of the light panel. On phones the whole is one white card.
 - **Assets** (`node scripts/build-solution-scene.mjs <mock-up.png>
   <photo.png>`, from the two images the client supplied):
   `solution-man.webp` is the photo (his body made fully opaque; it was stored
@@ -254,8 +254,8 @@ want: the cards of the mock-up of 2026-12-24 and six tiles of 2026-12-25.
   its CSS animation is the tour's clock. Every open text is given the same
   height (`--lines`), so the section never changes its height.
 - **Below 1024px.** Every service is open, with its picture: beside the text
-  from 640px, above it on phones. 01 shows the whole website, 02–06 only the
-  part that matters.
+  from 768px; on phones each is a white card with the picture on top. 01 shows
+  the whole website, 02–06 only the part that matters.
 - **Copy.** Each service's `body` in `support.items` (`src/content/home.ts`) is
   used here and in the brochure. 02 says 「スピーディーに」, not 「すぐに」, because
   the FAQ gives 3営業日以内 for an update.
@@ -293,9 +293,9 @@ Details:
   mock-up at 1536px and scales with the window. Above 1920px it stops
   growing and stays centred. From 768 to 1023px the same table has fixed
   sizes: the icons stand above the column names and the criteria, and the
-  values may wrap. Up to 767px each criterion is a card, with each value
-  labelled by its column and KOMIKOMI's value in a small gold-framed panel.
-  The cards are at most 640px wide.
+  values may wrap. Up to 767px it is still a table, with three columns: each
+  criterion is a strip over its row (`--strip`), and KOMIKOMI's column keeps
+  its frame.
 - **Table.** It stays a real `<table>`, with column and row headers, at
   every width. KOMIKOMI's card is drawn by decorative layers: its cream
   under the table, and its frame and shadow over it. The layers find the
@@ -339,7 +339,7 @@ Details:
   growing and stays centred. From 768 to 1023px each card is one column:
   the photo on top with a slanted lower edge, then the text beside the icon.
   Up to 767px the icon stands beside the number, and the title and the text
-  take the card's full width. The cards are at most 720px wide.
+  take the card's full width, `--inner` at most.
 - **Slanted edge.** The photo's frame is skewed by 20° and the photo inside
   it is skewed back, so it stands straight. The edge keeps its angle at any
   card height, and the teal band along it is part of the frame.
@@ -406,9 +406,10 @@ tab.
     automated screenshots. Each one appears as soon as it has a picture.
 - **No customer voices.** `voice` is ready for the customers' own words about
   KOMIKOMI. With them, the heading can become 「制作実績・お客様の声」 again.
-- **Layout.** Three cards in a row from 1024px up, two from 768px, one below
-  that (at most 520px wide). Picture, name, text and foot line up across a row
-  (CSS subgrid).
+- **Layout.** Three cards in a row from 1024px up, two below that. On phones
+  they are small: picture, line of business, name, customer and link; the
+  description, area and page count stay on wider screens. No name is cut off.
+  Picture, name, text and foot line up across a row (CSS subgrid).
 - **Fields** (`WorksFilter.tsx`, `FIELDS` in `works.ts`). The panel over the
   cards shows the works of one field: twelve lines of business, because the
   visitors are owners looking for a site like theirs. Each site is in one field,
@@ -420,11 +421,13 @@ tab.
   - They are radio buttons: the arrow keys work, and the choice is announced.
     The blue plate glides to the chosen field (not with reduced motion).
   - If the cards can't be loaded, the choice goes back to where it was.
+  - On phones the fields are two rows of chips that can be pushed sideways; the
+    chosen one comes to the middle.
   - Without JavaScript and on paper the panel is left out.
 - **Pages** (`WorksList.tsx`, `WorksPager.tsx`; since 2026-12-27, instead of
   「もっと見る」, which made the page some 22,000px longer). The cards come in
-  pages of about two rows: six on a computer, four on a tablet, three on a
-  phone. 「← 前へ　1 / 20　次へ →」 turns them in place, so PRICE is always near.
+  pages of two rows: six on a computer, four on a tablet or phone (`WIDE` in
+  `WorksList.tsx`). 「← 前へ　1 / 20　次へ →」 turns them in place, so PRICE is always near.
   - The pager stands under the cards. Once a page has been turned it stays at
     the window's lower edge while the cards are there: the button is always at
     the same place. A new page begins at its first card, below the header.
@@ -488,7 +491,7 @@ so the text stays readable, and the layout changes:
 | Section | Tablet | Phone |
 | --- | --- | --- |
 | PRICE | three narrow cards from 860px, then one per row; the monthly panel's photo and price on top of its list | one column |
-| ASSURANCE | two columns from 860px, then one | details under the icon, full width |
+| ASSURANCE | two columns from 860px, then one | one card, its terms divided by hairlines; details under the icon |
 
 **Wording from the mock-ups.** 「料金プラン」; the 「おすすめ」 badge on Standard
 (`recommended` in `pricing.plans`); 「MONTHLY SUPPORT」; バックアップ as its own
@@ -799,6 +802,19 @@ were restyled to sit on it. Code: `src/components/home/Hero.tsx`,
 `HeroVideo.tsx` and `HeaderOverHero.tsx`, with their CSS Modules, and the
 header's CSS (`src/components/layout/SiteHeader.module.css`).
 
+**Two films (2026-12-28).** Phones held upright show a clip of their own, a
+9-second portrait film (9:16) from the client. Everything else keeps the
+landscape film: computers, tablets, and a phone turned on its side, which is
+wider than it is tall.
+- The phone film is for windows up to 540px wide, and up to 767px when upright.
+  The condition is written twice and must stay the same: `PHONE_FILM` in
+  `HeroVideo.tsx` and the last `--focus` in `HeroVideo.module.css`.
+- Both films are listed in `hero.films` in `src/content/home.ts`.
+- A visitor downloads only the film and the first frame of their own screen. The
+  film is chosen by script, because older browsers ignore `media` on a video's
+  `<source>`; the first frame by `<picture>`, which works without script.
+- Turning the phone changes the film; the sound and pause choices stay.
+
 **When it plays.**
 - It plays while the hero fills at least half of the window (its bottom edge
   is below the middle of the window). Once the next sections take over, it
@@ -827,24 +843,33 @@ header's CSS (`src/components/layout/SiteHeader.module.css`).
   starts and stops without the fade.
 
 **Files.**
-- `public/videos/hero.webm`: AV1 + Opus, 1.24 MB. Browsers that can play AV1
-  take this one (Chrome and Firefox; Safari only on recent Apple devices).
-- `public/videos/hero.mp4`: H.264 + AAC, 1.84 MB, for every other browser.
-- `src/assets/images/hero-video-poster.webp`: the first frame, shown until
-  the video plays and for reduced motion.
-- The source file was 3.16 MB. Both encodes look the same as the source
-  (SSIM 0.99). The first and last frames match, so the picture loops without
-  a jump. The source's sound starts mid-waveform, which clicks at every
-  loop; the encodes fade the sound in and out over 10 ms at the ends.
 
-**Replacing the video.** Run `scripts/encode-hero-video.sh path/to/new.mp4`
-(needs ffmpeg with libsvtav1, libx264, libopus and libwebp), then build.
-Then check the layout: it was fitted to this clip, with the faces in the
-upper half and the text below them. The crop is set by `--focus` in
-`HeroVideo.module.css` (desktop: bottom centre; tablet: 56% across; phone:
-77% across, on the woman). On screens wider than 16:9 the desktop crop
-moves down to keep the heads below the header; that formula uses where the
-heads start in this clip (row 150 of 720), so update it with a new clip.
+| | Computers, tablets | Phones, upright |
+| --- | --- | --- |
+| AV1 + Opus (`public/videos/`) | `hero.webm`, 1.24 MB | `hero-phone.webm`, 1.02 MB |
+| H.264 + AAC (`public/videos/`) | `hero.mp4`, 1.84 MB | `hero-phone.mp4`, 1.42 MB |
+| First frame (`src/assets/images/`) | `hero-video-poster.webp` | `hero-phone-poster.webp` |
+| Client's source file | 1280 × 720, 10 s, 3.16 MB | 720 × 1280, 9 s, 3.30 MB |
+
+- Browsers that can play AV1 take the WebM (Chrome and Firefox; Safari only on
+  recent Apple devices), every other browser the MP4.
+- The first frame is shown until the video plays and for reduced motion.
+- All encodes look the same as their source (SSIM 0.99). The first and last
+  frames match, so the picture loops without a jump. The source's sound starts
+  mid-waveform, which clicks at every loop; the encodes fade the sound in and
+  out over 10 ms at the ends.
+
+**Replacing a video.** Run `scripts/encode-hero-video.sh path/to/new.mp4`, for
+the phone film with `phone` at the end (needs ffmpeg with libsvtav1, libx264,
+libopus and libwebp), then build. Then check the layout: it was fitted to these
+clips. The crop is set by `--focus` in `HeroVideo.module.css`:
+- Computers: bottom centre. On screens wider than 16:9 the crop moves down to
+  keep the heads below the header; that formula uses where the heads start in
+  this clip (row 150 of 720), so update it with a new clip.
+- Tablets, and phones on their side: 56% across.
+- Phones, upright: the full width, moved up until the heads are just below the
+  header. The numbers are where the heads start and end in this clip (55.6% and
+  89.6% of its width), so update them with a new clip.
 
 **Layout.**
 - Desktop and landscape tablets: the video fills the whole first screen,
@@ -858,8 +883,8 @@ heads start in this clip (row 150 of 720), so update it with a new clip.
 - Phones and portrait tablets (windows up to 1023px wide, or no wider than
   6:5): the video is a window at the top, behind the header, that fades into
   the dark background; the copy, buttons and price card follow below it.
-  The controls sit just below the header, between the two people (top left
-  on phones; below 375px the speaker icon alone shows ON/OFF).
+  The controls sit just below the header, between the two people. On phones
+  (up to 540px) they are two round icon buttons over the copy, at the right.
 - The buttons are two `Button` tones: `light` (white, for the
   brochure) and `glass` (frosted outline, for the consultation).
 
@@ -886,7 +911,7 @@ heads start in this clip (row 150 of 720), so update it with a new clip.
 - Tested only in Google Chrome on Linux. Check Safari (iPhone, Mac) and
   Firefox before launch: that it plays muted on load, that the first tap
   turns the sound on, and that Safari plays the MP4.
-- The video adds about 1.2 MB to the home page. It starts loading after the
+- The video adds about 1.2 MB to the home page (phones: 1.0 MB, Safari: 1.4 MB). It starts loading after the
   page is shown, so it does not delay the first paint.
 
 The three-slide carousel (`HeroCarousel`) and two of its photos were removed.
@@ -993,6 +1018,33 @@ wording in the SOLUTION mock-up (2026-12-23). The time to launch,
   drawings: the mock-up's building photographs were not supplied. A
   photograph can replace them (see PROBLEM section).
 
+## Phones (2026-12-27)
+
+Everything up to 767px was laid out anew, page by page. **From 768px up nothing
+was changed**: the rules stand in `@media (max-width: 767px)` blocks at the end
+of each CSS module.
+
+- **Measures** (`:root` in `globals.css`): `--gutter` 20px at the sides,
+  `--inner` for the content (560px at most), `--section-pad`, and one card
+  (`--card-radius`, `--card-shadow`) for all sections and the inner pages.
+- **Type.** Text is 14–15px, titles 21–30px by the window's width.
+- **Line breaks.** A phone's line holds about twenty characters.
+  - Titles, centred texts, notes and short lists break between phrases only.
+    `<Phrases>` splits the text (`src/lib/phrases.ts`) into inline blocks, because
+    Safari doesn't know `word-break: auto-phrase`. From 768px up the spans have no
+    style.
+  - Running text fills its lines, left-aligned (justified, it had gaps).
+  - A new text that breaks badly: add the case to `ENDS`, or shorten the text.
+- **Header.** A bar over the full width; the menu opens out of it.
+- **Hero.** The film is a window at the top, sized so that the headline and the
+  first button are on the first screen. Upright phones have a film of their own
+  (see "Hero video").
+- **「ページの先頭へ」** lies over the text on a phone, so there it only comes when
+  the visitor scrolls back up (`PageTop.tsx`).
+- **Background.** Only the soft light, the shapes and the waves; no dots and lines.
+- The home page is 16,600px long at 390px (20,700 before).
+- Landscape phones wider than 767px get the tablet's layout.
+
 ## Regenerating the brochure, share image and icons
 
 `scripts/build-assets.mjs` renders them from the site's own pages with
@@ -1031,8 +1083,8 @@ on a machine that has that font.
    terms on the site (ASSURANCE, FAQ) are recommendations: make the real
    contract say the same, or change the site.
 2. Regenerate the PDF, the share image and the icons, then build (see above).
-3. Set the mail settings (`CONTACT_MAIL_TO`, `SMTP_USER`, `SMTP_PASSWORD`) and
-   `FORM_WEBHOOK_URL` on the hosting service, and send a test from both forms:
+3. Set the mail settings (`CONTACT_MAIL_TO`, `SMTP_USER`, `SMTP_PASSWORD`) on
+   the hosting service, and send a test from both forms:
    the enquiry, the automatic reply and the brochure request must arrive. The
    rate limit is kept in memory (per server instance), so it slows spam down but does not
    guarantee a limit. Add a captcha (for example Cloudflare Turnstile) if spam
@@ -1182,12 +1234,12 @@ src/
     site.ts             name, URL, navigation, CTA labels, home title and description
     home.ts             home page copy (also used by the brochure)
     pages.ts            forms and their notices, thanks pages, 404
-    mail.ts             the contact form's two e-mails
+    mail.ts             the forms' e-mails
     legal.ts            company page, privacy policy
   lib/
     form-schema.ts      field names, required fields, honeypot, brochure path
     forms.ts            submission, error messages, brochure access
-    contact-mail.ts     the contact form's e-mails: settings, layout, sending (server)
+    contact-mail.ts     the forms' e-mails: settings, layout, sending (server)
     notice.ts           the notice after a form
     analytics.ts        GA_ID, track()
     metadata.ts         root metadata, pageMetadata()
@@ -1217,41 +1269,50 @@ TYPE]` entries) to `/api/forms/{contact|download}`.
 | Form | What becomes of it |
 | --- | --- |
 | Contact | One e-mail to `CONTACT_MAIL_TO`, and an automatic reply to the visitor |
-| Brochure request | JSON to `FORM_WEBHOOK_URL`; without it, only a line in the server log |
+| Brochure request | One e-mail to `CONTACT_MAIL_TO`; the visitor gets the PDF on the thanks page, no e-mail |
 
 The route handler:
 
 - answers 404 for an unknown form;
-- answers 400 for invalid JSON or entries (at most 50 entries, length limits,
-  known field types);
-- answers 413 for a body over 256 KB;
+- answers 400 for invalid JSON or entries (at most 50 entries, known field
+  types);
+- answers 413 for a body over 256 KB or a field over 10,000 characters: the
+  visitor is told that the text is too long;
 - if the honeypot field `website` is filled in: answers 200 and drops the
   submission;
 - otherwise removes the honeypot field;
 - checks required fields and the e-mail address (400);
 - limits each client IP address (from `X-Forwarded-For` or `X-Real-IP`) to
   5 submissions per form in 10 minutes (429, with `Retry-After: 600`). The
-  contact form has the same limit per e-mail address, so that the automatic
-  reply can't be used to fill someone else's inbox. A
+  contact form has the same limit per e-mail address, however it is spelled
+  (capitals, a Japanese domain, `+tag`), so that the automatic reply can't be
+  used to fill someone else's inbox. A
   submission that could not be delivered does not count. At most 5,000
   addresses are remembered (the least recently used are forgotten first).
   A client can forge these headers unless the host overwrites them, so the
   limit slows spam down but does not guarantee it;
-- delivers it (502 if that fails). A brochure request goes to
-  `FORM_WEBHOOK_URL` as `{ form, formName, data, submittedAt }`, with a
-  10-second timeout.
+- delivers it (502 if that fails). With `FORM_WEBHOOK_URL` set, a brochure
+  request also goes there as `{ form, formName, data, submittedAt }`, with a
+  10-second timeout; it counts as sent when the e-mail or the webhook worked.
 
-**The contact form's e-mails** (`src/lib/contact-mail.ts`, words in
-`src/content/mail.ts`) are sent with Nodemailer over SMTP, both on one
-connection, as text and HTML:
+**The e-mails** (`src/lib/contact-mail.ts`, words in `src/content/mail.ts`) are
+sent with Nodemailer over SMTP, as text and HTML. A brochure request gives one,
+to `CONTACT_MAIL_TO`, with the visitor as Reply-To. An enquiry gives two, both
+on one connection:
 
-1. The notification to `CONTACT_MAIL_TO`, with every field and the time. Its
-   Reply-To is the visitor: answering it writes to them. If it can't be sent,
-   the visitor is told so and nothing else is sent.
+1. The notification to `CONTACT_MAIL_TO`, with every field and the time. If it
+   can't be sent, the visitor is told so and nothing else is sent.
 2. The automatic reply to the address entered in the form, with a copy of what
    was entered. If only this one is refused (an address with a slip in it), the
    enquiry still counts as sent; the notice then doesn't mention a reply.
 
+- **Answering a visitor:** click the address in the notification; that starts a
+  new e-mail to them. Not 「返信」: Gmail ignores Reply-To when an e-mail comes
+  from one's own address, so while `SMTP_USER` and `CONTACT_MAIL_TO` are the same
+  account the answer would go to the operator. The e-mails say so. With another
+  account as `SMTP_USER`, 「返信」 writes to the visitor.
+- Changing the Google account's password cancels its app passwords: make a new
+  one and set `SMTP_PASSWORD` again, or both forms answer with an error.
 - Gmail needs 2-Step Verification and an app password
   (https://myaccount.google.com/apppasswords); the sign-in password doesn't
   work. Visitors see `SMTP_USER` as the sender. A personal account may send to
@@ -1586,10 +1647,13 @@ Chromium can't play H.264), with Chrome's real autoplay rules:
   wider than its place any more (before, long names pushed some out of it).
 
 **Contact form's e-mails and notices (2026-12-27),** on a production build in
-headless Chromium, with a mail server on the same computer in Gmail's place
-(real delivery through Gmail still has to be tested, once the app password is
-set):
+headless Chromium, with a mail server on the same computer in Gmail's place, and
+at the end once through Gmail itself:
 
+- Gmail, with the app password set: one enquiry sent from the form's page. Gmail
+  accepted both e-mails, the notice and the thanks page came after 3.5 s. The
+  password is in no file but `.env.local`, the build included. That the e-mails
+  are in the inbox can only be seen there.
 - One enquiry gives two e-mails over one connection, the right sender,
   recipient and Reply-To each; line breaks, emoji, `<script>` and a line with
   only a dot arrive as typed. Line breaks in the name add no header.
@@ -1606,6 +1670,34 @@ set):
   header, and nothing overflows. White text is at least 4.6 : 1.
 - The operator's address and the settings are in no file sent to browsers. The
   brochure form works as before. `tsc`, lint and the build pass.
+- That mail programs open the visitor's address with 「返信」, as an earlier version
+  of the notification said, is not true in Gmail for mail from one's own address:
+  corrected (see Forms → Answering a visitor).
+
+**Brochure request's e-mail (2026-12-27),** in the same way, and at the end once
+through Gmail (accepted; the thanks page came after 2.9 s):
+
+- One request, one e-mail with the right sender, recipient and Reply-To, also
+  after a double click. Line breaks in the name add no header.
+- Wrong password, refused address, no settings: 502, the visitor is told, the
+  input is kept; sending again works. With `FORM_WEBHOOK_URL` set as well, one of
+  the two is enough.
+- No consent or an invalid address: 400. Honeypot filled in: dropped. The sixth
+  request in 10 minutes from one client: 429; failures do not count.
+- The contact form's two e-mails are as before.
+
+**Second look at both forms' e-mails (2026-12-27),** in the same way:
+
+- One inbox under nine spellings: five e-mails, then 429 or 400 (before the
+  correction seven more got through). Addresses that must work do: two dots in a
+  row or one before the @ (`docomo.ne.jp`, `ezweb.ne.jp`), `+tag`, `'`, `/`, a
+  Japanese domain.
+- 10,000 characters arrive; 10,001 and 90,000: 413, the notice says the text is
+  too long, the text is kept. Line breaks from Office programs stay line breaks.
+- A mail server that never answers: an error after 10 s.
+- In the browser: thanks page first, then the form; back and send again; the Enter
+  key twice; failure, another page and back. Each time the right page, one
+  submission, no stale notice, no error.
 
 **Review of the whole site (2026-12-27),** on a production build in headless
 Chromium:
@@ -1685,3 +1777,37 @@ Chromium:
 - Text is at least 4.5 : 1 (large text 3 : 1), except the white titles over
   the sub-pages' banner photographs.
 - The PDF still has 7 pages and the same text. `tsc`, lint and the build pass.
+
+**Phones (2026-12-27),** on a production build in headless Chromium:
+
+- Screenshots of eight pages at 1440 and 768px, and of the home and contact pages
+  at 1024 and 1920px, against the version before: every page has the same height.
+  Nine of the 20 pictures are identical; in the others single letters are drawn up
+  to about 1px aside, where `<Phrases>` splits a line. Enlarged, they look the same.
+- Eight pages at 320 to 767px: nothing wider than the window, no text outside its
+  box, no overlaps, no last line of one or two characters.
+- The home, contact and thanks pages also without `auto-phrase`, as Safari has it.
+- Menu, chips, pages, swiping, pages that turn by themselves (PRICE stays in its
+  place), FAQ tabs, video buttons, 「ページの先頭へ」, 「戻る」, and the contact form's
+  notices with a faked server.
+- axe finds no violations on eight pages. Text is at least 4.5 : 1 (large text
+  3 : 1), measured on the pixels behind it.
+- Corrected on the way: after the opening, the menu (up to 900px) stayed invisible
+  for 0.8 seconds, because the header's entrance also applied to it.
+- `tsc`, lint and the build pass. **Not tested on a real iPhone or in Safari.**
+
+**Phone film (2026-12-28),** on a production build in Google Chrome:
+
+- **Computers and tablets are unchanged:** 20 full-page screenshots (eight pages at
+  1440 and 768px, the home and contact pages at 1024 and 1920px) are identical to
+  the version before, pixel for pixel. They still load `hero.webm`.
+- **One film per screen:** 390, 540 and 767px upright load only `hero-phone`; 768 to
+  1920px and 844 × 390 only `hero`. With the WebM blocked, the phone's MP4 plays.
+- **Behaviour at 390px:** starts muted where the browser demands it, the first tap
+  turns the sound on, both buttons, pause when scrolled away, turning the phone,
+  leaving and coming back, loop, after the opening, reduced motion, no script.
+- **Faces and copy** at 320 to 767px: both faces are whole and clear of the header,
+  the buttons and the copy. White copy over five moments of the film has at least
+  9 : 1. The logo has 3.2 : 1 on all but the brightest 5% of what is behind it.
+- axe finds no violations; `tsc`, lint and the build pass. **Not tested on a real
+  iPhone or in Safari.**

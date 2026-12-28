@@ -419,20 +419,25 @@
 /* Phones: the icon joins the 「01 | POINT」 row; the title and text take the full width. */
 @media (max-width: 767px) {
   .section {
-    --disc-size: 50px;
-    --col-gap: 14px;
-    --band-w: 6px;
-    --slant: 18px;
+    --radius: var(--card-radius);
+    --disc-size: 46px;
+    --col-gap: 13px;
+    --band-w: 5px;
+    --slant: 16px;
   }
 
   .list {
-    margin-top: 32px;
-    gap: 22px;
+    gap: 16px;
+    margin: 0;
+  }
+
+  .card {
+    box-shadow: var(--card-shadow);
   }
 
   .media,
   .cardFlip .media {
-    aspect-ratio: 1.7;
+    aspect-ratio: 2;
   }
 
   .content,
@@ -441,7 +446,7 @@
       "disc point"
       "title title"
       "text text";
-    padding: 16px 22px 26px;
+    padding: 14px 20px 22px;
   }
 
   .point {
@@ -450,15 +455,20 @@
 
   .number {
     width: auto;
-    font-size: 32px;
+    font-size: 28px;
   }
 
   .pointRule {
-    margin-left: 12px;
+    height: 20px;
+    margin-left: 11px;
   }
 
   .pointWord {
-    margin-left: 14px;
+    margin-left: 12px;
+    translate: 0 1px;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    color: #55687a;
   }
 
   .disc {
@@ -467,18 +477,23 @@
   }
 
   .icon {
-    width: 32px;
-    height: 32px;
+    width: 29px;
+    height: 29px;
   }
 
   .cardTitle {
-    margin-top: 14px;
-    font-size: 19px;
+    margin-top: 13px;
+    font-size: clamp(16px, 5vw, 21px);
+    line-height: 1.5;
+    text-spacing-trim: trim-start;
   }
 
   .text {
+    margin-top: 9px;
     font-size: 14.5px;
     line-height: 1.8;
+    letter-spacing: 0.01em;
+    color: #31465a;
   }
 }
 

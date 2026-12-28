@@ -10,3 +10,10 @@
   position: relative;
   padding-bottom: clamp(56px, 9vw, 120px);
 }
+
+/* The pages' texts and forms stand in white cards, as on the home page. */
+@media (max-width: 767px) {
+  .content {
+    padding-bottom: 76px;
+  }
+}

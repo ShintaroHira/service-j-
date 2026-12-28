@@ -1,14 +1,36 @@
 "use client";
 
-import Image, { type StaticImageData } from "next/image";
-import { useLayoutEffect, useRef, useState } from "react";
+import { getImageProps, type StaticImageData } from "next/image";
+import { useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
+import { preload } from "react-dom";
 import { isCovered, onOpened } from "@/lib/opening";
 import styles from "./HeroVideo.module.css";
 
-export type HeroVideoSource = { src: string; type: string };
+/** The files of one film, the browser takes the first it can play; and its first frame. */
+export type HeroFilm = { sources: readonly { src: string; type: string }[]; poster: StaticImageData };
+type HeroFilms = Record<"wide" | "phone", HeroFilm>;
+
+/**
+ * Where the upright film for phones is shown; everything else has the wide one,
+ * also a phone on its side. HeroVideo.module.css crops it under the same condition.
+ */
+const PHONE_FILM = "(max-width: 540px), (max-width: 767px) and (orientation: portrait)";
+const WIDE_FILM = "(min-width: 768px), (min-width: 541px) and (orientation: landscape)";
+const onFilmChange = (callback: () => void) => {
+  const query = window.matchMedia(PHONE_FILM);
+  query.addEventListener("change", callback);
+  return () => query.removeEventListener("change", callback);
+};
+const getFilm = () => (window.matchMedia(PHONE_FILM).matches ? "phone" : "wide");
 
 /*
  * The hero's background video.
+ *
+ * Two films
+ * - The browser only gets the film for its screen, and the same goes for the
+ *   first frame. The film is chosen here, not with <source media>, which older
+ *   browsers ignore in a <video>.
+ * - When a phone is turned, or a window made narrow, the other film takes over.
  *
  * Playback
  * - It plays, looped, while the hero fills at least half of the window (the
@@ -84,19 +106,29 @@ function rememberSound(value: "on" | "off") {
   }
 }
 
-export function HeroVideo({ sources, poster }: { sources: readonly HeroVideoSource[]; poster: StaticImageData }) {
+export function HeroVideo({ films }: { films: HeroFilms }) {
+  /** Not known on the server. */
+  const film = useSyncExternalStore(onFilmChange, getFilm, () => undefined);
   const areaRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
-  /* Both survive the page being hidden and shown again. */
+  /* These survive the page being hidden and shown again, and a change of film. */
   const choice = useRef<Choice>("auto");
   const shown = useRef(false);
+  const loaded = useRef<typeof film>(undefined);
   const actions = useRef<{ togglePlay: () => void; toggleSound: () => void } | null>(null);
   const [view, setView] = useState<View>({ ready: false, shown: false, playing: false, soundOn: false });
 
   useLayoutEffect(() => {
     const area = areaRef.current;
     const video = videoRef.current;
-    if (!area || !video) return;
+    if (!area || !video || !film) return;
+
+    // The <source>s are those of `film` by now. Its first frame shows until it plays.
+    if (loaded.current !== film) {
+      loaded.current = film;
+      shown.current = false;
+      video.load();
+    }
 
     const nav = navigator as AutoplayNavigator;
     const motion = window.matchMedia(REDUCED_MOTION);
@@ -331,27 +363,19 @@ export function HeroVideo({ sources, poster }: { sources: readonly HeroVideoSour
       setHandler("play", null);
       setHandler("pause", null);
       actions.current = null;
-      // Leaving the page (or React hiding it): silence at once.
+      // Leaving the page (or React hiding it), or the other film's turn: silence at once.
       run++;
       cancelFade();
       video.pause();
       video.volume = 1;
     };
-  }, []);
+  }, [film]);
 
   return (
     <>
       <div ref={areaRef} className={styles.area} aria-hidden="true">
         <div className={styles.media}>
-          <Image
-            src={poster}
-            alt=""
-            fill
-            sizes="(max-width: 540px) 200vw, (max-width: 900px) 135vw, 100vw"
-            loading="eager"
-            fetchPriority="high"
-            className={styles.poster}
-          />
+          <Poster films={films} />
           <video
             ref={videoRef}
             className={`${styles.video} ${view.shown ? styles.shown : ""}`}
@@ -363,9 +387,7 @@ export function HeroVideo({ sources, poster }: { sources: readonly HeroVideoSour
             disableRemotePlayback
             tabIndex={-1}
           >
-            {sources.map((source) => (
-              <source key={source.src} src={source.src} type={source.type} />
-            ))}
+            {film && films[film].sources.map((source) => <source key={source.src} src={source.src} type={source.type} />)}
           </video>
         </div>
       </div>
@@ -405,5 +427,24 @@ export function HeroVideo({ sources, poster }: { sources: readonly HeroVideoSour
         </button>
       </div>
     </>
+  );
+}
+
+/** The first frame of the film for this screen, needed at once. (React preloads such an image itself, but not in a <picture>.) */
+function Poster({ films }: { films: HeroFilms }) {
+  const common = { alt: "", fill: true, loading: "eager", fetchPriority: "high", className: styles.poster } as const;
+  const phone = getImageProps({ ...common, src: films.phone.poster, sizes: "100vw" }).props;
+  const wide = getImageProps({ ...common, src: films.wide.poster, sizes: "(max-width: 900px) 135vw, 100vw" }).props;
+
+  const preloadFor = (media: string, { src, srcSet, sizes }: typeof wide) =>
+    preload(src, { as: "image", imageSrcSet: srcSet, imageSizes: sizes, fetchPriority: "high", media });
+  preloadFor(PHONE_FILM, phone);
+  preloadFor(WIDE_FILM, wide);
+
+  return (
+    <picture>
+      <source media={PHONE_FILM} srcSet={phone.srcSet} sizes={phone.sizes} />
+      <img {...wide} alt="" />
+    </picture>
   );
 }

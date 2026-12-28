@@ -3,7 +3,8 @@
  * divided by hairlines: 「すべて」 on a light blue ground, then the twelve fields.
  *
  * ≥1024px 「すべて」 at the left, two rows high, and the fields six by six;
- * 768–1023px four in a row under it; ≤767px two in a row, each on one line.
+ * 768–1023px four in a row under it. On phones there is no panel: the fields
+ * are chips in two rows that can be pushed sideways.
  */
 .wrap {
   margin-bottom: clamp(28px, 3vw, 40px);
@@ -132,17 +133,6 @@
   color: inherit;
 }
 
-/* Two fields in a row leave no room for 「件」: there it is for screen readers. */
-@media (max-width: 559px) {
-  .cell:not(.all) .unit {
-    position: absolute;
-    overflow: hidden;
-    width: 1px;
-    height: 1px;
-    clip-path: inset(50%);
-  }
-}
-
 /* ---- 「すべて」 ------------------------------------------------------------- */
 
 .all {
@@ -266,41 +256,87 @@
   }
 }
 
-/* Small phones: the longest name keeps clear of its number. */
-@media (max-width: 389px) {
+/* ---- Phones: chips ------------------------------------------------------- */
+
+@media (max-width: 767px) {
+  /* To both edges of the window; at the right the chips fade out. */
+  .wrap {
+    width: 100cqi;
+    margin: 0 calc((var(--inner) - 100cqi) / 2) 12px;
+    mask: linear-gradient(90deg, #000 calc(100% - 44px), transparent);
+  }
+
+  .panel {
+    overflow: auto hidden;
+    grid-template-rows: repeat(2, auto);
+    grid-template-columns: none;
+    grid-auto-columns: max-content;
+    grid-auto-flow: column;
+    gap: 9px 8px;
+    padding: 3px 44px 16px calc((100cqi - var(--inner)) / 2);
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .panel::-webkit-scrollbar {
+    display: none;
+  }
+
   .cell {
     gap: 7px;
-    padding-inline: 10px;
+    min-height: 42px;
+    padding: 0 15px 0 12px;
+    border-radius: 999px;
+    background: var(--color-white);
+    box-shadow: 0 0 0 1px rgb(20 90 140 / 0.12), 0 8px 14px -11px rgb(20 90 140 / 0.45);
+  }
+
+  .cell:has(:checked) {
+    background: none;
+    box-shadow: none;
+  }
+
+  .cell:has(:focus-visible) {
+    border-radius: 999px;
+  }
+
+  .all {
+    grid-column: auto;
+  }
+
+  .all::before {
+    content: none;
+  }
+
+  .plate {
+    inset: 0;
+    border-radius: 999px;
   }
 
   .icon {
-    width: 20px;
-    height: 20px;
+    width: 19px;
+    height: 19px;
   }
 
   .label {
-    font-size: 13px;
-    letter-spacing: 0;
-  }
-}
-
-@media (max-width: 345px) {
-  .cell {
-    gap: 5px;
-    padding-inline: 8px;
-  }
-
-  .icon {
-    width: 18px;
-    height: 18px;
-  }
-
-  .label {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .number {
-    font-size: 13px;
+    font-size: 12.5px;
+  }
+
+  /* 「件」 is for screen readers here. */
+  .unit {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
   }
 }
 

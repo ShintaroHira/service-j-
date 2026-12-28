@@ -6,8 +6,8 @@ import styles from "./Works.module.css";
 
 /** The widths of the two pictures. */
 export const SHOT_SIZES = {
-  desktop: "(max-width: 560px) calc(82vw - 33px), (max-width: 767px) 427px, (max-width: 1023px) 380px, 302px",
-  phone: "(max-width: 560px) calc(21vw - 9px), (max-width: 767px) 110px, (max-width: 1023px) 97px, 78px",
+  desktop: "(max-width: 600px) calc(41vw - 21px), (max-width: 767px) 225px, (max-width: 1023px) 380px, 302px",
+  phone: "(max-width: 600px) calc(12vw - 6px), (max-width: 767px) 66px, (max-width: 1023px) 97px, 78px",
 };
 
 /**
@@ -49,7 +49,16 @@ export function WorkCard({ item, index, turned }: { item: Work; index: number; t
           {item.area && <span className={styles.area}>{item.area}</span>}
         </p>
         <h3 className={styles.title}>{item.title}</h3>
-        {item.client && <p className={styles.client}>{item.client}</p>}
+        {item.client && (
+          <p className={styles.client}>
+            {/* On a phone a long name goes under its 株式会社 as a whole. */}
+            {item.client.split(/(?<=^株式会社)/).map((part) => (
+              <span key={part} className="phrase">
+                {part}
+              </span>
+            ))}
+          </p>
+        )}
       </div>
       <div className={styles.text}>
         <p className={styles.body}>{item.body}</p>

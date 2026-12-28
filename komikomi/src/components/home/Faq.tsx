@@ -1,3 +1,4 @@
+import { Phrases } from "@/components/ui/Phrases";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import frame from "@/components/ui/SectionFrame.module.css";
 import { faq } from "@/content/home";
@@ -20,7 +21,9 @@ export function Faq() {
       questions: items.map((item, index) => (
         <details key={item.question} className={styles.item} open={index === 0}>
           <summary className={styles.question}>
-            <span>{item.question}</span>
+            <span>
+              <Phrases text={item.question} />
+            </span>
             <span className={styles.icon} aria-hidden="true" />
           </summary>
           <p className={styles.answer}>{plain(item.answer)}</p>

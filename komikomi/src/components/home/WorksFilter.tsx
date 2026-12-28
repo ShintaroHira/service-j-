@@ -31,6 +31,12 @@ export function WorksFilter({ fields, total, value, onChoose, onApproach }: Work
   const choose = (next: FieldChoice) => {
     previous.current = value;
     onChoose(next);
+    // On phones the fields are a row that can be pushed sideways: the chosen one comes to its middle.
+    const cell = cells.current.get(next);
+    const row = cell?.parentElement;
+    if (!cell || !row || row.scrollWidth <= row.clientWidth) return;
+    const behavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth";
+    row.scrollTo({ left: cell.offsetLeft - (row.clientWidth - cell.offsetWidth) / 2, behavior });
   };
 
   useLayoutEffect(() => {

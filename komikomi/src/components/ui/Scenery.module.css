@@ -221,12 +221,28 @@
   height: 10px;
 }
 
-/* On a phone the text fills the width: only the large shapes and the waves stay. */
+/*
+ * On a phone the text fills the width, so its ground is calm: no dots and no
+ * fine lines behind it, only the large soft shapes and the waves.
+ */
 @media (max-width: 767px) {
+  .sky {
+    background:
+      radial-gradient(70% 40% at 96% 10%, rgb(166 216 250 / 0.3), rgb(166 216 250 / 0) 70%),
+      radial-gradient(70% 40% at 0% 90%, rgb(196 230 252 / 0.36), rgb(196 230 252 / 0) 70%),
+      linear-gradient(165deg, #fff 0%, #f6fbff 55%, #edf6fe 100%);
+  }
+
+  .map,
   .beam,
   .spark,
-  .meteor {
+  .meteor,
+  .blob .line {
     display: none;
+  }
+
+  .wave {
+    height: 170px;
   }
 }
 

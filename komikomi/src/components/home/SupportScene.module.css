@@ -4,7 +4,7 @@
  * Sizes are drawing units times --u. From 1024px, and for the first picture
  * everywhere, the whole drawing shows: 660 × 560 units. On smaller screens the
  * other five show only the part of the website they are about, larger (400
- * units wide), with what lies over it.
+ * units wide), with what lies over it. On phones each stands on a panel.
  */
 .scene {
   container-type: inline-size;
@@ -788,5 +788,157 @@
   .request,
   .phone {
     border: 1px solid CanvasText;
+  }
+}
+
+/* ---------------------------------------- phones: on a panel of one height */
+
+/*
+ * The panel is 196px high on every card. --u, which every drawing counts in,
+ * is set so that each fills it, and the text in it stays readable.
+ */
+@media (max-width: 767px) {
+  .scene {
+    display: grid;
+    align-content: center;
+    justify-content: center;
+    overflow: clip;
+    height: 196px;
+    background:
+      linear-gradient(125deg, rgb(255 255 255 / 0) 46%, rgb(255 255 255 / 0.5) 46.2%, rgb(255 255 255 / 0) 82%),
+      linear-gradient(160deg, #e6f3fd, #c8e4f8);
+  }
+
+  /* 01: the window and the phone run out of the panel below. */
+  .scene.website {
+    align-content: end;
+  }
+
+  .scene.website .canvas {
+    --u: min(0.56px, 100cqi / 730);
+
+    width: calc(660 * var(--u));
+    height: 172px;
+  }
+
+  .scene .phone {
+    bottom: -16px;
+  }
+
+  .scene:not(.website) .canvas {
+    width: calc(400 * var(--u));
+  }
+
+  /* 02 */
+  .scene.update .canvas {
+    --u: min(0.8px, (100cqi - 36px) / 400);
+  }
+
+  .update .siteBody .hours {
+    width: calc(270 * var(--u));
+    margin-top: calc(-10 * var(--u));
+    padding: calc(16 * var(--u)) calc(24 * var(--u)) calc(14 * var(--u));
+  }
+
+  .request {
+    z-index: 1;
+    padding: calc(12 * var(--u)) calc(22 * var(--u));
+    line-height: 1.6;
+  }
+
+  .update .closed {
+    display: none;
+  }
+
+  /* 03 */
+  .scene.posting .canvas {
+    --u: min(0.8px, (100cqi - 36px) / 400);
+  }
+
+  .files {
+    gap: calc(22 * var(--u));
+    margin-right: calc(16 * var(--u));
+    padding: calc(12 * var(--u)) calc(20 * var(--u)) calc(24 * var(--u)) calc(14 * var(--u));
+  }
+
+  .file {
+    grid-auto-flow: column;
+    align-items: center;
+    gap: calc(10 * var(--u));
+    font-size: calc(15 * var(--u));
+  }
+
+  .file > .glyph,
+  .filePhoto {
+    width: calc(44 * var(--u));
+    height: calc(44 * var(--u));
+    border-radius: calc(10 * var(--u));
+  }
+
+  .file > .glyph {
+    padding: calc(9 * var(--u));
+  }
+
+  .posting .siteBody .news {
+    margin-top: calc(-12 * var(--u));
+    padding: calc(15 * var(--u)) calc(20 * var(--u)) calc(6 * var(--u));
+  }
+
+  .posting .news li:last-child {
+    display: none;
+  }
+
+  /* 04, 05 */
+  .scene:is(.server, .security) .canvas {
+    --u: min(0.76px, (100cqi - 36px) / 400);
+  }
+
+  .checks {
+    margin-top: calc(22 * var(--u));
+    padding-block: calc(22 * var(--u));
+  }
+
+  .checks::before {
+    height: calc(20 * var(--u));
+  }
+
+  /* 06: the two questions, then who answers. */
+  .scene.chat .canvas {
+    --u: min(0.84px, (100cqi - 36px) / 400);
+  }
+
+  .chat .chatCard {
+    width: auto;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .chatName {
+    order: 1;
+    gap: calc(9 * var(--u));
+    margin: calc(2 * var(--u)) 0 0;
+    font-size: calc(14 * var(--u));
+  }
+
+  .avatar {
+    width: calc(32 * var(--u));
+    height: calc(32 * var(--u));
+    background: #fff;
+  }
+
+  .chat .bubble {
+    background: #fff;
+    box-shadow: 0 calc(8 * var(--u)) calc(16 * var(--u)) calc(-10 * var(--u)) rgb(16 74 118 / 0.4);
+    font-weight: 600;
+  }
+
+  .chat .mine {
+    background: var(--color-sky-fill);
+  }
+
+  .chat .bubble:last-child {
+    order: 2;
+    margin-left: calc(41 * var(--u));
   }
 }

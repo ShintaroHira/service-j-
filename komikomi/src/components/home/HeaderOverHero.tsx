@@ -7,10 +7,11 @@ import { useLayoutEffect, useRef } from "react";
  * transparent over the video (SiteHeader.module.css and HeaderMenu.module.css
  * read `html:has([data-header-overlay])`).
  *
- * This is a 1px marker at the hero's bottom edge, one header height up
- * (Hero.module.css). While the marker is below the top of the window, the
- * hero still fills the space behind the header. Once it has scrolled above,
- * the next section is behind the header, which goes back to white.
+ * This is a 1px marker at the hero's bottom edge, one header height up (on
+ * phones: where the copy starts; Hero.module.css). While the marker is below
+ * the top of the window, the video still fills the space behind the header.
+ * Once it has scrolled above, the next section (on phones the copy) is behind
+ * the header, which goes back to white.
  *
  * The attribute is in the server HTML, so the first paint (at the top of the
  * page) already has the transparent header. It is removed when this page is

@@ -3,6 +3,7 @@ import { type CSSProperties, type ReactNode, useId } from "react";
 import laptop from "@/assets/images/price-laptop.webp";
 import { Appear } from "@/components/ui/Appear";
 import { Img } from "@/components/ui/Img";
+import { Phrases } from "@/components/ui/Phrases";
 import { Rich } from "@/components/ui/Rich";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import frame from "@/components/ui/SectionFrame.module.css";
@@ -44,7 +45,9 @@ export function Pricing() {
                     {pricing.recommendedLabel}
                   </p>
                 )}
-                <p className={styles.planAudience}>{plan.audience}</p>
+                <p className={styles.planAudience}>
+                  <Phrases text={plan.audience} />
+                </p>
                 <span className={styles.planIcon}>
                   <PlanIcon glyph={plan.glyph} />
                 </span>
@@ -59,7 +62,7 @@ export function Pricing() {
                     <li key={plain(item.text)} className={`${styles.check} ${item.icon === "check" ? styles.checkKey : ""}`}>
                       <CheckMark />
                       <p className={styles.checkText}>
-                        <Rich text={item.text} />
+                        <Phrases text={plain(item.text)} />
                       </p>
                     </li>
                   ))}
@@ -95,7 +98,7 @@ export function Pricing() {
                 <li key={plain(text)} className={`${styles.check} m-rise`} style={{ "--i": index } as CSSProperties}>
                   <CheckMark />
                   <p className={styles.checkText}>
-                    <Rich text={text} />
+                    <Phrases text={plain(text)} />
                   </p>
                 </li>
               ))}
@@ -136,7 +139,7 @@ export function Pricing() {
         <ul className={styles.notes} role="list">
           {pricing.notes.map((note) => (
             <li key={note} className={styles.note}>
-              {note}
+              <Phrases text={note} />
             </li>
           ))}
         </ul>

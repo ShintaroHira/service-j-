@@ -1,6 +1,6 @@
 /* Copy of the inner pages (contact, download, thank-you pages, 404). */
 import downloadDocument from "@/assets/images/download-document.webp";
-import { FIELD } from "@/lib/form-schema";
+import { FIELD, MAX_VALUE_LENGTH_TEXT } from "@/lib/form-schema";
 import { REPLY_TIME } from "./facts";
 import { CTA } from "./site";
 
@@ -74,6 +74,7 @@ export const contactPage = {
         /** Stopped in the browser: nothing has been sent. */
         incomplete: "未入力の必須項目、または形式の正しくない項目があります。",
         invalid: "入力内容をご確認のうえ、もう一度お試しください。",
+        tooLong: `ご入力の文章が長すぎます。${MAX_VALUE_LENGTH_TEXT}以内に短くして、再度お試しください。`,
         busy: "短時間に送信が続いたため、受け付けできませんでした。しばらく時間をおいてから、もう一度お試しください。",
         network: "通信環境をご確認のうえ、もう一度お試しください。ご入力いただいた内容は、そのまま残っています。",
         server: "恐れ入りますが、時間をおいてもう一度お試しください。ご入力いただいた内容は、そのまま残っています。",
