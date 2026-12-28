@@ -46,11 +46,21 @@ if (unknown.length) {
   process.exit(1);
 }
 
+// Some sites set their type for phones by the browser's name, not by the width.
+const PHONE =
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1";
+
 const VIEWS = {
   pc: { width: 960, context: { viewport: { width: 1440, height: 900 } } },
   sp: {
     width: 320,
-    context: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
+    context: {
+      viewport: { width: 390, height: 844 },
+      deviceScaleFactor: 2,
+      isMobile: true,
+      hasTouch: true,
+      userAgent: PHONE,
+    },
   },
 };
 

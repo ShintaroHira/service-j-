@@ -253,9 +253,28 @@ want: the cards of the mock-up of 2026-12-24 and six tiles of 2026-12-25.
   and ends the tour. The line under the open service shows the time left, and
   its CSS animation is the tour's clock. Every open text is given the same
   height (`--lines`), so the section never changes its height.
-- **Below 1024px.** Every service is open, with its picture: beside the text
-  from 768px; on phones each is a white card with the picture on top. 01 shows
-  the whole website, 02–06 only the part that matters.
+- **768 to 1023px.** Every service is open, with its picture beside the text. 01
+  shows the whole website, 02–06 only the part that matters.
+- **Phones (redesign, 2026-12-28): a row of cards that scrolls sideways.** Six cards
+  of the same shape, one below the other, had made the section long and monotonous.
+  - Six buttons with line icons (`SupportIcon.tsx`) give the overview; their short
+    names are `opening.words`. A blue plate marks the open service, which is the
+    first card in view.
+  - Under them the cards: title, large number, text, then the picture, which runs
+    over the card's lower edge. A card is 64% of the window wide (`--card`), so
+    nearly one and a half can be seen. The first version showed one at a time and
+    stopped at each; the client found the others hard to see.
+  - The row scrolls freely (`scroll-snap-type: x proximity`) and shows no scroll
+    bar. Fingers, trackpads and arrow keys scroll it by themselves; a mouse can
+    pull it (`src/lib/drag-scroll.ts`), for windows made narrow on a computer.
+  - `SupportTour.tsx` reads which card is the first (`onSlide`) and brings up the
+    one whose button was pressed (`bringUp`). The last cards share the end of the
+    way (`getStops`).
+  - Each picture is composed anew from the same parts, closer to its subject:
+    a phone before the window (01), message and new hours (02), files and the new
+    entry (03), address and checks (04), a shield (05), a chat on a phone (06).
+    Their measures are the pixels of a card 326px wide times `--p`, so a picture
+    keeps its proportions on every phone.
 - **Copy.** Each service's `body` in `support.items` (`src/content/home.ts`) is
   used here and in the brochure. 02 says 「スピーディーに」, not 「すぐに」, because
   the FAQ gives 3営業日以内 for an update.
@@ -270,7 +289,8 @@ want: the cards of the mock-up of 2026-12-24 and six tiles of 2026-12-25.
   `logo-mark.png`. The brochure keeps its flat icons (`support-01`, `02`, `03`, `05`
   and `06.webp`, `support-security.png`).
 - **Without motion or JavaScript.** With reduced motion there is no tour and
-  nothing slides. Without JavaScript all six texts are open.
+  nothing slides. Without JavaScript all six texts are open; on phones the cards
+  can still be scrolled, and the buttons are not shown.
 
 ## COMPARE section (2026-12-24)
 
@@ -376,10 +396,11 @@ Details:
 
 ## WORKS section (2026-12-26)
 
-120 sites, named by the client as KOMIKOMI's own work (three on 2026-12-24, the
-others on 2026-12-26). **Before going live, the client has to confirm that the
-customers agree** to their names and screenshots being shown. Some screenshots
-show actors or models, whose agreement is a matter of its own.
+120 sites, named by the client as KOMIKOMI's own work (three on 2026-12-24,
+Karino and あけぼの薬局 on 2026-12-28, the others on 2026-12-26). **Before going
+live, the client has to confirm that the customers agree** to their names and
+screenshots being shown. Some screenshots show actors or models, whose agreement
+is a matter of its own.
 
 Each card has a picture (the site's first view on a computer, with a phone in
 front of it, on a pale blue panel), the industry and area, the site's and the
@@ -401,7 +422,8 @@ tab.
   - other makers' own sites: NASA, Lusion, 14islands, monopo, homunculus,
     kirifuda, crack, Forest Dali, and the web production companies IHJ,
     ハジメルWEB, ウェブナラ, チェンジ, TANOMATO and SEO-FREE;
-  - fine-tuning.com: removed at the client's request on 2026-12-27;
+  - removed at the client's request: fine-tuning.com (2026-12-27), labnote.site
+    and luckybronzecoin.com (2026-12-28);
   - crossoffice, aderans, suguro and biophilia are in `works.json` but refuse
     automated screenshots. Each one appears as soon as it has a picture.
 - **No customer voices.** `voice` is ready for the customers' own words about
@@ -586,7 +608,8 @@ sections and the older check results in this file still mention.
 
 - **Rule:** light blue surfaces carry navy text; white is not readable there.
 - **Main visual:** `--hero-dark`, `--hero-teal` and `--hero-mint` are its own,
-  so a change of the site's palette does not reach it.
+  so a change of the site's palette does not reach it. On upright phones it has a
+  blue-black shade and the site's blues instead.
 - **Pictures:** the flat icons, the closing band's waves and the edge of the
   PRICE laptop were recoloured; photographs keep their colours, except the
   sub-pages' banners, which have a blue cast (a CSS filter). The WORKS
@@ -875,9 +898,11 @@ clips. The crop is set by `--focus` in `HeroVideo.module.css`:
 - Tablets, and phones on their side: 56% across.
 - Phones, upright: the whole height of the film. The copy starts 56px below the
   lower chin. Where the screen is too short for that, the film and the copy move
-  up together until the first button fits, at most until the taller head is just
-  below the header. The numbers are in `Hero.module.css` (`--chin`: 50.4% down the
-  film; 19.2% from the hair to that chin); update them with a new clip.
+  up together until the first button fits (from 760px high also the second one), at
+  most until the taller head is just below the header. The numbers are in
+  `Hero.module.css` (`--chin`: 50.4% down the film; 19.2% from the hair to that
+  chin; `--copy-need`: the height of the copy down to the button); update the first
+  two with a new clip, the last one with new copy.
 
 **Layout.**
 - Desktop and landscape tablets: the video fills the whole first screen,
@@ -892,10 +917,16 @@ clips. The crop is set by `--focus` in `HeroVideo.module.css`:
   their side: the video is a window at the top, behind the header, that fades into
   the dark background; the copy, buttons and price card follow below it. The
   controls sit just below the header, between the two people.
-- Phones, upright: the film fills the first screen and fades into the dark
-  background at its lower end. The copy lies over its lower half on a shade that
-  lets the film through; the price card follows. The controls are two round icon
-  buttons over the copy, at the right (up to 767px).
+- Phones, upright (redesign, 2026-12-28): a cinema title. The film fills the first
+  screen; over its lower half, on a shade that lets it through, stand
+  「ホームページは、まるごとお任せ。」 from edge to edge, the two prices between
+  hairlines and the buttons, the first with its arrow in a round of its own. What
+  takes reading (the lead, whose last sentence is the title there, the three
+  promises and the first note) is on a white sheet that lies over the film's end
+  and ends in the tone of the next section. The controls are one slim capsule below
+  the menu button; on screens up to 600px high it lies over the copy instead.
+  The HTML is the same for all screens: on phones `.copy` and `.offer` have
+  `display: contents`, and a grid puts their parts in this order.
 - The buttons are two `Button` tones: `light` (white, for the
   brochure) and `glass` (frosted outline, for the consultation).
 
@@ -1048,11 +1079,13 @@ of each CSS module.
   - A new text that breaks badly: add the case to `ENDS`, or shorten the text.
 - **Header.** A bar over the full width; the menu opens out of it.
 - **Hero.** Upright phones have a film of their own, which fills the first screen
-  with the copy over it; the first button is on that screen too (see "Hero video").
+  with title, prices and the first button over it (see "Hero video", Layout).
+- **SUPPORT.** Six buttons and one row of cards that scrolls sideways (see "SUPPORT
+  section").
 - **「ページの先頭へ」** lies over the text on a phone, so there it only comes when
   the visitor scrolls back up (`PageTop.tsx`).
 - **Background.** Only the soft light, the shapes and the waves; no dots and lines.
-- The home page is 16,600px long at 390px (20,700 before).
+- The home page is about 15,200px long at 390px (20,700 before 2026-12-27).
 - Landscape phones wider than 767px get the tablet's layout.
 
 ## Regenerating the brochure, share image and icons
@@ -1640,7 +1673,8 @@ Chromium can't play H.264), with Chrome's real autoplay rules:
 **WORKS pages (2026-12-27),** on a production build in headless Chrome:
 
 - With six, four and three cards on a page: turning through 「すべて」 and every
-  field shows each of its works once, in order (120 in all).
+  field shows each of its works once, in order (120 in all). Checked again in the
+  same way on 2026-12-28, after two works were replaced by two others.
 - In 「すべて」 the section is between 1905 and 2032px high at 1440px (2366 and
   2646px on a 375px phone), whatever the page; the opened list was some 22,000px
   longer. The pager's place in the window doesn't change.
@@ -1808,19 +1842,39 @@ Chromium:
 
 **Phone film (2026-12-28),** on a production build in Google Chrome:
 
-- **Computers and tablets are unchanged:** 20 full-page screenshots (eight pages at
-  1440 and 768px, the home and contact pages at 1024 and 1920px) are identical to
-  the version before, pixel for pixel. They still load `hero.webm`.
+- **Computers and tablets look the same:** 20 full-page screenshots (eight pages at
+  1440 and 768px, the home and contact pages at 1024 and 1920px) against the version
+  before. The 16 of the other pages are identical. On the home page one character of
+  the lead is drawn up to 1px aside at 768 and 1024px (not on 2× screens), and
+  the shade over the film differs by about 1 of 255, which is rounding: the video
+  element now has its file before it plays. They still load `hero.webm`.
 - **One film per screen:** 390, 540 and 767px upright load only `hero-phone`; 768 to
   1920px and 844 × 390 only `hero`. With the WebM blocked, the phone's MP4 plays.
 - **Behaviour at 390px:** starts muted where the browser demands it, the first tap
   turns the sound on, both buttons, pause when scrolled away, turning the phone,
   switching a computer's window to a phone's size and back (also during the
-  opening), leaving and coming back, loop, reduced motion, no script. It also
-  plays with `npm run dev`.
-- **Faces and copy** at 13 sizes from 320 × 568 to 767 × 1000: both faces are clear
-  of the header, the buttons and the copy. From 390 × 664 the first button is whole
-  on the first screen (on 375 × 553 it is cut). White copy over five moments of
-  the film has at least 6 : 1, the logo 3.4 : 1 on all but the brightest 5% behind it.
+  opening), leaving and coming back, loop, reduced motion, no script, the entrance
+  after the opening. It also plays with `npm run dev`.
+- **Faces and copy** at 14 sizes from 320 × 568 to 767 × 1000: both faces are clear
+  of the header, the controls and the copy, and the first button is whole on the
+  first screen (not on windows wider than 540px and lower than about 700px).
+- **Contrast** over five moments of the film, against the brightest pixel behind the
+  text: title 6.0 : 1, the small line above it 5.2 : 1, prices 10.7 : 1; the logo
+  3.7 : 1.
 - axe finds no violations; `tsc`, lint and the build pass. **Not tested on a real
+  iPhone or in Safari.**
+
+**SUPPORT on phones (2026-12-28),** on a production build in headless Chromium:
+
+- **From 768px nothing changed.** The section at 1100, 1200 and 1440px with each of
+  the six services open, and at 768, 900, 1023 and 1024px, is pixel-identical to the
+  version before.
+- 21 widths from 320 to 760px: no sideways overflow, titles on two lines at most.
+- The row by finger, mouse, trackpad and arrow keys, there and back; every button,
+  two in quick succession, a hand on the moving cards, up and down over a card,
+  leaving and coming back, a window from 390 to 1280px and back: the open card, its
+  button and the plate always agree. No scroll bar at 390, 500 and 767px.
+- Reduced motion, no JavaScript. axe finds no violations. Text is at least 4.5 : 1
+  (the large numbers are decoration).
+- `tsc`, lint and the build pass, with no console errors. **Not tested on a real
   iPhone or in Safari.**

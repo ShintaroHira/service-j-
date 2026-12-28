@@ -1212,21 +1212,24 @@
     "url": "https://fastread.io"
   },
   {
-    "id": "labnote",
-    "title": "LABNOTE",
-    "field": "it",
-    "industry": "研究支援ツール",
-    "kind": "サービスサイト",
-    "body": "実験の記録からレポート作成までを助ける、研究者向けツールのサイトです。記録ウィザードや統計解析などの機能と、料金を紹介しています。",
-    "url": "https://labnote.site/"
+    "id": "karino",
+    "title": "Karino（カリノ）",
+    "client": "株式会社万建設興業 様",
+    "field": "housing",
+    "industry": "住宅建築",
+    "area": "栃木県",
+    "kind": "ブランドサイト",
+    "body": "栃木県の建設会社が手がける、住宅ブランドのサイトです。家づくりの考え方と施工事例、モデルハウス、見学会や分譲の情報を紹介しています。",
+    "url": "https://yorozu-karino.com/"
   },
   {
-    "id": "luckycoin",
-    "title": "ラッキーコインゲーム",
-    "field": "leisure",
-    "industry": "ブラウザゲーム",
-    "kind": "サービスサイト",
-    "body": "毎日のコイン集めを楽しむ、ブラウザゲームのサイトです。50枚のタイルから1枚を選んで割る遊び方を、3ステップで案内しています。",
-    "url": "https://luckybronzecoin.com/"
+    "id": "akebono",
+    "title": "あけぼの薬局 アイリスファーマ",
+    "field": "medical",
+    "industry": "調剤薬局",
+    "area": "首都圏",
+    "kind": "コーポレートサイト",
+    "body": "1都3県に店舗を展開する、調剤薬局グループのサイトです。店舗の一覧、在宅医療などのサービス、お薬の豆知識に加え、採用情報も掲載しています。",
+    "url": "https://www.ph-k.co.jp/"
   }
 ]

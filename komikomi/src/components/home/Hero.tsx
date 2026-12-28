@@ -13,7 +13,9 @@ import styles from "./Hero.module.css";
  * the top of the window (the header is transparent over it). Wide screens:
  * the message and the calls to action at the bottom left, the prices on a
  * glass card at the bottom right, the faces clear above them. Narrow screens:
- * the video is a window at the top that fades into the copy.
+ * the video is a window at the top that fades into the copy. Phones held
+ * upright: title, prices and buttons over the film, the rest on a white sheet
+ * below; Hero.module.css moves the parts there.
  */
 export function Hero() {
   return (
@@ -35,7 +37,22 @@ export function Hero() {
                 </span>
               ))}
             </h1>
-            <p className={`${styles.lead} m-rise`}>{hero.lead}</p>
+            <p className={`${styles.lead} m-rise`}>
+              <span>{hero.lead}</span>
+              <span className={styles.leadClose}>
+                {hero.leadClose.map((phrase) =>
+                  typeof phrase === "string" ? (
+                    <span key={phrase} className={styles.leadPhrase}>
+                      {phrase}
+                    </span>
+                  ) : (
+                    <span key={phrase.em} className={`${styles.leadPhrase} ${styles.leadAccent}`}>
+                      {phrase.em}
+                    </span>
+                  ),
+                )}
+              </span>
+            </p>
             <div className={`${styles.actions} m-rise`}>
               <Button href="/download" label={CTA.download} tone="light" cta="hero-download" />
               <Button href="/contact" label={CTA.contact} tone="glass" cta="hero-contact" />

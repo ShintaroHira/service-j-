@@ -235,10 +235,10 @@ import quuuPc from "./quuu-pc.webp";
 import quuuSp from "./quuu-sp.webp";
 import fastreadPc from "./fastread-pc.webp";
 import fastreadSp from "./fastread-sp.webp";
-import labnotePc from "./labnote-pc.webp";
-import labnoteSp from "./labnote-sp.webp";
-import luckycoinPc from "./luckycoin-pc.webp";
-import luckycoinSp from "./luckycoin-sp.webp";
+import karinoPc from "./karino-pc.webp";
+import karinoSp from "./karino-sp.webp";
+import akebonoPc from "./akebono-pc.webp";
+import akebonoSp from "./akebono-sp.webp";
 
 export const shots: Partial<Record<string, { desktop: StaticImageData; phone?: StaticImageData }>> = {
   enman: { desktop: enmanPc, phone: enmanSp },
@@ -359,6 +359,6 @@ export const shots: Partial<Record<string, { desktop: StaticImageData; phone?: S
   roadninja: { desktop: roadninjaPc, phone: roadninjaSp },
   quuu: { desktop: quuuPc, phone: quuuSp },
   fastread: { desktop: fastreadPc, phone: fastreadSp },
-  labnote: { desktop: labnotePc, phone: labnoteSp },
-  luckycoin: { desktop: luckycoinPc, phone: luckycoinSp },
+  karino: { desktop: karinoPc, phone: karinoSp },
+  akebono: { desktop: akebonoPc, phone: akebonoSp },
 };
