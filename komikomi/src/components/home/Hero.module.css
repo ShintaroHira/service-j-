@@ -6,9 +6,10 @@
  * over it (HeaderOverHero.tsx). Wide screens: the stage fills the window. The
  * copy sits at the bottom left and the prices on a glass card at the bottom
  * right, both below the faces in the film, on the header's grid (the logo
- * above the copy, the header's buttons above the card). Portrait screens and
- * phones: the video is a window at the top that fades into the background
- * colour, and the copy starts over its lower part.
+ * above the copy, the header's buttons above the card). Portrait screens: the
+ * video is a window at the top that fades into the background colour, and the
+ * copy starts over its lower part. Phones held upright have a film of their
+ * own, 9:16: it fills the first screen, with the copy over its lower half.
  */
 .hero {
   /* The film's darkest tone (the man's jacket, the monitors): the shade and the background below the video. */
@@ -441,16 +442,37 @@
   }
 }
 
-@media (max-width: 540px) {
+/*
+ * With the upright film (same condition in HeroVideo.tsx and .module.css).
+ * All of these are lengths from the top of the window.
+ */
+@media (max-width: 540px), (max-width: 767px) and (min-height: 520px) {
   .hero {
     /*
-     * About as tall as wide: both faces are clear of the copy. It gives way to
-     * the copy: down to the first button it is all on the first screen.
+     * The film's height: the first screen, and at least the window's width. No
+     * more than 205vw, or its sides would be cut off up to the two people.
      */
-    --hero-window: clamp(300px, 102vw, calc(100svh - var(--header) - 242px));
-    --copy-top: calc(var(--hero-window) - 118px);
+    --film: clamp(177.78vw, 100svh, 205vw);
+    /*
+     * Where the copy starts: 56px below the lower chin (50.4% down the film),
+     * with the video buttons in between. On a short screen higher up, so that
+     * it is all there down to the first button (--copy-need); the film moves up
+     * with it, until the taller head (19.2% of the film above that chin) is
+     * just below the header.
+     */
+    --copy-need: 366px;
+    --chin: calc(var(--film) * 0.504);
+    --copy-y: clamp(
+      var(--header) + var(--film) * 0.192 + 56px,
+      100svh - var(--copy-need),
+      var(--chin) + 56px
+    );
+    --film-top: min(0px, var(--copy-y) - 56px - var(--chin));
+    --copy-top: calc(var(--copy-y) - var(--header));
   }
+}
 
+@media (max-width: 540px) {
   .inner {
     gap: 26px;
     padding-bottom: 44px;

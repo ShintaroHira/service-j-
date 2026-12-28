@@ -806,9 +806,15 @@ header's CSS (`src/components/layout/SiteHeader.module.css`).
 9-second portrait film (9:16) from the client. Everything else keeps the
 landscape film: computers, tablets, and a phone turned on its side, which is
 wider than it is tall.
-- The phone film is for windows up to 540px wide, and up to 767px when upright.
-  The condition is written twice and must stay the same: `PHONE_FILM` in
-  `HeroVideo.tsx` and the last `--focus` in `HeroVideo.module.css`.
+- The phone film is for windows up to 767px wide, the phone layout. The exception
+  is a phone lying on its side (541 to 767px wide, less than 520px high): the copy
+  would cover the faces.
+  The condition is written three times and must stay the same: `PHONE_FILM` in
+  `HeroVideo.tsx` (with its opposite, `WIDE_FILM`), and a media query each in
+  `Hero.module.css` and `HeroVideo.module.css`.
+- The phone film fills the first screen, from the ceiling to the table, with the
+  copy over its lower half, as on computers. (First it was cut to a window at the
+  top, like the landscape film; more than a third of it could not be seen.)
 - Both films are listed in `hero.films` in `src/content/home.ts`.
 - A visitor downloads only the film and the first frame of their own screen. The
   film is chosen by script, because older browsers ignore `media` on a video's
@@ -867,9 +873,11 @@ clips. The crop is set by `--focus` in `HeroVideo.module.css`:
   keep the heads below the header; that formula uses where the heads start in
   this clip (row 150 of 720), so update it with a new clip.
 - Tablets, and phones on their side: 56% across.
-- Phones, upright: the full width, moved up until the heads are just below the
-  header. The numbers are where the heads start and end in this clip (55.6% and
-  89.6% of its width), so update them with a new clip.
+- Phones, upright: the whole height of the film. The copy starts 56px below the
+  lower chin. Where the screen is too short for that, the film and the copy move
+  up together until the first button fits, at most until the taller head is just
+  below the header. The numbers are in `Hero.module.css` (`--chin`: 50.4% down the
+  film; 19.2% from the hair to that chin); update them with a new clip.
 
 **Layout.**
 - Desktop and landscape tablets: the video fills the whole first screen,
@@ -880,11 +888,14 @@ clips. The crop is set by `--focus` in `HeroVideo.module.css`:
 - The hero uses the header's grid (a 1280px box with 40px sides, 20px from
   1140px down; the footer uses it too): the logo sits above the headline,
   and the header's two buttons end above the price card's right edge.
-- Phones and portrait tablets (windows up to 1023px wide, or no wider than
-  6:5): the video is a window at the top, behind the header, that fades into
-  the dark background; the copy, buttons and price card follow below it.
-  The controls sit just below the header, between the two people. On phones
-  (up to 540px) they are two round icon buttons over the copy, at the right.
+- Portrait tablets (windows up to 1023px wide, or no wider than 6:5) and phones on
+  their side: the video is a window at the top, behind the header, that fades into
+  the dark background; the copy, buttons and price card follow below it. The
+  controls sit just below the header, between the two people.
+- Phones, upright: the film fills the first screen and fades into the dark
+  background at its lower end. The copy lies over its lower half on a shade that
+  lets the film through; the price card follows. The controls are two round icon
+  buttons over the copy, at the right (up to 767px).
 - The buttons are two `Button` tones: `light` (white, for the
   brochure) and `glass` (frosted outline, for the consultation).
 
@@ -1036,9 +1047,8 @@ of each CSS module.
   - Running text fills its lines, left-aligned (justified, it had gaps).
   - A new text that breaks badly: add the case to `ENDS`, or shorten the text.
 - **Header.** A bar over the full width; the menu opens out of it.
-- **Hero.** The film is a window at the top, sized so that the headline and the
-  first button are on the first screen. Upright phones have a film of their own
-  (see "Hero video").
+- **Hero.** Upright phones have a film of their own, which fills the first screen
+  with the copy over it; the first button is on that screen too (see "Hero video").
 - **「ページの先頭へ」** lies over the text on a phone, so there it only comes when
   the visitor scrolls back up (`PageTop.tsx`).
 - **Background.** Only the soft light, the shapes and the waves; no dots and lines.
@@ -1805,9 +1815,12 @@ Chromium:
   1920px and 844 × 390 only `hero`. With the WebM blocked, the phone's MP4 plays.
 - **Behaviour at 390px:** starts muted where the browser demands it, the first tap
   turns the sound on, both buttons, pause when scrolled away, turning the phone,
-  leaving and coming back, loop, after the opening, reduced motion, no script.
-- **Faces and copy** at 320 to 767px: both faces are whole and clear of the header,
-  the buttons and the copy. White copy over five moments of the film has at least
-  9 : 1. The logo has 3.2 : 1 on all but the brightest 5% of what is behind it.
+  switching a computer's window to a phone's size and back (also during the
+  opening), leaving and coming back, loop, reduced motion, no script. It also
+  plays with `npm run dev`.
+- **Faces and copy** at 13 sizes from 320 × 568 to 767 × 1000: both faces are clear
+  of the header, the buttons and the copy. From 390 × 664 the first button is whole
+  on the first screen (on 375 × 553 it is cut). White copy over five moments of
+  the film has at least 6 : 1, the logo 3.4 : 1 on all but the brightest 5% behind it.
 - axe finds no violations; `tsc`, lint and the build pass. **Not tested on a real
   iPhone or in Safari.**

@@ -1,5 +1,5 @@
 /*
- * The video layer of the hero (Hero.module.css sets --hero-ink, --hero-window
+ * The video layer of the hero (Hero.module.css sets --hero-ink and the sizes,
  * and lays out the copy on top).
  */
 
@@ -17,7 +17,7 @@
  * transparent header). Wide screens: the whole stage, cropped from the
  * ceiling down so the faces sit as high as possible above the copy. Narrow
  * screens: a window at the top (see Hero.module.css) that fades into the
- * background colour below it.
+ * background colour below it. Phones: see the end of this file.
  */
 .media {
   /*
@@ -96,22 +96,6 @@
         rgb(var(--hero-ink) / 0) 62%
       ),
       rgb(var(--hero-ink) / 0.06);
-  }
-}
-
-/*
- * Phones, held upright: a film of their own, 9:16 (PHONE_FILM in HeroVideo.tsx
- * has the same condition). It fills the width, so both people are always whole,
- * and is moved up until the heads are just below the header. Measured in the
- * film, as a share of its width: the hair of the taller head starts at 55.6%,
- * the lower chin ends at 89.6%, 34% below it. The heads are 18px below the
- * header, or less where the screen is short, so that the chin stays 6px clear
- * of the buttons (50px above the copy).
- */
-@media (max-width: 540px), (max-width: 767px) and (orientation: portrait) {
-  .media {
-    --heads: clamp(0px, var(--copy-top) - 34vw - 56px, 18px);
-    --focus: 50% calc(var(--header) + var(--heads) - 55.6vw);
   }
 }
 
@@ -319,5 +303,41 @@
   .video,
   .controls {
     transition: none;
+  }
+}
+
+/*
+ * ---- Phones: a film of their own, 9:16 ----
+ * (PHONE_FILM in HeroVideo.tsx has the same condition: not on a phone lying on
+ * its side.) The film is shown from the ceiling to the table, over the whole
+ * first screen; Hero.module.css works out its height, how far it moves up on
+ * short screens, and where the copy starts. The shade belongs to the copy, not
+ * to the film: the faces stay as filmed, the film can still be seen behind the
+ * copy, and its lower edge dissolves into the background colour.
+ */
+@media (max-width: 540px), (max-width: 767px) and (min-height: 520px) {
+  .media {
+    --focus: 50% 50%;
+    top: var(--film-top);
+    height: var(--film);
+  }
+
+  .media::after {
+    content: none;
+  }
+
+  .area::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgb(var(--hero-ink) / 0.04) calc(var(--copy-y) - 120px),
+      rgb(var(--hero-ink) / 0.3) calc(var(--copy-y) - 40px),
+      rgb(var(--hero-ink) / 0.62) calc(var(--copy-y) + 24px),
+      rgb(var(--hero-ink) / 0.74) calc(var(--copy-y) + 110px),
+      rgb(var(--hero-ink) / 0.82) calc(var(--film-top) + var(--film) - 90px),
+      rgb(var(--hero-ink)) calc(var(--film-top) + var(--film) - 2px)
+    );
   }
 }

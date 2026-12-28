@@ -11,11 +11,14 @@ export type HeroFilm = { sources: readonly { src: string; type: string }[]; post
 type HeroFilms = Record<"wide" | "phone", HeroFilm>;
 
 /**
- * Where the upright film for phones is shown; everything else has the wide one,
- * also a phone on its side. HeroVideo.module.css crops it under the same condition.
+ * Where the upright film for phones is shown: wherever the phone layout is (up to
+ * 767px), except on a phone lying on its side, which is too low for it: the copy
+ * would cover the faces. Hero.module.css and HeroVideo.module.css lay it out
+ * under the same condition.
  */
-const PHONE_FILM = "(max-width: 540px), (max-width: 767px) and (orientation: portrait)";
-const WIDE_FILM = "(min-width: 768px), (min-width: 541px) and (orientation: landscape)";
+const PHONE_FILM = "(max-width: 540px), (max-width: 767px) and (min-height: 520px)";
+/** Everywhere else. */
+const WIDE_FILM = "(min-width: 768px), (min-width: 541px) and (max-height: 519.98px)";
 const onFilmChange = (callback: () => void) => {
   const query = window.matchMedia(PHONE_FILM);
   query.addEventListener("change", callback);
@@ -433,7 +436,7 @@ export function HeroVideo({ films }: { films: HeroFilms }) {
 /** The first frame of the film for this screen, needed at once. (React preloads such an image itself, but not in a <picture>.) */
 function Poster({ films }: { films: HeroFilms }) {
   const common = { alt: "", fill: true, loading: "eager", fetchPriority: "high", className: styles.poster } as const;
-  const phone = getImageProps({ ...common, src: films.phone.poster, sizes: "100vw" }).props;
+  const phone = getImageProps({ ...common, src: films.phone.poster, sizes: "116vw" }).props;
   const wide = getImageProps({ ...common, src: films.wide.poster, sizes: "(max-width: 900px) 135vw, 100vw" }).props;
 
   const preloadFor = (media: string, { src, srcSet, sizes }: typeof wide) =>
